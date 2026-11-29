@@ -36,10 +36,11 @@ Le référencement du site vise deux thèmes : **l'investissement immobilier en 
 
 ## Fichiers
 
-- Trois langues, une version par langue, reliées par la même `translationKey` :
+- **Quatre langues** (italien ajouté à la demande d'Eric le 2026-11-29, pour tous les articles à partir de ceux programmés le 30 novembre 2026), une version par langue, reliées par la même `translationKey` :
   - `src/content/blog/fr/<slug-fr>.md`
   - `src/content/blog/en/<slug-en>.md`
   - `src/content/blog/de/<slug-de>.md`
+  - `src/content/blog/it/<slug-it>.md`
 - Les slugs sont en minuscules, avec des tirets, dans la langue de l'article.
 - En-tête :
 
@@ -56,7 +57,7 @@ draft: true               # true tant que la date de publication n'est pas arriv
 ---
 ```
 
-- Liens internes FR : `/fr/simulateur-investissement/`, `/fr/rendez-vous/`, `/fr/conseil-entreprise-georgie/`, `/fr/investissement-immobilier-georgie/`, `/fr/advisory-board/`. Pour EN et DE, voir `ROUTES` dans `src/config/site.ts`.
+- Liens internes FR : `/fr/simulateur-investissement/`, `/fr/rendez-vous/`, `/fr/conseil-entreprise-georgie/`, `/fr/investissement-immobilier-georgie/`, `/fr/advisory-board/`. Pour EN, DE et IT, voir `ROUTES` dans `src/config/site.ts` (IT : `/it/simulatore-investimento/`, `/it/appuntamento/`, `/it/consulenza-aziendale-georgia/`, `/it/investimento-immobiliare-georgia/`, `/it/advisory-board/`). En italien, un lien vers un article du blog n'est mis que si cet article existe en italien ; sinon, on reformule la phrase sans lien.
 
 ## Publication automatique
 
