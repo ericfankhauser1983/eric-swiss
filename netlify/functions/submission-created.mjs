@@ -10,6 +10,10 @@
  *   BREVO_LIST_ID_EN  liste pour les visiteurs anglophones                   — facultatif
  *   BREVO_LIST_ID_DE  liste pour les visiteurs germanophones                 — facultatif
  * Sans clé ou sans liste, la fonction ne fait rien (le formulaire fonctionne normalement).
+ *
+ * Formulaire « guide » (guide PDF contre e-mail) : chaque téléchargement
+ *   - ajoute le contact à la liste de bienvenue Brevo (BREVO_LIST_ID_WELCOME, sinon BREVO_LIST_ID) ;
+ *   - envoie un e-mail de notification à NOTIFY_EMAIL (par défaut eric.fankhauser@francefinance.ae).
  */
 const API = 'https://api.brevo.com/v3/contacts';
 
@@ -18,6 +22,7 @@ export const handler = async (event) => {
     const { payload } = JSON.parse(event.body || '{}');
     const d = payload?.data || {};
     const form = payload?.form_name || d['form-name'];
+    if (form === 'guide') return await guide(d);
     if (form !== 'simulation' || d.newsletter !== 'oui') return ok('ignored');
 
     const key = process.env.BREVO_API_KEY;
@@ -53,3 +58,36 @@ const send = (key, body) => fetch(API, {
   body: JSON.stringify(body),
 });
 const ok = (msg) => ({ statusCode: 200, body: msg });
+
+/** Guide téléchargé : contact ajouté à Brevo + notification à Eric */
+async function guide(d) {
+  const key = process.env.BREVO_API_KEY;
+  if (!key) { console.warn('Guide : BREVO_API_KEY manquant'); return ok('not configured'); }
+  const email = String(d.email || '').trim().toLowerCase();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok('invalid email');
+  const prenom = String(d.prenom || '').trim();
+
+  const listId = Number(process.env.BREVO_LIST_ID_WELCOME || process.env.BREVO_LIST_ID);
+  if (listId) {
+    const r = await send(key, { email, attributes: { PRENOM: prenom }, listIds: [listId], updateEnabled: true });
+    if (!r.ok) console.error('Guide : erreur Brevo contact', r.status, await r.text());
+    else console.log(`Guide : ${email} ajouté à la liste ${listId}`);
+  }
+
+  const to = process.env.NOTIFY_EMAIL || 'eric.fankhauser@francefinance.ae';
+  const esc = (v) => String(v || '—').replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
+  const n = await fetch('https://api.brevo.com/v3/smtp/email', {
+    method: 'POST',
+    headers: { 'api-key': key, 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({
+      sender: { name: 'eric.swiss', email: 'contact@eric.swiss' },
+      to: [{ email: to }],
+      replyTo: { email },
+      subject: `Guide Géorgie téléchargé : ${prenom || email}`,
+      htmlContent: `<p>Nouveau téléchargement du guide « Investir dans l'immobilier en Géorgie ».</p>
+<ul><li>Prénom : ${esc(prenom)}</li><li>E-mail : ${esc(email)}</li><li>Langue : ${esc(d.langue)}</li><li>Provenance : ${esc(d.provenance)}</li><li>Page : ${esc(d.page)}</li></ul>`,
+    }),
+  });
+  if (!n.ok) console.error('Guide : erreur notification', n.status, await n.text());
+  return ok('guide');
+}

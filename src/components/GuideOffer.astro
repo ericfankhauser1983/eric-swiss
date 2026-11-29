@@ -1,0 +1,106 @@
+---
+/**
+ * Bloc « Guide gratuit » : le guide PDF « Investir dans l'immobilier en Géorgie » (FR) contre une adresse e-mail.
+ * Envoi via Netlify Forms (formulaire « guide »), puis lien de téléchargement affiché.
+ * La fonction submission-created ajoute le contact à Brevo et prévient Eric par e-mail.
+ * Fichier du guide : public/docs/guide-georgie-2027-k7q4m.pdf (remplacer le fichier pour une nouvelle édition).
+ */
+import { path, type Lang } from '../config/site';
+interface Props { lang?: Lang; source?: string; tone?: 'sand' | 'navy' }
+const { lang = 'fr', source = '', tone = 'navy' } = Astro.props;
+const pdf = '/docs/guide-georgie-2027-k7q4m.pdf';
+---
+<section class={`section guide guide--${tone}`} id="guide">
+  <div class="wrap guide__in">
+    <div class="guide__cover reveal">
+      <img src="/images/guide-cover.jpg" alt="Couverture du guide « Investir dans l'immobilier en Géorgie », édition 2027" loading="lazy" width="455" height="643" />
+    </div>
+    <div class="guide__txt reveal">
+      <p class="eyebrow">Guide gratuit · édition 2027</p>
+      <h2>Investir dans l'immobilier en Géorgie</h2>
+      <p class="lead">13 pages pour comprendre le marché avant d'investir à Batumi ou Tbilissi&#8239;: les chiffres clés, la fiscalité, le financement et l'achat à distance.</p>
+      <ul class="guide__list">
+        <li>Croissance, prix et demande locative, chiffres sourcés</li>
+        <li>5&#8239;% sur les loyers, 0&#8239;% sur la plus-value après deux ans</li>
+        <li>Plan de paiement, crédit bancaire&#8239;: les leviers de financement</li>
+        <li>Acheter à distance en sept étapes</li>
+      </ul>
+      <div data-guide-body>
+        <form name="guide" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate data-guide-form>
+          <input type="hidden" name="form-name" value="guide" />
+          <input type="hidden" name="langue" value={lang.toUpperCase()} />
+          <input type="hidden" name="provenance" value={source} />
+          <input type="hidden" name="page" />
+          <p hidden><label>Ne pas remplir <input name="bot-field" /></label></p>
+          <div class="guide__row">
+            <label class="guide__f"><span>Prénom</span><input name="prenom" type="text" autocomplete="given-name" required /></label>
+            <label class="guide__f"><span>E-mail</span><input name="email" type="email" autocomplete="email" inputmode="email" required /></label>
+          </div>
+          <button class="btn guide__go" type="submit">Recevoir le guide <span class="arrow">→</span></button>
+          <p class="guide__err" data-guide-err hidden></p>
+          <p class="guide__s">En téléchargeant le guide, vous recevrez aussi mes e-mails sur l'investissement en Géorgie. Désinscription en un clic. <a href={path('privacy', lang)}>Confidentialité</a></p>
+        </form>
+      </div>
+      <div class="guide__ok" data-guide-ok hidden>
+        <p><strong>Merci&#8239;! Votre guide est prêt.</strong></p>
+        <a class="btn" href={pdf} target="_blank" rel="noopener" data-guide-dl>Télécharger le guide (PDF) <span class="arrow">↓</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script define:vars={{ pdf }}>
+  document.querySelectorAll('[data-guide-form]').forEach((form) => {
+    const root = form.closest('.guide');
+    const err = root.querySelector('[data-guide-err]');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = form.email.value.trim();
+      const prenom = form.prenom.value.trim();
+      if (!prenom || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        err.textContent = 'Merci d’indiquer votre prénom et une adresse e-mail valide.'; err.hidden = false; return;
+      }
+      err.hidden = true;
+      form.page.value = location.pathname;
+      const btn = form.querySelector('button'); btn.disabled = true;
+      try {
+        const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() });
+        if (!r.ok) throw new Error(String(r.status));
+        root.querySelector('[data-guide-body]').hidden = true;
+        root.querySelector('[data-guide-ok]').hidden = false;
+        window.open(pdf, '_blank', 'noopener');
+      } catch {
+        btn.disabled = false;
+        err.textContent = 'L’envoi a échoué. Réessayez ou écrivez-moi à contact@eric.swiss.'; err.hidden = false;
+      }
+    });
+  });
+</script>
+
+<style>
+  .guide--navy { background: var(--navy); color: var(--cream); }
+  .guide--sand { background: var(--sand); }
+  .guide__in { display: grid; grid-template-columns: minmax(200px, 0.8fr) 1.4fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+  .guide__cover img { width: 100%; max-width: 380px; display: block; margin: 0 auto; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(173, 142, 104, 0.35); transform: rotate(-2deg); }
+  .guide h2 { font-weight: 400; margin: 14px 0 18px; }
+  .guide--navy .lead { color: var(--muted-light); }
+  .guide__list { list-style: none; padding: 0; margin: 24px 0 28px; display: grid; gap: 10px; }
+  .guide__list li { padding-left: 26px; position: relative; }
+  .guide__list li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 600; }
+  .guide__row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .guide__f { display: grid; gap: 6px; font-size: 0.82rem; }
+  .guide__f span { color: inherit; opacity: 0.8; }
+  .guide__f input { height: 48px; padding: 0 14px; border: 1px solid var(--line); background: #fff; color: var(--navy); font: 400 1rem var(--f-text); border-radius: var(--radius); }
+  .guide--navy .guide__f input { border-color: var(--line-light); }
+  .guide__go { margin-top: 16px; }
+  .guide__err { color: #e8a39b; margin: 12px 0 0; font-size: 0.9rem; }
+  .guide--sand .guide__err { color: #a3362b; }
+  .guide__s { font-size: 0.78rem; opacity: 0.7; margin: 14px 0 0; }
+  .guide__s a { color: inherit; text-decoration: underline; }
+  .guide__ok p { margin: 0 0 16px; font-size: 1.1rem; }
+  @media (max-width: 760px) {
+    .guide__in { grid-template-columns: 1fr; }
+    .guide__cover img { max-width: 220px; }
+    .guide__row { grid-template-columns: 1fr; }
+  }
+</style>

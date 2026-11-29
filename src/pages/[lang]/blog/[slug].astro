@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import CtaBand from '../../../components/CtaBand.astro';
+import GuideOffer from '../../../components/GuideOffer.astro';
 import { LANGS, SITE, absolute, path, type Lang } from '../../../config/site';
 import { t } from '../../../i18n/ui';
 import { postSlug, postHref, readingTime } from '../../../lib/content';
@@ -61,6 +62,7 @@ const schema = [{
       <div class="wrap"><div class="prose"><Content />{post.data.source && <p class="src">{ui.blog.source} : <a href={post.data.source} target="_blank" rel="noopener">{srcHost}</a></p>}</div></div>
     </div>
   </article>
+  {lang === 'fr' && <GuideOffer lang="fr" source={`blog : ${post.data.title}`} tone="sand" />}
   <CtaBand title={{ fr: 'Parlons de votre projet', en: 'Let’s talk about your project', de: 'Sprechen wir über Ihr Projekt' }[lang]} href={path('contact', lang)} label={ui.cta.book} href2={path('simulator', lang)} label2={ui.cta.simulate} />
 </Base>
 <style>
