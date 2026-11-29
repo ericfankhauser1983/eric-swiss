@@ -23,6 +23,7 @@ const year = new Date().getFullYear();
             <li><a href={path('invest', lang)}>{ui.nav.invest}</a></li>
             <li><a href={path('simulator', lang)}>{ui.nav.simulator}</a></li>
             {lang === 'fr' && <li><a href="/fr/guide-investir-georgie/">Guide gratuit</a></li>}
+            {lang === 'fr' && <li><a href="/fr/bilan-immobilier/">Bilan immobilier (France)</a></li>}
             <li><a href={path('consulting', lang)}>{ui.nav.consulting}</a></li>
             <li><a href={path('board', lang)}>{ui.nav.board}</a></li>
           </ul>
