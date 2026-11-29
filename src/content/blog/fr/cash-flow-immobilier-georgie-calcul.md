@@ -42,7 +42,7 @@ En Géorgie, trois paramètres changent tout.
 
 ## Mon exemple chiffré à Batumi
 
-Voici un calcul illustratif. Les hypothèses sont les miennes, arrondies, pour un studio meublé acheté comptant et confié à un gestionnaire.
+Voici un calcul illustratif. Les hypothèses sont les miennes, arrondies, pour un appartement meublé plus grand ou mieux placé que le studio cité par FFI, acheté comptant et confié à un gestionnaire.
 
 - **Prix d'achat (hypothèse) :** 60 000 $
 - **Loyers bruts (hypothèse) :** 925 $ par mois, soit 11 100 $ par an

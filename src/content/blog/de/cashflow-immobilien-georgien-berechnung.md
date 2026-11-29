@@ -42,7 +42,7 @@ In Georgien verändern drei Faktoren alles.
 
 ## Mein Rechenbeispiel in Batumi
 
-Hier eine illustrative Rechnung. Die Annahmen sind meine eigenen, gerundet, für ein möbliertes Studio, bar gekauft und einem Verwalter übergeben.
+Hier eine illustrative Rechnung. Die Annahmen sind meine eigenen, gerundet, für eine möblierte Wohnung, die grösser oder besser gelegen ist als das von FFI genannte Studio, bar gekauft und einem Verwalter übergeben.
 
 - **Kaufpreis (Annahme):** 60 000 $
 - **Bruttomieten (Annahme):** 925 $ pro Monat, also 11 100 $ pro Jahr

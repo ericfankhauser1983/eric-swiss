@@ -42,7 +42,7 @@ In Georgia, three parameters change everything.
 
 ## My worked example in Batumi
 
-Here is an illustrative calculation. The assumptions are mine, rounded, for a furnished studio bought for cash and handed to a manager.
+Here is an illustrative calculation. The assumptions are mine, rounded, for a furnished apartment that is larger or better located than the studio cited by FFI, bought for cash and handed to a manager.
 
 - **Purchase price (assumption):** $60,000
 - **Gross rent (assumption):** $925 a month, or $11,100 a year
