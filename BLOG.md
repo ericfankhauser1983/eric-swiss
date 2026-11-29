@@ -31,6 +31,7 @@ Le référencement du site vise deux thèmes : **l'investissement immobilier en 
 - Chiffres datés et sourcés. Pour l'actualité, rechercher les faits du jour (WebSearch) plutôt que de s'appuyer sur sa mémoire.
 - Terminer par une ouverture vers l'action : lien vers le simulateur, la prise de rendez-vous, le conseil stratégique ou l'Advisory Board, selon la rubrique.
 - Ne jamais écrire « France Finance » : toujours « FFI ».
+- **Toujours positif sur la Géorgie** (consigne d'Eric du 2026-11-29) : ne pas évoquer de points négatifs sur le pays (manifestations, tensions politiques, sanctions ou critiques européennes, risques, concurrence d'autres routes, etc.), sauf autorisation expresse d'Eric pour un article donné. Les faits restent exacts et sourcés : on choisit les angles positifs, on n'invente rien.
 
 ## Fichiers
 
