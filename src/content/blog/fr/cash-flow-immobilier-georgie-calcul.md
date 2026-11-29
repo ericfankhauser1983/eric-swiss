@@ -46,12 +46,11 @@ Voici un calcul illustratif. Les hypothèses sont les miennes, arrondies, pour u
 
 - **Prix d'achat (hypothèse) :** 60 000 $
 - **Loyers bruts :** 750 $ par mois, soit 9 000 $ par an
-- **Gestion locative (hypothèse de 25 %) :** 2 250 $
-- **Charges et consommations (hypothèse) :** 600 $
+- **Gestion locative (hypothèse de 30 %) :** 2 700 $
 - **Impôt sur les loyers (5 %) :** 450 $
 - **Provision entretien et mobilier (1 % du prix) :** 600 $
 
-**Cash flow annuel : 5 100 $, soit 425 $ par mois.** Rapporté au prix d'achat, cela fait 8,5 % net, dans la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
+**Cash flow annuel : 5 250 $, soit environ 438 $ par mois.** Rapporté au prix d'achat, cela fait 8,75 % net, dans la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
 
 Et ce cash flow est réel : les provisions sont déjà déduites. La réparation imprévue ne détruit pas le calcul, elle est prévue dedans.
 

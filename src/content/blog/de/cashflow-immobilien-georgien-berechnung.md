@@ -46,12 +46,11 @@ Hier eine illustrative Rechnung. Die Annahmen sind meine eigenen, gerundet, für
 
 - **Kaufpreis (Annahme):** 60 000 $
 - **Bruttomieten:** 750 $ pro Monat, also 9000 $ pro Jahr
-- **Mietverwaltung (Annahme 25 %):** 2250 $
-- **Nebenkosten und Verbrauch (Annahme):** 600 $
+- **Mietverwaltung (Annahme 30 %):** 2700 $
 - **Steuer auf Mieteinnahmen (5 %):** 450 $
 - **Rückstellung für Unterhalt und Möbel (1 % des Preises):** 600 $
 
-**Jährlicher Cashflow: 5100 $, also 425 $ pro Monat.** Bezogen auf den Kaufpreis sind das 8,5 % netto, innerhalb der Spanne von 8 bis 12 %, die FFI für diesen Objekttyp nennt.
+**Jährlicher Cashflow: 5250 $, also rund 438 $ pro Monat.** Bezogen auf den Kaufpreis sind das 8,75 % netto, innerhalb der Spanne von 8 bis 12 %, die FFI für diesen Objekttyp nennt.
 
 Und dieser Cashflow ist echt: Die Rückstellungen sind bereits abgezogen. Die unerwartete Reparatur zerstört die Rechnung nicht, sie ist darin vorgesehen.
 

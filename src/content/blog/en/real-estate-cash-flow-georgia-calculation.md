@@ -46,12 +46,11 @@ Here is an illustrative calculation. The assumptions are mine, rounded, for a fu
 
 - **Purchase price (assumption):** $60,000
 - **Gross rent:** $750 a month, or $9,000 a year
-- **Letting management (25% assumption):** $2,250
-- **Service charges and utilities (assumption):** $600
+- **Letting management (30% assumption):** $2,700
 - **Tax on rental income (5%):** $450
 - **Maintenance and furniture provision (1% of price):** $600
 
-**Annual cash flow: $5,100, or $425 a month.** Relative to the purchase price, that is 8.5% net, within the 8 to 12% range FFI quotes for this type of property.
+**Annual cash flow: $5,250, or about $438 a month.** Relative to the purchase price, that is 8.75% net, within the 8 to 12% range FFI quotes for this type of property.
 
 And this cash flow is real: provisions are already deducted. The unexpected repair does not destroy the calculation; it is built in.
 
