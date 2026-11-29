@@ -48,11 +48,10 @@ Hier eine illustrative Rechnung. Die Annahmen sind meine eigenen, gerundet, für
 - **Bruttomieten:** 750 $ pro Monat, also 9000 $ pro Jahr
 - **Mietverwaltung (Annahme 30 %):** 2700 $
 - **Steuer auf Mieteinnahmen (5 %):** 450 $
-- **Rückstellung für Unterhalt und Möbel (1 % des Preises):** 600 $
 
-**Jährlicher Cashflow: 5250 $, also rund 438 $ pro Monat.** Bezogen auf den Kaufpreis sind das 8,75 % netto, innerhalb der Spanne von 8 bis 12 %, die FFI für diesen Objekttyp nennt.
+**Jährlicher Cashflow: 5850 $, also rund 488 $ pro Monat.** Bezogen auf den Kaufpreis sind das 9,75 % netto, innerhalb der Spanne von 8 bis 12 %, die FFI für diesen Objekttyp nennt.
 
-Und dieser Cashflow ist echt: Die Rückstellungen sind bereits abgezogen. Die unerwartete Reparatur zerstört die Rechnung nicht, sie ist darin vorgesehen.
+Diese Rechnung enthält bereits die vollständige Mietverwaltung und die Steuer auf die Mieteinnahmen.
 
 Wenn Sie mit Kredit kaufen, ändert sich die Überlegung: Zinsen und Amortisation müssen abgezogen werden. Hier kommt die Eigenkapitalrendite ins Spiel, die ich in [diesem Artikel](/de/blog/eigenkapitalrendite-hebelwirkung-immobilien-georgien/) erklärt habe.
 

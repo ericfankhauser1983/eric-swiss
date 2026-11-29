@@ -48,11 +48,10 @@ Voici un calcul illustratif. Les hypothèses sont les miennes, arrondies, pour u
 - **Loyers bruts :** 750 $ par mois, soit 9 000 $ par an
 - **Gestion locative (hypothèse de 30 %) :** 2 700 $
 - **Impôt sur les loyers (5 %) :** 450 $
-- **Provision entretien et mobilier (1 % du prix) :** 600 $
 
-**Cash flow annuel : 5 250 $, soit environ 438 $ par mois.** Rapporté au prix d'achat, cela fait 8,75 % net, dans la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
+**Cash flow annuel : 5 850 $, soit environ 488 $ par mois.** Rapporté au prix d'achat, cela fait 9,75 % net, dans la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
 
-Et ce cash flow est réel : les provisions sont déjà déduites. La réparation imprévue ne détruit pas le calcul, elle est prévue dedans.
+Ce calcul intègre déjà la gestion locative complète et l'impôt sur les loyers.
 
 Si vous achetez à crédit, le raisonnement change : il faut déduire les intérêts et l'amortissement. C'est là qu'intervient le rendement sur fonds propres, que j'ai expliqué dans [cet article](/fr/blog/rendement-fonds-propres-effet-de-levier-immobilier-georgie/).
 

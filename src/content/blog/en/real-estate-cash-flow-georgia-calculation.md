@@ -48,11 +48,10 @@ Here is an illustrative calculation. The assumptions are mine, rounded, for a fu
 - **Gross rent:** $750 a month, or $9,000 a year
 - **Letting management (30% assumption):** $2,700
 - **Tax on rental income (5%):** $450
-- **Maintenance and furniture provision (1% of price):** $600
 
-**Annual cash flow: $5,250, or about $438 a month.** Relative to the purchase price, that is 8.75% net, within the 8 to 12% range FFI quotes for this type of property.
+**Annual cash flow: $5,850, or about $488 a month.** Relative to the purchase price, that is 9.75% net, within the 8 to 12% range FFI quotes for this type of property.
 
-And this cash flow is real: provisions are already deducted. The unexpected repair does not destroy the calculation; it is built in.
+This calculation already includes full letting management and tax on rental income.
 
 If you buy with a loan, the reasoning changes: you must deduct interest and capital repayments. This is where return on equity comes in, which I explained in [this article](/en/blog/return-on-equity-leverage-real-estate-georgia/).
 
