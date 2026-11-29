@@ -45,11 +45,11 @@ In Georgien verändern drei Faktoren alles.
 Hier eine illustrative Rechnung. Die Annahmen sind meine eigenen, gerundet, für ein möbliertes Studio, bar gekauft und einem Verwalter übergeben.
 
 - **Kaufpreis (Annahme):** 60 000 $
-- **Bruttomieten:** 750 $ pro Monat, also 9000 $ pro Jahr
-- **Mietverwaltung (Annahme 30 %):** 2700 $
-- **Steuer auf Mieteinnahmen (5 %):** 450 $
+- **Bruttomieten (Annahme):** 925 $ pro Monat, also 11 100 $ pro Jahr
+- **Mietverwaltung (Annahme 30 %):** 3330 $
+- **Steuer auf Mieteinnahmen (5 %):** 555 $
 
-**Jährlicher Cashflow: 5850 $, also rund 488 $ pro Monat.** Bezogen auf den Kaufpreis sind das 9,75 % netto, innerhalb der Spanne von 8 bis 12 %, die FFI für diesen Objekttyp nennt.
+**Jährlicher Cashflow: 7215 $, also rund 600 $ pro Monat.** Bezogen auf den Kaufpreis sind das 12 % netto, das obere Ende der Spanne von 8 bis 12 %, die FFI für diesen Objekttyp nennt.
 
 Diese Rechnung enthält bereits die vollständige Mietverwaltung und die Steuer auf die Mieteinnahmen.
 

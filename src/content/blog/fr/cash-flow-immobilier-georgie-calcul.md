@@ -45,11 +45,11 @@ En Géorgie, trois paramètres changent tout.
 Voici un calcul illustratif. Les hypothèses sont les miennes, arrondies, pour un studio meublé acheté comptant et confié à un gestionnaire.
 
 - **Prix d'achat (hypothèse) :** 60 000 $
-- **Loyers bruts :** 750 $ par mois, soit 9 000 $ par an
-- **Gestion locative (hypothèse de 30 %) :** 2 700 $
-- **Impôt sur les loyers (5 %) :** 450 $
+- **Loyers bruts (hypothèse) :** 925 $ par mois, soit 11 100 $ par an
+- **Gestion locative (hypothèse de 30 %) :** 3 330 $
+- **Impôt sur les loyers (5 %) :** 555 $
 
-**Cash flow annuel : 5 850 $, soit environ 488 $ par mois.** Rapporté au prix d'achat, cela fait 9,75 % net, dans la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
+**Cash flow annuel : 7 215 $, soit environ 600 $ par mois.** Rapporté au prix d'achat, cela fait 12 % net, le haut de la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
 
 Ce calcul intègre déjà la gestion locative complète et l'impôt sur les loyers.
 

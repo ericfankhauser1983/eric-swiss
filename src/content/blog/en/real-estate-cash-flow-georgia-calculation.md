@@ -45,11 +45,11 @@ In Georgia, three parameters change everything.
 Here is an illustrative calculation. The assumptions are mine, rounded, for a furnished studio bought for cash and handed to a manager.
 
 - **Purchase price (assumption):** $60,000
-- **Gross rent:** $750 a month, or $9,000 a year
-- **Letting management (30% assumption):** $2,700
-- **Tax on rental income (5%):** $450
+- **Gross rent (assumption):** $925 a month, or $11,100 a year
+- **Letting management (30% assumption):** $3,330
+- **Tax on rental income (5%):** $555
 
-**Annual cash flow: $5,850, or about $488 a month.** Relative to the purchase price, that is 9.75% net, within the 8 to 12% range FFI quotes for this type of property.
+**Annual cash flow: $7,215, or about $600 a month.** Relative to the purchase price, that is 12% net, the top of the 8 to 12% range FFI quotes for this type of property.
 
 This calculation already includes full letting management and tax on rental income.
 
