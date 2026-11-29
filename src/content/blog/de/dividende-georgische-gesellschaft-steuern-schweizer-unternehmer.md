@@ -5,7 +5,7 @@ date: 2026-11-29
 translationKey: dividende-societe-georgie
 category: entrepreneuriat
 tags: ["Georgien", "Unternehmenssteuern in Georgien", "Dividende", "Firmengründung in Georgien", "Schweiz"]
-draft: true
+draft: false
 ---
 
 Jedes Jahr dasselbe: Um Mitte Dezember klingelt mein Telefon häufiger. Unternehmer, die eine Firma in Georgien gegründet haben, stellen mir alle dieselbe Frage: «Wie hole ich das Geld heraus, und was kostet mich das?» Die **Unternehmenssteuern in Georgien** sind auf dem Papier einfach. Doch zwischen der Steuer auf den ausgeschütteten Gewinn, der Quellensteuer auf die Dividende und der Besteuerung in der Schweiz für jene, die noch dort wohnen, hängt die Schlussrechnung von einigen Entscheidungen ab. Diese trifft man besser vor dem Abschluss als danach.

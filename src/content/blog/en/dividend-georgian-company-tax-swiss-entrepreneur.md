@@ -5,7 +5,7 @@ date: 2026-11-29
 translationKey: dividende-societe-georgie
 category: entrepreneuriat
 tags: ["Georgia", "Business taxation in Georgia", "Dividend", "Company formation in Georgia", "Switzerland"]
-draft: true
+draft: false
 ---
 
 Every year it is the same. Around mid-December, my phone rings more often. Entrepreneurs who have set up a company in Georgia all ask me the same question: "How do I take the money out, and what will it cost me?" **Business taxation in Georgia** is simple on paper. But between the tax on distributed profit, the withholding on the dividend and Swiss taxation for those who still live there, the final bill depends on a few decisions that are better made before year-end than after.

@@ -5,7 +5,7 @@ date: 2026-11-29
 translationKey: dividende-societe-georgie
 category: entrepreneuriat
 tags: ["Géorgie", "Fiscalité des entreprises en Géorgie", "Dividende", "Créer une société en Géorgie", "Suisse"]
-draft: true
+draft: false
 ---
 
 Chaque année, c'est la même chose : vers la mi-décembre, mon téléphone sonne plus souvent. Des entrepreneurs qui ont créé leur société en Géorgie me posent tous la même question : « Comment je sors l'argent, et combien ça me coûte ? » La **fiscalité des entreprises en Géorgie** est simple sur le papier. Mais entre l'impôt sur le bénéfice distribué, la retenue sur le dividende et l'imposition en Suisse pour ceux qui y vivent encore, la facture finale dépend de quelques décisions qu'il vaut mieux prendre avant la clôture qu'après.
