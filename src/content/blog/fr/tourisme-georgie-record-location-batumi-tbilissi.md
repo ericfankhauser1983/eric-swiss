@@ -9,7 +9,7 @@ source: "https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-r
 draft: true
 ---
 
-De juillet à septembre 2026, la Géorgie a accueilli 2 131 908 séjours touristiques avec au moins une nuitée. C'est 4,7 % de plus qu'un an plus tôt et le meilleur trimestre jamais enregistré, selon l'Administration nationale du tourisme, chiffres repris par [FFI](https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions). Le record fait un bon titre. Mais pour qui veut **investir en Géorgie** et mettre un appartement en location à Batumi ou à Tbilissi, ce n'est pas le chiffre le plus important. Ce qui compte, c'est combien de temps les visiteurs restent, d'où ils viennent et combien ils dépensent.
+De juillet à septembre 2026, la Géorgie a accueilli 2 131 908 séjours touristiques avec au moins une nuitée. C'est 4,7 % de plus qu'un an plus tôt et le meilleur trimestre jamais enregistré, selon l'Administration nationale du tourisme, chiffres repris par [FFI](https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions). Le record fait un bon titre. Mais pour qui veut **investir en Géorgie** et mettre un appartement en location à Batumi ou à Tbilissi, ce n'est pas le chiffre le plus important. Ce qui compte, c'est combien de temps les visiteurs restent, d'où ils viennent et combien ils dépensent.
 
 ## Un record en valeur plus qu'en volume
 
@@ -31,7 +31,7 @@ Pour un propriétaire, c'est une excellente nouvelle, pour trois raisons.
 
 ## Les Européens arrivent, et ils dépensent plus
 
-Le deuxième signal concerne l'origine des visiteurs. Sur neuf mois, l'Union européenne et le Royaume-Uni représentent 473 620 visites, en hausse de 20,1 %, avec une progression dans les 27 pays de l'UE. Leurs dépenses atteignent 665 millions de dollars, soit 29,1 % de plus, selon la Banque nationale.
+Le deuxième signal concerne l'origine des visiteurs. Sur neuf mois, l'Union européenne et le Royaume-Uni représentent 473 620 visites, en hausse de 20,1 %, avec une progression dans les 27 pays de l'UE. Leurs dépenses atteignent 665 millions de dollars, soit 29,1 % de plus, selon la Banque nationale.
 
 Au troisième trimestre, les hausses les plus fortes viennent du Danemark (+56,5 %), de la Lituanie (+46,8 %), de Chypre (+45,2 %), de l'Italie (+22,7 %), des Pays-Bas (+20,1 %), du Royaume-Uni (+18,2 %) et de l'Allemagne (+16,8 %). La Chine progresse de 30,2 % et le Japon de 24,5 %.
 

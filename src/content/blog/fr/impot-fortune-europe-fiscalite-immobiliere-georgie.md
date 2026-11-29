@@ -41,11 +41,11 @@ La Géorgie n'a **pas d'impôt sur la fortune**. Les principales règles pour un
 
 - **5 % sur les loyers** résidentiels, sur le montant brut, si l'on ne déduit pas de charges ([PwC Tax Summaries](https://taxsummaries.pwc.com/georgia/individual/income-determination)) ;
 - **pas d'impôt sur la plus-value** quand on revend un logement détenu depuis plus de deux ans ; avant deux ans, la plus-value est taxée à 5 % ;
-- **un impôt foncier limité** : depuis la réforme du Code des impôts adoptée fin septembre 2026, il ne concerne que les foyers dont le revenu familial dépasse **100 000 lari** par an, soit environ 37 000 dollars. Le seuil était auparavant de 40 000 lari. Au-delà, le taux est de 0,8 à 1 % de la valeur de marché, selon la commune ([RegFollower](https://regfollower.com/georgia-increases-property-tax-exemption-threshold-to-gel-100000/)).
+- **un impôt foncier limité** : depuis la réforme du Code des impôts adoptée fin septembre 2026, il ne concerne que les foyers dont le revenu familial dépasse **100 000 lari** par an, soit environ 37 000 dollars. Le seuil était auparavant de 40 000 lari. Au-delà, le taux est de 0,8 à 1 % de la valeur de marché, selon la commune ([RegFollower](https://regfollower.com/georgia-increases-property-tax-exemption-threshold-to-gel-100000/)).
 
 Je tiens à être précis sur ce dernier point, parce qu'on lit souvent qu'« il n'y a aucun impôt foncier en Géorgie ». Ce n'est pas tout à fait exact. Un investisseur aux revenus élevés peut y être soumis, et la façon dont le revenu du foyer est calculé dépend de sa situation de résidence. Je le fais vérifier par un fiscaliste pour chaque client.
 
-Reprenons un exemple concret. Un appartement à Tbilissi acheté 150 000 dollars et loué 12 000 dollars par an, soit 8 % brut. L'impôt sur les loyers coûte 600 dollars. Si le foyer dépasse le seuil de revenu, l'impôt foncier à 0,8 % ajoute 1 200 dollars. Au total, la fiscalité prend environ **15 % du loyer** dans le cas le plus défavorable, et 5 % dans le cas courant. Et elle ne touche que le bien géorgien, pas l'ensemble du patrimoine.
+Reprenons un exemple concret. Un appartement à Tbilissi acheté 150 000 dollars et loué 12 000 dollars par an, soit 8 % brut. L'impôt sur les loyers coûte 600 dollars. Si le foyer dépasse le seuil de revenu, l'impôt foncier à 0,8 % ajoute 1 200 dollars. Au total, la fiscalité prend environ **15 % du loyer** dans le cas le plus défavorable, et 5 % dans le cas courant. Et elle ne touche que le bien géorgien, pas l'ensemble du patrimoine.
 
 ## Diversifier hors de l'Europe, oui, mais avec méthode
 

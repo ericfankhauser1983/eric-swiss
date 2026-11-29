@@ -6,11 +6,11 @@ seo:
 hero:
   eyebrow: "FFI · Real Estate Asset Management"
   title: "FFI, leader de l’investissement immobilier en Géorgie"
-  lead: "Avec FFI, la société que je développe avec mes associés Adrien Boucher et Léo Lawless, nous avons déjà accompagné plus de 1 000 clients et nous investissons chaque mois plusieurs millions sur le marché géorgien, pour le compte de privés, de family offices et de fonds d’investissement. Notre stratégie s’adapte à chaque client, à ses besoins et à ses spécificités, avec un objectif unique : faire croître son patrimoine."
+  lead: "Avec FFI, la société que je développe avec mes associés Adrien Boucher et Léo Lawless, nous avons déjà accompagné plus de 1 000 clients et nous investissons chaque mois plusieurs millions sur le marché géorgien, pour le compte de privés, de family offices et de fonds d’investissement. Notre stratégie s’adapte à chaque client, à ses besoins et à ses spécificités, avec un objectif unique : faire croître son patrimoine."
 
 what:
   eyebrow: "Ce que nous faisons"
-  title: "Nous ne vendons pas un bien, nous gérons votre capital"
+  title: "Nous ne vous vendons pas un bien, nous gérons votre capital"
   text: "Un investissement réussi se joue sur toute la chaîne : bien acheter, bien gérer, bien revendre. Nous maîtrisons chacune de ces étapes et restons à vos côtés après la signature — pour les arbitrages, les ventes et les réinvestissements."
   steps:
     - title: "Acquisition"
@@ -90,8 +90,8 @@ payment:
 
 partner:
   eyebrow: "Ma société"
-  title: "Pourquoi plus de 1 000 investisseurs nous ont fait confiance"
-  text: "FFI est la société de conseil en investissement et en gestion de patrimoine international dont je suis associé. Plus de 15 ans d’expérience, plus de 1 000 clients accompagnés et 13 pays explorés : immobilier à l’étranger, structuration de holdings, fiscalité transfrontalière et accompagnement bancaire."
+  title: "Pourquoi plus de 1 000 investisseurs nous ont fait confiance"
+  text: "FFI est la société de conseil en investissement et en gestion de patrimoine international dont je suis associé. Plus de 15 ans d’expérience, plus de 1 000 clients accompagnés et 13 pays explorés : immobilier à l’étranger, structuration de holdings, fiscalité transfrontalière et accompagnement bancaire."
   cta: "Découvrir FFI"
 
 simulator:
@@ -118,6 +118,6 @@ faq:
     - q: "Qui s’occupe de la gestion locative ?"
       a: "Notre associé Léo Lawless, spécialiste de la gestion locative, organise la mise en location, le suivi des locataires et l’entretien. Vous percevez vos revenus sans gérer le quotidien."
     - q: "Pourquoi investir avec FFI ?"
-      a: "FFI est le leader de l’investissement immobilier en Géorgie : plus de 1 000 clients accompagnés et plusieurs millions investis chaque mois pour des privés, des family offices et des fonds d’investissement. Nous vivons sur place et adaptons la stratégie à chaque client."
+      a: "FFI est le leader de l’investissement immobilier en Géorgie : plus de 1 000 clients accompagnés et plusieurs millions investis chaque mois pour des privés, des family offices et des fonds d’investissement. Nous vivons sur place et adaptons la stratégie à chaque client."
 
 teamTitle: "Une équipe sur place, à Tbilissi et à Batumi"

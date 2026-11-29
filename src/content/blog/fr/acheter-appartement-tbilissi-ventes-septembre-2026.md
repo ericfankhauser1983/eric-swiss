@@ -1,6 +1,6 @@
 ---
 title: "Acheter un appartement à Tbilissi : 376 millions de dollars vendus en septembre, ce que disent vraiment les chiffres"
-description: "Acheter un appartement à Tbilissi en 2026 : 4 245 ventes et 376 M$ en septembre (+24 %). Ce que les chiffres Colliers disent des prix, du neuf et des étrangers."
+description: "Acheter un appartement à Tbilissi en 2026 : 4 245 ventes et 376 M$ en septembre (+24 %). Ce que les chiffres Colliers disent des prix, du neuf et des étrangers."
 date: 2026-11-28
 translationKey: tbilissi-ventes-septembre-2026
 category: immobilier
@@ -9,18 +9,18 @@ source: "https://www.francefinance.ae/articles-blog/tbilissi-ventes-appartements
 draft: false
 ---
 
-En septembre 2026, 4 245 appartements ont changé de mains à Tbilissi, pour un total de 376 millions de dollars. C'est 6,4 % de transactions en plus qu'un an plus tôt, mais surtout 24,1 % de valeur en plus. Ces chiffres de Colliers Georgia, repris par [FFI](https://www.francefinance.ae/articles-blog/tbilissi-ventes-appartements-septembre-2026-hausse-24-pourcent), répondent à la question que me posent presque tous mes clients : est-ce encore le bon moment pour **acheter un appartement à Tbilissi** ? Je les ai décortiqués, et ils racontent une histoire plus intéressante qu'un simple record.
+En septembre 2026, 4 245 appartements ont changé de mains à Tbilissi, pour un total de 376 millions de dollars. C'est 6,4 % de transactions en plus qu'un an plus tôt, mais surtout 24,1 % de valeur en plus. Ces chiffres de Colliers Georgia, repris par [FFI](https://www.francefinance.ae/articles-blog/tbilissi-ventes-appartements-septembre-2026-hausse-24-pourcent), répondent à la question que me posent presque tous mes clients : est-ce encore le bon moment pour **acheter un appartement à Tbilissi** ? Je les ai décortiqués, et ils racontent une histoire plus intéressante qu'un simple record.
 
 ## Plus de valeur que de volume : le marché monte en gamme
 
-L'écart entre les deux chiffres est le cœur du sujet. Quand le nombre de ventes progresse de 6 % et leur valeur de 24 %, cela veut dire qu'on achète plus cher. Selon les calculs d'[International Investment](https://internationalinvestment.biz/en/real-estate/8970-georgias-property-market-apartment-sales-rise-in-tbilisi-fall-in-batumi.html) à partir des données Colliers, la transaction moyenne atteint environ 88 600 dollars, en hausse de 16,6 % sur un an.
+L'écart entre les deux chiffres est le cœur du sujet. Quand le nombre de ventes progresse de 6 % et leur valeur de 24 %, cela veut dire qu'on achète plus cher. Selon les calculs d'[International Investment](https://internationalinvestment.biz/en/real-estate/8970-georgias-property-market-apartment-sales-rise-in-tbilisi-fall-in-batumi.html) à partir des données Colliers, la transaction moyenne atteint environ 88 600 dollars, en hausse de 16,6 % sur un an.
 
 Cette hausse a deux causes, et il faut les distinguer.
 
 - **Les prix montent.** Sur un an, le prix moyen pondéré progresse de 11,9 % dans le neuf vendu par les promoteurs, de 10 % dans la revente de logements récents et de 14 % dans l'ancien.
 - **Les acheteurs prennent plus grand et mieux situé.** Une partie de la hausse de la valeur moyenne vient du mélange des biens vendus, pas seulement des prix : la part du neuf et des bons quartiers augmente.
 
-Le mouvement n'est pas isolé. En août, Tbilissi enregistrait 3 388 ventes pour 297 millions de dollars, soit +35 % en valeur. Sur toute l'année 2025, Colliers comptait 42 267 ventes pour 3,3 milliards de dollars, d'après [Georgia Today](https://georgiatoday.ge/tbilisi-and-batumi-apartment-sales-surpass-4-3-billion-in-2025/). La tendance est solide et s'inscrit dans la durée.
+Le mouvement n'est pas isolé. En août, Tbilissi enregistrait 3 388 ventes pour 297 millions de dollars, soit +35 % en valeur. Sur toute l'année 2025, Colliers comptait 42 267 ventes pour 3,3 milliards de dollars, d'après [Georgia Today](https://georgiatoday.ge/tbilisi-and-batumi-apartment-sales-surpass-4-3-billion-in-2025/). La tendance est solide et s'inscrit dans la durée.
 
 Je note aussi un ralentissement du rythme en volume : +22,8 % en juillet, +18,9 % en août, +6,4 % en septembre. Je n'y vois pas une alerte. Un marché qui passe d'une croissance très rapide du nombre de ventes à une croissance par la qualité est un marché qui mûrit.
 
@@ -50,7 +50,7 @@ Les chiffres sont bons. Raison de plus pour acheter avec méthode. Voici ce que 
 
 **Un rendement calculé en net.** Les loyers perçus par un particulier peuvent être imposés à 5 % en Géorgie. C'est un vrai avantage, mais il faut aussi compter la gestion, les charges, l'ameublement et les périodes de vacance. Je calcule toujours un scénario prudent avant de parler de rendement.
 
-**La résidence, en bonus.** Depuis mars 2026, selon [les professionnels du secteur](https://gpi-realty.com.ge/en/blog/66z12cpen1-residence-permit-in-georgia-through-real), un achat immobilier d'au moins 150 000 dollars permet de demander un permis de séjour temporaire. À partir de 300 000 dollars, le permis de résidence investisseur est valable cinq ans. Je fais toujours vérifier les conditions à jour auprès des autorités avant de signer.
+**La résidence, en bonus.** Depuis mars 2026, selon [les professionnels du secteur](https://gpi-realty.com.ge/en/blog/66z12cpen1-residence-permit-in-georgia-through-real), un achat immobilier d'au moins 150 000 dollars permet de demander un permis de séjour temporaire. À partir de 300 000 dollars, le permis de résidence investisseur est valable cinq ans. Je fais toujours vérifier les conditions à jour auprès des autorités avant de signer.
 
 ## Ce que j'en retiens
 

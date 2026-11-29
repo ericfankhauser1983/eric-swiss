@@ -20,7 +20,7 @@ Les mesures annoncées sont précises :
 
 - finaliser avec la Géorgie, l'Azerbaïdjan et le Turkménistan des accords de reconnaissance mutuelle des documents électroniques de fret ;
 - développer des trains-blocs vers les ports de la Caspienne, de la mer Noire, de la mer de Chine orientale et de la Baltique ;
-- augmenter le parc de wagons de 5 000 à 6 000 unités par an ;
+- augmenter le parc de wagons de 5 000 à 6 000 unités par an ;
 - exonérer de TVA les wagons importés et réduire jusqu'à 20 % les redevances d'accès au rail.
 
 Un pays de plus de 37 millions d'habitants, sans accès à la mer, qui organise sa route vers l'Europe et cite la Géorgie parmi ses partenaires : c'est un signal fort.

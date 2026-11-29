@@ -1,0 +1,8 @@
+---
+import PillarPage from '../../../views/PillarPage.astro';
+import { pillarPaths } from '../../../lib/piliers';
+import type { Lang } from '../../../config/site';
+export const getStaticPaths = () => pillarPaths(['fr', 'en']);
+const lang = Astro.params.lang as Lang;
+---
+<PillarPage lang={lang} {...Astro.props} />

@@ -2,6 +2,8 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { LANGS, ROUTES, absolute, path, type Lang, type RouteKey } from '../config/site';
 import { postHref } from '../lib/content';
+import { pillars, pillarHref, pillarLang } from '../lib/piliers';
+import { PILLAR_BASE } from '../config/site';
 
 /** Sitemap multilingue avec annotations hreflang (pages traduites liées entre elles) */
 export const GET: APIRoute = async () => {
@@ -19,6 +21,10 @@ export const GET: APIRoute = async () => {
   }
   groups.push(...Object.values(byKey));
   groups.push({ fr: absolute('/fr/guide-investir-georgie/'), en: absolute('/en/real-estate-guide-georgia/'), de: absolute('/de/immobilien-ratgeber-georgien/') });
+  groups.push({ fr: absolute(PILLAR_BASE.fr), en: absolute(PILLAR_BASE.en), de: absolute(PILLAR_BASE.de) });
+  const pk: Record<string, Record<string, string>> = {};
+  for (const p of await pillars()) (pk[p.data.translationKey] ??= {})[pillarLang(p.id)] = absolute(pillarHref(p.id));
+  groups.push(...Object.values(pk));
   const today = new Date().toISOString().slice(0, 10);
   const urls = groups.flatMap((g) =>
     Object.entries(g).map(([, loc]) => {

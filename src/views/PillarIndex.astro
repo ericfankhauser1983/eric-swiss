@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { PILLAR_BASE, GUIDE_PAGES, path, type Lang } from '../config/site';
+import { t } from '../i18n/ui';
+import { pillars, pillarHref } from '../lib/piliers';
+const { lang } = Astro.props as { lang: Lang };
+const ui = t(lang);
+const list = await pillars(lang);
+const L = {
+  fr: { title: 'Guides : investir et s’implanter en Géorgie', lead: 'Les guides de fond que je partage avec mes clients : acheter un bien, la fiscalité, créer une société, ouvrir un compte bancaire, choisir entre Batumi et Tbilissi.', read: 'Lire le guide', pdf: 'Vous préférez tout en un seul document ? Téléchargez le guide PDF gratuit', cta: 'Parlons de votre projet' },
+  en: { title: 'Guides: investing and setting up in Georgia', lead: 'The in-depth guides I share with my clients: buying property, taxation, setting up a company, opening a bank account, choosing between Batumi and Tbilisi.', read: 'Read the guide', pdf: 'Prefer everything in one document? Download the free PDF guide', cta: 'Let’s talk about your project' },
+  de: { title: 'Ratgeber: investieren und Fuss fassen in Georgien', lead: 'Die ausführlichen Ratgeber, die ich mit meinen Kunden teile: Immobilienkauf, Steuern, Firmengründung, Bankkonto, Batumi oder Tiflis.', read: 'Zum Ratgeber', pdf: 'Lieber alles in einem Dokument? Laden Sie den kostenlosen PDF-Ratgeber herunter', cta: 'Sprechen wir über Ihr Projekt' },
+}[lang];
+const alts = { fr: PILLAR_BASE.fr, en: PILLAR_BASE.en, de: PILLAR_BASE.de };
+---
+<Base lang={lang} title={L.title} description={L.lead} alternates={alts}>
+  <header class="ph"><div class="wrap"><h1>{L.title}</h1><p class="lead">{L.lead}</p></div></header>
+  <section class="section"><div class="wrap">
+    <div class="grid">
+      {list.map((p) => (
+        <a class="card" href={pillarHref(p.id)}>
+          <h2>{p.data.short}</h2>
+          <p>{p.data.description}</p>
+          <span class="link">{L.read} →</span>
+        </a>
+      ))}
+    </div>
+    <p class="pdf"><a class="link" href={GUIDE_PAGES[lang]}>{L.pdf} →</a></p>
+  </div></section>
+  <CtaBand title={L.cta} href={path('contact', lang)} label={ui.cta.book} href2={path('simulator', lang)} label2={ui.cta.simulate} />
+</Base>
+<style>
+  .ph { background: var(--sand); padding: clamp(56px, 8vw, 110px) 0 clamp(40px, 5vw, 64px); }
+  .ph h1 { font-size: clamp(2rem, 4.2vw, 3.4rem); max-width: 900px; margin: 0 0 20px; font-weight: 400; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+  .card { display: flex; flex-direction: column; gap: 12px; padding: 32px; background: var(--cream); border: 1px solid rgba(17, 33, 80, 0.12); text-decoration: none; color: var(--fg); transition: border-color 0.2s; }
+  .card:hover { border-color: var(--gold); }
+  .card h2 { font-size: 1.4rem; margin: 0; font-weight: 400; color: var(--navy); }
+  .card p { margin: 0; color: var(--muted); flex: 1; }
+  .pdf { margin-top: 40px; }
+</style>

@@ -14,7 +14,7 @@ Le 19 novembre, à Shenzhen, en marge du sommet de l'APEC, Donald Trump, Xi Jinp
 
 Le texte, publié par le Kremlin puis repris par la Maison-Blanche, tient en quelques engagements ([CBS News](https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/)). Les trois dirigeants « réaffirment leur attachement au maintien de la stabilité stratégique », rappellent qu'une guerre nucléaire ne peut pas être gagnée et ne doit jamais être menée, et promettent un dialogue sur la réduction des risques nucléaires. Sans calendrier ni cadre de négociation ([Alhurra](https://alhurra.com/en/56048)).
 
-Le contexte rend cet engagement modeste. Le traité New START a expiré le 5 février. Les États-Unis et la Russie disposent chacun de plus de 5 000 ogives, la Chine d'environ 600. Xi Jinping ne s'est engagé sur aucune négociation de désarmement ([RFE/RL](https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html)).
+Le contexte rend cet engagement modeste. Le traité New START a expiré le 5 février. Les États-Unis et la Russie disposent chacun de plus de 5 000 ogives, la Chine d'environ 600. Xi Jinping ne s'est engagé sur aucune négociation de désarmement ([RFE/RL](https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html)).
 
 Le reste du texte est plus inattendu : une promesse d'augmenter l'offre de pétrole, de gaz et de produits raffinés « au bénéfice de tous les pays », un appel à réformer le Conseil de sécurité de l'ONU et une mise en garde contre les abus de la Cour pénale internationale.
 

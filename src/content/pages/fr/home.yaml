@@ -17,7 +17,7 @@ hero:
     close: "Fermer"
     calendar: "Choisissez votre créneau"
   stats:
-    - value: "1 000+"
+    - value: "1 000+"
       label: "clients accompagnés en Géorgie avec FFI"
     - value: "Des millions"
       label: "investis chaque mois pour nos clients"
@@ -35,7 +35,7 @@ pillars:
       question: "Votre capital dort ou rapporte trop peu ?"
       kicker: "FFI · Real Estate Asset Management"
       title: "Investissement immobilier en Géorgie"
-      text: "Avec FFI, ma société et leader du marché : plus de 1 000 clients accompagnés et plusieurs millions investis chaque mois à Batumi et Tbilissi, pour des privés, des family offices et des fonds."
+      text: "Avec FFI, ma société et leader du marché : plus de 1 000 clients accompagnés et plusieurs millions investis chaque mois à Batumi et Tbilissi, pour des privés, des family offices et des fonds."
       cta: "Investir en Géorgie"
     - key: consulting
       question: "Votre entreprise doit franchir un cap, ou s’implanter en Géorgie ?"

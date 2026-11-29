@@ -26,4 +26,19 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { pages, blog };
+/** Pages piliers SEO (guides de fond) : src/content/piliers/<lang>/<slug>.md */
+const piliers = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/piliers' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    /** titre court pour les listes et le fil d'Ariane */
+    short: z.string(),
+    translationKey: z.string(),
+    order: z.number().default(10),
+    updated: z.coerce.date(),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+  }),
+});
+
+export const collections = { pages, blog, piliers };

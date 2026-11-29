@@ -22,14 +22,14 @@ Deux autres signaux sont tombés le même mois. Le 15 octobre, un câble de fibr
 
 Toutes ces marchandises finissent par traverser un pays de 3,7 millions d'habitants : le nôtre. Les données géorgiennes suivent :
 
-- **Ports :** 9,7 millions de tonnes au premier semestre 2026 (+22 %) et 409 397 EVP (+9 %), le meilleur premier semestre depuis dix ans ([Trend](https://www.trend.az/business/4212372.html)).
+- **Ports :** 9,7 millions de tonnes au premier semestre 2026 (+22 %) et 409 397 EVP (+9 %), le meilleur premier semestre depuis dix ans ([Trend](https://www.trend.az/business/4212372.html)).
 - **Rail :** Georgian Railway a transporté 6,9 millions de tonnes au premier semestre (+10 %). Au deuxième trimestre, le transit représentait près de 60 % des volumes ([RailFreight](https://www.railfreight.com/business/2026/08/20/georgian-rail-freight-jumps-20-amid-middle-corridor-boom/)).
 - **Bakou–Tbilissi–Kars :** depuis le 2 juin 2026, la capacité de la ligne est passée de 1 à **5 millions de tonnes par an** ([Astana Times](https://astanatimes.com/2026/06/baku-tbilisi-kars-railway-capacity-boosted-to-5-million-tons-strengthening-middle-corridor/)).
 - **Exportations :** 6,15 milliards de dollars de janvier à septembre (+19,6 %). Les exportations de biens produits en Géorgie progressent nettement plus vite que la réexportation ([Trend / Geostat](https://www.trend.az/scaucasus/georgia/4236216.html)).
 
 Côté turc, Ankara a lancé en octobre un appel d'offres en trois lots pour réhabiliter et électrifier la ligne Divriği–frontière géorgienne, avec un dépôt des offres fixé au 22 décembre ([RailFreight](https://railfreight.com/beltandroad/2026/10/30/turkiye-tenders-eastern-middle-corridor-upgrade-26-fold-capacity-increase)). La Turquie consacre environ 10 milliards de dollars à lever les goulets ferroviaires du corridor ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)).
 
-Le vrai point de friction est maritime. Poti a traité 404 760 EVP de janvier à juillet (+7 %) et arrive en limite de capacité. Le port en eau profonde d'Anaklia a été relancé en juillet sous un modèle « landlord » : l'État finance l'infrastructure, les opérateurs privés financent les terminaux. La première phase coûte environ 1,1 milliard de dollars, dont 700 millions publics, pour 17,5 mètres de tirant d'eau. Le dragage a commencé et la mise en service est visée pour 2029. Le chantier avance, mais Maersk (APM Terminals) dit ne pas s'y intéresser pour l'instant ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
+Le vrai point de friction est maritime. Poti a traité 404 760 EVP de janvier à juillet (+7 %) et arrive en limite de capacité. Le port en eau profonde d'Anaklia a été relancé en juillet sous un modèle « landlord » : l'État finance l'infrastructure, les opérateurs privés financent les terminaux. La première phase coûte environ 1,1 milliard de dollars, dont 700 millions publics, pour 17,5 mètres de tirant d'eau. Le dragage a commencé et la mise en service est visée pour 2029. Le chantier avance, mais Maersk (APM Terminals) dit ne pas s'y intéresser pour l'instant ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
 
 ## Ce que la lecture européenne laisse de côté
 

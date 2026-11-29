@@ -17,7 +17,7 @@ Encore faut-il calculer juste. Voici ma méthode.
 
 La formule de base est connue : loyers, moins crédit et charges, égale cash flow. S'il est positif, le bien vous rapporte de l'argent chaque mois. S'il est négatif, vous payez chaque mois pour le garder.
 
-Le problème, c'est ce que la formule oublie. L'article de [FFI](https://www.francefinance.ae/articles-blog/cash-flow-immobilier-definition-calcul-et-realite) donne un exemple parlant : un investisseur se réjouit de 200 € de cash flow par mois, puis une réparation de 10 000 € arrive au bout de trois ans. Le cash flow de plusieurs années disparaît d'un coup.
+Le problème, c'est ce que la formule oublie. L'article de [FFI](https://www.francefinance.ae/articles-blog/cash-flow-immobilier-definition-calcul-et-realite) donne un exemple parlant : un investisseur se réjouit de 200 € de cash flow par mois, puis une réparation de 10 000 € arrive au bout de trois ans. Le cash flow de plusieurs années disparaît d'un coup.
 
 Un vrai calcul doit donc intégrer quatre éléments :
 
@@ -38,18 +38,18 @@ En Géorgie, trois paramètres changent tout.
 
 1. **Une fiscalité légère.** Les loyers d'un particulier enregistré sont imposés à 5 %. Et la plus-value n'est pas imposée après deux ans de détention.
 2. **Un financement souvent sans banque.** Beaucoup d'acheteurs paient comptant, ou en plusieurs fois directement au promoteur pendant la construction. Une fois le bien livré, il n'y a pas de mensualité de crédit à couvrir.
-3. **Des loyers élevés par rapport aux prix.** À Batumi, FFI cite un studio livré de 36,6 m² loué en moyenne 750 $ par mois, soit environ 9 000 $ par an, comme je l'évoquais dans [mon article sur le choix entre sur plan et livré](/fr/blog/batumi-acheter-sur-plan-ou-livre/).
+3. **Des loyers élevés par rapport aux prix.** À Batumi, FFI cite un studio livré de 36,6 m² loué en moyenne 750 $ par mois, soit environ 9 000 $ par an, comme je l'évoquais dans [mon article sur le choix entre sur plan et livré](/fr/blog/batumi-acheter-sur-plan-ou-livre/).
 
 ## Mon exemple chiffré à Batumi
 
 Voici un calcul illustratif. Les hypothèses sont les miennes, arrondies, pour un studio meublé acheté comptant et confié à un gestionnaire.
 
-- **Prix d'achat (hypothèse) :** 60 000 $
-- **Loyers bruts (hypothèse) :** 925 $ par mois, soit 11 100 $ par an
-- **Gestion locative (hypothèse de 30 %) :** 3 330 $
+- **Prix d'achat (hypothèse) :** 60 000 $
+- **Loyers bruts (hypothèse) :** 925 $ par mois, soit 11 100 $ par an
+- **Gestion locative (hypothèse de 30 %) :** 3 330 $
 - **Impôt sur les loyers (5 %) :** 555 $
 
-**Cash flow annuel : 7 215 $, soit environ 600 $ par mois.** Rapporté au prix d'achat, cela fait 12 % net, le haut de la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
+**Cash flow annuel : 7 215 $, soit environ 600 $ par mois.** Rapporté au prix d'achat, cela fait 12 % net, le haut de la fourchette de 8 à 12 % que FFI annonce pour ce type de bien.
 
 Ce calcul intègre déjà la gestion locative complète et l'impôt sur les loyers.
 

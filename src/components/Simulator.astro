@@ -163,7 +163,7 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
         <label class="fld"><span class="opt__l">{ui.firstName}</span><span class="fld__in"><input name="prenom" required autocomplete="given-name" /></span></label>
         <label class="fld"><span class="opt__l">{ui.lastName}</span><span class="fld__in"><input name="nom" required autocomplete="family-name" /></span></label>
         <label class="fld"><span class="opt__l">{ui.email}</span><span class="fld__in"><input name="email" type="email" required autocomplete="email" /></span></label>
-        <label class="fld"><span class="opt__l">{ui.whatsapp} <small class="fld__hint">· {ui.phoneHint}</small></span><span class="fld__in"><input name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+41 79 000 00 00" pattern="\s*(\+|00)\s*[1-9][\d\s().\-]{6,}" title={ui.phoneIntl} /></span></label>
+        <label class="fld"><span class="opt__l">{ui.whatsapp} <small class="fld__hint">· {ui.phoneHint}</small></span><span class="fld__in"><input name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+41 79 000 00 00" pattern="\s*(\+|00)\s*[1-9][\d\s().\-]{6,}" title={ui.phoneIntl} /></span></label>
       </div>
       <label class="chk"><input type="checkbox" name="consentement" value="oui" required /> <span>{ui.consent} <a href={path('privacy', lang)} target="_blank">{ui.privacyLink}</a></span></label>
       <label class="chk chk--nl"><input type="checkbox" name="newsletter" value="oui" /> <span>{ui.newsletter}</span></label>

@@ -47,7 +47,7 @@ Je reste prudent sur les délais. Anaklia est un projet relancé plusieurs fois.
 
 ## Croissance de 5 % : les hypothèses, et ce qu'il faut surveiller
 
-Le budget repose sur une croissance réelle de **5 % en 2027**, puis de 5,2 à 5,3 % les années suivantes. Le ministère vise un PIB par habitant supérieur à 12 000 dollars fin 2027 et à 15 000 dollars en 2030, ainsi qu'un retour de l'inflation à l'objectif de 3 % de la Banque nationale d'ici fin 2027.
+Le budget repose sur une croissance réelle de **5 % en 2027**, puis de 5,2 à 5,3 % les années suivantes. Le ministère vise un PIB par habitant supérieur à 12 000 dollars fin 2027 et à 15 000 dollars en 2030, ainsi qu'un retour de l'inflation à l'objectif de 3 % de la Banque nationale d'ici fin 2027.
 
 Ce sont des hypothèses, pas des garanties. Trois points méritent d'être suivis :
 

@@ -60,7 +60,7 @@ capital:
     - title: "Ce qu’il vous rapporte"
       text: "Loyers moins charges, taxe foncière, impôts et intérêts du crédit. Rapporté au capital immobilisé, c’est le seul rendement qui compte."
     - title: "Le levier joue dans les deux sens"
-      text: "Un bien de 200 000 € avec 150 000 € de crédit, c’est 50 000 € de capital. Si le marché baisse de 10 %, vous perdez 20 000 €, soit 40 % de ce capital."
+      text: "Un bien de 200 000 € avec 150 000 € de crédit, c’est 50 000 € de capital. Si le marché baisse de 10 %, vous perdez 20 000 €, soit 40 % de ce capital."
   calc:
     title: "Faites le calcul pour un de vos biens"
     value: "Valeur actuelle du bien (€)"
@@ -120,7 +120,7 @@ how:
 team:
   eyebrow: "Qui sommes-nous"
   title: "Un regard indépendant de votre banque et de votre agence"
-  text: "Avec FFI, leader de l’investissement immobilier en Géorgie, nous accompagnons plus de 1 000 clients et investissons chaque mois plusieurs millions pour des privés, des family offices et des fonds. Notre métier : faire grandir votre patrimoine dans la durée, en adaptant la stratégie à chaque client."
+  text: "Avec FFI, leader de l’investissement immobilier en Géorgie, nous accompagnons plus de 1 000 clients et investissons chaque mois plusieurs millions pour des privés, des family offices et des fonds. Notre métier : faire grandir votre patrimoine dans la durée, en adaptant la stratégie à chaque client."
 
 faq:
   eyebrow: "Questions fréquentes"

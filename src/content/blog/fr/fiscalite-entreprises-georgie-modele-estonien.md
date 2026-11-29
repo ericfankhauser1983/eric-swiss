@@ -23,11 +23,11 @@ Depuis le 1er janvier 2017, l'impôt géorgien sur les bénéfices ne frappe plu
 
 Les banques, les institutions de microfinance et les prêteurs sont imposés à 20 % depuis 2023. Pour une PME classique, la règle reste 15 %.
 
-Un détail compte : le taux s'applique au montant « brut ». Comme l'explique [Andersen Géorgie](https://ge.andersen.com/georgian-corporate-income-tax-regime/), on divise le montant distribué par 0,85 avant d'appliquer les 15 %. Pour verser 85 000 laris de dividendes, la société paie 15 000 laris d'impôt. Rapporté au montant versé, cela fait environ 17,65 %. Il faut le savoir avant de construire un plan de trésorerie.
+Un détail compte : le taux s'applique au montant « brut ». Comme l'explique [Andersen Géorgie](https://ge.andersen.com/georgian-corporate-income-tax-regime/), on divise le montant distribué par 0,85 avant d'appliquer les 15 %. Pour verser 85 000 laris de dividendes, la société paie 15 000 laris d'impôt. Rapporté au montant versé, cela fait environ 17,65 %. Il faut le savoir avant de construire un plan de trésorerie.
 
 ## Ce que ça change pour piloter une PME
 
-Prenons une société qui dégage un bénéfice de 200 000 francs. En Suisse, le taux moyen d'imposition des bénéfices est de 14,43 % en 2026, selon [KPMG](https://kpmg.com/ch/en/media/press-releases/2026/05/clarity-swiss-taxes.html). Il va de 11,66 % à Lucerne à 20,54 % à Berne. Avec le taux moyen, cette société paie environ 29 000 francs d'impôt, même si elle réinvestit chaque franc dans des machines, un nouveau site ou des recrutements.
+Prenons une société qui dégage un bénéfice de 200 000 francs. En Suisse, le taux moyen d'imposition des bénéfices est de 14,43 % en 2026, selon [KPMG](https://kpmg.com/ch/en/media/press-releases/2026/05/clarity-swiss-taxes.html). Il va de 11,66 % à Lucerne à 20,54 % à Berne. Avec le taux moyen, cette société paie environ 29 000 francs d'impôt, même si elle réinvestit chaque franc dans des machines, un nouveau site ou des recrutements.
 
 En Géorgie, si elle réinvestit tout, elle ne paie rien cette année-là. L'impôt n'arrive que le jour où l'argent sort.
 

@@ -18,23 +18,23 @@ En Géorgie, la société ne paie pas d'impôt sur le bénéfice qu'elle garde. 
 
 Quand vous vous versez un dividende, deux prélèvements s'enchaînent.
 
-- **Au niveau de la société : 15 %.** Selon [PwC](https://taxsummaries.pwc.com/Georgia/Corporate/Taxes-on-corporate-income) (fiche révisée en septembre 2026), le taux s'applique à la valeur « brute » de la distribution. En pratique, sur 100 000 lari que la société veut libérer, 15 000 partent en impôt et 85 000 sont versés à l'associé.
+- **Au niveau de la société : 15 %.** Selon [PwC](https://taxsummaries.pwc.com/Georgia/Corporate/Taxes-on-corporate-income) (fiche révisée en septembre 2026), le taux s'applique à la valeur « brute » de la distribution. En pratique, sur 100 000 lari que la société veut libérer, 15 000 partent en impôt et 85 000 sont versés à l'associé.
 - **Au niveau de l'associé : 5 %.** C'est la retenue à la source géorgienne sur les dividendes, prélevée par la société au moment du versement. D'après [Andersen Géorgie](https://ge.andersen.com/?p=7170), ce taux standard de 5 % s'applique aux résidents comme aux non-résidents.
 
-Sur nos 100 000 lari, l'associé touche donc 85 000 moins 4 250, soit **80 750 lari nets**. La charge totale est d'environ 19,25 %. C'est peu comparé à la Suisse, mais c'est presque un cinquième, et ça se prévoit.
+Sur nos 100 000 lari, l'associé touche donc 85 000 moins 4 250, soit **80 750 lari nets**. La charge totale est d'environ 19,25 %. C'est peu comparé à la Suisse, mais c'est presque un cinquième, et ça se prévoit.
 
 ## Dividende ou salaire : le calcul que je fais avec mes clients
 
 La deuxième voie, c'est le salaire. Si vous travaillez réellement pour votre société en Géorgie, elle peut vous rémunérer. Le salaire est une charge d'exploitation, il ne déclenche donc pas les 15 %. En revanche, il est soumis à l'impôt sur le revenu de 20 %, retenu à la source. S'y ajoutent, si vous êtes affilié au système de pension géorgien, 2 % de cotisation salariale et 2 % de cotisation patronale, toujours selon Andersen.
 
-Reprenons les mêmes 100 000 lari de coût total pour la société.
+Reprenons les mêmes 100 000 lari de coût total pour la société.
 
-- **Salaire brut :** environ 98 040 lari, une fois la part patronale de 2 % déduite.
-- **Impôt sur le revenu (20 %) :** environ 19 610 lari.
-- **Cotisation salariale (2 %) :** environ 1 960 lari.
-- **Net en poche :** environ **76 470 lari**, plus près de 3 920 lari placés sur votre compte de pension.
+- **Salaire brut :** environ 98 040 lari, une fois la part patronale de 2 % déduite.
+- **Impôt sur le revenu (20 %) :** environ 19 610 lari.
+- **Cotisation salariale (2 %) :** environ 1 960 lari.
+- **Net en poche :** environ **76 470 lari**, plus près de 3 920 lari placés sur votre compte de pension.
 
-Le dividende rapporte donc un peu plus de liquidités : environ 80 750 contre 76 470 lari. L'écart n'est pas énorme, et le salaire a d'autres avantages : un revenu régulier, une preuve de revenus utile pour une banque ou un bailleur, une épargne retraite. Avec mes clients, je combine souvent les deux : un salaire raisonnable qui correspond au travail réellement fourni, et un dividende décidé une fois par an, quand les comptes sont clos et que les besoins de l'entreprise sont clairs.
+Le dividende rapporte donc un peu plus de liquidités : environ 80 750 contre 76 470 lari. L'écart n'est pas énorme, et le salaire a d'autres avantages : un revenu régulier, une preuve de revenus utile pour une banque ou un bailleur, une épargne retraite. Avec mes clients, je combine souvent les deux : un salaire raisonnable qui correspond au travail réellement fourni, et un dividende décidé une fois par an, quand les comptes sont clos et que les besoins de l'entreprise sont clairs.
 
 Un point important : un salaire doit correspondre à une vraie fonction. Un salaire fictif versé à quelqu'un qui ne travaille pas pour la société sera requalifié. Et la troisième voie, le prêt à l'associé, ne fonctionne pas en Géorgie : PwC le classe parmi les flux imposés comme une distribution.
 

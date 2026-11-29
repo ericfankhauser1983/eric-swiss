@@ -14,9 +14,9 @@ const d = await page(lang, 'about');
 const home = await page(lang, 'home');
 const passionPhoto: Record<string, string> = { rugby: PHOTOS.rugby, travel: PHOTOS.travel };
 const facts = {
-  fr: [['Né à', 'Genève'], ['Origine', 'Alpes bernoises'], ['Langues', 'Français · Suisse allemand · Anglais'], ['Vit à', 'Tbilissi, Géorgie']],
-  en: [['Born in', 'Geneva'], ['Roots', 'Bernese Alps'], ['Languages', 'French · Swiss German · English'], ['Lives in', 'Tbilisi, Georgia']],
-  de: [['Geboren in', 'Genf'], ['Herkunft', 'Berner Alpen'], ['Sprachen', 'Französisch · Schweizerdeutsch · Englisch'], ['Wohnt in', 'Tiflis, Georgien']],
+  fr: [['Né à', 'Genève'], ['Origine', 'Alpes bernoises'], ['Langues', 'Français · Suisse allemand · Anglais · Italien'], ['Vit à', 'Tbilissi, Géorgie']],
+  en: [['Born in', 'Geneva'], ['Roots', 'Bernese Alps'], ['Languages', 'French · Swiss German · English · Italian'], ['Lives in', 'Tbilisi, Georgia']],
+  de: [['Geboren in', 'Genf'], ['Herkunft', 'Berner Alpen'], ['Sprachen', 'Französisch · Schweizerdeutsch · Englisch · Italienisch'], ['Wohnt in', 'Tiflis, Georgien']],
 }[lang];
 const q = { fr: `« ${d.quote.text} »`, en: `“${d.quote.text}”`, de: `«${d.quote.text}»` }[lang];
 ---

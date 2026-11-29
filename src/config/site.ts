@@ -183,3 +183,6 @@ export const GUIDE_PAGES: Record<Lang, string> = {
   en: '/en/real-estate-guide-georgia/',
   de: '/de/immobilien-ratgeber-georgien/',
 };
+
+/** Pages piliers (guides de fond) : préfixe d'URL par langue */
+export const PILLAR_BASE: Record<Lang, string> = { fr: '/fr/guides/', en: '/en/guides/', de: '/de/ratgeber/' };

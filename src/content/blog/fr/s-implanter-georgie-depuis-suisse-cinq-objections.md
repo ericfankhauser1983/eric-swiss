@@ -36,7 +36,7 @@ Ce qui bloque vraiment, je le vois toujours au même endroit : un dossier flou. 
 
 Ma réponse : préparez le compte comme un dossier de crédit. Un plan d'activité d'une page, les contrats ou les clients prévus, la provenance de votre capital, et un rendez-vous en personne. Avec ça, l'ouverture devient une formalité.
 
-## Objection n° 4 : « Je ne peux pas piloter une société à près de 3 000 kilomètres »
+## Objection n° 4 : « Je ne peux pas piloter une société à près de 3 000 kilomètres »
 
 Je vis à Tbilissi et je travaille chaque semaine avec des clients et des partenaires en Suisse. La distance n'est pas le problème. Le problème, c'est l'absence de règles.
 

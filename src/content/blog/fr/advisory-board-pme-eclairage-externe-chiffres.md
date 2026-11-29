@@ -14,7 +14,7 @@ Ce n'est pas qu'une intuition. Les chiffres existent.
 
 ## Ce que disent les études
 
-L'étude la plus solide sur le sujet vient de la BDC, la banque de développement du Canada. Elle a interrogé plus de 1 000 PME et croisé les réponses avec les données fiscales de Statistique Canada sur 2001 à 2011 ([BDC via CNW](https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html)). Les résultats :
+L'étude la plus solide sur le sujet vient de la BDC, la banque de développement du Canada. Elle a interrogé plus de 1 000 PME et croisé les réponses avec les données fiscales de Statistique Canada sur 2001 à 2011 ([BDC via CNW](https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html)). Les résultats :
 
 - **+67 % de croissance des ventes** en moyenne dans les trois ans qui suivent la création d'un Advisory Board, contre +23 % dans les trois ans qui précèdent.
 - **Une productivité qui double sa progression** : +6 % sur trois ans, contre +3 % avant.

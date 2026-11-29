@@ -22,11 +22,11 @@ Les écarts entre branches restent faibles. L'énergie mène avec 1,5 %, l'horlo
 
 ## Le calcul d'un ménage moyen
 
-Prenons un salaire annuel de 100 000 francs. Une hausse de 1 % représente 1 000 francs bruts par an. Après les charges sociales et l'impôt, il en reste bien moins.
+Prenons un salaire annuel de 100 000 francs. Une hausse de 1 % représente 1 000 francs bruts par an. Après les charges sociales et l'impôt, il en reste bien moins.
 
 Pour un couple, la hausse des primes coûte environ 20 francs par mois et par adulte, soit près de 500 francs par an. Ajoutez l'inflation sur le reste des dépenses, et l'augmentation de 2027 disparaît presque entièrement.
 
-Et l'épargne ? Le taux moyen des comptes d'épargne en Suisse est de **0,11 %** par an, selon [moneyland.ch](https://www.moneyland.ch/fr/taux-interet-comptes-epargne-suisse-comparaison-2026). Sur 50 000 francs, cela rapporte 55 francs par an. Avec 0,8 % d'inflation, ces 50 000 francs perdent environ 400 francs de pouvoir d'achat chaque année. La Banque nationale suisse a maintenu son taux directeur à 0 % en septembre 2026, rappelle [Neo Hypothèque](https://www.neo-hypotheque.ch/blog/bns-septembre-2026-taux-hypothecaires/). Rien n'annonce un changement rapide.
+Et l'épargne ? Le taux moyen des comptes d'épargne en Suisse est de **0,11 %** par an, selon [moneyland.ch](https://www.moneyland.ch/fr/taux-interet-comptes-epargne-suisse-comparaison-2026). Sur 50 000 francs, cela rapporte 55 francs par an. Avec 0,8 % d'inflation, ces 50 000 francs perdent environ 400 francs de pouvoir d'achat chaque année. La Banque nationale suisse a maintenu son taux directeur à 0 % en septembre 2026, rappelle [Neo Hypothèque](https://www.neo-hypotheque.ch/blog/bns-septembre-2026-taux-hypothecaires/). Rien n'annonce un changement rapide.
 
 Autrement dit, l'argent qui dort en Suisse ne dort pas : il recule doucement.
 
@@ -36,7 +36,7 @@ C'est la leçon que j'ai apprise comme entrepreneur. Un salaire, même confortab
 
 La bonne nouvelle, c'est qu'il n'est pas nécessaire d'être riche pour commencer. Il faut surtout comprendre une chose : ce qui compte, c'est **le rendement de votre argent**, pas seulement celui du bien que vous achetez. J'ai expliqué ce principe dans mon article sur le [rendement sur fonds propres](/fr/blog/rendement-fonds-propres-effet-de-levier-immobilier-georgie/).
 
-Prenons les mêmes 50 000 francs. Placés dans un appartement à Tbilissi, avec un rendement locatif brut de 8,6 % selon [Galt & Taggart](https://www.gbc.ge/en/news/Economics-news/galttaggart-predicts-single-digit-growth-in-apartment-prices-in-tbilisi-in-2026) et des loyers imposés à 5 % seulement, ils produisent environ 4 000 francs de loyers nets par an. C'est l'équivalent de quatre augmentations de salaire de 2027. Et cela avant même de compter la prise de valeur du bien ou l'effet de levier d'un crédit, qui peut doubler le rendement de votre apport.
+Prenons les mêmes 50 000 francs. Placés dans un appartement à Tbilissi, avec un rendement locatif brut de 8,6 % selon [Galt & Taggart](https://www.gbc.ge/en/news/Economics-news/galttaggart-predicts-single-digit-growth-in-apartment-prices-in-tbilisi-in-2026) et des loyers imposés à 5 % seulement, ils produisent environ 4 000 francs de loyers nets par an. C'est l'équivalent de quatre augmentations de salaire de 2027. Et cela avant même de compter la prise de valeur du bien ou l'effet de levier d'un crédit, qui peut doubler le rendement de votre apport.
 
 ## Pourquoi je regarde vers la Géorgie
 

@@ -15,17 +15,17 @@ Le 17 octobre, à Kotor, au Monténégro, Batoumi a reçu pour la quatrième ann
 
 Un prix touristique n'est pas un indicateur de rendement. Mais il est le signe d'une stratégie. Depuis 2019, Batoumi a été élue cinq fois de suite « meilleure destination émergente d'Europe », puis quatre fois « destination toutes saisons ». La ville et la région d'Adjarie travaillent depuis des années à étirer la saison : congrès, festivals, jardin botanique en hiver, station de ski de Goderdzi à 115 km, ouverte en gros de décembre à avril, et même la migration des rapaces à l'automne, qui attire des passionnés du monde entier.
 
-La fréquentation suit. Selon les chiffres de Geostat et de l'administration du tourisme, [repris par International Investment](https://internationalinvestment.biz/en/tourism/8976-batumi-receives-world-travel-awards-for-the-fourth-time.html), l'Adjarie a enregistré 2,7 millions de visites internationales en 2025. Au premier semestre 2026, elle en compte 927 300, dont 621 300 au deuxième trimestre. L'aéroport de Batoumi a traité 906 vols en juillet 2026, soit 31 % de plus qu'en juillet 2025, et près de 3 000 vols internationaux depuis le début de l'année.
+La fréquentation suit. Selon les chiffres de Geostat et de l'administration du tourisme, [repris par International Investment](https://internationalinvestment.biz/en/tourism/8976-batumi-receives-world-travel-awards-for-the-fourth-time.html), l'Adjarie a enregistré 2,7 millions de visites internationales en 2025. Au premier semestre 2026, elle en compte 927 300, dont 621 300 au deuxième trimestre. L'aéroport de Batoumi a traité 906 vols en juillet 2026, soit 31 % de plus qu'en juillet 2025, et près de 3 000 vols internationaux depuis le début de l'année.
 
 Ce que le prix ne dit pas, c'est que la mer Noire reste la mer Noire. L'été domine toujours.
 
 ## La saisonnalité des loyers à Batumi, en chiffres
 
-Pour mesurer l'écart, j'ai regardé les données de location courte durée d'[AirROI](https://www.airroi.com/airbnb-data/georgia/autonomous-republic-of-adjara/batumi) sur les douze mois de novembre 2025 à octobre 2026. Elles portent sur environ 3 700 annonces actives à Batoumi.
+Pour mesurer l'écart, j'ai regardé les données de location courte durée d'[AirROI](https://www.airroi.com/airbnb-data/georgia/autonomous-republic-of-adjara/batumi) sur les douze mois de novembre 2025 à octobre 2026. Elles portent sur environ 3 700 annonces actives à Batoumi.
 
-- **Août**, le meilleur mois : taux d'occupation de 50,7 %, prix moyen de 196 lari la nuit, revenu moyen de 3 420 lari par annonce.
-- **Décembre**, le mois le plus faible : taux d'occupation de 30,6 %, 155 lari la nuit, 1 330 lari par annonce.
-- **Sur l'année** : occupation moyenne de 36 % et revenu moyen de 11 395 lari par annonce, en hausse de 13,7 % sur un an.
+- **Août**, le meilleur mois : taux d'occupation de 50,7 %, prix moyen de 196 lari la nuit, revenu moyen de 3 420 lari par annonce.
+- **Décembre**, le mois le plus faible : taux d'occupation de 30,6 %, 155 lari la nuit, 1 330 lari par annonce.
+- **Sur l'année** : occupation moyenne de 36 % et revenu moyen de 11 395 lari par annonce, en hausse de 13,7 % sur un an.
 
 Autrement dit, un appartement moyen gagne environ 2,6 fois plus en août qu'en décembre. Ce chiffre est important, mais il faut le lire correctement. C'est une moyenne sur toutes les annonces, y compris les studios mal placés, mal photographiés ou gérés à distance sans réactivité. Une autre source, [Airbtics](https://airbtics.com/annual-airbnb-revenue-in-batumi-georgia/), donne une occupation médiane de 54 % sur une période proche. Les méthodes diffèrent, et l'écart montre surtout une chose : la gestion fait la différence.
 
@@ -45,7 +45,7 @@ Pour un investisseur, la question n'est pas de savoir si Batoumi est une destina
 
 ## Investir à Batumi : les bons réflexes
 
-Je reste positif sur Batoumi. La population a augmenté de 54 % en dix ans pour dépasser 235 000 habitants. La ville attire de plus en plus de vols et de visiteurs, et la Géorgie conserve un cadre fiscal simple : les revenus locatifs d'un particulier peuvent être imposés à 5 %. Mais je conseille toujours trois réflexes avant d'acheter :
+Je reste positif sur Batoumi. La population a augmenté de 54 % en dix ans pour dépasser 235 000 habitants. La ville attire de plus en plus de vols et de visiteurs, et la Géorgie conserve un cadre fiscal simple : les revenus locatifs d'un particulier peuvent être imposés à 5 %. Mais je conseille toujours trois réflexes avant d'acheter :
 
 1. **Calculer sur douze mois, pas sur août.** Une projection qui multiplie le loyer d'été par douze est fausse.
 2. **Prévoir un scénario prudent.** Testez votre rendement avec 35 % d'occupation en courte durée, puis comparez-le à une location longue durée. Si l'investissement tient dans les deux cas, c'est un bon investissement.

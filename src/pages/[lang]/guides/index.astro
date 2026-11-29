@@ -1,0 +1,6 @@
+---
+import PillarIndex from '../../../views/PillarIndex.astro';
+import type { Lang } from '../../../config/site';
+export const getStaticPaths = () => [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+---
+<PillarIndex lang={Astro.params.lang as Lang} />

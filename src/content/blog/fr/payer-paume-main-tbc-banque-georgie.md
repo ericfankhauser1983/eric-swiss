@@ -21,7 +21,7 @@ D'après la [page officielle de TBC](https://tbcbank.ge/en/other-products/palm-p
 
 - **Une inscription unique**, uniquement sur un terminal physique équipé d'un lecteur de paume. On scanne sa main, puis on scanne un QR code avec l'application TBC et on choisit le compte à relier.
 - **Un compte par paume.** On peut enregistrer ses deux mains, chacune liée à un compte courant ou à un compte de carte de débit.
-- **Des limites claires :** 1 500 lari maximum par paiement, en lari uniquement. Chaque paiement est confirmé par SMS.
+- **Des limites claires :** 1 500 lari maximum par paiement, en lari uniquement. Chaque paiement est confirmé par SMS.
 - **La gratuité :** l'inscription comme les paiements ne coûtent rien.
 - **Le remboursement :** il faut présenter le code reçu par SMS et poser la même main sur le lecteur.
 
@@ -31,7 +31,7 @@ Au lancement, le service ne fonctionne que chez les commerçants partenaires. La
 
 Ce qui m'a frappé, c'est le calendrier. Amazon avait lancé son système Amazon One en 2020 et l'avait installé dans plus de 500 magasins Whole Foods. Il a cessé de fonctionner dans le commerce de détail le **3 juin 2026**. La raison officielle tient en trois mots : une adoption « limitée » par les clients, selon [GeekWire](https://www.geekwire.com/2026/amazon-is-ending-its-palm-id-system-for-retail-amazon-one-as-it-closes-physical-stores/).
 
-En Asie, la tendance est inverse. Tencent revendique déjà son système de paiement par la paume dans environ 1 500 magasins 7-Eleven en Chine et dans le métro de Pékin, selon [sa propre communication](https://palm.tencent.com/resources/amazon-one-discontinued-palm-payment-alternatives). En Europe, on en est aux essais. La start-up lettone Handwave a élargi en septembre son accord avec Visa pour des pilotes dans les pays baltes, avec des premiers déploiements attendus en 2026, selon [The Paypers](https://thepaypers.com/payments/news/handwave-expands-visa-agreement-for-biometric-payments).
+En Asie, la tendance est inverse. Tencent revendique déjà son système de paiement par la paume dans environ 1 500 magasins 7-Eleven en Chine et dans le métro de Pékin, selon [sa propre communication](https://palm.tencent.com/resources/amazon-one-discontinued-palm-payment-alternatives). En Europe, on en est aux essais. La start-up lettone Handwave a élargi en septembre son accord avec Visa pour des pilotes dans les pays baltes, avec des premiers déploiements attendus en 2026, selon [The Paypers](https://thepaypers.com/payments/news/handwave-expands-visa-agreement-for-biometric-payments).
 
 La leçon vaut pour tout dirigeant. Une technologie ne réussit pas parce qu'elle est brillante, mais parce que les clients l'adoptent. Amazon avait les moyens, mais pas l'usage. TBC a l'avantage d'un petit marché, où une banque touche une grande partie de la population et peut tester vite, mesurer et corriger.
 

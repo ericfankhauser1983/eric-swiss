@@ -25,7 +25,7 @@ Le point qui surprend les Suisses : il n'y a pas de charges sociales au sens où
 
 ## La TVA : le seuil qu'on franchit sans s'en rendre compte
 
-L'enregistrement à la TVA devient obligatoire dès que le chiffre d'affaires imposable dépasse **100 000 lari sur une période de 12 mois**. Il faut alors s'enregistrer très vite, dans les jours qui suivent ([Countman](https://countman.ge/en/taxes-in-georgia/), [Gegidze](https://www.gegidze.com/post/georgia-tax-deadlines-2026-every-rs-ge-filing-date-in-one-calendar)).
+L'enregistrement à la TVA devient obligatoire dès que le chiffre d'affaires imposable dépasse **100 000 lari sur une période de 12 mois**. Il faut alors s'enregistrer très vite, dans les jours qui suivent ([Countman](https://countman.ge/en/taxes-in-georgia/), [Gegidze](https://www.gegidze.com/post/georgia-tax-deadlines-2026-every-rs-ge-filing-date-in-one-calendar)).
 
 C'est l'erreur que je vois le plus souvent chez les petites structures de conseil ou de services. Le seuil ne se calcule pas sur l'année civile mais sur 12 mois glissants. Une société démarre doucement, signe deux beaux contrats en automne, et franchit la limite sans que personne ne surveille le compteur. Les pénalités se calculent ensuite à partir de la date de franchissement. Ma règle : un suivi du chiffre d'affaires glissant chaque mois, dès le premier lari facturé.
 

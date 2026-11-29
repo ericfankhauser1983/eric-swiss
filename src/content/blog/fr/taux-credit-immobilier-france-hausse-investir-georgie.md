@@ -16,7 +16,7 @@ Les chiffres des courtiers convergent. Début novembre, Meilleurtaux affiche 3,5
 
 Les banques ont bougé vite. Le Crédit Mutuel du Sud-Ouest a relevé ses barèmes de 0,25 point le 19 octobre, le Crédit Agricole Île-de-France de 0,20 point le 21 octobre ([ABC Bourse](https://www.abcbourse.com/marches/credit-immobilier-voici-les-taux-sur-15-20-et-25-ans-en-novembre-2026_705489)). Chez Vousfinancer, Sandrine Allonier note que « certaines banques prêtent désormais à plus de 4 % sur 20 ans » ([Bourse Inside](https://bourseinside.fr/impots/credit-immobilier-le-seuil-de-4-sur-20-ans-est-franchi-voici-le-surcout-de-plusieurs-milliers-deuros-pour-votre-projet/)).
 
-Et ce n'est pas égal pour tous. Selon Pretto, un emprunteur qui gagne moins de 40 000 € par an paie environ 4,07 % sur 25 ans. Au-delà de 120 000 €, c'est 3,53 %.
+Et ce n'est pas égal pour tous. Selon Pretto, un emprunteur qui gagne moins de 40 000 € par an paie environ 4,07 % sur 25 ans. Au-delà de 120 000 €, c'est 3,53 %.
 
 ## Pourquoi les taux montent : l'État français emprunte plus cher
 
@@ -28,9 +28,9 @@ Le taux d'usure, qui plafonne le coût total d'un crédit, est fixé à 5,40 % p
 
 ## Ce que ça coûte vraiment
 
-Prenons un exemple concret, donné par les courtiers. Pour 250 000 € sur 20 ans à 3,76 %, la mensualité est d'environ 1 484 € hors assurance. La seule hausse de novembre ajoute 13 € par mois, soit 3 115 € sur la durée du prêt (Pretto).
+Prenons un exemple concret, donné par les courtiers. Pour 250 000 € sur 20 ans à 3,76 %, la mensualité est d'environ 1 484 € hors assurance. La seule hausse de novembre ajoute 13 € par mois, soit 3 115 € sur la durée du prêt (Pretto).
 
-Sur 220 000 € empruntés sur 22 ans, passer de 3,40 % à 3,80 % coûte environ 12 200 € d'intérêts en plus. À Rennes, un budget de 1 000 € par mois sur 25 ans achète 5,75 m² de moins qu'il y a un an (CAFPI).
+Sur 220 000 € empruntés sur 22 ans, passer de 3,40 % à 3,80 % coûte environ 12 200 € d'intérêts en plus. À Rennes, un budget de 1 000 € par mois sur 25 ans achète 5,75 m² de moins qu'il y a un an (CAFPI).
 
 Douze mille euros, ce n'est pas la ruine. Mais c'est souvent l'équivalent d'une ou deux années de cash-flow positif sur un investissement locatif.
 
