@@ -11,10 +11,14 @@
  *   BREVO_LIST_ID_DE  liste pour les visiteurs germanophones                 — facultatif
  * Sans clé ou sans liste, la fonction ne fait rien (le formulaire fonctionne normalement).
  *
+ * Formulaire « simulation » : la simulation détaillée est envoyée au visiteur en PDF (netlify/lib/sim-report.mjs).
+ *
  * Formulaire « guide » (guide PDF contre e-mail) : chaque téléchargement
  *   ajoute le contact à la liste de bienvenue Brevo (BREVO_LIST_ID_WELCOME, sinon BREVO_LIST_ID) ;
  *   (la notification à Eric est envoyée par Netlify Forms : « any form » → eric.fankhauser@francefinance.ae).
  */
+import { sendReport } from '../lib/sim-report.mjs';
+
 const API = 'https://api.brevo.com/v3/contacts';
 
 export const handler = async (event) => {
@@ -24,9 +28,16 @@ export const handler = async (event) => {
     const form = payload?.form_name || d['form-name'];
     if (form === 'guide') return await guide(d);
     if (form === 'newsletter') return await newsletter(d);
-    if (form !== 'simulation' || d.newsletter !== 'oui') return ok('ignored');
+    if (form !== 'simulation') return ok('ignored');
 
     const key = process.env.BREVO_API_KEY;
+    // Simulation détaillée envoyée en PDF au visiteur
+    if (key && d.rapport && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(d.email || '').trim())) {
+      try { await sendReport(key, d.rapport, { email: String(d.email).trim().toLowerCase(), prenom: String(d.prenom || '').trim(), nom: String(d.nom || '').trim() }); }
+      catch (e) { console.error('Rapport simulation : exception', e); }
+    }
+    if (d.newsletter !== 'oui') return ok('report only');
+
     const lang = String(d.langue || 'fr').toLowerCase();
     const listId = Number(process.env[`BREVO_LIST_ID_${lang.toUpperCase()}`] || process.env.BREVO_LIST_ID);
     if (!key || !listId) { console.warn('Brevo : BREVO_API_KEY ou BREVO_LIST_ID manquant'); return ok('not configured'); }

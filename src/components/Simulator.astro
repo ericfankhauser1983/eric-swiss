@@ -157,6 +157,7 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
       <input type="hidden" name="form-name" value="simulation" />
       <input type="hidden" name="langue" value={lang} />
       <input type="hidden" name="resume" value="" />
+      <input type="hidden" name="rapport" value="" />
       <p class="visually-hidden"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
       <div class="lead2">
         <label class="fld"><span class="opt__l">{ui.firstName}</span><span class="fld__in"><input name="prenom" required autocomplete="given-name" /></span></label>
@@ -573,7 +574,7 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
       ].filter((l) => l !== '').join('\n');
     }
 
-    async function send(ident: Record<string, string>, text: string) {
+    async function send(ident: Record<string, string>, text: string, rapport = '') {
       if (cfg.form.provider === 'web3forms' && cfg.form.key) {
         const r = await fetch('https://api.web3forms.com/submit', {
           method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -582,7 +583,7 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
         if (!r.ok) throw new Error('send');
         return;
       }
-      const body = new URLSearchParams({ 'form-name': 'simulation', langue: cfg.lang, resume: text, ...ident, consentement: 'oui' });
+      const body = new URLSearchParams({ 'form-name': 'simulation', langue: cfg.lang, resume: text, rapport, ...ident, consentement: 'oui' });
       const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() });
       if (!r.ok) throw new Error('send');
     }
@@ -603,18 +604,21 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
     async function deliver(ident: Record<string, string>) {
       const p = read();
       let text: string;
+      let rapport: Record<string, unknown>;
       if (mode() === 'budget') {
         const opts = solveBudget(p);
         renderBudget(p, opts);
         text = summaryBudget(p, opts, ident);
+        rapport = { mode: 'budget', lang: cfg.lang, cur: p.cur, budget: p.budget, finish: p.finish, x: p.x, best: bestOf(opts).f, opts: opts.map((o) => ({ f: o.f, price: o.x.price, r: o.r })) };
       } else {
         const r = simulate(p.x);
         render(p, r);
         text = summary(p, r, ident);
+        rapport = { mode: 'price', lang: cfg.lang, cur: p.cur, finish: p.finish, x: p.x, r };
       }
       lead.hidden = true; res.hidden = false;
       res.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      try { await send(ident, text); showStatus(true); } catch { showStatus(false); }
+      try { await send(ident, text, JSON.stringify(rapport)); showStatus(true); } catch { showStatus(false); }
     }
     const teaserEl = root.querySelector<HTMLElement>('[data-teaser]')!;
     function teaser() {
