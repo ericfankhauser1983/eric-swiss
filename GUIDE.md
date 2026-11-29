@@ -99,3 +99,17 @@ npm install
 npm run dev      # http://localhost:4321
 npm run build    # génère le site dans dist/
 ```
+
+## 7. Liaison Calendly → Brevo
+
+Quand un prospect réserve un rendez-vous sur Calendly, il est ajouté à la liste Brevo « Rendez-vous pris »
+et retiré de la séquence de bienvenue (fonction `netlify/functions/calendly-webhook.mjs`). S'il annule,
+il est retiré de « Rendez-vous pris ». Nécessite un abonnement Calendly payant (Standard ou plus).
+
+1. Brevo : créer les listes « Bienvenue FR » et « Rendez-vous pris », noter leurs identifiants.
+2. Calendly > Integrations > API & Webhooks : générer un jeton d'accès personnel.
+3. Netlify > Site configuration > Environment variables :
+   `BREVO_API_KEY`, `BREVO_LIST_ID_RDV`, `BREVO_LIST_ID_WELCOME`, `CALENDLY_TOKEN`,
+   `CALENDLY_WEBHOOK_SIGNING_KEY` (une phrase secrète d'au moins 20 caractères), puis redéployer.
+4. Ouvrir une fois `https://eric.swiss/.netlify/functions/calendly-setup?key=<CALENDLY_WEBHOOK_SIGNING_KEY>` :
+   la page confirme la création du webhook.

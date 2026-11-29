@@ -55,10 +55,10 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
             {['USD', 'EUR', 'CHF'].map((c) => <label><input type="radio" name="currencyB" value={c} checked={c === D.currency} /><span>{c}</span></label>)}
           </div>
         </div>
-        <label class="fld"><span class="opt__l">{ui.budget}</span><span class="fld__in fld__in--big"><input type="number" name="budget" min="10000" step="5000" value={D.budget} inputmode="numeric" /><em data-cur>{D.currency}</em></span></label>
+        <label class="fld"><span class="opt__l">{ui.budget}</span><span class="fld__in fld__in--big"><input type="number" name="budget" min="10000" step="1000" value={D.budget} inputmode="numeric" /><em data-cur>{D.currency}</em></span></label>
       </div>
       <div class="chips" aria-hidden="true">
-        {[50000, 100000, 250000, 500000].map((v) => <button type="button" class="chip" data-budget={v}>{new Intl.NumberFormat('fr-CH').format(v)}</button>)}
+        {[10000, 25000, 50000, 100000, 250000, 500000].map((v) => <button type="button" class="chip" data-budget={v}>{new Intl.NumberFormat('fr-CH').format(v)}</button>)}
       </div>
     </fieldset>
 
