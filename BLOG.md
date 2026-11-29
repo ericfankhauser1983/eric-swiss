@@ -61,7 +61,7 @@ draft: true               # true tant que la date de publication n'est pas arriv
 
 ## Publication automatique
 
-Chaque matin, avant de soumettre les sujets, la tâche planifiée passe à `draft: false` tous les articles dont la `date` est aujourd'hui ou déjà passée. Elle fait ensuite un commit et un push sur `main`, et Netlify met le site en ligne.
+Chaque matin, avant de soumettre les sujets, la tâche planifiée passe à `draft: false` tous les articles dont la `date` est aujourd'hui ou déjà passée. **Cela vaut pour les quatre dossiers `src/content/blog/{fr,en,de,it}/`, y compris `it/`**, même si une consigne plus ancienne ne cite que FR, EN et DE. De même, chaque article validé est rédigé en FR, EN, DE et IT. Elle fait ensuite un commit et un push sur `main`, et Netlify met le site en ligne.
 
 ## Journal des sujets
 
