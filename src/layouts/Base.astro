@@ -43,7 +43,7 @@ const person = {
   homeLocation: { '@type': 'Place', name: 'Tbilissi, Géorgie' },
   email: `mailto:${SITE.email}`,
   telephone: SITE.phone,
-  knowsLanguage: ['fr', 'en'],
+  knowsLanguage: ['fr', 'de', 'en', 'it'],
   worksFor: [
     { '@type': 'Organization', name: 'FFI', url: SITE.partners.ffi },
     { '@type': 'Organization', name: 'The Advisory Board', url: SITE.partners.advisoryBoard },
@@ -56,7 +56,7 @@ const website = {
   '@id': `${SITE.url}/#website`,
   url: SITE.url,
   name: 'Eric Fankhauser',
-  inLanguage: ['fr', 'en', 'de'],
+  inLanguage: ['fr', 'en', 'de', 'it'],
   publisher: { '@id': `${SITE.url}/#eric` },
 };
 const jsonld = { '@context': 'https://schema.org', '@graph': [person, website, ...schema] };

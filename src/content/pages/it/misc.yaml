@@ -1,0 +1,77 @@
+# Pagine secondarie — IT: simulatore, appuntamento, blog, note legali, privacy
+simulator:
+  seo:
+    title: "Simulatore di investimento immobiliare in Georgia — contanti, piano di pagamento o mutuo"
+    description: "Calcoli il capitale necessario, gli affitti, la plusvalenza, il ROE e il TIR del suo investimento immobiliare in Georgia in base al finanziamento scelto."
+  eyebrow: "Simulatore"
+  title: "Simuli il suo investimento immobiliare in Georgia"
+  lead: "Scelga il finanziamento e la strategia, poi regoli i cursori: ottiene subito il capitale necessario, il guadagno netto e il rendimento del suo progetto."
+
+contact:
+  seo:
+    title: "Prenota un appuntamento con Eric Fankhauser"
+    description: "Prenoti un colloquio con Eric Fankhauser: investimento immobiliare in Georgia, consulenza strategica o Advisory Board."
+  eyebrow: "Appuntamento"
+  title: "Scelga l’argomento del nostro colloquio"
+  lead: "Selezioni l’argomento, poi lo slot che preferisce. Può anche scrivermi direttamente via e-mail o WhatsApp."
+  invest:
+    title: "Investimento immobiliare"
+    text: "Batumi, Tbilisi, finanziamento, strategia patrimoniale."
+  advisory:
+    title: "Consulenza strategica e Advisory Board"
+    text: "Strategia, sviluppo, organizzazione, insediamento in Georgia."
+
+blog:
+  seo:
+    title: "Blog — Investimento immobiliare, Georgia e strategia d’impresa"
+    description: "Gli articoli di Eric Fankhauser sull’investimento immobiliare in Georgia, la strategia e lo sviluppo delle PMI (in inglese)."
+
+legal:
+  seo:
+    title: "Note legali"
+    description: "Note legali del sito eric.swiss."
+  title: "Note legali"
+  body: |
+    ## Editore
+    Eric Fankhauser
+    E-mail: contact@eric.swiss
+    Telefono / WhatsApp: +971 58 536 2157
+
+    ## Hosting
+    Il sito è ospitato da Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, Stati Uniti.
+
+    ## Proprietà intellettuale
+    Tutti i contenuti di questo sito (testi, loghi, elementi grafici) sono di proprietà di Eric Fankhauser, salvo diversa indicazione. È vietata qualsiasi riproduzione senza autorizzazione preventiva.
+
+    ## Link esterni
+    Questo sito contiene link a siti di terzi (FFI, The Advisory Board, Calendly). I loro contenuti sono di responsabilità dei rispettivi editori.
+
+    ## Informazioni
+    Le informazioni e le simulazioni presenti su questo sito sono fornite a titolo puramente indicativo e non costituiscono né un’offerta né una consulenza personalizzata in materia di investimenti.
+
+privacy:
+  seo:
+    title: "Informativa sulla privacy"
+    description: "Informativa sulla privacy e sulla protezione dei dati del sito eric.swiss."
+  title: "Informativa sulla privacy"
+  body: |
+    ## Titolare del trattamento
+    Eric Fankhauser — contact@eric.swiss
+
+    ## Dati raccolti
+    Quando utilizza il simulatore, raccogliamo nome, cognome, indirizzo e-mail, numero WhatsApp e i parametri e risultati della sua simulazione. Questi dati servono a ricontattarla in merito al suo progetto e, solo se lo ha richiesto, a inviarle la nostra newsletter.
+
+    ## Newsletter
+    Se seleziona la casella corrispondente, nome, cognome, indirizzo e-mail e numero WhatsApp vengono aggiunti alla nostra lista di invio, gestita da Brevo (Sendinblue SAS, Francia). Può disiscriversi in qualsiasi momento tramite il link presente in ogni invio o scrivendo a contact@eric.swiss.
+
+    ## Prenotazione di appuntamenti
+    Le prenotazioni sono gestite da Calendly. I dati inseriti sono trattati secondo l’informativa sulla privacy di Calendly.
+
+    ## Durata di conservazione
+    I suoi dati sono conservati per il tempo necessario a dare seguito alla sua richiesta e al massimo tre anni dopo l’ultimo contatto.
+
+    ## Cookie
+    Questo sito non utilizza cookie pubblicitari. Nel suo browser viene memorizzata solo la preferenza di lingua.
+
+    ## I suoi diritti
+    Ai sensi della Legge federale svizzera sulla protezione dei dati (LPD) e del GDPR, ha il diritto di accedere ai suoi dati, rettificarli e cancellarli. Per esercitarlo, scriva a contact@eric.swiss.

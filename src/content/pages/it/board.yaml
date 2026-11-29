@@ -1,0 +1,58 @@
+# Advisory Board — IT
+seo:
+  title: "Advisory Board per le PMI svizzere — un panel di specialisti per CHF 2'500 al mese"
+  description: "L’Advisory Board offre ai dirigenti di PMI svizzere l’accesso a un panel di specialisti: una diagnosi annuale e 4 sessioni strategiche all’anno, per CHF 2'500 al mese."
+
+hero:
+  eyebrow: "Advisory Board"
+  title: "Un comitato di specialisti al suo fianco, senza il costo di una direzione allargata"
+  lead: "L’Advisory Board permette alle PMI svizzere di avvalersi di un panel di esperti per prendere le distanze, decidere con lucidità e raggiungere una nuova tappa: crescita, svolta o progetto personale."
+
+problem:
+  eyebrow: "Per chi"
+  title: "Dirigere da soli significa decidere senza nessuno che la metta in discussione"
+  text: "Assorbiti dall’operatività, molti dirigenti mancano di distacco e di interlocutori di fiducia per mettere alla prova le loro scelte. L’Advisory Board porta loro uno sguardo esterno, strutturato e impegnato."
+  criteria:
+    - "PMI con sede in Svizzera"
+    - "Fatturato annuo di almeno CHF 500'000"
+    - "Un dirigente pronto a fare un salto di qualità"
+
+offer:
+  eyebrow: "L’offerta"
+  price: "CHF 2'500"
+  period: "al mese"
+  note: "Impegno di 12 mesi"
+  includes:
+    - "1 sessione di diagnosi all’anno per valutare le esigenze e adeguare la strategia"
+    - "4 sessioni di Advisory Board all’anno per il monitoraggio strategico"
+    - "Sessioni in videoconferenza"
+    - "Un panel di specialisti adattato alla sua azienda"
+  exclusivity: "Limitato a 7 aziende, una sola per settore."
+
+domains:
+  eyebrow: "Sei aree di competenza"
+  items:
+    - title: "Pianificazione strategica"
+      text: "Visione e strategia"
+    - title: "Conoscenza del mercato"
+      text: "Analisi e competitività"
+    - title: "Risorse umane e mentalità"
+      text: "Gestione delle persone e della loro performance"
+    - title: "Pianificazione finanziaria"
+      text: "Performance finanziaria e liquidità"
+    - title: "Efficienza operativa"
+      text: "Processi e performance operativa"
+    - title: "Evoluzione tecnologica"
+      text: "Aggiornamento tecnologico"
+
+panel:
+  eyebrow: "Il panel"
+  title: "Specialisti che hanno già risolto altrove i suoi problemi"
+  text: "Il programma è guidato da Patrick Grobéty ed Eric Fankhauser, affiancati da un terzo esperto scelto in base alle esigenze specifiche della sua azienda. Oltre 120 imprenditori sono già stati accompagnati."
+  cta: "Visita advisoryboard.ch"
+
+booking:
+  title: "La sua azienda è pronta? Parliamone"
+  text: "Prenoti un colloquio per parlarne e verificare se c’è un posto disponibile nel suo settore."
+
+teamTitle: "Il comitato che la sua PMI non ha ancora"

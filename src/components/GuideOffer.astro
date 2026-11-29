@@ -1,6 +1,6 @@
 ---
 /**
- * Bloc « Guide gratuit » (FR / EN / DE) : le guide PDF contre une adresse e-mail.
+ * Bloc « Guide gratuit » (FR / EN / DE / IT) : le guide PDF contre une adresse e-mail.
  * Envoi via Netlify Forms (formulaire « guide »), puis lien de téléchargement affiché.
  * La fonction submission-created ajoute le contact à Brevo ; Netlify Forms prévient Eric par e-mail.
  * Fichiers : public/docs/ (remplacer le fichier pour une nouvelle édition). Couvertures : public/images/guide-cover*.jpg
@@ -42,6 +42,17 @@ const T = {
     legal: 'Mit dem Download erhalten Sie auch meine E-Mails zum Investieren in Georgien. Abmeldung mit einem Klick.', privacy: 'Datenschutz',
     ok: 'Danke! Ihr Ratgeber ist bereit.', dl: 'Ratgeber herunterladen (PDF)',
     err: 'Bitte geben Sie Ihren Vornamen und eine gültige E-Mail-Adresse ein.', fail: 'Senden fehlgeschlagen. Bitte erneut versuchen oder an contact@eric.swiss schreiben.',
+  },
+  it: {
+    pdf: '/docs/guida-georgia-2027-it-h3t6q.pdf', cover: '/images/guide-cover-it.jpg',
+    alt: 'Copertina della guida «Investire nell’immobiliare in Georgia», edizione 2027',
+    eyebrow: 'Guida gratuita · edizione 2027', title: 'Investire nell’immobiliare in Georgia',
+    lead: '13 pagine per capire il mercato prima di investire a Batumi o Tbilisi: i numeri chiave, la fiscalità, il finanziamento e l’acquisto a distanza.',
+    list: ['Crescita, prezzi e domanda locativa, con le fonti', '5% sugli affitti, 0% sulla plusvalenza dopo due anni', 'Piano di pagamento e mutuo: le leve di finanziamento', 'Acquistare a distanza in sette tappe'],
+    first: 'Nome', email: 'E-mail', btn: 'Ricevi la guida',
+    legal: 'Scaricando la guida riceverà anche le mie e-mail sull’investimento in Georgia. Disiscrizione in un clic.', privacy: 'Privacy',
+    ok: 'Grazie! La sua guida è pronta.', dl: 'Scarica la guida (PDF)',
+    err: 'Inserisca il suo nome e un indirizzo e-mail valido.', fail: 'Invio non riuscito. Riprovi o scriva a contact@eric.swiss.',
   },
 }[lang];
 const pdf = T.pdf;

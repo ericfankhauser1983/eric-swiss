@@ -20,8 +20,8 @@ export const GET: APIRoute = async () => {
     (byKey[k] ??= {})[l] = absolute(postHref(l, p.id));
   }
   groups.push(...Object.values(byKey));
-  groups.push({ fr: absolute('/fr/guide-investir-georgie/'), en: absolute('/en/real-estate-guide-georgia/'), de: absolute('/de/immobilien-ratgeber-georgien/') });
-  groups.push({ fr: absolute(PILLAR_BASE.fr), en: absolute(PILLAR_BASE.en), de: absolute(PILLAR_BASE.de) });
+  groups.push({ fr: absolute('/fr/guide-investir-georgie/'), en: absolute('/en/real-estate-guide-georgia/'), de: absolute('/de/immobilien-ratgeber-georgien/'), it: absolute('/it/guida-investire-georgia/') });
+  groups.push({ fr: absolute(PILLAR_BASE.fr), en: absolute(PILLAR_BASE.en), de: absolute(PILLAR_BASE.de), it: absolute(PILLAR_BASE.it) });
   const pk: Record<string, Record<string, string>> = {};
   for (const p of await pillars()) (pk[p.data.translationKey] ??= {})[pillarLang(p.id)] = absolute(pillarHref(p.id));
   groups.push(...Object.values(pk));

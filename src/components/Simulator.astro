@@ -358,7 +358,7 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
 <script>
   import { simulate, CREDIT_RATE, type SimInput, type Result } from '../scripts/sim-core';
 
-  const LOCALE: Record<string, string> = { fr: 'fr-CH', en: 'en-GB', de: 'de-CH' };
+  const LOCALE: Record<string, string> = { fr: 'fr-CH', en: 'en-GB', de: 'de-CH', it: 'it-CH' };
 
   document.querySelectorAll<HTMLElement>('[data-sim]').forEach((root) => {
     const cfg = JSON.parse(root.dataset.cfg!);
@@ -375,8 +375,8 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
 
     const radio = (n: string) => (params.querySelector(`input[name=${n}]:checked`) as HTMLInputElement).value;
     const num = (n: string) => { const v = parseFloat((params.elements.namedItem(n) as HTMLInputElement).value); return isFinite(v) ? v : 0; };
-    const nf = (v: number, d = 0) => new Intl.NumberFormat(loc, { maximumFractionDigits: d, minimumFractionDigits: d }).format(v);
-    const money = (v: number, cur: string, l = loc) => new Intl.NumberFormat(l, { style: 'currency', currency: cur, currencyDisplay: 'code', maximumFractionDigits: 0 }).format(Math.round(v));
+    const nf = (v: number, d = 0) => new Intl.NumberFormat(loc, { maximumFractionDigits: d, minimumFractionDigits: d, useGrouping: 'always' as any }).format(v);
+    const money = (v: number, cur: string, l = loc) => new Intl.NumberFormat(l, { style: 'currency', currency: cur, currencyDisplay: 'code', maximumFractionDigits: 0, useGrouping: 'always' as any }).format(Math.round(v));
     const pct = (v: number, l = loc) => (isFinite(v) ? new Intl.NumberFormat(l, { style: 'percent', maximumFractionDigits: 1 }).format(v) : '—');
     const months = (m: number) => {
       if (m < 24 || m % 12) return `${nf(m)} ${ui.months_unit}`;

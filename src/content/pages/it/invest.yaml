@@ -1,0 +1,123 @@
+# Investimento immobiliare — Real Estate Asset Management — IT
+seo:
+  title: "Investire nell’immobiliare in Georgia (Batumi, Tbilisi) — Real Estate Asset Management"
+  description: "Investimento immobiliare chiavi in mano in Georgia: selezione, acquisto, gestione locativa e rivendita a Batumi e Tbilisi. Simulatore: contanti, piano di pagamento o mutuo."
+
+hero:
+  eyebrow: "FFI · Real Estate Asset Management"
+  title: "FFI, leader dell’investimento immobiliare in Georgia"
+  lead: "Con FFI, la società che sviluppo con i miei soci Adrien Boucher e Léo Lawless, abbiamo già accompagnato oltre 1'000 clienti e investiamo ogni mese diversi milioni sul mercato georgiano, per conto di privati, family office e fondi di investimento. La nostra strategia si adatta a ogni cliente, alle sue esigenze e alle sue specificità, con un unico obiettivo: far crescere il suo patrimonio."
+
+what:
+  eyebrow: "Cosa facciamo"
+  title: "Non le vendiamo un immobile, gestiamo il suo capitale"
+  text: "Un investimento riuscito si vince su tutta la catena: comprare bene, gestire bene, rivendere bene. Padroneggiamo ogni fase e restiamo al suo fianco dopo la firma, per gli arbitraggi, le vendite e i reinvestimenti."
+  steps:
+    - title: "Acquisizione"
+      text: "Selezione rigorosa di costruttore, progetto e posizione. Accesso alle prevendite e negoziazione delle condizioni: prezzo, sconto, piano di pagamento."
+    - title: "Gestione"
+      text: "Arredamento chiavi in mano, affitto breve o a lungo termine, monitoraggio dei redditi e manutenzione. Riceve i suoi affitti senza occuparsi del quotidiano."
+    - title: "Rivendita e arbitraggio"
+      text: "Scegliere il momento giusto per vendere, riallocare la plusvalenza e reinvestire in nuovi progetti: il suo patrimonio continua a muoversi."
+
+why:
+  eyebrow: "Perché lo facciamo"
+  title: "Restiamo al suo fianco ben oltre l’acquisto"
+  text: "La nostra missione è semplice: investire con i nostri clienti e accompagnarli per tutta la vita del loro investimento — arbitraggi, vendite, reinvestimenti — con l’unico obiettivo di far crescere il loro patrimonio nel corso degli anni e dei progetti."
+
+georgia:
+  eyebrow: "Il mercato"
+  title: "I numeri che fanno della Georgia un mercato da seguire"
+  stats:
+    - value: "7–10%"
+      label: "crescita annua del PIL"
+    - value: "9%"
+      label: "rivalutazione immobiliare media annua (media nazionale)"
+    - value: "15%"
+      label: "rivalutazione immobiliare media annua a Batumi"
+    - value: "10–15%"
+      label: "rendimento netto annuo in affitto breve"
+    - value: "0%"
+      label: "imposta sulla plusvalenza dopo 2 anni di detenzione"
+    - value: "5%"
+      label: "imposta sui redditi da locazione"
+    - value: "0"
+      label: "imposta fondiaria o tassa sulla casa"
+    - value: "33%"
+      label: "debito pubblico rispetto al PIL"
+
+cities:
+  items:
+    - label: "La località balneare"
+      name: "Batumi"
+      text: "Località sul Mar Nero e destinazione turistica in pieno boom: un mercato trainato dall’affitto breve e da una forte rivalutazione."
+    - label: "La capitale"
+      name: "Tbilisi"
+      text: "Capitale economica e amministrativa del paese: domanda locativa strutturale, sostenuta dalla crescita, dalle aziende e dall’arrivo di espatriati."
+
+criteria:
+  eyebrow: "I nostri criteri di selezione"
+  title: "Ciò che scartiamo conta quanto ciò che proponiamo"
+  items:
+    - title: "Il costruttore"
+      text: "Solidità finanziaria, storico delle consegne, qualità costruttiva e affidabilità."
+    - title: "Il progetto"
+      text: "Progettazione, servizi, offerta di gestione locativa e potenziale di rivendita."
+    - title: "La posizione"
+      text: "Attrattiva turistica o residenziale, accessibilità, contesto e prospettive del quartiere."
+
+financing:
+  eyebrow: "Finanziamento"
+  title: "Contanti, piano di pagamento o mutuo: scelga la sua leva"
+  items:
+    - title: "Pagamento al 100%"
+      text: "Pagare l’intero importo alla firma permette di negoziare il miglior sconto sul prezzo."
+    - title: "Piano di pagamento"
+      text: "Un acconto alla firma, poi il saldo in rate mensili senza interessi direttamente con il costruttore durante la costruzione."
+    - title: "Mutuo bancario"
+      text: "Un acconto alla firma, poi il saldo finanziato da una banca georgiana alla consegna: la leva lavora per il suo rendimento."
+
+payment:
+  eyebrow: "Modalità di pagamento"
+  title: "Investire dalla Svizzera o dall’Italia, senza complicazioni"
+  items:
+    - title: "Bonifico bancario"
+      text: "Bonifico internazionale in USD, EUR o CHF, direttamente al costruttore."
+    - title: "Criptovalute"
+      text: "È possibile pagare in criptovalute tutto o parte dell’acquisto."
+    - title: "Conto bancario in Georgia"
+      text: "La aiutiamo ad aprire un conto locale per i pagamenti e gli affitti."
+
+partner:
+  eyebrow: "La mia società"
+  title: "Perché oltre 1'000 investitori ci hanno dato fiducia"
+  text: "FFI è la società di consulenza in investimenti e gestione patrimoniale internazionale di cui sono socio. Oltre 15 anni di esperienza, più di 1'000 clienti accompagnati e 13 paesi esplorati: immobili all’estero, strutturazione di holding, fiscalità transfrontaliera e supporto bancario."
+  cta: "Scopri FFI"
+
+simulator:
+  eyebrow: "Simulatore"
+  title: "Quanto può rendere il suo capitale? Faccia i conti"
+  text: "Pagamento al 100%, piano di pagamento o mutuo, affitto o acquisto-rivendita: stimi il capitale necessario e il rendimento del suo progetto."
+
+booking:
+  title: "Basta un colloquio per vederci chiaro"
+  text: "Scelga uno slot: esamineremo i suoi obiettivi, il suo budget e le opportunità del momento."
+
+faq:
+  eyebrow: "Domande frequenti"
+  title: "Le domande che ogni investitore si pone prima di lanciarsi"
+  items:
+    - q: "Uno straniero può acquistare un immobile in Georgia?"
+      a: "Sì. Gli stranieri possono acquistare un appartamento, una casa o un locale commerciale in piena proprietà, senza permesso di soggiorno né socio locale. L’unica restrizione riguarda i terreni agricoli. L’acquisto può avvenire a distanza, tramite procura."
+    - q: "Come sono tassati affitti e plusvalenze?"
+      a: "Per una persona fisica, gli affitti di un immobile residenziale possono essere tassati al 5%. La plusvalenza sulla vendita di un immobile residenziale detenuto da più di due anni è esente da imposte."
+    - q: "Batumi o Tbilisi: dove investire?"
+      a: "Batumi, località sul Mar Nero, è trainata dal turismo e dall’affitto breve. Tbilisi, la capitale, offre una domanda locativa strutturale sostenuta dall’economia, dalle aziende e dagli espatriati. Costruiamo la ripartizione in base ai suoi obiettivi: rendimento, crescita del capitale o uso personale."
+    - q: "Posso finanziare l’acquisto con un mutuo?"
+      a: "Sì. Le banche georgiane concedono mutui anche agli stranieri, in genere alla consegna dell’immobile. I costruttori offrono spesso piani di pagamento senza interessi durante la costruzione. Il simulatore permette di confrontare le tre opzioni."
+    - q: "Chi si occupa della gestione locativa?"
+      a: "Il nostro socio Léo Lawless, specialista della gestione locativa, si occupa dell’affitto, del rapporto con gli inquilini e della manutenzione. Lei riceve i suoi redditi senza occuparsi del quotidiano."
+    - q: "Perché investire con FFI?"
+      a: "FFI è leader dell’investimento immobiliare in Georgia: oltre 1'000 clienti accompagnati e diversi milioni investiti ogni mese per privati, family office e fondi di investimento. Viviamo sul posto e adattiamo la strategia a ogni cliente."
+
+teamTitle: "Un team sul posto, a Tbilisi e Batumi"

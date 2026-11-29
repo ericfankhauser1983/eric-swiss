@@ -16,6 +16,7 @@ const url = absolute(Astro.url.pathname);
 const L = {
   fr: { hub: 'Guides', updated: 'Mis à jour le', toc: 'Sommaire', faq: 'Questions fréquentes', more: 'Les autres guides', cta: 'Parlons de votre projet', loc: 'fr-CH' },
   en: { hub: 'Guides', updated: 'Updated', toc: 'Contents', faq: 'Frequently asked questions', more: 'Other guides', cta: 'Let’s talk about your project', loc: 'en-GB' },
+  it: { hub: 'Guide', updated: 'Aggiornato il', toc: 'Indice', faq: 'Domande frequenti', more: 'Le altre guide', cta: 'Parliamo del suo progetto', loc: 'it-CH' },
   de: { hub: 'Ratgeber', updated: 'Aktualisiert am', toc: 'Inhalt', faq: 'Häufige Fragen', more: 'Weitere Ratgeber', cta: 'Sprechen wir über Ihr Projekt', loc: 'de-CH' },
 }[lang];
 const d = entry.data.updated.toLocaleDateString(L.loc, { day: 'numeric', month: 'long', year: 'numeric' });

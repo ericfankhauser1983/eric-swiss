@@ -5,7 +5,7 @@ interface Props { lang: Lang; href: string; title: string; description: string; 
 const { lang, href, title, description, date, tags = [], category } = Astro.props;
 const ui = t(lang);
 const cat = category ? (ui.blog.cats as Record<string, string>)[category] : tags[0];
-const d = date.toLocaleDateString({ fr: 'fr-CH', en: 'en-GB', de: 'de-CH' }[lang], { day: 'numeric', month: 'long', year: 'numeric' });
+const d = date.toLocaleDateString({ fr: 'fr-CH', en: 'en-GB', de: 'de-CH', it: 'it-CH' }[lang], { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 <article class="post reveal" data-cat={category}>
   <a href={href}>

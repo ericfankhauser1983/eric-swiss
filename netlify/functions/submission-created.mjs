@@ -7,8 +7,8 @@
  * Réglages (Netlify > Site configuration > Environment variables) :
  *   BREVO_API_KEY     clé API Brevo (Brevo > SMTP & API > Clés API)          — obligatoire
  *   BREVO_LIST_ID     identifiant numérique de la liste newsletter           — obligatoire
- *   BREVO_LIST_ID_EN  liste pour les visiteurs anglophones                   — facultatif
- *   BREVO_LIST_ID_DE  liste pour les visiteurs germanophones                 — facultatif
+ *   BREVO_LIST_ID_EN / _DE / _IT  listes par langue                          — facultatif
+ *   BREVO_LIST_ID_INTL  liste des non-francophones sans liste dédiée          — facultatif
  * Sans clé ou sans liste, la fonction ne fait rien (le formulaire fonctionne normalement).
  *
  * Formulaire « simulation » : la simulation détaillée est envoyée au visiteur en PDF (netlify/lib/sim-report.mjs).
@@ -38,9 +38,8 @@ export const handler = async (event) => {
     }
     if (d.newsletter !== 'oui') return ok('report only');
 
-    const lang = String(d.langue || 'fr').toLowerCase();
-    const listId = Number(process.env[`BREVO_LIST_ID_${lang.toUpperCase()}`] || process.env.BREVO_LIST_ID);
-    if (!key || !listId) { console.warn('Brevo : BREVO_API_KEY ou BREVO_LIST_ID manquant'); return ok('not configured'); }
+    const listId = listFor(d.langue);
+    if (!key || !listId) { console.warn(`Brevo : pas de clé ou pas de liste pour la langue ${d.langue}`); return ok('not configured'); }
 
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok('invalid email');
@@ -64,6 +63,19 @@ export const handler = async (event) => {
   }
 };
 
+
+/**
+ * Liste Brevo selon la langue du visiteur.
+ * FR : BREVO_LIST_ID_WELCOME (guide) ou BREVO_LIST_ID (liste 11, qui déclenche la séquence de bienvenue FR).
+ * EN / DE / IT : BREVO_LIST_ID_EN / _DE / _IT si définie, sinon BREVO_LIST_ID_INTL.
+ * Jamais la liste française pour un visiteur non francophone (il recevrait la séquence en français).
+ */
+function listFor(lang, welcome = false) {
+  const L = String(lang || 'fr').toUpperCase();
+  if (L === 'FR') return Number((welcome && process.env.BREVO_LIST_ID_WELCOME) || process.env.BREVO_LIST_ID) || 0;
+  return Number(process.env[`BREVO_LIST_ID_${L}`] || process.env.BREVO_LIST_ID_INTL) || 0;
+}
+
 const send = (key, body) => fetch(API, {
   method: 'POST',
   headers: { 'api-key': key, 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -79,12 +91,12 @@ async function guide(d) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok('invalid email');
   const prenom = String(d.prenom || '').trim();
 
-  const lang = String(d.langue || 'fr').toUpperCase();
-  const listId = Number((lang === 'FR' && process.env.BREVO_LIST_ID_WELCOME) || process.env[`BREVO_LIST_ID_${lang}`] || process.env.BREVO_LIST_ID);
-  if (listId) {
-    const r = await send(key, { email, attributes: { PRENOM: prenom }, listIds: [listId], updateEnabled: true });
+  const listId = listFor(d.langue, true);
+  {
+    // sans liste pour sa langue, le contact est tout de même créé dans Brevo (sans liste)
+    const r = await send(key, { email, attributes: { PRENOM: prenom }, ...(listId ? { listIds: [listId] } : {}), updateEnabled: true });
     if (!r.ok) console.error('Guide : erreur Brevo contact', r.status, await r.text());
-    else console.log(`Guide : ${email} ajouté à la liste ${listId}`);
+    else console.log(`Guide : ${email} ajouté à Brevo${listId ? ` (liste ${listId})` : ' (sans liste)'}`);
   }
 
   return ok('guide');
@@ -93,13 +105,12 @@ async function guide(d) {
 /** Inscription newsletter (pied de page) : contact ajouté à la liste Brevo de sa langue */
 async function newsletter(d) {
   const key = process.env.BREVO_API_KEY;
-  const lang = String(d.langue || 'fr').toLowerCase();
-  const listId = Number(process.env[`BREVO_LIST_ID_${lang.toUpperCase()}`] || process.env.BREVO_LIST_ID);
-  if (!key || !listId) { console.warn('Newsletter : réglages Brevo manquants'); return ok('not configured'); }
+  const listId = listFor(d.langue);
+  if (!key) { console.warn('Newsletter : BREVO_API_KEY manquant'); return ok('not configured'); }
   const email = String(d.email || '').trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok('invalid email');
-  const r = await send(key, { email, listIds: [listId], updateEnabled: true });
+  const r = await send(key, { email, ...(listId ? { listIds: [listId] } : {}), updateEnabled: true });
   if (!r.ok) { console.error('Newsletter : erreur Brevo', r.status, await r.text()); return ok('brevo error'); }
-  console.log(`Newsletter : ${email} ajouté à la liste ${listId}`);
+  console.log(`Newsletter : ${email} ajouté à Brevo${listId ? ` (liste ${listId})` : ' (sans liste)'}`);
   return ok('newsletter');
 }

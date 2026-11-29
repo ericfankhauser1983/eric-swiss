@@ -21,7 +21,7 @@ import { LANGS, SITE, absolute, path } from '../config/site';
     <meta name="msvalidate.01" content="D4523FBD798F489E02264216D696FBB0" />
     <script is:inline>
       (function () {
-        var supported = ['fr', 'en', 'de'];
+        var supported = ['fr', 'en', 'de', 'it'];
         var lang = null;
         try { lang = localStorage.getItem('ef-lang'); } catch (e) {}
         if (supported.indexOf(lang) < 0) {
@@ -44,7 +44,7 @@ import { LANGS, SITE, absolute, path } from '../config/site';
   <body>
     <div>
       <img src="/images/sign-gold.svg" alt="Eric Fankhauser" style="width:110px" />
-      <nav><a href="/fr/" hreflang="fr">Français</a><a href="/en/" hreflang="en">English</a><a href="/de/" hreflang="de">Deutsch</a></nav>
+      <nav><a href="/fr/" hreflang="fr">Français</a><a href="/en/" hreflang="en">English</a><a href="/de/" hreflang="de">Deutsch</a><a href="/it/" hreflang="it">Italiano</a></nav>
     </div>
   </body>
 </html>

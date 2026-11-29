@@ -25,7 +25,7 @@ const { Content } = await render(post);
 const alts: Partial<Record<Lang, string>> = { ...Object.fromEntries(LANGS.map((l) => [l, path('blog', l)])), ...siblings };
 const url = absolute(Astro.url.pathname);
 const srcHost = post.data.source ? new URL(post.data.source).hostname.replace('www.', '') : '';
-const d = post.data.date.toLocaleDateString({ fr: 'fr-CH', en: 'en-GB', de: 'de-CH' }[lang], { day: 'numeric', month: 'long', year: 'numeric' });
+const d = post.data.date.toLocaleDateString({ fr: 'fr-CH', en: 'en-GB', de: 'de-CH', it: 'it-CH' }[lang], { day: 'numeric', month: 'long', year: 'numeric' });
 const schema = [{
   '@type': 'BlogPosting',
   headline: post.data.title,
@@ -63,7 +63,7 @@ const schema = [{
     </div>
   </article>
   <GuideOffer lang={lang} source={`blog : ${post.data.title}`} tone="sand" />
-  <CtaBand title={{ fr: 'Parlons de votre projet', en: 'Let’s talk about your project', de: 'Sprechen wir über Ihr Projekt' }[lang]} href={path('contact', lang)} label={ui.cta.book} href2={path('simulator', lang)} label2={ui.cta.simulate} />
+  <CtaBand title={{ fr: 'Parlons de votre projet', en: 'Let’s talk about your project', de: 'Sprechen wir über Ihr Projekt', it: 'Parliamo del suo progetto' }[lang]} href={path('contact', lang)} label={ui.cta.book} href2={path('simulator', lang)} label2={ui.cta.simulate} />
 </Base>
 <style>
   .ph { background: var(--sand); padding: clamp(56px, 8vw, 110px) 0 clamp(40px, 5vw, 64px); }

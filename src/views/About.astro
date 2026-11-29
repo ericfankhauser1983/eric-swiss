@@ -17,8 +17,9 @@ const facts = {
   fr: [['Né à', 'Genève'], ['Origine', 'Alpes bernoises'], ['Langues', 'Français · Suisse allemand · Anglais · Italien'], ['Vit à', 'Tbilissi, Géorgie']],
   en: [['Born in', 'Geneva'], ['Roots', 'Bernese Alps'], ['Languages', 'French · Swiss German · English · Italian'], ['Lives in', 'Tbilisi, Georgia']],
   de: [['Geboren in', 'Genf'], ['Herkunft', 'Berner Alpen'], ['Sprachen', 'Französisch · Schweizerdeutsch · Englisch · Italienisch'], ['Wohnt in', 'Tiflis, Georgien']],
+  it: [['Nato a', 'Ginevra'], ['Origine', 'Alpi bernesi'], ['Lingue', 'Francese · Svizzero tedesco · Inglese · Italiano'], ['Vive a', 'Tbilisi, Georgia']],
 }[lang];
-const q = { fr: `« ${d.quote.text} »`, en: `“${d.quote.text}”`, de: `«${d.quote.text}»` }[lang];
+const q = { fr: `« ${d.quote.text} »`, en: `“${d.quote.text}”`, de: `«${d.quote.text}»`, it: `«${d.quote.text}»` }[lang];
 ---
 <section class="ahero">
   <HeroBg video={HERO_VIDEOS.about} />
@@ -73,7 +74,7 @@ const q = { fr: `« ${d.quote.text} »`, en: `“${d.quote.text}”`, de: `«${d
 
 <section class="section section--navy gal">
   <div class="wrap">
-    <div class="head reveal"><div><p class="eyebrow">{{ fr: 'En images', en: 'In pictures', de: 'In Bildern' }[lang]}</p></div></div>
+    <div class="head reveal"><div><p class="eyebrow">{{ fr: 'En images', en: 'In pictures', de: 'In Bildern', it: 'In immagini' }[lang]}</p></div></div>
     <div class="gal__grid">
       {PHOTOS.gallery.map((src: string) => <div class="gal__i reveal"><img class="ph" src={src} alt="" loading="lazy" /></div>)}
     </div>

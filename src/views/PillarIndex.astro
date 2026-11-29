@@ -10,9 +10,10 @@ const list = await pillars(lang);
 const L = {
   fr: { title: 'Guides : investir et s’implanter en Géorgie', lead: 'Les guides de fond que je partage avec mes clients : acheter un bien, la fiscalité, créer une société, ouvrir un compte bancaire, choisir entre Batumi et Tbilissi.', read: 'Lire le guide', pdf: 'Vous préférez tout en un seul document ? Téléchargez le guide PDF gratuit', cta: 'Parlons de votre projet' },
   en: { title: 'Guides: investing and setting up in Georgia', lead: 'The in-depth guides I share with my clients: buying property, taxation, setting up a company, opening a bank account, choosing between Batumi and Tbilisi.', read: 'Read the guide', pdf: 'Prefer everything in one document? Download the free PDF guide', cta: 'Let’s talk about your project' },
+  it: { title: 'Guide: investire e insediarsi in Georgia', lead: 'Le guide approfondite che condivido con i miei clienti: acquistare un immobile, la fiscalità, costituire una società, aprire un conto bancario, scegliere tra Batumi e Tbilisi.', read: 'Leggi la guida', pdf: 'Preferisce tutto in un unico documento? Scarichi la guida PDF gratuita', cta: 'Parliamo del suo progetto' },
   de: { title: 'Ratgeber: investieren und Fuss fassen in Georgien', lead: 'Die ausführlichen Ratgeber, die ich mit meinen Kunden teile: Immobilienkauf, Steuern, Firmengründung, Bankkonto, Batumi oder Tiflis.', read: 'Zum Ratgeber', pdf: 'Lieber alles in einem Dokument? Laden Sie den kostenlosen PDF-Ratgeber herunter', cta: 'Sprechen wir über Ihr Projekt' },
 }[lang];
-const alts = { fr: PILLAR_BASE.fr, en: PILLAR_BASE.en, de: PILLAR_BASE.de };
+const alts = { fr: PILLAR_BASE.fr, en: PILLAR_BASE.en, de: PILLAR_BASE.de, it: PILLAR_BASE.it };
 ---
 <Base lang={lang} title={L.title} description={L.lead} alternates={alts}>
   <header class="ph"><div class="wrap"><h1>{L.title}</h1><p class="lead">{L.lead}</p></div></header>

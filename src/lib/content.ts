@@ -16,8 +16,12 @@ export function md(s: string = ''): string {
   return marked.parse(s, { async: false }) as string;
 }
 
+/** Articles d'une langue. Le blog n'existe pas en italien : la version IT affiche les articles anglais. */
+export const blogLang = (lang: Lang): Lang => (lang === 'it' ? 'en' : lang);
+
 export async function posts(lang: Lang) {
-  const all = await getCollection('blog', (p) => p.id.startsWith(`${lang}/`) && !p.data.draft);
+  const src = blogLang(lang);
+  const all = await getCollection('blog', (p) => p.id.startsWith(`${src}/`) && !p.data.draft);
   return all.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 
@@ -25,8 +29,9 @@ export function postSlug(id: string) {
   return id.split('/').slice(1).join('/');
 }
 
-export function postHref(lang: Lang, id: string) {
-  return `${path('blog', lang)}${postSlug(id)}/`;
+export function postHref(_lang: Lang, id: string) {
+  // la langue réelle de l'article est celle de son dossier (un lecteur IT est envoyé vers l'article EN)
+  return `${path('blog', id.split('/')[0] as Lang)}${postSlug(id)}/`;
 }
 
 export function readingTime(body: string = '') {

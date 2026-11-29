@@ -1,5 +1,5 @@
 /**
- * Rapport PDF de simulation envoyé au visiteur (FR / EN / DE).
+ * Rapport PDF de simulation envoyé au visiteur (FR / EN / DE / IT).
  * Appelé par netlify/functions/submission-created.mjs quand le formulaire « simulation » contient le champ « rapport »
  * (JSON produit par src/components/Simulator.astro). Envoi par Brevo (e-mail transactionnel avec pièce jointe).
  */
@@ -66,6 +66,23 @@ const L = {
     subject: 'Ihre Investitionssimulation in Georgien (PDF)',
     mail: (n) => `<p>Guten Tag${n ? ' ' + n : ''},</p><p>Vielen Dank, dass Sie meinen Rechner genutzt haben. Ihre detaillierte Simulation finden Sie im Anhang (PDF).</p><p>Um darüber zu sprechen und passende Objekte zu finden, können Sie ein kostenloses Gespräch buchen: <a href="${SITE}/de/termin/">eric.swiss/de/termin</a>, oder einfach auf diese E-Mail antworten.</p><p>Eric Fankhauser</p>`,
   },
+  it: {
+    loc: 'it-CH', file: 'Simulazione-investimento-Georgia.pdf',
+    title: 'La sua simulazione di investimento', sub: 'Immobiliare in Georgia', for: 'Preparata per', date: 'Data',
+    hyp: 'Le sue ipotesi', res: 'Risultati', resBudget: 'I tre finanziamenti a confronto',
+    budget: 'Capitale proprio disponibile', price: 'Prezzo dell’immobile', finish: 'Consegna dell’immobile', strategy: 'Strategia',
+    finishV: { brut: 'Al grezzo', turnkey: 'Arredato e attrezzato' }, stratV: { rent: 'Affitto', resale: 'Acquisto / rivendita' },
+    delivery: 'Tempo alla consegna', holding: 'Durata di detenzione', months: 'mesi', yield: 'Rendimento locativo netto', na: 'non applicabile',
+    appr: 'Rivalutazione annua', notary: 'Spese notarili e di registrazione (incluse)', financing: 'Finanziamento',
+    fin: { cash: 'Pagamento al 100%', plan: 'Piano di pagamento', credit: 'Mutuo bancario' },
+    planT: (d, m) => `Piano di pagamento: acconto ${d}%, ${m} rate senza interessi`,
+    creditT: (d, y) => `Mutuo bancario: acconto ${d}%, ${y} anni, tasso ${CREDIT_RATE}%`,
+    rows: { price: 'Immobile accessibile', capital: 'Capitale investito', down: 'Acconto', monthly: 'Rata mensile', rents: 'Affitti cumulati', cashflow: 'Cash flow dopo la consegna (al mese)', sale: 'Valore di rivendita', tax: 'Imposta sulla plusvalenza', gain: 'Guadagno netto', roe: 'Rendimento del capitale proprio (ROE)', irr: 'Tasso interno di rendimento (TIR)', multiple: 'Moltiplicatore del capitale' },
+    best: 'Miglior ROE', note: 'Simulazione indicativa e non contrattuale.',
+    cta: 'Parliamo del suo progetto', ctaT: 'Prenoti un colloquio gratuito e senza impegno:', book: '/it/appuntamento/',
+    subject: 'La sua simulazione di investimento in Georgia (PDF)',
+    mail: (n) => `<p>Buongiorno${n ? ' ' + n : ''},</p><p>Grazie per aver utilizzato il mio simulatore. In allegato trova la sua simulazione dettagliata (PDF).</p><p>Per parlarne e vedere quali immobili corrispondono al suo progetto, può prenotare un colloquio gratuito: <a href="${SITE}/it/appuntamento/">eric.swiss/it/appuntamento</a>, oppure rispondere semplicemente a questa e-mail.</p><p>Eric Fankhauser</p>`,
+  },
 };
 
 /** pdf-lib (polices standard) n'encode que le jeu WinAnsi : on remplace les espaces spéciales */
@@ -77,7 +94,7 @@ async function logo(url) {
 
 export async function buildReport(data, person) {
   const t = L[data.lang] || L.fr;
-  const money = (v) => clean(new Intl.NumberFormat(t.loc, { style: 'currency', currency: data.cur, currencyDisplay: 'code', maximumFractionDigits: 0 }).format(Math.round(v || 0)));
+  const money = (v) => clean(new Intl.NumberFormat(t.loc, { style: 'currency', currency: data.cur, currencyDisplay: 'code', maximumFractionDigits: 0, useGrouping: 'always' }).format(Math.round(v || 0)));
   const pct = (v) => (isFinite(v) ? clean(new Intl.NumberFormat(t.loc, { style: 'percent', maximumFractionDigits: 1 }).format(v)) : '—');
   const num = (v, d = 1) => clean(new Intl.NumberFormat(t.loc, { maximumFractionDigits: d }).format(v));
   const x = data.x || {};
@@ -120,8 +137,8 @@ export async function buildReport(data, person) {
   hyp.push([t.strategy, t.stratV[x.strategy] || '—']);
   hyp.push([t.delivery, `${x.delivery} ${t.months}`]);
   hyp.push([t.holding, `${x.holding} ${t.months}`]);
-  hyp.push([t.yield, x.strategy === 'rent' ? `${num(x.yieldPct)} %`.replace(' %', data.lang === 'en' ? '%' : ' %') : t.na]);
-  hyp.push([t.appr, `${num(x.apprPct)} %`.replace(' %', data.lang === 'en' ? '%' : ' %')]);
+  hyp.push([t.yield, x.strategy === 'rent' ? `${num(x.yieldPct)} %`.replace(' %', ['en', 'it'].includes(data.lang) ? '%' : ' %') : t.na]);
+  hyp.push([t.appr, `${num(x.apprPct)} %`.replace(' %', ['en', 'it'].includes(data.lang) ? '%' : ' %')]);
   hyp.push([t.notary, money(x.notary)]);
   if (data.mode === 'price') {
     hyp.push([t.financing, x.financing === 'plan' ? t.planT(x.planDown, x.planMonths) : x.financing === 'credit' ? t.creditT(x.creditDown, x.creditYears) : t.fin.cash]);

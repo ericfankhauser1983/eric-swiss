@@ -97,7 +97,7 @@ export const HERO_VIDEOS = {
 };
 
 /** Langues du site. La première langue de repli est l'anglais. */
-export const LANGS = ['fr', 'en', 'de'] as const;
+export const LANGS = ['fr', 'en', 'de', 'it'] as const;
 export type Lang = (typeof LANGS)[number];
 export const DEFAULT_LANG: Lang = 'en';
 
@@ -105,6 +105,7 @@ export const LOCALES: Record<Lang, { label: string; short: string; og: string }>
   fr: { label: 'Français', short: 'FR', og: 'fr_CH' },
   en: { label: 'English', short: 'EN', og: 'en_GB' },
   de: { label: 'Deutsch', short: 'DE', og: 'de_CH' },
+  it: { label: 'Italiano', short: 'IT', og: 'it_CH' },
 };
 
 /** Liens de prise de rendez-vous Calendly */
@@ -116,6 +117,7 @@ export const CALENDLY = {
     fr: 'https://calendly.com/eric_fankh/rdv',
     en: 'https://calendly.com/eric_fankh/meet',
     de: 'https://calendly.com/eric_fankh/meet',
+    it: 'https://calendly.com/eric_fankh/meet',
   } as Record<Lang, string>,
   /** Conseil stratégique & Advisory Board */
   advisory: 'https://calendly.com/eric_fankh/echangeons-ensemble',
@@ -138,29 +140,32 @@ export const FORM = {
  * Modifier un slug ici le change partout (menus, sitemap, hreflang).
  */
 export const ROUTES = {
-  home: { fr: '', en: '', de: '' },
+  home: { fr: '', en: '', de: '', it: '' },
   invest: {
     fr: 'investissement-immobilier-georgie',
     en: 'real-estate-investment-georgia',
     de: 'immobilien-investment-georgien',
+    it: 'investimento-immobiliare-georgia',
   },
   simulator: {
     fr: 'simulateur-investissement',
     en: 'investment-simulator',
     de: 'investitionsrechner',
+    it: 'simulatore-investimento',
   },
   consulting: {
     fr: 'conseil-entreprise-georgie',
     en: 'business-consulting-georgia',
     de: 'unternehmensberatung-georgien',
+    it: 'consulenza-aziendale-georgia',
   },
-  board: { fr: 'advisory-board', en: 'advisory-board', de: 'advisory-board' },
-  about: { fr: 'parcours', en: 'about', de: 'ueber-mich' },
-  contact: { fr: 'rendez-vous', en: 'book-a-meeting', de: 'termin' },
-  press: { fr: 'presse', en: 'press', de: 'presse' },
-  blog: { fr: 'blog', en: 'blog', de: 'blog' },
-  legal: { fr: 'mentions-legales', en: 'legal-notice', de: 'impressum' },
-  privacy: { fr: 'confidentialite', en: 'privacy', de: 'datenschutz' },
+  board: { fr: 'advisory-board', en: 'advisory-board', de: 'advisory-board', it: 'advisory-board' },
+  about: { fr: 'parcours', en: 'about', de: 'ueber-mich', it: 'chi-sono' },
+  contact: { fr: 'rendez-vous', en: 'book-a-meeting', de: 'termin', it: 'appuntamento' },
+  press: { fr: 'presse', en: 'press', de: 'presse', it: 'stampa' },
+  blog: { fr: 'blog', en: 'blog', de: 'blog', it: 'blog' },
+  legal: { fr: 'mentions-legales', en: 'legal-notice', de: 'impressum', it: 'note-legali' },
+  privacy: { fr: 'confidentialite', en: 'privacy', de: 'datenschutz', it: 'privacy' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type RouteKey = keyof typeof ROUTES;
@@ -182,7 +187,8 @@ export const GUIDE_PAGES: Record<Lang, string> = {
   fr: '/fr/guide-investir-georgie/',
   en: '/en/real-estate-guide-georgia/',
   de: '/de/immobilien-ratgeber-georgien/',
+  it: '/it/guida-investire-georgia/',
 };
 
 /** Pages piliers (guides de fond) : préfixe d'URL par langue */
-export const PILLAR_BASE: Record<Lang, string> = { fr: '/fr/guides/', en: '/en/guides/', de: '/de/ratgeber/' };
+export const PILLAR_BASE: Record<Lang, string> = { fr: '/fr/guides/', en: '/en/guides/', de: '/de/ratgeber/', it: '/it/guide/' };

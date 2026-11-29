@@ -7,6 +7,12 @@ interface Props { lang: Lang; alternates: Partial<Record<Lang, string>> }
 const { lang, alternates } = Astro.props;
 const ui = t(lang);
 const year = new Date().getFullYear();
+const R = {
+  fr: { title: 'Ressources', guide: 'Guide gratuit (PDF)', guides: 'Guides Géorgie' },
+  en: { title: 'Resources', guide: 'Free guide (PDF)', guides: 'Georgia guides' },
+  de: { title: 'Ressourcen', guide: 'Kostenloser Ratgeber (PDF)', guides: 'Georgien-Ratgeber' },
+  it: { title: 'Risorse', guide: 'Guida gratuita (PDF)', guides: 'Guide Georgia' },
+}[lang];
 ---
 <footer class="ftr">
   <div class="wrap">
@@ -21,23 +27,28 @@ const year = new Date().getFullYear();
           <p class="ftr__h">{ui.footer.activities}</p>
           <ul>
             <li><a href={path('invest', lang)}>{ui.nav.invest}</a></li>
-            <li><a href={path('simulator', lang)}>{ui.nav.simulator}</a></li>
-            <li><a href={GUIDE_PAGES[lang]}>{{ fr: 'Guide gratuit', en: 'Free guide', de: 'Kostenloser Ratgeber' }[lang]}</a></li>
-            <li><a href={PILLAR_BASE[lang]}>{{ fr: 'Guides Géorgie', en: 'Georgia guides', de: 'Georgien-Ratgeber' }[lang]}</a></li>
-            {lang === 'fr' && <li><a href="/fr/bilan-immobilier/">Bilan immobilier (France)</a></li>}
             <li><a href={path('consulting', lang)}>{ui.nav.consulting}</a></li>
             <li><a href={path('board', lang)}>{ui.nav.board}</a></li>
+            <li><a href={SITE.partners.ffi} target="_blank" rel="noopener">FFI ↗</a></li>
+            <li><a href={SITE.partners.advisoryBoard} target="_blank" rel="noopener">The Advisory Board ↗</a></li>
           </ul>
         </div>
         <div>
           <p class="ftr__h">{ui.footer.company}</p>
           <ul>
             <li><a href={path('about', lang)}>{ui.nav.about}</a></li>
-            <li><a href={path('press', lang)}>{ui.nav.press}</a></li>
             <li><a href={path('blog', lang)}>{ui.nav.blog}</a></li>
+            <li><a href={path('press', lang)}>{ui.nav.press}</a></li>
             <li><a href={path('contact', lang)}>{ui.nav.contact}</a></li>
-            <li><a href={SITE.partners.ffi} target="_blank" rel="noopener">FFI ↗</a></li>
-            <li><a href={SITE.partners.advisoryBoard} target="_blank" rel="noopener">The Advisory Board ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="ftr__h">{R.title}</p>
+          <ul>
+            <li><a href={path('simulator', lang)}>{ui.nav.simulator}</a></li>
+            <li><a href={GUIDE_PAGES[lang]}>{R.guide}</a></li>
+            <li><a href={PILLAR_BASE[lang]}>{R.guides}</a></li>
+            {lang === 'fr' && <li><a href="/fr/bilan-immobilier/">Bilan immobilier (France)</a></li>}
           </ul>
         </div>
         <div>
@@ -69,10 +80,10 @@ const year = new Date().getFullYear();
   .ftr { background: var(--navy-deep); color: var(--muted-light); padding: clamp(64px, 8vw, 104px) 0 36px; font-size: 0.92rem; }
   .ftr a { text-decoration: none; transition: color 0.3s; }
   .ftr a:hover { color: var(--gold-light); }
-  .ftr__top { display: grid; grid-template-columns: 280px 1fr; gap: 48px; margin-bottom: 56px; }
+  .ftr__top { display: grid; grid-template-columns: 220px 1fr; gap: 40px; margin-bottom: 56px; }
   .ftr__logo img { width: 96px; height: auto; }
   .ftr :global(.ftr__soc) { margin-top: 28px; }
-  .ftr__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+  .ftr__cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
   .ftr__h { font-family: var(--f-title); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; }
   .ftr ul { list-style: none; padding: 0; margin: 0; }
   .ftr li { margin: 0 0 10px; overflow-wrap: anywhere; }
@@ -81,8 +92,8 @@ const year = new Date().getFullYear();
   .ftr__links { display: flex; flex-wrap: wrap; gap: 22px; }
   .ftr__langs { display: inline-flex; gap: 14px; padding-left: 22px; border-left: 1px solid var(--line-light); }
   .ftr__langs a[aria-current] { color: var(--gold-light); }
+  @media (max-width: 1100px) { .ftr__top { grid-template-columns: 1fr; } }
   @media (max-width: 900px) {
-    .ftr__top { grid-template-columns: 1fr; }
     .ftr__cols { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 560px) { .ftr__cols { grid-template-columns: 1fr; } .ftr__langs { border: 0; padding: 0; } }

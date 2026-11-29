@@ -1,0 +1,68 @@
+# Percorso — IT
+seo:
+  title: "Il mio percorso — Eric Fankhauser, imprenditore svizzero a Tbilisi"
+  description: "Apprendista Swissair a 15 anni, a New York l’11 settembre 2001, fondatore di Swiss Auto Glass e oggi socio di FFI: il percorso di Eric Fankhauser."
+
+hero:
+  eyebrow: "Il mio percorso"
+  title: "Andare sempre avanti. Soprattutto quando il terreno è difficile."
+  lead: "Non ho mai seguito una strada già tracciata. Ho imparato sul campo, ho incassato i colpi, ho costruito, e non ho mai smesso di cercare di fare meglio."
+
+story:
+  - title: "Due lingue, un carattere"
+    text: "Sono nato a Ginevra e sono originario delle Alpi bernesi. Sono cresciuto tra due lingue, il francese e lo svizzero tedesco, e tra due culture che mi hanno insegnato presto ad adattarmi. Fin da giovanissimo una cosa era chiara: volevo fare l’imprenditore. Un libro ha fatto scattare la scintilla: Losing My Virginity di Richard Branson. Più che una biografia, vi ho trovato un permesso: quello di osare, di uscire dagli schemi e di costruire la mia strada."
+  - title: "Lasciare la scuola a 15 anni"
+    text: "A 15 anni ho scelto l’azione al posto dei banchi e ho iniziato un apprendistato da Swissair. Lì ho scoperto gli standard di una grande compagnia aerea, il senso del servizio e il rigore di un mondo in cui ogni dettaglio conta."
+  - title: "New York, 2001"
+    text: "A 18 anni Swissair mi ha mandato per un anno a New York. L’11 settembre 2001 ero lì. Quel giorno sono diventato adulto da un momento all’altro. Lontano da casa, ho imparato ad affrontare le avversità da solo, a mantenere il sangue freddo e ad andare avanti quando tutto vacillava. Questa lezione non mi ha più lasciato."
+  - title: "Costruire"
+    text: "Tornato in Svizzera, ho lavorato ancora qualche anno nel turismo e nell’aviazione, poi sono passato al settore automobilistico con Carglass. Mi è stato chiesto di creare il call center svizzero: in 24 mesi l’ho portato da zero a trenta collaboratori e ho contribuito a una crescita di oltre il 50% all’anno. Allo stesso tempo sono diventato direttore commerciale dell’azienda. Ho imparato a reclutare, a unire una squadra e a raggiungere obiettivi ambiziosi."
+  - title: "Ristrutturare"
+    text: "Poi è arrivata un’altra sfida: ristrutturare Elixim, un’azienda di servizi di accoglienza. In due anni è tornata in equilibrio finanziario ed è diventata la società più performante del suo gruppo. La prova, per me, che un’organizzazione chiara e una squadra motivata possono cambiare tutto."
+  - title: "Fondare"
+    text: "Poi è venuto il momento di costruire per me stesso. Ho fondato Swiss Auto Glass e l’ho fatta crescere per oltre dieci anni, fino a diventare il terzo operatore del paese. Dieci anni di battaglie quotidiane, vittorie e messe in discussione, prima di cedere le mie quote."
+  - title: "Trasmettere e investire"
+    text: "Dopo la cessione ho avviato le mie attività di consulenza per mettere la mia esperienza al servizio di altri dirigenti. Allo stesso tempo ho raggiunto il mio amico Adrien in FFI e ne sono diventato azionista. L’ho conosciuto come cliente; è diventato un amico, poi il mio socio. Oggi vivo a Tbilisi e accompagno investitori e imprenditori tra la Svizzera, l’Europa, il Golfo e la Georgia."
+
+timeline:
+  - year: "15 anni"
+    text: "Apprendistato da Swissair"
+  - year: "2001"
+    text: "Un anno a New York per Swissair"
+  - year: "Carglass"
+    text: "Creazione del call center svizzero (da 0 a 30 collaboratori in 24 mesi) e direzione commerciale"
+  - year: "Elixim"
+    text: "Ristrutturazione, ritorno all’equilibrio finanziario e migliore performance del gruppo"
+  - year: "Swiss Auto Glass"
+    text: "Fondazione, oltre 10 anni di crescita, terzo operatore nazionale, poi cessione"
+  - year: "FFI"
+    text: "Socio — investimento immobiliare in Georgia — e attività di consulenza"
+  - year: "2026"
+    text: "Membro dello staff della nazionale iraniana"
+
+passions:
+  eyebrow: "Ciò che mi muove"
+  items:
+    - key: rugby
+      title: "Lo sport, prima di tutto il rugby"
+      text: "Lo sport mi dà disciplina ogni giorno e mi aiuta a liberare la mente. Soprattutto il rugby: uno sport di combattimento collettivo, dove si avanza solo insieme. Da quest’anno faccio parte dello staff della nazionale iraniana, e abbiamo appena vinto una partita contro l’Armenia."
+    - key: travel
+      title: "I viaggi"
+      text: "Viaggiare mi apre al mondo, professionalmente e personalmente. È il mio modo di farmi un’opinione sulle culture e sulle realtà del nostro pianeta, lontano dai pregiudizi."
+
+quote:
+  text: "Investire con i miei clienti e accompagnarli per tutta la vita del loro investimento, con un unico obiettivo: far crescere il loro patrimonio nel corso degli anni e dei progetti."
+  author: "Eric Fankhauser"
+
+values:
+  eyebrow: "Ciò che mi guida"
+  items:
+    - title: "Spirito combattivo"
+      text: "Davanti alle avversità non si arretra: ci si adatta, ci si rialza e si va avanti."
+    - title: "Esigenza"
+      text: "Una ricerca costante di performance ed eccellenza, in ogni progetto e in ogni dettaglio."
+    - title: "Lealtà"
+      text: "Relazioni durature: i miei clienti diventano spesso amici, a volte soci."
+
+teamTitle: "Le persone al mio fianco oggi"
+finalTitle: "E se il prossimo passo fosse il suo?"

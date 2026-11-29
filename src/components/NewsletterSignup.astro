@@ -2,7 +2,7 @@
 /**
  * Inscription à la newsletter (pied de page de toutes les pages).
  * Netlify Forms, formulaire « newsletter » → la fonction submission-created ajoute le contact
- * à la liste Brevo de la langue (BREVO_LIST_ID_EN / _DE, sinon BREVO_LIST_ID).
+ * à la liste Brevo de la langue (FR : BREVO_LIST_ID ; autres langues : BREVO_LIST_ID_EN/_DE/_IT ou BREVO_LIST_ID_INTL).
  */
 import { path, type Lang } from '../config/site';
 interface Props { lang: Lang }
@@ -10,6 +10,7 @@ const { lang } = Astro.props;
 const T = {
   fr: { title: 'La lettre du mardi', text: 'Chaque semaine, l’essentiel de l’investissement en Géorgie, en 3 minutes de lecture.', ph: 'Votre e-mail', btn: 'Je m’inscris', ok: 'Merci ! Vous êtes inscrit.', err: 'Adresse e-mail invalide.', fail: 'L’envoi a échoué, réessayez.', legal: 'Désinscription en un clic.', privacy: 'Confidentialité' },
   en: { title: 'The Tuesday letter', text: 'Every week, the essentials of investing in Georgia, in a 3-minute read.', ph: 'Your e-mail', btn: 'Subscribe', ok: 'Thank you! You are subscribed.', err: 'Invalid e-mail address.', fail: 'Sending failed, please try again.', legal: 'Unsubscribe in one click.', privacy: 'Privacy' },
+  it: { title: 'La lettera del martedì', text: 'Ogni settimana l’essenziale per investire in Georgia, in 3 minuti di lettura.', ph: 'La sua e-mail', btn: 'Iscriviti', ok: 'Grazie! È iscritto.', err: 'Indirizzo e-mail non valido.', fail: 'Invio non riuscito, riprovi.', legal: 'Disiscrizione in un clic.', privacy: 'Privacy' },
   de: { title: 'Der Dienstagsbrief', text: 'Jede Woche das Wichtigste zum Investieren in Georgien, in 3 Minuten gelesen.', ph: 'Ihre E-Mail', btn: 'Anmelden', ok: 'Danke! Sie sind angemeldet.', err: 'Ungültige E-Mail-Adresse.', fail: 'Senden fehlgeschlagen, bitte erneut versuchen.', legal: 'Abmeldung mit einem Klick.', privacy: 'Datenschutz' },
 }[lang];
 ---

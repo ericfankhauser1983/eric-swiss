@@ -1,0 +1,67 @@
+# Home page — IT
+seo:
+  title: "Eric Fankhauser — Investimento immobiliare e consulenza aziendale in Georgia"
+  description: "Imprenditore svizzero con base a Tbilisi: investimento immobiliare in Georgia con FFI, leader del mercato, e consulenza aziendale per insediarsi in Georgia. Advisory Board per le PMI svizzere."
+
+hero:
+  eyebrow: "Eric Fankhauser · Imprenditore e investitore"
+  title: "Le decisioni migliori iniziano con <em>una conversazione</em>"
+  lead: "Investire in Georgia, far crescere la sua azienda, circondarsi di esperti: prenoti un colloquio gratuito e senza impegno. Ne uscirà con una visione chiara delle sue opzioni."
+  book:
+    title: "Prenoti il suo colloquio gratuito: di cosa si tratta?"
+    options:
+      - "Investire nell’immobiliare in Georgia"
+      - "Sviluppare o insediare la mia azienda"
+      - "Un Advisory Board per la mia PMI"
+    whatsapp: "Oppure mi scriva direttamente su WhatsApp"
+    close: "Chiudi"
+    calendar: "Scelga il suo orario"
+  stats:
+    - value: "1'000+"
+      label: "clienti accompagnati in Georgia con FFI"
+    - value: "Milioni"
+      label: "investiti ogni mese per i nostri clienti"
+    - value: "Sul posto"
+      label: "un team a Tbilisi e Batumi e una rete ai massimi livelli"
+
+paths:
+  eyebrow: "Come posso aiutarla"
+  title: "Ci dica a che punto è, le mostreremo dove andare"
+  lead: "Che voglia far rendere di più il suo capitale, far crescere la sua azienda o semplicemente prendere decisioni migliori ogni giorno, l’approccio è lo stesso: capire dove si trova, poi costruire con lei la strategia che la fa avanzare."
+
+pillars:
+  items:
+    - key: invest
+      question: "Il suo capitale è fermo o rende troppo poco?"
+      kicker: "FFI · Real Estate Asset Management"
+      title: "Investimento immobiliare in Georgia"
+      text: "Con FFI, la mia società e leader del mercato: oltre 1'000 clienti accompagnati e diversi milioni investiti ogni mese a Batumi e Tbilisi, per privati, family office e fondi."
+      cta: "Investire in Georgia"
+    - key: consulting
+      question: "La sua azienda deve fare il salto di qualità, o insediarsi in Georgia?"
+      kicker: "Consulenza strategica"
+      title: "Strategia, sviluppo e organizzazione per le PMI"
+      text: "Uno sguardo esterno per accelerare la sua attività, e un accesso di alto livello per insediarsi in Georgia."
+      cta: "Consulenza strategica"
+    - key: board
+      question: "Dirige una PMI svizzera e spesso decide da solo?"
+      kicker: "Advisory Board"
+      title: "Un panel di specialisti per la sua PMI svizzera"
+      text: "Una diagnosi annuale e quattro sessioni strategiche all’anno, per CHF 2'500 al mese."
+      cta: "L’Advisory Board"
+
+about:
+  eyebrow: "Il mio percorso"
+  title: "Cosa cambia per lei l’esperienza sul campo"
+  text: "Swissair, New York l’11 settembre 2001, la creazione di un call center da zero, la ristrutturazione di un’azienda, poi dieci anni a far crescere Swiss Auto Glass fino al terzo posto nazionale. Oggi vivo a Tbilisi e metto questa esperienza al servizio dei miei clienti."
+  cta: "Scopri il mio percorso"
+
+team:
+  eyebrow: "Il team"
+  title: "Dietro ogni consiglio, un team che ha già fatto la strada"
+  text: "Ogni attività si appoggia su partner ed esperti riconosciuti in Svizzera, in Europa e in Georgia."
+  cta: "Scopri il team"
+
+final:
+  title: "Un primo colloquio, e saprà a che punto è"
+  text: "Un primo scambio senza impegno per capire i suoi obiettivi e vedere come possiamo accompagnarla."
