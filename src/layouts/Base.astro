@@ -10,6 +10,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import LandingBar from '../components/LandingBar.astro';
 import CallbackPopup from '../components/CallbackPopup.astro';
+import StickyBook from '../components/StickyBook.astro';
 import { SITE, SOCIAL, LANGS, LOCALES, absolute, path, type Lang } from '../config/site';
 
 interface Props {
@@ -107,6 +108,7 @@ const jsonld = { '@context': 'https://schema.org', '@graph': [person, website, .
       <slot />
     </main>
     {!landing && <Footer lang={lang} alternates={alternates} />}
+    {!landing && <StickyBook lang={lang} />}
     <CallbackPopup lang={lang} source={landing ? 'Landing réseaux sociaux' : 'Site'} />
     <script>
       const io = new IntersectionObserver(

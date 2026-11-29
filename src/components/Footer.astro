@@ -1,6 +1,7 @@
 ---
 import { SITE, LANGS, LOCALES, path, type Lang } from '../config/site';
 import Social from './Social.astro';
+import NewsletterSignup from './NewsletterSignup.astro';
 import { t } from '../i18n/ui';
 interface Props { lang: Lang; alternates: Partial<Record<Lang, string>> }
 const { lang, alternates } = Astro.props;
@@ -9,6 +10,7 @@ const year = new Date().getFullYear();
 ---
 <footer class="ftr">
   <div class="wrap">
+    <NewsletterSignup lang={lang} />
     <div class="ftr__top">
       <div>
         <a href={path('home', lang)} class="ftr__logo"><img src="/images/ef-foil.png" srcset="/images/ef-foil.png 1x, /images/ef-foil@2x.png 2x" alt="Eric Fankhauser" width="110" height="76" loading="lazy" /></a>

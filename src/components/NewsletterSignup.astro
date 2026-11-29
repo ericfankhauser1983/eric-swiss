@@ -1,0 +1,65 @@
+---
+/**
+ * Inscription à la newsletter (pied de page de toutes les pages).
+ * Netlify Forms, formulaire « newsletter » → la fonction submission-created ajoute le contact
+ * à la liste Brevo de la langue (BREVO_LIST_ID_EN / _DE, sinon BREVO_LIST_ID).
+ */
+import { path, type Lang } from '../config/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = {
+  fr: { title: 'La lettre du mardi', text: 'Chaque semaine, l’essentiel de l’investissement en Géorgie, en 3 minutes de lecture.', ph: 'Votre e-mail', btn: 'Je m’inscris', ok: 'Merci ! Vous êtes inscrit.', err: 'Adresse e-mail invalide.', fail: 'L’envoi a échoué, réessayez.', legal: 'Désinscription en un clic.', privacy: 'Confidentialité' },
+  en: { title: 'The Tuesday letter', text: 'Every week, the essentials of investing in Georgia, in a 3-minute read.', ph: 'Your e-mail', btn: 'Subscribe', ok: 'Thank you! You are subscribed.', err: 'Invalid e-mail address.', fail: 'Sending failed, please try again.', legal: 'Unsubscribe in one click.', privacy: 'Privacy' },
+  de: { title: 'Der Dienstagsbrief', text: 'Jede Woche das Wichtigste zum Investieren in Georgien, in 3 Minuten gelesen.', ph: 'Ihre E-Mail', btn: 'Anmelden', ok: 'Danke! Sie sind angemeldet.', err: 'Ungültige E-Mail-Adresse.', fail: 'Senden fehlgeschlagen, bitte erneut versuchen.', legal: 'Abmeldung mit einem Klick.', privacy: 'Datenschutz' },
+}[lang];
+---
+<div class="nl" data-nl>
+  <div class="nl__txt">
+    <p class="nl__t">{T.title}</p>
+    <p class="nl__p">{T.text}</p>
+  </div>
+  <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate data-nl-form>
+    <input type="hidden" name="form-name" value="newsletter" />
+    <input type="hidden" name="langue" value={lang} />
+    <input type="hidden" name="page" />
+    <p hidden><label>Ne pas remplir <input name="bot-field" /></label></p>
+    <div class="nl__row">
+      <input name="email" type="email" inputmode="email" autocomplete="email" placeholder={T.ph} aria-label={T.ph} required />
+      <button class="btn" type="submit">{T.btn}</button>
+    </div>
+    <p class="nl__msg" data-nl-msg hidden></p>
+    <p class="nl__s">{T.legal} <a href={path('privacy', lang)}>{T.privacy}</a></p>
+  </form>
+</div>
+
+<script define:vars={{ T }}>
+  document.querySelectorAll('[data-nl-form]').forEach((form) => {
+    const msg = form.querySelector('[data-nl-msg]');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = form.email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = T.err; msg.hidden = false; return; }
+      form.page.value = location.pathname;
+      const btn = form.querySelector('button'); btn.disabled = true;
+      try {
+        const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() });
+        if (!r.ok) throw new Error(String(r.status));
+        form.querySelector('.nl__row').hidden = true;
+        msg.textContent = T.ok; msg.hidden = false;
+      } catch { btn.disabled = false; msg.textContent = T.fail; msg.hidden = false; }
+    });
+  });
+</script>
+
+<style>
+  .nl { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px 48px; align-items: center; padding: 32px 0; margin-bottom: 40px; border-bottom: 1px solid var(--line-light); }
+  .nl__t { font-family: var(--f-title); font-size: 1.25rem; color: var(--cream); margin: 0 0 6px; }
+  .nl__p { margin: 0; color: var(--muted-light); font-size: 0.92rem; }
+  .nl__row { display: flex; gap: 10px; }
+  .nl__row input { flex: 1; min-width: 0; height: 48px; padding: 0 14px; border: 1px solid var(--line-light); background: rgba(255, 255, 255, 0.06); color: var(--cream); font: 400 1rem var(--f-text); border-radius: var(--radius); }
+  .nl__row input::placeholder { color: var(--muted-light); }
+  .nl__msg { margin: 10px 0 0; color: var(--gold-light); font-size: 0.92rem; }
+  .nl__s { margin: 10px 0 0; font-size: 0.75rem; color: var(--muted-light); }
+  .nl__s a { color: inherit; }
+  @media (max-width: 760px) { .nl { grid-template-columns: 1fr; } .nl__row { flex-direction: column; } }
+</style>

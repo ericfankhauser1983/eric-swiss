@@ -1,0 +1,33 @@
+---
+/** Bouton fixe « Prendre rendez-vous » en bas de l'écran sur mobile (pages du site, hors landings et page rendez-vous). */
+import { path, type Lang } from '../config/site';
+import { t } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ui = t(lang);
+const href = path('contact', lang);
+---
+<div class="sbook" data-sbook data-href={href}>
+  <a class="btn" href={href}>{ui.cta.book} <span class="arrow">→</span></a>
+</div>
+<script>
+  (() => {
+    const el = document.querySelector<HTMLElement>('[data-sbook]');
+    if (!el) return;
+    if (location.pathname === el.dataset.href) { el.remove(); return; }
+    document.documentElement.classList.add('has-sbook');
+    const foot = document.querySelector('footer');
+    if (foot && 'IntersectionObserver' in window) {
+      new IntersectionObserver(([e]) => el.classList.toggle('is-hidden', e.isIntersecting)).observe(foot);
+    }
+  })();
+</script>
+<style>
+  .sbook { display: none; }
+  @media (max-width: 760px) {
+    .sbook { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(11, 22, 56, 0.96); border-top: 1px solid rgba(173, 142, 104, 0.3); transition: transform 0.35s var(--ease); }
+    .sbook .btn { width: 100%; justify-content: center; }
+    .sbook.is-hidden { transform: translateY(110%); }
+    :global(html.has-sbook) :global(.cb) { bottom: calc(84px + env(safe-area-inset-bottom)) !important; }
+  }
+</style>

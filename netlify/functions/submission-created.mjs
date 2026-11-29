@@ -23,6 +23,7 @@ export const handler = async (event) => {
     const d = payload?.data || {};
     const form = payload?.form_name || d['form-name'];
     if (form === 'guide') return await guide(d);
+    if (form === 'newsletter') return await newsletter(d);
     if (form !== 'simulation' || d.newsletter !== 'oui') return ok('ignored');
 
     const key = process.env.BREVO_API_KEY;
@@ -75,4 +76,18 @@ async function guide(d) {
   }
 
   return ok('guide');
+}
+
+/** Inscription newsletter (pied de page) : contact ajouté à la liste Brevo de sa langue */
+async function newsletter(d) {
+  const key = process.env.BREVO_API_KEY;
+  const lang = String(d.langue || 'fr').toLowerCase();
+  const listId = Number(process.env[`BREVO_LIST_ID_${lang.toUpperCase()}`] || process.env.BREVO_LIST_ID);
+  if (!key || !listId) { console.warn('Newsletter : réglages Brevo manquants'); return ok('not configured'); }
+  const email = String(d.email || '').trim().toLowerCase();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok('invalid email');
+  const r = await send(key, { email, listIds: [listId], updateEnabled: true });
+  if (!r.ok) { console.error('Newsletter : erreur Brevo', r.status, await r.text()); return ok('brevo error'); }
+  console.log(`Newsletter : ${email} ajouté à la liste ${listId}`);
+  return ok('newsletter');
 }
