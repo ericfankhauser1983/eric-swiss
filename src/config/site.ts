@@ -176,3 +176,10 @@ export function absolute(p: string): string {
 
 /** Page d'atterrissage « Investir en Géorgie » (lien à mettre dans les bios des réseaux sociaux) */
 export const LANDING: Partial<Record<Lang, string>> = { fr: '/fr/georgie/', en: '/en/georgia/' };
+
+/** Pages du guide gratuit (PDF contre e-mail), par langue */
+export const GUIDE_PAGES: Record<Lang, string> = {
+  fr: '/fr/guide-investir-georgie/',
+  en: '/en/real-estate-guide-georgia/',
+  de: '/de/immobilien-ratgeber-georgien/',
+};

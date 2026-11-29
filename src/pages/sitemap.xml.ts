@@ -18,7 +18,7 @@ export const GET: APIRoute = async () => {
     (byKey[k] ??= {})[l] = absolute(postHref(l, p.id));
   }
   groups.push(...Object.values(byKey));
-  groups.push({ fr: absolute('/fr/guide-investir-georgie/') });
+  groups.push({ fr: absolute('/fr/guide-investir-georgie/'), en: absolute('/en/real-estate-guide-georgia/'), de: absolute('/de/immobilien-ratgeber-georgien/') });
   const today = new Date().toISOString().slice(0, 10);
   const urls = groups.flatMap((g) =>
     Object.entries(g).map(([, loc]) => {

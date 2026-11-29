@@ -1,5 +1,5 @@
 ---
-import { SITE, LANGS, LOCALES, path, type Lang } from '../config/site';
+import { SITE, LANGS, LOCALES, GUIDE_PAGES, path, type Lang } from '../config/site';
 import Social from './Social.astro';
 import NewsletterSignup from './NewsletterSignup.astro';
 import { t } from '../i18n/ui';
@@ -22,7 +22,7 @@ const year = new Date().getFullYear();
           <ul>
             <li><a href={path('invest', lang)}>{ui.nav.invest}</a></li>
             <li><a href={path('simulator', lang)}>{ui.nav.simulator}</a></li>
-            {lang === 'fr' && <li><a href="/fr/guide-investir-georgie/">Guide gratuit</a></li>}
+            <li><a href={GUIDE_PAGES[lang]}>{{ fr: 'Guide gratuit', en: 'Free guide', de: 'Kostenloser Ratgeber' }[lang]}</a></li>
             {lang === 'fr' && <li><a href="/fr/bilan-immobilier/">Bilan immobilier (France)</a></li>}
             <li><a href={path('consulting', lang)}>{ui.nav.consulting}</a></li>
             <li><a href={path('board', lang)}>{ui.nav.board}</a></li>

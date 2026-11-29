@@ -68,7 +68,8 @@ async function guide(d) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok('invalid email');
   const prenom = String(d.prenom || '').trim();
 
-  const listId = Number(process.env.BREVO_LIST_ID_WELCOME || process.env.BREVO_LIST_ID);
+  const lang = String(d.langue || 'fr').toUpperCase();
+  const listId = Number((lang === 'FR' && process.env.BREVO_LIST_ID_WELCOME) || process.env[`BREVO_LIST_ID_${lang}`] || process.env.BREVO_LIST_ID);
   if (listId) {
     const r = await send(key, { email, attributes: { PRENOM: prenom }, listIds: [listId], updateEnabled: true });
     if (!r.ok) console.error('Guide : erreur Brevo contact', r.status, await r.text());

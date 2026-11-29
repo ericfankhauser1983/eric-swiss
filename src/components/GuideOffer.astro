@@ -1,30 +1,62 @@
 ---
 /**
- * Bloc « Guide gratuit » : le guide PDF « Investir dans l'immobilier en Géorgie » (FR) contre une adresse e-mail.
+ * Bloc « Guide gratuit » (FR / EN / DE) : le guide PDF contre une adresse e-mail.
  * Envoi via Netlify Forms (formulaire « guide »), puis lien de téléchargement affiché.
- * La fonction submission-created ajoute le contact à Brevo et prévient Eric par e-mail.
- * Fichier du guide : public/docs/guide-georgie-2027-k7q4m.pdf (remplacer le fichier pour une nouvelle édition).
+ * La fonction submission-created ajoute le contact à Brevo ; Netlify Forms prévient Eric par e-mail.
+ * Fichiers : public/docs/ (remplacer le fichier pour une nouvelle édition). Couvertures : public/images/guide-cover*.jpg
+ * Adresses des pages du guide : GUIDE_PAGES (src/config/site.ts).
  */
 import { path, type Lang } from '../config/site';
 interface Props { lang?: Lang; source?: string; tone?: 'sand' | 'navy' }
 const { lang = 'fr', source = '', tone = 'navy' } = Astro.props;
-const pdf = '/docs/guide-georgie-2027-k7q4m.pdf';
+const T = {
+  fr: {
+    pdf: '/docs/guide-georgie-2027-k7q4m.pdf', cover: '/images/guide-cover.jpg',
+    alt: 'Couverture du guide « Investir dans l’immobilier en Géorgie », édition 2027',
+    eyebrow: 'Guide gratuit · édition 2027', title: 'Investir dans l’immobilier en Géorgie',
+    lead: '13 pages pour comprendre le marché avant d’investir à Batumi ou Tbilissi : les chiffres clés, la fiscalité, le financement et l’achat à distance.',
+    list: ['Croissance, prix et demande locative, chiffres sourcés', '5 % sur les loyers, 0 % sur la plus-value après deux ans', 'Plan de paiement, crédit bancaire : les leviers de financement', 'Acheter à distance en sept étapes'],
+    first: 'Prénom', email: 'E-mail', btn: 'Recevoir le guide',
+    legal: 'En téléchargeant le guide, vous recevrez aussi mes e-mails sur l’investissement en Géorgie. Désinscription en un clic.', privacy: 'Confidentialité',
+    ok: 'Merci ! Votre guide est prêt.', dl: 'Télécharger le guide (PDF)',
+    err: 'Merci d’indiquer votre prénom et une adresse e-mail valide.', fail: 'L’envoi a échoué. Réessayez ou écrivez-moi à contact@eric.swiss.',
+  },
+  en: {
+    pdf: '/docs/guide-georgia-2027-en-r8w2p.pdf', cover: '/images/guide-cover-en.jpg',
+    alt: 'Cover of the guide “Investing in real estate in Georgia”, 2027 edition',
+    eyebrow: 'Free guide · 2027 edition', title: 'Investing in real estate in Georgia',
+    lead: '13 pages to understand the market before investing in Batumi or Tbilisi: key figures, taxation, financing and buying remotely.',
+    list: ['Growth, prices and rental demand, with sources', '5% tax on rent, 0% on capital gains after two years', 'Payment plans and bank loans: the financing levers', 'Buying remotely in seven steps'],
+    first: 'First name', email: 'E-mail', btn: 'Get the guide',
+    legal: 'By downloading the guide, you will also receive my e-mails about investing in Georgia. Unsubscribe in one click.', privacy: 'Privacy',
+    ok: 'Thank you! Your guide is ready.', dl: 'Download the guide (PDF)',
+    err: 'Please enter your first name and a valid e-mail address.', fail: 'Sending failed. Please try again or write to contact@eric.swiss.',
+  },
+  de: {
+    pdf: '/docs/ratgeber-georgien-2027-de-v5n9x.pdf', cover: '/images/guide-cover-de.jpg',
+    alt: 'Titelseite des Ratgebers «In Immobilien in Georgien investieren», Ausgabe 2027',
+    eyebrow: 'Kostenloser Ratgeber · Ausgabe 2027', title: 'In Immobilien in Georgien investieren',
+    lead: '13 Seiten, um den Markt zu verstehen, bevor Sie in Batumi oder Tiflis investieren: Kennzahlen, Steuern, Finanzierung und Kauf aus der Ferne.',
+    list: ['Wachstum, Preise und Mietnachfrage, mit Quellen', '5 % Steuer auf Mieten, 0 % auf Gewinne nach zwei Jahren', 'Zahlungsplan und Bankkredit: die Finanzierungshebel', 'Kaufen aus der Ferne in sieben Schritten'],
+    first: 'Vorname', email: 'E-Mail', btn: 'Ratgeber erhalten',
+    legal: 'Mit dem Download erhalten Sie auch meine E-Mails zum Investieren in Georgien. Abmeldung mit einem Klick.', privacy: 'Datenschutz',
+    ok: 'Danke! Ihr Ratgeber ist bereit.', dl: 'Ratgeber herunterladen (PDF)',
+    err: 'Bitte geben Sie Ihren Vornamen und eine gültige E-Mail-Adresse ein.', fail: 'Senden fehlgeschlagen. Bitte erneut versuchen oder an contact@eric.swiss schreiben.',
+  },
+}[lang];
+const pdf = T.pdf;
+const msgs = { err: T.err, fail: T.fail };
 ---
 <section class={`section guide guide--${tone}`} id="guide">
   <div class="wrap guide__in">
     <div class="guide__cover reveal">
-      <img src="/images/guide-cover.jpg" alt="Couverture du guide « Investir dans l'immobilier en Géorgie », édition 2027" loading="lazy" width="455" height="643" />
+      <img src={T.cover} alt={T.alt} loading="lazy" width="455" height="643" />
     </div>
     <div class="guide__txt reveal">
-      <p class="eyebrow">Guide gratuit · édition 2027</p>
-      <h2>Investir dans l'immobilier en Géorgie</h2>
-      <p class="lead">13 pages pour comprendre le marché avant d'investir à Batumi ou Tbilissi&#8239;: les chiffres clés, la fiscalité, le financement et l'achat à distance.</p>
-      <ul class="guide__list">
-        <li>Croissance, prix et demande locative, chiffres sourcés</li>
-        <li>5&#8239;% sur les loyers, 0&#8239;% sur la plus-value après deux ans</li>
-        <li>Plan de paiement, crédit bancaire&#8239;: les leviers de financement</li>
-        <li>Acheter à distance en sept étapes</li>
-      </ul>
+      <p class="eyebrow">{T.eyebrow}</p>
+      <h2>{T.title}</h2>
+      <p class="lead">{T.lead}</p>
+      <ul class="guide__list">{T.list.map((l) => <li>{l}</li>)}</ul>
       <div data-guide-body>
         <form name="guide" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate data-guide-form>
           <input type="hidden" name="form-name" value="guide" />
@@ -33,23 +65,23 @@ const pdf = '/docs/guide-georgie-2027-k7q4m.pdf';
           <input type="hidden" name="page" />
           <p hidden><label>Ne pas remplir <input name="bot-field" /></label></p>
           <div class="guide__row">
-            <label class="guide__f"><span>Prénom</span><input name="prenom" type="text" autocomplete="given-name" required /></label>
-            <label class="guide__f"><span>E-mail</span><input name="email" type="email" autocomplete="email" inputmode="email" required /></label>
+            <label class="guide__f"><span>{T.first}</span><input name="prenom" type="text" autocomplete="given-name" required /></label>
+            <label class="guide__f"><span>{T.email}</span><input name="email" type="email" autocomplete="email" inputmode="email" required /></label>
           </div>
-          <button class="btn guide__go" type="submit">Recevoir le guide <span class="arrow">→</span></button>
+          <button class="btn guide__go" type="submit">{T.btn} <span class="arrow">→</span></button>
           <p class="guide__err" data-guide-err hidden></p>
-          <p class="guide__s">En téléchargeant le guide, vous recevrez aussi mes e-mails sur l'investissement en Géorgie. Désinscription en un clic. <a href={path('privacy', lang)}>Confidentialité</a></p>
+          <p class="guide__s">{T.legal} <a href={path('privacy', lang)}>{T.privacy}</a></p>
         </form>
       </div>
       <div class="guide__ok" data-guide-ok hidden>
-        <p><strong>Merci&#8239;! Votre guide est prêt.</strong></p>
-        <a class="btn" href={pdf} target="_blank" rel="noopener" data-guide-dl>Télécharger le guide (PDF) <span class="arrow">↓</span></a>
+        <p><strong>{T.ok}</strong></p>
+        <a class="btn" href={pdf} target="_blank" rel="noopener" data-guide-dl>{T.dl} <span class="arrow">↓</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<script define:vars={{ pdf }}>
+<script define:vars={{ pdf, msgs }}>
   document.querySelectorAll('[data-guide-form]').forEach((form) => {
     const root = form.closest('.guide');
     const err = root.querySelector('[data-guide-err]');
@@ -57,9 +89,7 @@ const pdf = '/docs/guide-georgie-2027-k7q4m.pdf';
       e.preventDefault();
       const email = form.email.value.trim();
       const prenom = form.prenom.value.trim();
-      if (!prenom || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        err.textContent = 'Merci d’indiquer votre prénom et une adresse e-mail valide.'; err.hidden = false; return;
-      }
+      if (!prenom || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = msgs.err; err.hidden = false; return; }
       err.hidden = true;
       form.page.value = location.pathname;
       const btn = form.querySelector('button'); btn.disabled = true;
@@ -70,8 +100,7 @@ const pdf = '/docs/guide-georgie-2027-k7q4m.pdf';
         root.querySelector('[data-guide-ok]').hidden = false;
         window.open(pdf, '_blank', 'noopener');
       } catch {
-        btn.disabled = false;
-        err.textContent = 'L’envoi a échoué. Réessayez ou écrivez-moi à contact@eric.swiss.'; err.hidden = false;
+        btn.disabled = false; err.textContent = msgs.fail; err.hidden = false;
       }
     });
   });
