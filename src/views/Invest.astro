@@ -16,6 +16,7 @@ const d = await page(lang, 'invest');
 <PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.invest} video={HERO_VIDEOS.invest}>
   <a class="btn" href="#simulateur">{ui.cta.simulate} <span class="arrow">↓</span></a>
   <a class="btn btn--ghost" href="#rendez-vous">{ui.cta.bookInvest}</a>
+  {lang === 'fr' && <a class="btn btn--ghost" href="#guide">Télécharger le guide gratuit <span class="arrow">↓</span></a>}
 </PageHero>
 
 <section class="section section--sand partner">
