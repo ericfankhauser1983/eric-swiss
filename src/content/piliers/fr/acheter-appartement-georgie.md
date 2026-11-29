@@ -73,7 +73,7 @@ C'est précisément ce travail de sélection que nous faisons pour nos clients. 
 
 ### Neuf livré ou sur plan ?
 
-Le neuf livré permet de louer immédiatement et de voir exactement ce que l'on achète. L'achat sur plan coûte moins cher, permet d'étaler le paiement et offre le meilleur potentiel de plus-value, en contrepartie d'une attente de un à trois ans. J'ai consacré un article entier à cet arbitrage : [Batumi, acheter sur plan ou livré ?](/fr/blog/batumi-acheter-sur-plan-ou-livre/).
+Le neuf livré permet de louer immédiatement et de voir exactement ce que l'on achète. L'achat sur plan coûte moins cher, permet d'étaler le paiement et offre le meilleur potentiel de plus-value, en contrepartie d'une attente de un à trois ans. Je consacre à cet arbitrage un article à paraître prochainement sur le blog.
 
 ### Brut ou équipé et meublé ?
 

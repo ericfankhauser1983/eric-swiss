@@ -32,8 +32,6 @@ Les raisons qui poussent un entrepreneur européen vers la Géorgie sont raremen
 - **Des coûts maîtrisés.** Salaires, loyers de bureaux et services restent très inférieurs aux niveaux suisses ou français, avec une main-d'œuvre qualifiée et souvent multilingue.
 - **Une croissance forte.** Avec un PIB qui progresse de 7 à 10 % par an, le marché local se développe vite.
 
-J'ai répondu aux objections les plus fréquentes des dirigeants suisses dans [cet article](/fr/blog/s-implanter-georgie-depuis-suisse-cinq-objections/).
-
 ## Les deux principales structures
 
 Pour un entrepreneur étranger, deux formes juridiques couvrent l'immense majorité des situations.

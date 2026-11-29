@@ -41,16 +41,14 @@ La Géorgie n'a **pas d'impôt sur la fortune**. Les principales règles pour un
 
 - **5 % sur les loyers** résidentiels, sur le montant brut, si l'on ne déduit pas de charges ([PwC Tax Summaries](https://taxsummaries.pwc.com/georgia/individual/income-determination)) ;
 - **pas d'impôt sur la plus-value** quand on revend un logement détenu depuis plus de deux ans ; avant deux ans, la plus-value est taxée à 5 % ;
-- **un impôt foncier limité** : depuis la réforme du Code des impôts adoptée fin septembre 2026, il ne concerne que les foyers dont le revenu familial dépasse **100 000 lari** par an, soit environ 37 000 dollars. Le seuil était auparavant de 40 000 lari. Au-delà, le taux est de 0,8 à 1 % de la valeur de marché, selon la commune ([RegFollower](https://regfollower.com/georgia-increases-property-tax-exemption-threshold-to-gel-100000/)).
+- **pas d'impôt foncier** et pas de droits de mutation proportionnels au prix à l'achat, seulement des frais fixes de notaire et d'enregistrement.
 
-Je tiens à être précis sur ce dernier point, parce qu'on lit souvent qu'« il n'y a aucun impôt foncier en Géorgie ». Ce n'est pas tout à fait exact. Un investisseur aux revenus élevés peut y être soumis, et la façon dont le revenu du foyer est calculé dépend de sa situation de résidence. Je le fais vérifier par un fiscaliste pour chaque client.
-
-Reprenons un exemple concret. Un appartement à Tbilissi acheté 150 000 dollars et loué 12 000 dollars par an, soit 8 % brut. L'impôt sur les loyers coûte 600 dollars. Si le foyer dépasse le seuil de revenu, l'impôt foncier à 0,8 % ajoute 1 200 dollars. Au total, la fiscalité prend environ **15 % du loyer** dans le cas le plus défavorable, et 5 % dans le cas courant. Et elle ne touche que le bien géorgien, pas l'ensemble du patrimoine.
+Reprenons un exemple concret. Un appartement à Tbilissi acheté 150 000 dollars et loué 12 000 dollars par an, soit 8 % brut. L'impôt sur les loyers coûte 600 dollars, soit **5 % du loyer**. Et il ne touche que le bien géorgien, pas l'ensemble du patrimoine.
 
 ## Diversifier hors de l'Europe, oui, mais avec méthode
 
 Je ne dis pas que l'Europe va taxer tout le monde demain. Les projets hongrois et européens visent d'abord les très grandes fortunes. Mais l'histoire fiscale montre une chose : un impôt créé pour quelques-uns finit souvent par s'élargir. Le seuil baisse, le taux monte, et l'exception « temporaire » devient permanente, comme en Espagne.
 
-Diversifier une partie de son patrimoine immobilier hors de l'Union, dans un pays où la règle est simple et stable, c'est donc une forme d'assurance. Il ne s'agit pas de fuir l'impôt, mais de ne pas mettre tous ses actifs sous le même toit fiscal. Et la Géorgie a une autre qualité que j'apprécie : sa règle fiscale est courte et lisible, et quand elle change, comme cet automne, c'est plutôt en faveur du contribuable.
+Diversifier une partie de son patrimoine immobilier hors de l'Union, dans un pays où la règle est simple et stable, c'est donc une forme d'assurance. Il ne s'agit pas de fuir l'impôt, mais de ne pas mettre tous ses actifs sous le même toit fiscal. Et la Géorgie a une autre qualité que j'apprécie : sa règle fiscale est courte, lisible et stable.
 
 Vous voulez savoir ce qu'il vous resterait, après impôts, sur un appartement en Géorgie ? Faites le calcul avec le [simulateur d'investissement](/fr/simulateur-investissement/), découvrez [ma démarche d'investissement immobilier en Géorgie](/fr/investissement-immobilier-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour regarder votre situation.

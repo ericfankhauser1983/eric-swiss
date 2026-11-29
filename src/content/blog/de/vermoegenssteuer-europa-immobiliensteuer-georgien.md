@@ -41,16 +41,14 @@ Georgien hat **keine Vermögenssteuer**. Die wichtigsten Regeln für eine Privat
 
 - **5 % auf Wohnungsmieten**, auf den Bruttobetrag, wenn keine Kosten abgezogen werden ([PwC Tax Summaries](https://taxsummaries.pwc.com/georgia/individual/income-determination));
 - **keine Grundstückgewinnsteuer**, wenn man eine Wohnung nach mehr als zwei Jahren Haltedauer verkauft; vor zwei Jahren wird der Gewinn mit 5 % besteuert;
-- **eine begrenzte Liegenschaftssteuer**: Seit der Ende September 2026 verabschiedeten Reform des Steuergesetzbuchs betrifft sie nur Haushalte mit einem Familieneinkommen über **100 000 Lari** pro Jahr, rund 37 000 Dollar. Zuvor lag die Schwelle bei 40 000 Lari. Darüber beträgt der Satz je nach Gemeinde 0,8 bis 1 % des Marktwerts ([RegFollower](https://regfollower.com/georgia-increases-property-tax-exemption-threshold-to-gel-100000/)).
+- **keine Liegenschaftssteuer** und beim Kauf keine preisabhängige Handänderungssteuer, nur feste Notar- und Registrierungskosten.
 
-Bei diesem letzten Punkt will ich präzise sein, denn man liest oft, «in Georgien gibt es keine Liegenschaftssteuer». Das stimmt so nicht ganz. Ein Investor mit hohem Einkommen kann steuerpflichtig sein, und wie das Haushaltseinkommen berechnet wird, hängt von seiner Wohnsitzsituation ab. Ich lasse das für jeden Kunden von einem Steuerberater prüfen.
-
-Ein konkretes Beispiel: eine Wohnung in Tiflis, gekauft für 150 000 Dollar und vermietet für 12 000 Dollar pro Jahr, also 8 % brutto. Die Steuer auf die Miete kostet 600 Dollar. Liegt der Haushalt über der Einkommensschwelle, kommen mit der Liegenschaftssteuer von 0,8 % weitere 1 200 Dollar dazu. Insgesamt nehmen die Steuern im ungünstigsten Fall rund **15 % der Miete**, im üblichen Fall 5 %. Und sie betreffen nur die georgische Immobilie, nicht das gesamte Vermögen.
+Ein konkretes Beispiel: eine Wohnung in Tiflis, gekauft für 150 000 Dollar und vermietet für 12 000 Dollar pro Jahr, also 8 % brutto. Die Steuer auf die Miete kostet 600 Dollar, also **5 % der Miete**. Und sie betrifft nur die georgische Immobilie, nicht das gesamte Vermögen.
 
 ## Ausserhalb Europas diversifizieren, ja, aber mit Methode
 
 Ich sage nicht, dass Europa morgen alle besteuern wird. Die ungarischen und europäischen Projekte zielen zuerst auf sehr grosse Vermögen. Aber die Steuergeschichte zeigt eines: Eine Steuer, die für wenige geschaffen wird, wird oft ausgeweitet. Die Schwelle sinkt, der Satz steigt, und die «vorübergehende» Ausnahme wird dauerhaft, wie in Spanien.
 
-Einen Teil seines Immobilienvermögens ausserhalb der EU zu diversifizieren, in einem Land mit einfachen und stabilen Regeln, ist deshalb eine Art Versicherung. Es geht nicht darum, der Steuer zu entfliehen, sondern nicht alle Vermögenswerte unter dasselbe steuerliche Dach zu stellen. Und Georgien hat eine weitere Eigenschaft, die ich schätze: Seine Steuerregeln sind kurz und verständlich, und wenn sie sich ändern, wie diesen Herbst, dann eher zugunsten der Steuerzahler.
+Einen Teil seines Immobilienvermögens ausserhalb der EU zu diversifizieren, in einem Land mit einfachen und stabilen Regeln, ist deshalb eine Art Versicherung. Es geht nicht darum, der Steuer zu entfliehen, sondern nicht alle Vermögenswerte unter dasselbe steuerliche Dach zu stellen. Und Georgien hat eine weitere Eigenschaft, die ich schätze: Seine Steuerregeln sind kurz, verständlich und stabil.
 
 Möchten Sie wissen, was Ihnen nach Steuern von einer Wohnung in Georgien bleiben würde? Rechnen Sie es mit dem [Investitionsrechner](/de/investitionsrechner/) durch, entdecken Sie [meinen Ansatz für Immobilieninvestitionen in Georgien](/de/immobilien-investment-georgien/), oder [vereinbaren Sie einen Termin](/de/termin/), um Ihre Situation anzuschauen.

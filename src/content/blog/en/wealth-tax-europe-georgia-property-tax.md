@@ -41,16 +41,14 @@ Georgia has **no wealth tax**. The main rules for an individual investing in an 
 
 - **5% on residential rent**, on the gross amount, if no expenses are deducted ([PwC Tax Summaries](https://taxsummaries.pwc.com/georgia/individual/income-determination));
 - **no capital gains tax** when you sell a home held for more than two years; before two years, the gain is taxed at 5%;
-- **a limited property tax**: since the Tax Code reform passed at the end of September 2026, it only applies to households whose family income exceeds **100,000 lari** a year, about 37,000 dollars. The threshold used to be 40,000 lari. Above it, the rate is 0.8% to 1% of market value, depending on the municipality ([RegFollower](https://regfollower.com/georgia-increases-property-tax-exemption-threshold-to-gel-100000/)).
+- **no property tax**, and no transfer duty proportional to the price when you buy, only fixed notary and registration fees.
 
-I want to be precise on this last point, because you often read that "there is no property tax in Georgia". That is not quite accurate. A high-income investor can be liable, and how household income is calculated depends on your residence situation. I have it checked by a tax adviser for every client.
-
-Let's take a concrete example. An apartment in Tbilisi bought for 150,000 dollars and let for 12,000 dollars a year, an 8% gross yield. The tax on rent costs 600 dollars. If the household is above the income threshold, property tax at 0.8% adds 1,200 dollars. In total, tax takes about **15% of the rent** in the worst case, and 5% in the usual case. And it only applies to the Georgian property, not to your whole estate.
+Let's take a concrete example. An apartment in Tbilisi bought for 150,000 dollars and let for 12,000 dollars a year, an 8% gross yield. The tax on rent costs 600 dollars, or **5% of the rent**. And it only applies to the Georgian property, not to your whole estate.
 
 ## Diversifying outside Europe, yes, but with method
 
 I am not saying Europe will tax everyone tomorrow. The Hungarian and European projects target very large fortunes first. But tax history shows one thing: a tax created for a few often ends up widening. The threshold falls, the rate rises, and the "temporary" exception becomes permanent, as in Spain.
 
-Diversifying part of your property portfolio outside the EU, in a country where the rules are simple and stable, is a form of insurance. It is not about escaping tax, but about not putting all your assets under the same tax roof. And Georgia has another quality I appreciate: its tax rules are short and readable, and when they change, as they did this autumn, it tends to be in the taxpayer's favour.
+Diversifying part of your property portfolio outside the EU, in a country where the rules are simple and stable, is a form of insurance. It is not about escaping tax, but about not putting all your assets under the same tax roof. And Georgia has another quality I appreciate: its tax rules are short, readable and stable.
 
 Want to know what you would keep, after tax, on an apartment in Georgia? Run the numbers with the [investment simulator](/en/investment-simulator/), discover [my approach to real estate investment in Georgia](/en/real-estate-investment-georgia/), or [book a meeting](/en/book-a-meeting/) to look at your situation.
