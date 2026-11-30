@@ -1,5 +1,6 @@
 ---
 title: "Dividende aus der eigenen Firma in Georgien: Was ein Schweizer Unternehmer vor dem Jahresabschluss wissen muss"
+seoTitle: "Dividende aus einer Firma in Georgien: Steuern"
 description: "Unternehmenssteuern in Georgien: 15 % auf ausgeschüttete Gewinne, 5 % Quellensteuer auf Dividenden. Dividende, Lohn oder Reinvestition: meine Rechnung."
 date: 2026-11-29
 translationKey: dividende-societe-georgie

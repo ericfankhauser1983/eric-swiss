@@ -1,5 +1,6 @@
 ---
 title: "Business taxation in Georgia: the Estonian model seen by a Swiss business owner"
+seoTitle: "Business taxation in Georgia: the Estonian model"
 description: "In Georgia, a company only pays 15% tax on the profit it distributes. What this Estonian model really changes for running an SME, and the traps to avoid."
 date: 2026-11-06
 translationKey: fiscalite-entreprises-georgie-modele-estonien

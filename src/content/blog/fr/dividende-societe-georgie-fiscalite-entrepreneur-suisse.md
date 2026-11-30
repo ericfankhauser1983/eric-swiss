@@ -1,5 +1,6 @@
 ---
 title: "Se verser un dividende depuis sa société en Géorgie : ce qu'un entrepreneur suisse doit savoir avant la clôture"
+seoTitle: "Dividende d’une société en Géorgie : la fiscalité"
 description: "Fiscalité des entreprises en Géorgie : 15 % sur le bénéfice distribué, 5 % de retenue sur le dividende. Dividende, salaire ou réinvestissement, mon calcul."
 date: 2026-11-29
 translationKey: dividende-societe-georgie

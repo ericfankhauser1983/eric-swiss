@@ -69,7 +69,7 @@ const faqOf = async (name: string) => {
   const f = (await page(lang, name)).faq;
   return f ? { '@type': 'FAQPage', mainEntity: f.items.map((it: any) => ({ '@type': 'Question', name: it.q, acceptedAnswer: { '@type': 'Answer', text: it.a } })) } : null;
 };
-if (key === 'invest' || key === 'consulting') { const f = await faqOf(key); if (f) schema.push(f); }
+if (key === 'invest' || key === 'consulting' || key === 'board') { const f = await faqOf(key); if (f) schema.push(f); }
 if (key === 'about') schema.push({ '@type': 'ProfilePage', url, mainEntity: { '@id': `${SITE.url}/#eric` } });
 if (key === 'simulator') schema.push({ '@type': 'WebApplication', name: seo.title, url, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0' } });
 ---

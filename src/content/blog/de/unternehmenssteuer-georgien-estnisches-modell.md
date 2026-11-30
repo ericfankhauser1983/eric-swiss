@@ -1,5 +1,6 @@
 ---
 title: "Unternehmenssteuer in Georgien: das estnische Modell aus Sicht eines Schweizer Unternehmers"
+seoTitle: "Unternehmenssteuer Georgien: das estnische Modell"
 description: "In Georgien zahlt eine Firma nur 15 % Steuer auf Ausschüttungen. Was dieses estnische Modell für die Führung eines KMU wirklich ändert und wo Fallen lauern."
 date: 2026-11-06
 translationKey: fiscalite-entreprises-georgie-modele-estonien

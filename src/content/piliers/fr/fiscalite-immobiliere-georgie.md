@@ -1,7 +1,8 @@
 ---
 title: "Fiscalité immobilière en Géorgie : loyers, plus-values et conventions avec la Suisse, la France et la Belgique"
+seoTitle: "Fiscalité immobilière en Géorgie : le guide"
 short: "La fiscalité immobilière en Géorgie"
-description: "5 % sur les loyers, 0 % sur la plus-value après deux ans, pas d'impôt sur la fortune : comment fonctionne la fiscalité immobilière en Géorgie, et comment déclarer votre bien en Suisse, en France ou en Belgique."
+description: "Fiscalité immobilière en Géorgie : 5 % sur les loyers, 0 % sur la plus-value après deux ans, et comment déclarer votre bien en Suisse, France ou Belgique."
 translationKey: pilier-fiscalite
 order: 2
 updated: 2026-11-29

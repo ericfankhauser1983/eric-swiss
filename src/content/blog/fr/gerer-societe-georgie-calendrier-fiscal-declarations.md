@@ -1,5 +1,6 @@
 ---
 title: "Gérer une société en Géorgie au quotidien : le calendrier fiscal qu'un patron suisse doit connaître"
+seoTitle: "Gérer une société en Géorgie : le calendrier fiscal"
 description: "Fiscalité des entreprises en Géorgie au quotidien : déclarations du 15, TVA, salaires, impôt foncier, comptes annuels. Le calendrier et les erreurs à éviter."
 date: 2026-11-23
 translationKey: gerer-societe-georgie-calendrier-fiscal

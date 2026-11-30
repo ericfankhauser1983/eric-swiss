@@ -1,6 +1,7 @@
 ---
 title: "Nouvel aéroport de Tbilissi à Vaziani : ce qu'Istanbul et Dubaï m'apprennent sur l'avenir de la Géorgie"
-description: "20 millions de passagers prévus à Vaziani. Ce qu'Istanbul et Dubaï ont gagné avec leurs hubs, et ce que ça change pour investir en Géorgie, vu par un ancien de Swissair."
+seoTitle: "Nouvel aéroport de Tbilissi à Vaziani : le futur hub"
+description: "Nouvel aéroport de Tbilissi : 20 millions de passagers prévus à Vaziani. Ce qu'Istanbul et Dubaï ont gagné avec leurs hubs, et ce que ça change en Géorgie."
 date: 2026-11-20
 translationKey: aeroport-vaziani-tbilissi-hub
 category: immobilier

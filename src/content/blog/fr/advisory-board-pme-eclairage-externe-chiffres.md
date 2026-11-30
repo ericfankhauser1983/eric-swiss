@@ -1,5 +1,6 @@
 ---
 title: "Advisory Board pour PME : ce que l'éclairage externe change vraiment, chiffres à l'appui"
+seoTitle: "Advisory Board pour PME : l’apport en chiffres"
 description: "+67 % de ventes en trois ans après la création d'un Advisory Board, selon une étude BDC. Ce qu'un regard externe apporte aux PME, et comment bien l'utiliser."
 date: 2026-11-19
 translationKey: advisory-board-pme-eclairage-externe

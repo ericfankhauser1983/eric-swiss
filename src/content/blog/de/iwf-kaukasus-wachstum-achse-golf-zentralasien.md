@@ -1,5 +1,6 @@
 ---
 title: "Der IWF sieht den Kaukasus wachsen, wo Europa ein Abdriften sieht: die Achse Golf–Kaukasus–Zentralasien, von Tiflis aus betrachtet"
+seoTitle: "IWF: Kaukasus wächst, Achse Golf–Zentralasien"
 description: "Der IWF erwartet für Georgien 7,2 % Wachstum 2026 und fördert die Golf-Verbindungen. Ein Blick auf den Kaukasus fern der EU-Sicht, für Investoren in Georgien."
 date: 2026-11-18
 translationKey: fmi-caucase-axe-golfe-asie-centrale

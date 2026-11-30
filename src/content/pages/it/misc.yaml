@@ -1,7 +1,7 @@
 # Pagine secondarie — IT: simulatore, appuntamento, blog, note legali, privacy
 simulator:
   seo:
-    title: "Simulatore di investimento immobiliare in Georgia — contanti, piano di pagamento o mutuo"
+    title: "Simulatore di investimento immobiliare in Georgia"
     description: "Calcoli il capitale necessario, gli affitti, la plusvalenza, il ROE e il TIR del suo investimento immobiliare in Georgia in base al finanziamento scelto."
   eyebrow: "Simulatore"
   title: "Simuli il suo investimento immobiliare in Georgia"
@@ -23,7 +23,7 @@ contact:
 
 blog:
   seo:
-    title: "Blog — Investimento immobiliare, Georgia e strategia d’impresa"
+    title: "Blog: immobiliare, Georgia e strategia d’impresa"
     description: "Gli articoli di Eric Fankhauser sull’investimento immobiliare in Georgia, la strategia e lo sviluppo delle PMI (in inglese)."
 
 legal:

@@ -35,25 +35,25 @@ export const PARTNER_LOGOS = {
  * Tant qu'un chemin est vide, un emplacement aux couleurs de la charte s'affiche.
  */
 export const PHOTOS = {
-  heroPortrait: '/images/photos/eric-portrait.jpg', // portrait principal (accueil), format vertical
-  aboutPortrait: '/images/photos/eric-geneve.jpg', // portrait page Parcours, format vertical
-  invest: '/images/photos/invest-conference.jpg', // illustration Investissement immobilier
-  consulting: '/images/photos/conseil-echange.jpg', // illustration Conseil stratégique
-  board: '/images/photos/board-session.jpg', // illustration Advisory Board
-  rugby: '/images/photos/rugby-iran.jpg', // passion sport / rugby (page Parcours)
+  heroPortrait: '/images/photos/eric-portrait.webp', // portrait principal (accueil), format vertical
+  aboutPortrait: '/images/photos/eric-geneve.webp', // portrait page Parcours, format vertical
+  invest: '/images/photos/invest-conference.webp', // illustration Investissement immobilier
+  consulting: '/images/photos/conseil-echange.webp', // illustration Conseil stratégique
+  board: '/images/photos/board-session.webp', // illustration Advisory Board
+  rugby: '/images/photos/rugby-iran.webp', // passion sport / rugby (page Parcours)
   travel: '', // passion voyages (page Parcours) — laisser vide pour ne pas afficher de photo
-  team: '/images/photos/equipe-ffi.jpg', // photo de groupe FFI
+  team: '/images/photos/equipe-ffi.webp', // photo de groupe FFI
   /** Galerie « En images » de la page Parcours */
   gallery: [
-    '/images/photos/g-conference.jpg',
-    '/images/photos/g-scene.jpg',
-    '/images/photos/g-orateur.jpg',
-    '/images/photos/g-evenement.jpg',
-    '/images/photos/g-gala.jpg',
-    '/images/photos/g-networking.jpg',
-    '/images/photos/g-discours.jpg',
-    '/images/photos/g-sourire.jpg',
-    '/images/photos/g-questions.jpg',
+    '/images/photos/g-conference.webp',
+    '/images/photos/g-scene.webp',
+    '/images/photos/g-orateur.webp',
+    '/images/photos/g-evenement.webp',
+    '/images/photos/g-gala.webp',
+    '/images/photos/g-networking.webp',
+    '/images/photos/g-discours.webp',
+    '/images/photos/g-sourire.webp',
+    '/images/photos/g-questions.webp',
   ],
 };
 

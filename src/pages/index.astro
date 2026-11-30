@@ -1,50 +1,107 @@
 ---
 /**
- * Page racine eric.swiss/ : redirige le visiteur vers sa langue.
- * 1) langue déjà choisie (mémorisée)  2) langue du navigateur  3) anglais par défaut.
- * Option côté serveur : voir public/_redirects.
+ * Page racine eric.swiss/ (x-default).
+ * - Les visiteurs dont le navigateur est en FR/DE/IT/EN sont redirigés côté serveur par Netlify
+ *   (public/_redirects, condition Language), sauf s'ils ont déjà choisi une langue (cookie ef-lang).
+ * - Si une langue a été choisie (mémorisée), le script ci-dessous y renvoie le visiteur.
+ * - Sinon (Googlebot, moteurs IA, autres langues), la page affiche une vraie présentation
+ *   de marque dans les quatre langues, indexable.
  */
-import { LANGS, SITE, absolute, path } from '../config/site';
+import { LANGS, SITE, SOCIAL, absolute, path } from '../config/site';
+
+const title = 'Eric Fankhauser — Real estate and business in Georgia';
+const description = 'Eric Fankhauser, Swiss entrepreneur in Tbilisi: real estate investment in Georgia with FFI, company formation in Georgia and an Advisory Board for Swiss SMEs.';
+const blocks = [
+  { lang: 'fr', name: 'Français', text: 'Entrepreneur suisse basé à Tbilissi, j’accompagne investisseurs et entrepreneurs suisses, français et belges en Géorgie.', links: [['invest', 'Investir dans l’immobilier en Géorgie'], ['consulting', 'Créer une société en Géorgie'], ['board', 'Advisory Board pour PME suisses']] },
+  { lang: 'en', name: 'English', text: 'Swiss entrepreneur based in Tbilisi, I support investors and business owners from Switzerland and Europe in Georgia.', links: [['invest', 'Real estate investment in Georgia'], ['consulting', 'Company formation in Georgia'], ['board', 'Advisory Board for Swiss SMEs']] },
+  { lang: 'de', name: 'Deutsch', text: 'Als Schweizer Unternehmer in Tiflis begleite ich Investoren und Unternehmer aus der Schweiz und Europa in Georgien.', links: [['invest', 'In Immobilien in Georgien investieren'], ['consulting', 'Firma in Georgien gründen'], ['board', 'Advisory Board für Schweizer KMU']] },
+  { lang: 'it', name: 'Italiano', text: 'Imprenditore svizzero con base a Tbilisi, accompagno investitori e imprenditori svizzeri ed europei in Georgia.', links: [['invest', 'Investire nell’immobiliare in Georgia'], ['consulting', 'Costituire una società in Georgia'], ['board', 'Advisory Board per PMI svizzere']] },
+] as const;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': `${SITE.url}/#eric`,
+      name: 'Eric Fankhauser',
+      url: SITE.url,
+      image: absolute('/images/og-default.png'),
+      jobTitle: 'Real Estate Asset Manager & Strategic Advisor',
+      nationality: { '@type': 'Country', name: 'Switzerland' },
+      homeLocation: { '@type': 'Place', name: 'Tbilisi, Georgia' },
+      knowsLanguage: ['fr', 'de', 'en', 'it'],
+      worksFor: [
+        { '@type': 'Organization', name: 'FFI', url: SITE.partners.ffi },
+        { '@type': 'Organization', name: 'The Advisory Board', url: SITE.partners.advisoryBoard },
+      ],
+      sameAs: Object.values(SOCIAL).filter(Boolean),
+    },
+    { '@type': 'WebSite', '@id': `${SITE.url}/#website`, url: SITE.url, name: 'Eric Fankhauser', inLanguage: ['fr', 'en', 'de', 'it'], publisher: { '@id': `${SITE.url}/#eric` } },
+  ],
+};
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Eric Fankhauser</title>
-    <meta name="description" content="Real estate investment in Georgia, strategic consulting and Advisory Board — Eric Fankhauser." />
+    <title>{title}</title>
+    <meta name="description" content={description} />
     <link rel="canonical" href={SITE.url + '/'} />
     {LANGS.map((l) => <link rel="alternate" hreflang={l} href={absolute(path('home', l))} />)}
     <link rel="alternate" hreflang="x-default" href={SITE.url + '/'} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Eric Fankhauser" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={SITE.url + '/'} />
+    <meta property="og:image" content={absolute('/images/og-default.png')} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#112150" />
     <meta name="msvalidate.01" content="D4523FBD798F489E02264216D696FBB0" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
     <script is:inline>
+      // Langue déjà choisie par le visiteur : on l'y renvoie. Sinon la page reste affichée.
       (function () {
-        var supported = ['fr', 'en', 'de', 'it'];
         var lang = null;
         try { lang = localStorage.getItem('ef-lang'); } catch (e) {}
-        if (supported.indexOf(lang) < 0) {
-          lang = 'en';
-          var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
-          for (var i = 0; i < prefs.length; i++) {
-            var code = String(prefs[i]).slice(0, 2).toLowerCase();
-            if (supported.indexOf(code) >= 0) { lang = code; break; }
-          }
-        }
-        location.replace('/' + lang + '/' + location.search + location.hash);
+        if (['fr', 'en', 'de', 'it'].indexOf(lang) >= 0) location.replace('/' + lang + '/' + location.search + location.hash);
       })();
     </script>
     <style>
-      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #112150; color: #fffefb; font-family: system-ui, sans-serif; }
-      nav { display: flex; gap: 24px; } a { color: #cbb291; letter-spacing: .1em; text-decoration: none; }
-      img { width: 260px; margin: 0 auto 32px; display: block; }
+      body { margin: 0; min-height: 100vh; background: #112150; color: #fffefb; font-family: system-ui, sans-serif; line-height: 1.55; }
+      main { max-width: 1040px; margin: 0 auto; padding: 64px 16px; }
+      header { text-align: center; margin-bottom: 48px; }
+      header img { width: 110px; display: block; margin: 0 auto 24px; }
+      h1 { font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 12px; }
+      .tag { color: #cbb291; letter-spacing: .08em; margin: 0; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+      section { border-top: 1px solid rgba(203, 178, 145, .4); padding-top: 20px; }
+      h2 { font-size: 1.1rem; font-weight: 500; margin: 0 0 10px; }
+      h2 a { color: #cbb291; text-decoration: none; letter-spacing: .08em; }
+      p { margin: 0 0 12px; color: rgba(255, 254, 251, .82); font-size: .95rem; }
+      ul { list-style: none; margin: 0; padding: 0; }
+      li a { color: #fffefb; font-size: .95rem; }
+      li { margin-bottom: 6px; }
     </style>
   </head>
   <body>
-    <div>
-      <img src="/images/sign-gold.svg" alt="Eric Fankhauser" style="width:110px" />
-      <nav><a href="/fr/" hreflang="fr">Français</a><a href="/en/" hreflang="en">English</a><a href="/de/" hreflang="de">Deutsch</a><a href="/it/" hreflang="it">Italiano</a></nav>
-    </div>
+    <main>
+      <header>
+        <img src="/images/sign-gold.svg" alt="Eric Fankhauser" />
+        <h1>Eric Fankhauser</h1>
+        <p class="tag">Real estate investment · Business in Georgia · Advisory Board</p>
+      </header>
+      <div class="grid">
+        {blocks.map((b) => (
+          <section lang={b.lang}>
+            <h2><a href={path('home', b.lang)} hreflang={b.lang}>{b.name}</a></h2>
+            <p>{b.text}</p>
+            <ul>{b.links.map(([k, label]) => <li><a href={path(k, b.lang)} hreflang={b.lang}>{label}</a></li>)}</ul>
+          </section>
+        ))}
+      </div>
+    </main>
   </body>
 </html>

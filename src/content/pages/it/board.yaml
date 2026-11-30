@@ -1,7 +1,7 @@
 # Advisory Board — IT
 seo:
-  title: "Advisory Board per le PMI svizzere — un panel di specialisti per CHF 2'500 al mese"
-  description: "L’Advisory Board offre ai dirigenti di PMI svizzere l’accesso a un panel di specialisti: una diagnosi annuale e 4 sessioni strategiche all’anno, per CHF 2'500 al mese."
+  title: "Advisory Board per PMI svizzere: CHF 2'500 al mese"
+  description: "L’Advisory Board offre alle PMI svizzere un panel di specialisti: una diagnosi annuale e 4 sessioni strategiche all’anno, per CHF 2'500 al mese."
 
 hero:
   eyebrow: "Advisory Board"
@@ -54,5 +54,18 @@ panel:
 booking:
   title: "La sua azienda è pronta? Parliamone"
   text: "Prenoti un colloquio per parlarne e verificare se c’è un posto disponibile nel suo settore."
+
+faq:
+  eyebrow: "Domande frequenti"
+  title: "Consulenza esterna per PMI svizzere: le sue domande sull’Advisory Board"
+  items:
+    - q: "Che cos’è un Advisory Board per una PMI?"
+      a: "È un panel di specialisti esterni che accompagna l’imprenditore nelle decisioni strategiche, senza il formalismo né il costo di un consiglio di amministrazione allargato. Offre uno sguardo esterno su sei ambiti: strategia, mercato, risorse umane e mentalità, finanza, efficienza operativa e tecnologia."
+    - q: "Quanto costa The Advisory Board?"
+      a: "CHF 2'500 al mese, con un impegno di 12 mesi. L’importo comprende una diagnosi annuale per valutare le esigenze e adattare la strategia, e 4 sessioni di Advisory Board all’anno."
+    - q: "Come si svolgono le sessioni?"
+      a: "Le sessioni si svolgono in videoconferenza, con un panel di esperti scelto in base alla sua azienda e alle sue sfide."
+    - q: "Quante aziende accompagnate?"
+      a: "I posti sono limitati a 7 aziende, una sola per settore."
 
 teamTitle: "Il comitato che la sua PMI non ha ancora"

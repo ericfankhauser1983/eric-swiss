@@ -1,6 +1,6 @@
 # Advisory Board — EN
 seo:
-  title: "Advisory Board for Swiss SMEs — a panel of specialists for CHF 2,500 per month"
+  title: "Advisory Board for Swiss SMEs: CHF 2,500 per month"
   description: "The Advisory Board gives Swiss SME leaders access to a panel of specialists: an annual diagnostic and 4 strategic sessions a year, for CHF 2,500 per month."
 
 hero:
@@ -54,5 +54,18 @@ panel:
 booking:
   title: "Is your company ready? Let’s talk"
   text: "Book a conversation to discuss it and check whether a seat is available in your industry."
+
+faq:
+  eyebrow: "Frequently asked questions"
+  title: "External advisors for Swiss SMEs: your questions about the Advisory Board"
+  items:
+    - q: "What is an advisory board for an SME?"
+      a: "It is a panel of external specialists who support the business owner on strategic decisions, without the formality or cost of an expanded board of directors. It brings an outside view on six areas: strategy, market, HR and mindset, finance, operational efficiency and technology."
+    - q: "How much does The Advisory Board cost?"
+      a: "CHF 2,500 per month, with a 12-month commitment. This includes an annual diagnostic to assess needs and adjust the strategy, and 4 Advisory Board sessions a year."
+    - q: "How do the sessions work?"
+      a: "Sessions take place by video conference, with a panel of experts chosen for your company and its challenges."
+    - q: "How many companies do you work with?"
+      a: "Places are limited to 7 companies, with only one company per industry."
 
 teamTitle: "The board your SME doesn’t have yet"

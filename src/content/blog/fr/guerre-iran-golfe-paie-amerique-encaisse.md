@@ -1,6 +1,7 @@
 ---
 title: "Guerre en Iran : le Golfe paie la facture, l'Amérique encaisse"
-description: "PIB du Golfe en recul de 4,8 %, gaz qatari bloqué, exportations américaines record : qui perd et qui gagne dans la guerre en Iran, et quelles leçons pour investir."
+seoTitle: "Guerre en Iran : le Golfe paie, l’Amérique encaisse"
+description: "PIB du Golfe en recul de 4,8 %, gaz qatari bloqué, exportations américaines record : qui perd et qui gagne dans la guerre en Iran, et les leçons à tirer."
 date: 2026-11-04
 translationKey: guerre-iran-golfe-amerique
 category: geopolitique

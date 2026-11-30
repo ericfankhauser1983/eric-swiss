@@ -1,5 +1,6 @@
 ---
 title: "Hormuz: pay for the oil, not the passage. Asia looks for its own way out while Europe issues statements"
+seoTitle: "Hormuz: Asia looks for its own way out"
 description: "Hormuz is still shut. While Europe comments, Asia looks for a commercial fix. Seen from Tbilisi, here is what it means for anyone investing in Georgia."
 date: 2026-11-16
 translationKey: ormuz-asie-petrole-passage

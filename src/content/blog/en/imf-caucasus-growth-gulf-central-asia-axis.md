@@ -1,5 +1,6 @@
 ---
 title: "The IMF sees the Caucasus growing where Europe sees drift: the Gulf–Caucasus–Central Asia axis, seen from Tbilisi"
+seoTitle: "IMF: the Gulf–Caucasus–Central Asia axis"
 description: "The IMF forecasts 7.2% growth for Georgia in 2026 and pushes ties with the Gulf. A non-European reading of the Caucasus for those who invest in Georgia."
 date: 2026-11-18
 translationKey: fmi-caucase-axe-golfe-asie-centrale

@@ -13,6 +13,8 @@ const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: z.object({
     title: z.string(),
+    /** balise <title> pour Google (50–60 caractères) ; par défaut : title */
+    seoTitle: z.string().optional(),
     description: z.string(),
     date: z.coerce.date(),
     translationKey: z.string().optional(),
@@ -22,6 +24,8 @@ const blog = defineCollection({
     category: z.enum(['immobilier', 'geopolitique', 'entrepreneuriat']).optional(),
     /** source d'inspiration (ex. article du blog FFI), affichée en bas d'article */
     source: z.string().optional(),
+    /** questions fréquentes affichées en fin d'article + données structurées FAQPage */
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     draft: z.boolean().default(false),
   }),
 });
@@ -31,6 +35,8 @@ const piliers = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/piliers' }),
   schema: z.object({
     title: z.string(),
+    /** balise <title> pour Google (50–60 caractères) ; par défaut : title */
+    seoTitle: z.string().optional(),
     description: z.string(),
     /** titre court pour les listes et le fil d'Ariane */
     short: z.string(),

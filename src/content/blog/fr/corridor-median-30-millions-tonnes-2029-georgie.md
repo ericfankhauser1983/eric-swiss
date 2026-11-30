@@ -1,5 +1,6 @@
 ---
 title: "Corridor médian : 30 millions de tonnes d'ici 2029, la région construit ce que Shenzhen ne promet pas"
+seoTitle: "Corridor médian : 30 millions de tonnes en 2029"
 description: "À Shenzhen, Trump, Xi et Poutine ont parlé d'énergie sans un mot sur l'Iran. Tbilissi, Bakou et Astana avancent sur le corridor médian. Ce que ça change."
 date: 2026-11-26
 translationKey: corridor-median-30-millions-tonnes-2029

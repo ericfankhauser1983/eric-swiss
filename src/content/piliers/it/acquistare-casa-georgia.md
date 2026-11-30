@@ -1,7 +1,8 @@
 ---
 title: "Acquistare un appartamento in Georgia: la guida completa per l’investitore straniero"
+seoTitle: "Acquistare un appartamento in Georgia: la guida"
 short: "Acquistare un appartamento in Georgia"
-description: "Diritto di proprietà, scelta del progetto, finanziamento, firma a distanza, registrazione e gestione locativa: tutte le tappe per acquistare un appartamento in Georgia dalla Svizzera o dall’Italia."
+description: "Acquistare un appartamento in Georgia dalla Svizzera o dall’Italia: diritto di proprietà, scelta del progetto, finanziamento, firma a distanza e affitto."
 translationKey: pilier-acheter
 order: 1
 updated: 2026-11-29

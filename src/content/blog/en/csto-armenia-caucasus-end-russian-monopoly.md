@@ -1,6 +1,7 @@
 ---
 title: "The CSTO strips Armenia of its vote: Europe sees a pro-EU turn, the Caucasus sees the end of Russia's monopoly"
-description: "On 11 November the CSTO suspended Armenia's vote. Seen from Tbilisi, this is not a swing to the West but a Caucasus with many partners, and a chance for Georgia."
+seoTitle: "CSTO and Armenia: the end of Russia’s monopoly"
+description: "On 11 November the CSTO suspended Armenia's vote. Seen from Tbilisi, not a swing to the West but a Caucasus with many partners, and a chance for Georgia."
 date: 2026-11-13
 translationKey: otsc-armenie-caucase
 category: geopolitique

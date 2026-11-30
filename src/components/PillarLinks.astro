@@ -1,0 +1,47 @@
+---
+/**
+ * Bloc « Guides à lire » : liens directs vers les pages piliers (guides de fond),
+ * pour le maillage interne SEO. `keys` = translationKey des piliers à afficher, dans l'ordre.
+ */
+import { PILLAR_BASE, type Lang } from '../config/site';
+import { pillars, pillarHref } from '../lib/piliers';
+
+interface Props { lang: Lang; keys: string[]; title?: string; tone?: 'cream' | 'sand' }
+const { lang, keys, title, tone = 'cream' } = Astro.props;
+const all = await pillars(lang);
+const list = keys.map((k) => all.find((p) => p.data.translationKey === k)).filter(Boolean) as typeof all;
+const L = {
+  fr: { eyebrow: 'Guides', title: 'Les guides pour aller plus loin', read: 'Lire le guide', all: 'Tous les guides' },
+  en: { eyebrow: 'Guides', title: 'Guides to go further', read: 'Read the guide', all: 'All guides' },
+  de: { eyebrow: 'Ratgeber', title: 'Ratgeber zum Weiterlesen', read: 'Zum Ratgeber', all: 'Alle Ratgeber' },
+  it: { eyebrow: 'Guide', title: 'Le guide per approfondire', read: 'Leggi la guida', all: 'Tutte le guide' },
+}[lang];
+---
+{list.length > 0 && (
+  <section class={`section pl pl--${tone}`}>
+    <div class="wrap">
+      <p class="eyebrow">{L.eyebrow}</p>
+      <h2 class="pl__t">{title ?? L.title}</h2>
+      <div class="pl__grid">
+        {list.map((p) => (
+          <a class="pl__card" href={pillarHref(p.id)}>
+            <h3>{p.data.short}</h3>
+            <p>{p.data.description}</p>
+            <span class="link">{L.read} →</span>
+          </a>
+        ))}
+      </div>
+      <p class="pl__all"><a class="link" href={PILLAR_BASE[lang]}>{L.all} →</a></p>
+    </div>
+  </section>
+)}
+<style>
+  .pl--sand { background: var(--sand); }
+  .pl__t { font-weight: 400; margin: 14px 0 32px; }
+  .pl__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
+  .pl__card { display: flex; flex-direction: column; gap: 12px; padding: 28px; background: var(--cream); border: 1px solid rgba(17, 33, 80, 0.12); text-decoration: none; color: var(--fg); transition: border-color 0.2s; }
+  .pl__card:hover { border-color: var(--gold); }
+  .pl__card h3 { font-size: 1.25rem; margin: 0; font-weight: 400; color: var(--navy); }
+  .pl__card p { margin: 0; color: var(--muted); flex: 1; font-size: 0.95rem; }
+  .pl__all { margin-top: 32px; }
+</style>

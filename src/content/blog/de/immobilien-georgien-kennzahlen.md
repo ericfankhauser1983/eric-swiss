@@ -1,5 +1,6 @@
 ---
 title: "In Immobilien in Georgien investieren: die wichtigsten Kennzahlen"
+seoTitle: "In Immobilien in Georgien investieren: Kennzahlen"
 description: "Wachstum, Steuern, Mietrenditen, Wertsteigerung: die Indikatoren, die Georgien zu einem der attraktivsten Immobilienmärkte für europäische Investoren machen."
 date: 2026-10-31
 translationKey: georgia-key-figures
@@ -32,3 +33,5 @@ Die Staatsfinanzen sind gesund: Die **Staatsverschuldung liegt bei rund 33 % des
 Bar bezahlen für den besten Rabatt, die Zahlung über den zinsfreien Zahlungsplan des Bauträgers verteilen oder die Hebelwirkung eines georgischen Bankkredits bei Übergabe nutzen: Jede Option verändert das benötigte Eigenkapital und die Rendite grundlegend.
 
 Um dies für Ihr eigenes Projekt zu berechnen, nutzen Sie den [Investitionsrechner](/de/investitionsrechner/) – und sprechen wir anschliessend darüber.
+
+Mehr dazu: wie Sie mit FFI [in Immobilien in Georgien investieren](/de/immobilien-investment-georgien/), sowie unsere Ratgeber zum [Wohnungskauf in Georgien](/de/ratgeber/wohnung-kaufen-georgien/) und zur [Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).

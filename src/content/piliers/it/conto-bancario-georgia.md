@@ -1,7 +1,8 @@
 ---
 title: "Aprire un conto bancario in Georgia: banche, documenti e regole per i non residenti"
+seoTitle: "Aprire un conto bancario in Georgia: la guida"
 short: "Aprire un conto bancario in Georgia"
-description: "Privato o aziendale, sul posto o a distanza: le banche georgiane, i documenti necessari, i conti multivaluta, la direttiva europea CRD6 e gli obblighi dichiarativi in Svizzera e in Italia."
+description: "Aprire un conto bancario in Georgia, sul posto o a distanza: banche, documenti, conti multivaluta, direttiva CRD6 e obblighi dichiarativi in Svizzera e Italia."
 translationKey: pilier-banque
 order: 5
 updated: 2026-11-29

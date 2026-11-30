@@ -1,5 +1,6 @@
 ---
 title: "Wertsteigerung bei Immobilien in Georgien: Realität oder Verkaufsargument?"
+seoTitle: "Wertsteigerung Immobilien Georgien: real?"
 description: "Erzielt man mit Immobilien in Georgien wirklich Wertgewinne? Archi Central Park, Archi Universe und ein Kundenfall mit 36 % pro Jahr, mit Zahlen belegt."
 date: 2026-11-09
 translationKey: plus-values-immobilier-georgie-realite-ou-marketing

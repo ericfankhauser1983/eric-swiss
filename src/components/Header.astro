@@ -36,7 +36,7 @@ const nav = [
   <div class="wrap hdr__main">
     <div class="hdr__brand">
       <a class="hdr__logo" href={path('home', lang)} aria-label="Eric Fankhauser">
-        <img src="/images/ef-foil.png" srcset="/images/ef-foil.png 1x, /images/ef-foil@2x.png 2x" alt="Eric Fankhauser" width="70" height="48" />
+        <img src="/images/ef-foil.webp" srcset="/images/ef-foil.webp 1x, /images/ef-foil@2x.webp 2x" alt="Eric Fankhauser" width="70" height="48" />
       </a>
       {partner && (
         <a class="hdr__partner" href={partner.href} target="_blank" rel="noopener">
@@ -146,6 +146,6 @@ const nav = [
     document.body.style.overflow = open ? 'hidden' : '';
   });
   document.querySelectorAll<HTMLAnchorElement>('[data-lang]').forEach((a) =>
-    a.addEventListener('click', () => { try { localStorage.setItem('ef-lang', a.dataset.lang!); } catch (e) {} }),
+    a.addEventListener('click', () => { try { localStorage.setItem('ef-lang', a.dataset.lang!); document.cookie = 'ef-lang=' + a.dataset.lang + '; path=/; max-age=31536000; SameSite=Lax'; } catch (e) {} }),
   );
 </script>

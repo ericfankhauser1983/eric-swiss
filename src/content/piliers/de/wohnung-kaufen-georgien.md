@@ -1,7 +1,8 @@
 ---
 title: "Eine Wohnung in Georgien kaufen: der vollständige Ratgeber für ausländische Investoren"
+seoTitle: "Wohnung in Georgien kaufen: der Ratgeber"
 short: "Eine Wohnung in Georgien kaufen"
-description: "Eigentumsrecht, Projektwahl, Finanzierung, Unterzeichnung aus der Ferne, Eintragung und Vermietung: alle Schritte, um von der Schweiz, Deutschland oder Österreich aus eine Wohnung in Georgien zu kaufen."
+description: "Eine Wohnung in Georgien kaufen aus der Schweiz, Deutschland oder Österreich: Eigentumsrecht, Projektwahl, Finanzierung, Fernunterzeichnung und Vermietung."
 translationKey: pilier-acheter
 order: 1
 updated: 2026-11-29

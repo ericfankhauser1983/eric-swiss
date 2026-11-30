@@ -1,10 +1,14 @@
-# La racine eric.swiss/ redirige déjà le visiteur vers sa langue (via la page index.html :
-# langue mémorisée > langue du navigateur > anglais).
-# Option serveur (Netlify) — décommenter pour une redirection côté serveur
-# (attention : elle ignore alors la langue choisie manuellement par le visiteur) :
-# /  /fr/  302!  Language=fr
-# /  /de/  302!  Language=de
-# /  /en/  302!
+# Racine eric.swiss/ : redirection côté serveur selon la langue du navigateur.
+# 1) Le visiteur a déjà choisi une langue (cookie ef-lang) : on sert la page racine,
+#    dont le script le renvoie vers la langue mémorisée.
+# 2) Sinon, redirection 302 vers sa langue (en-tête Accept-Language).
+# 3) Sans langue reconnue (Googlebot, moteurs IA, autres langues) : la page racine
+#    s'affiche, avec une vraie présentation indexable (x-default).
+/  /index.html  200!  Cookie=ef-lang
+/  /fr/  302!  Language=fr
+/  /de/  302!  Language=de
+/  /it/  302!  Language=it
+/  /en/  302!  Language=en
 
 # Anciennes adresses de la page Conseil (déplacées pour le référencement « Géorgie »)
 /fr/conseil-strategique/*  /fr/conseil-entreprise-georgie/  301

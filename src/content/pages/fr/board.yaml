@@ -1,7 +1,7 @@
 # Advisory Board — FR
 seo:
-  title: "Advisory Board pour PME suisses — un panel de spécialistes pour CHF 2’500 par mois"
-  description: "The Advisory Board donne aux dirigeants de PME suisses accès à un panel de spécialistes : diagnostic annuel et 4 sessions stratégiques par an, pour CHF 2’500 par mois."
+  title: "Advisory Board pour PME suisses : CHF 2’500 par mois"
+  description: "Conseil externe pour PME suisses : The Advisory Board, un panel de spécialistes, un diagnostic annuel et 4 sessions stratégiques par an, CHF 2’500 par mois."
 
 hero:
   eyebrow: "Advisory Board"
@@ -54,5 +54,18 @@ panel:
 booking:
   title: "Votre entreprise est-elle prête ? Parlons-en"
   text: "Réservez un échange pour en discuter et vérifier si une place est disponible dans votre domaine d’activité."
+
+faq:
+  eyebrow: "Questions fréquentes"
+  title: "Conseil externe pour PME suisses : vos questions sur l’Advisory Board"
+  items:
+    - q: "Qu’est-ce qu’un Advisory Board pour une PME ?"
+      a: "C’est un panel de spécialistes externes qui accompagne le dirigeant sur ses décisions stratégiques, sans le formalisme ni le coût d’un conseil d’administration élargi. Il apporte un regard extérieur sur six domaines : stratégie, marché, RH et état d’esprit, finances, efficacité opérationnelle et technologie."
+    - q: "Combien coûte The Advisory Board ?"
+      a: "CHF 2’500 par mois, avec un engagement de 12 mois. Ce montant comprend un diagnostic annuel pour évaluer les besoins et ajuster la stratégie, et 4 sessions d’Advisory Board par an."
+    - q: "Comment se déroulent les sessions ?"
+      a: "Les sessions ont lieu en visioconférence, avec un panel d’experts choisi en fonction de votre entreprise et de ses enjeux."
+    - q: "Combien d’entreprises sont accompagnées ?"
+      a: "Le nombre de places est limité à 7 entreprises, avec une seule entreprise par domaine d’activité."
 
 teamTitle: "Le conseil d’administration que votre PME n’a pas encore"

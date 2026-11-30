@@ -1,5 +1,6 @@
 ---
 title: "Paying with the palm of your hand: what TBC's first says about banking in Georgia"
+seoTitle: "Palm payment: what TBC says about banking in Georgia"
 description: "Since 5 November, TBC lets customers pay with the palm of their hand. A first in Georgia, where Amazon gave up. What it says about banking in Georgia."
 date: 2026-11-11
 translationKey: tbc-paiement-paume-main-georgie

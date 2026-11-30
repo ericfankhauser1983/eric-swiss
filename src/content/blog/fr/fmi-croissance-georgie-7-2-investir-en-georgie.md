@@ -1,5 +1,6 @@
 ---
 title: "Le FMI relève la croissance de la Géorgie à 7,2 % : ce que ça change pour investir en Géorgie"
+seoTitle: "FMI : 7,2 % de croissance, investir en Géorgie"
 description: "Le FMI prévoit 7,2 % de croissance en Géorgie pour 2026, contre 5,3 % en avril. Ce que ces chiffres disent, et ce que je surveille, pour investir en Géorgie."
 date: 2026-11-27
 translationKey: fmi-croissance-georgie-7-2

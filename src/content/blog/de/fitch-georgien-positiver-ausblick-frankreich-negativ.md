@@ -1,5 +1,6 @@
 ---
 title: "Fitch hebt Georgiens Ausblick am Tag an, an dem sie Frankreichs senkt: Was das BB-Rating für Investitionen in Georgien ändert"
+seoTitle: "Fitch: positiver Ausblick für Georgien (BB)"
 description: "Am 30. Oktober setzte Fitch Georgien auf positiven und Frankreich auf negativen Ausblick. Was das für Investitionen in Georgien ändert: Reserven, Wachstum."
 date: 2026-11-15
 translationKey: fitch-georgie-perspective-positive

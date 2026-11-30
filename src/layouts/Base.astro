@@ -19,6 +19,8 @@ interface Props {
   description: string;
   /** chemins de la même page dans chaque langue (pour hreflang + sélecteur de langue) */
   alternates: Partial<Record<Lang, string>>;
+  /** versions réellement traduites (balises hreflang) ; par défaut : alternates */
+  hreflangs?: Partial<Record<Lang, string>>;
   ogType?: 'website' | 'article';
   ogImage?: string;
   schema?: Record<string, unknown>[];
@@ -27,9 +29,14 @@ interface Props {
   landing?: boolean;
 }
 
-const { lang, title, description, alternates, ogType = 'website', ogImage = '/images/og-default.png', schema = [], noindex = false, landing = false } = Astro.props;
-const fullTitle = title.includes('Eric Fankhauser') ? title : `${title} | Eric Fankhauser`;
+const { lang, title, description, alternates, hreflangs, ogType = 'website', ogImage = '/images/og-default.png', schema = [], noindex = false, landing = false } = Astro.props;
+// Suffixe « | Eric Fankhauser » seulement si le title reste sous 60 caractères (au-delà, Google tronque)
+const fullTitle = title.includes('Eric Fankhauser') || title.length + 18 > 60 ? title : `${title} | Eric Fankhauser`;
 const canonical = absolute(Astro.url.pathname);
+const hl = hreflangs ?? alternates;
+// x-default : racine pour l'accueil, sinon la version anglaise de la même page (langue de repli)
+const isHome = LANGS.some((l) => alternates[l] === path('home', l)) && Object.keys(alternates).length > 1 && Astro.url.pathname === alternates[lang];
+const xDefault = isHome ? SITE.url + '/' : absolute(hl.en ?? hl[lang] ?? Astro.url.pathname);
 
 const person = {
   '@type': 'Person',
@@ -70,10 +77,10 @@ const jsonld = { '@context': 'https://schema.org', '@graph': [person, website, .
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, follow" />}
-    {LANGS.filter((l) => alternates[l]).map((l) => (
-      <link rel="alternate" hreflang={l} href={absolute(alternates[l]!)} />
+    {LANGS.filter((l) => hl[l]).map((l) => (
+      <link rel="alternate" hreflang={l} href={absolute(hl[l]!)} />
     ))}
-    <link rel="alternate" hreflang="x-default" href={SITE.url + '/'} />
+    <link rel="alternate" hreflang="x-default" href={xDefault} />
 
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Eric Fankhauser" />
@@ -99,6 +106,8 @@ const jsonld = { '@context': 'https://schema.org', '@graph': [person, website, .
       if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function () { window.scrollTo(0, 0); }); }
       // Mémorise la langue choisie par le visiteur (utilisée par la page racine eric.swiss/)
       try { localStorage.setItem('ef-lang', document.documentElement.lang); } catch (e) {}
+      // Cookie lu par Netlify (public/_redirects) pour ne pas forcer la langue du navigateur sur eric.swiss/
+      try { document.cookie = 'ef-lang=' + document.documentElement.lang + '; path=/; max-age=31536000; SameSite=Lax'; } catch (e) {}
     </script>
   </head>
   <body>

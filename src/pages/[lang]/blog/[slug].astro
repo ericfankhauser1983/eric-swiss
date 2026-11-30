@@ -3,6 +3,8 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import CtaBand from '../../../components/CtaBand.astro';
 import GuideOffer from '../../../components/GuideOffer.astro';
+import PillarLinks from '../../../components/PillarLinks.astro';
+import Faq from '../../../components/Faq.astro';
 import { LANGS, SITE, absolute, path, type Lang } from '../../../config/site';
 import { t } from '../../../i18n/ui';
 import { postSlug, postHref, readingTime } from '../../../lib/content';
@@ -24,9 +26,15 @@ const ui = t(lang);
 const { Content } = await render(post);
 const alts: Partial<Record<Lang, string>> = { ...Object.fromEntries(LANGS.map((l) => [l, path('blog', l)])), ...siblings };
 const url = absolute(Astro.url.pathname);
+// Guides piliers proposés en fin d'article, selon la rubrique (maillage interne SEO)
+const pillarKeys = {
+  immobilier: ['pilier-acheter', 'pilier-fiscalite', 'pilier-villes'],
+  entrepreneuriat: ['pilier-societe', 'pilier-banque', 'pilier-fiscalite'],
+  geopolitique: ['pilier-societe', 'pilier-acheter', 'pilier-villes'],
+}[post.data.category ?? 'immobilier'];
 const srcHost = post.data.source ? new URL(post.data.source).hostname.replace('www.', '') : '';
 const d = post.data.date.toLocaleDateString({ fr: 'fr-CH', en: 'en-GB', de: 'de-CH', it: 'it-CH' }[lang], { day: 'numeric', month: 'long', year: 'numeric' });
-const schema = [{
+const schema: Record<string, unknown>[] = [{
   '@type': 'BlogPosting',
   headline: post.data.title,
   description: post.data.description,
@@ -46,8 +54,10 @@ const schema = [{
     { '@type': 'ListItem', position: 3, name: post.data.title, item: url },
   ],
 }];
+if (post.data.faq.length) schema.push({ '@type': 'FAQPage', mainEntity: post.data.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+const faqLabels = { fr: ['Questions fréquentes', 'En bref'], en: ['Frequently asked questions', 'In short'], de: ['Häufige Fragen', 'Kurz erklärt'], it: ['Domande frequenti', 'In breve'] }[lang];
 ---
-<Base lang={lang} title={post.data.title} description={post.data.description} alternates={alts} ogType="article" ogImage={post.data.cover} schema={schema}>
+<Base lang={lang} title={post.data.seoTitle ?? post.data.title} description={post.data.description} alternates={alts} hreflangs={{ ...siblings, [lang]: Astro.url.pathname }} ogType="article" ogImage={post.data.cover} schema={schema}>
   <article>
     <header class="ph">
       <div class="wrap">
@@ -61,7 +71,9 @@ const schema = [{
     <div class="section" style="padding-top:clamp(40px,5vw,72px)">
       <div class="wrap"><div class="prose"><Content />{post.data.source && <p class="src">{ui.blog.source} : <a href={post.data.source} target="_blank" rel="noopener">{srcHost}</a></p>}</div></div>
     </div>
+    {post.data.faq.length > 0 && <Faq eyebrow={faqLabels[0]} title={faqLabels[1]} items={post.data.faq} sand />}
   </article>
+  <PillarLinks lang={lang} keys={pillarKeys} />
   <GuideOffer lang={lang} source={`blog : ${post.data.title}`} tone="sand" />
   <CtaBand title={{ fr: 'Parlons de votre projet', en: 'Let’s talk about your project', de: 'Sprechen wir über Ihr Projekt', it: 'Parliamo del suo progetto' }[lang]} href={path('contact', lang)} label={ui.cta.book} href2={path('simulator', lang)} label2={ui.cta.simulate} />
 </Base>

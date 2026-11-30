@@ -1,5 +1,6 @@
 ---
 title: "Investing in Georgia: what the 2027 budget really says about the country (debt at 31.6% of GDP)"
+seoTitle: "Georgia 2027 budget: what it means for investors"
 description: "Georgia's 2027 budget: debt at 31.6% of GDP, a 2.5% deficit and 8.4 billion lari of public investment. What these figures mean for investing in Georgia."
 date: 2026-11-12
 translationKey: budget-2027-georgie-investir

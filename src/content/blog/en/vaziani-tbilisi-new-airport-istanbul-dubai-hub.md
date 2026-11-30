@@ -1,6 +1,7 @@
 ---
 title: "Tbilisi's new airport at Vaziani: what Istanbul and Dubai teach me about Georgia's future"
-description: "20 million passengers planned at Vaziani. What Istanbul and Dubai gained from their hubs, and what it means to invest in Georgia, seen by a former Swissair hand."
+seoTitle: "Tbilisi new airport at Vaziani: the future hub"
+description: "Tbilisi's new airport at Vaziani plans 20 million passengers. What Istanbul and Dubai gained from their hubs, and what it means for investing in Georgia."
 date: 2026-11-20
 translationKey: aeroport-vaziani-tbilissi-hub
 category: immobilier

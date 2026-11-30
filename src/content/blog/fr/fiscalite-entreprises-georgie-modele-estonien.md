@@ -1,5 +1,6 @@
 ---
 title: "Fiscalité des entreprises en Géorgie : le modèle estonien vu par un patron suisse"
+seoTitle: "Fiscalité des entreprises en Géorgie : modèle estonien"
 description: "En Géorgie, une société ne paie 15 % d'impôt que sur ce qu'elle distribue. Ce que ce modèle estonien change vraiment pour piloter une PME, et ses pièges."
 date: 2026-11-06
 translationKey: fiscalite-entreprises-georgie-modele-estonien

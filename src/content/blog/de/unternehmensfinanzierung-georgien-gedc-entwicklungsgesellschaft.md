@@ -1,5 +1,6 @@
 ---
 title: "Ein Unternehmen in Georgien finanzieren: was die neue Entwicklungsgesellschaft (GEDC) ändert"
+seoTitle: "Firma in Georgien finanzieren: die neue GEDC"
 description: "Georgien startet die GEDC für 40 Milliarden Lari Investitionen in zehn Jahren. Kein Immobilienprogramm, sondern ein Werkzeug zur Unternehmensfinanzierung."
 date: 2026-11-10
 translationKey: gedc-financer-entreprise-georgie

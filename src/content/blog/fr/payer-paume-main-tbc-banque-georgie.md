@@ -1,5 +1,6 @@
 ---
 title: "Payer avec la paume de la main : ce que la première de TBC dit de la banque en Géorgie"
+seoTitle: "Payer avec la paume : la banque en Géorgie"
 description: "Depuis le 5 novembre, TBC permet de payer avec la paume de la main. Une première en Géorgie, là où Amazon a renoncé. Ce que ça dit de la banque en Géorgie."
 date: 2026-11-11
 translationKey: tbc-paiement-paume-main-georgie

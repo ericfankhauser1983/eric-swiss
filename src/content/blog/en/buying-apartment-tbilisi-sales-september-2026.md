@@ -1,5 +1,6 @@
 ---
 title: "Buying an apartment in Tbilisi: $376 million sold in September, what the numbers really say"
+seoTitle: "Buying an apartment in Tbilisi: the sales figures"
 description: "Buying an apartment in Tbilisi in 2026: 4,245 sales and $376M in September (+24%). What the Colliers data says about prices, new builds and foreign buyers."
 date: 2026-11-28
 translationKey: tbilissi-ventes-septembre-2026

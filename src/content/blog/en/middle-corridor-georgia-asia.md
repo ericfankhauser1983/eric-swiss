@@ -1,5 +1,6 @@
 ---
 title: "Middle Corridor: while Europe debates Georgia, Asia is building the route that runs through it"
+seoTitle: "Middle Corridor: the route through Georgia"
 description: "Ankara summit, rail electrified to the Georgian border, ports at a ten-year high: what the Middle Corridor means for anyone looking to invest in Georgia."
 date: 2026-11-03
 translationKey: corridor-median-georgie

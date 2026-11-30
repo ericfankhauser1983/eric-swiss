@@ -1,5 +1,6 @@
 ---
 title: "Immobilien in Batumi: So rechne ich eine Dreizimmerwohnung mit Meerblick im One Tower durch, von der ersten Zahlung bis zur Miete"
+seoTitle: "One Tower Batumi: Dreizimmer mit Meerblick gerechnet"
 description: "Immobilien in Batumi: eine Dreizimmerwohnung mit Meerblick im One Tower, Zeile für Zeile gerechnet. Zahlungsplan, TBC-Kredit, Mieten und kritische Annahmen."
 date: 2026-11-22
 translationKey: one-tower-batumi-t3-chiffres

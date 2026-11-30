@@ -1,5 +1,6 @@
 ---
 title: "Batumi real estate: how I run the numbers on a sea-view three-bedroom at One Tower, from first payment to rent"
+seoTitle: "One Tower Batumi: a sea-view flat, by the numbers"
 description: "Batumi real estate: a sea-view three-bedroom at One Tower costed line by line. Payment plan, TBC loan, expected rent and assumptions not to take for granted."
 date: 2026-11-22
 translationKey: one-tower-batumi-t3-chiffres

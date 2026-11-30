@@ -1,5 +1,6 @@
 ---
 title: "Trump, Xi et Poutine à Shenzhen : un « Yalta » sans l'Europe, et un silence sur l'Iran que le Caucase et le Golfe ont bien entendu"
+seoTitle: "Sommet de Shenzhen : un « Yalta » sans l’Europe"
 description: "Premier sommet à trois Trump–Xi–Poutine à Shenzhen, sans l'Europe et sans un mot sur l'Iran. Vu de Tbilissi : ce que ça change pour investir en Géorgie."
 date: 2026-11-21
 translationKey: sommet-shenzhen-trump-xi-poutine

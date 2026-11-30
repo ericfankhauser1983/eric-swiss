@@ -1,5 +1,6 @@
 ---
 title: "Brüssel will «mehr Druck» auf Teheran, Riad, Ankara und Islamabad organisieren sich: Die Sicherheit am Golf entsteht ohne Europa"
+seoTitle: "Sicherheit am Golf: ein Pakt ohne Europa"
 description: "Drohne in Kuwait, Raffinerie in Jazan getroffen: Europa gibt Erklärungen ab, der Mekka-Pakt organisiert sich. Was das für Investoren heisst, aus dem Kaukasus."
 date: 2026-11-30
 translationKey: securite-golfe-pacte-mecque

@@ -32,3 +32,5 @@ Public finances remain sound: **public debt stands at around 33% of GDP**, far b
 Pay cash to secure the best discount, spread payments with the developer’s interest-free payment plan, or use the leverage of a Georgian bank loan at delivery: each option deeply changes the capital required and the final return.
 
 To measure it on your own project, use the [investment simulator](/en/investment-simulator/) — then let’s discuss it together.
+
+To go further, see how to approach [real estate investment in Georgia with FFI](/en/real-estate-investment-georgia/), and read our guides to [buying an apartment in Georgia](/en/guides/buying-property-georgia/) and [property taxation in Georgia](/en/guides/georgia-property-tax-guide/).

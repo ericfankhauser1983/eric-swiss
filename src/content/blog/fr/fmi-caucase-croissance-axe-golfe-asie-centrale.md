@@ -1,6 +1,7 @@
 ---
 title: "Le FMI voit le Caucase grandir là où l'Europe voit une dérive : l'axe Golfe–Caucase–Asie centrale, vu de Tbilissi"
-description: "Le FMI prévoit 7,2 % de croissance pour la Géorgie en 2026 et pousse les liens avec le Golfe. Une lecture du Caucase loin du regard européen, pour investisseurs."
+seoTitle: "FMI : l’axe Golfe–Caucase–Asie centrale"
+description: "Le FMI prévoit 7,2 % de croissance pour la Géorgie en 2026 et pousse les liens avec le Golfe. Une lecture du Caucase loin du regard européen."
 date: 2026-11-18
 translationKey: fmi-caucase-axe-golfe-asie-centrale
 category: geopolitique

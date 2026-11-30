@@ -46,16 +46,22 @@ Le référencement du site vise deux thèmes : **l'investissement immobilier en 
 
 ```yaml
 ---
-title: "…"
-description: "… (150 à 160 caractères, pour Google)"
+title: "…"                # titre affiché (H1), peut être long
+seoTitle: "…"             # balise <title> pour Google : 60 caractères maximum, mot-clé principal au début
+description: "… (140 à 160 caractères, pour Google)"
 date: 2026-11-02          # date de publication prévue (J+2)
 translationKey: un-identifiant-commun
 category: immobilier      # immobilier | geopolitique | entrepreneuriat
 tags: ["Géorgie", "…"]
 source: "https://www.francefinance.ae/articles-blog/…"   # facultatif
+faq:                      # 3 à 4 questions réelles, réponses courtes tirées de l'article (affichées + FAQPage)
+  - q: "…"
+    a: "…"
 draft: true               # true tant que la date de publication n'est pas arrivée
 ---
 ```
+
+- SEO (ajouté le 2026-11-30, analyse SEO hebdomadaire) : `seoTitle` de 60 caractères au plus ; le premier paragraphe répond directement à la question de l'article en 2 ou 3 phrases (utile pour Google et les moteurs IA) ; une `faq` de 3 à 4 questions par article ; un lien vers le guide pilier correspondant (`/fr/guides/…`, `/en/guides/…`, `/de/ratgeber/…`, `/it/guide/…`) quand le sujet s'y prête. Ne jamais mentionner d'impôt foncier.
 
 - Liens internes FR : `/fr/simulateur-investissement/`, `/fr/rendez-vous/`, `/fr/conseil-entreprise-georgie/`, `/fr/investissement-immobilier-georgie/`, `/fr/advisory-board/`. Pour EN, DE et IT, voir `ROUTES` dans `src/config/site.ts` (IT : `/it/simulatore-investimento/`, `/it/appuntamento/`, `/it/consulenza-aziendale-georgia/`, `/it/investimento-immobiliare-georgia/`, `/it/advisory-board/`). En italien, un lien vers un article du blog n'est mis que si cet article existe en italien ; sinon, on reformule la phrase sans lien.
 

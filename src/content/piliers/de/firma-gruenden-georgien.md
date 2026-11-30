@@ -1,7 +1,8 @@
 ---
 title: "Eine Firma in Georgien gründen: Rechtsformen, Steuern und Schritte für ausländische Unternehmer"
+seoTitle: "Firma in Georgien gründen: Ratgeber für Schweizer"
 short: "Eine Firma in Georgien gründen"
-description: "GmbH nach estnischem Modell, Einzelunternehmer mit 1 % auf den Umsatz, Gründung an einem Tag, Bankkonto, Substanz: der Ratgeber, um von der Schweiz, Deutschland oder Österreich aus eine Firma in Georgien zu gründen und zu führen."
+description: "Firma in Georgien gründen aus der Schweiz, Deutschland oder Österreich: GmbH nach estnischem Modell, 1 %-Status, Gründung an einem Tag, Bank und Substanz."
 translationKey: pilier-societe
 order: 3
 updated: 2026-11-29

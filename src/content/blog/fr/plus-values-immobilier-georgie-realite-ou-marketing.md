@@ -1,5 +1,6 @@
 ---
 title: "Plus-values immobilières en Géorgie : réalité ou argument marketing ?"
+seoTitle: "Plus-values immobilières en Géorgie : réalité ?"
 description: "Fait-on vraiment des plus-values dans l'immobilier en Géorgie ? Archi Central Park, Archi Universe et un cas client à 36 % par an, chiffres à l'appui."
 date: 2026-11-09
 translationKey: plus-values-immobilier-georgie-realite-ou-marketing

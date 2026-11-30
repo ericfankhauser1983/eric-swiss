@@ -1,7 +1,7 @@
 # Pages secondaires — FR : simulateur, rendez-vous, blog, mentions légales, confidentialité
 simulator:
   seo:
-    title: "Simulateur d’investissement immobilier en Géorgie — cash, plan de paiement ou crédit"
+    title: "Simulateur d’investissement immobilier en Géorgie"
     description: "Calculez le capital à mobiliser, les loyers, la plus-value, le ROE et le TRI de votre investissement immobilier en Géorgie selon le mode de financement."
   eyebrow: "Simulateur"
   title: "Simulez votre investissement immobilier en Géorgie"
@@ -23,8 +23,8 @@ contact:
 
 blog:
   seo:
-    title: "Blog — Investissement immobilier, Géorgie et stratégie d’entreprise"
-    description: "Articles d’Eric Fankhauser sur l’investissement immobilier en Géorgie, la stratégie et le développement des PME."
+    title: "Blog : immobilier, Géorgie et stratégie d’entreprise"
+    description: "Les analyses d’Eric Fankhauser sur l’investissement immobilier en Géorgie, la création de société, la géopolitique du Caucase et la stratégie des PME."
 
 legal:
   seo:

@@ -1,5 +1,6 @@
 ---
 title: "Trump, Xi and Putin in Shenzhen: a \"Yalta\" without Europe, and a silence on Iran the Caucasus and the Gulf heard loud and clear"
+seoTitle: "Shenzhen summit: a “Yalta” without Europe"
 description: "The first Trump–Xi–Putin summit in Shenzhen, without Europe and without a word on Iran. Seen from Tbilisi: what it means for investing in Georgia."
 date: 2026-11-21
 translationKey: sommet-shenzhen-trump-xi-poutine

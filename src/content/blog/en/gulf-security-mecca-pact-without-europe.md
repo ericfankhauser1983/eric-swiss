@@ -1,5 +1,6 @@
 ---
 title: "Brussels wants \"more pressure\" on Tehran, Riyadh, Ankara and Islamabad get organised: Gulf security is being built without Europe"
+seoTitle: "Gulf security: a pact built without Europe"
 description: "A drone in Kuwait, a refinery hit in Jazan: Europe issues statements while the Mecca pact organises. What it means for investors, seen from the Caucasus."
 date: 2026-11-30
 translationKey: securite-golfe-pacte-mecque

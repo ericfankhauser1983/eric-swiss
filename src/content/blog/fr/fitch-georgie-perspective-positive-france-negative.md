@@ -1,5 +1,6 @@
 ---
 title: "Fitch relève la perspective de la Géorgie le jour où elle abaisse celle de la France : ce que la note BB change pour investir en Géorgie"
+seoTitle: "Fitch : perspective positive pour la Géorgie (BB)"
 description: "Le 30 octobre, Fitch a passé la Géorgie en perspective positive et la France en négative. Ce que ça change pour investir en Géorgie : réserves, croissance."
 date: 2026-11-15
 translationKey: fitch-georgie-perspective-positive

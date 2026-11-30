@@ -1,5 +1,6 @@
 ---
 title: "Acheter un appartement à Tbilissi : 376 millions de dollars vendus en septembre, ce que disent vraiment les chiffres"
+seoTitle: "Acheter un appartement à Tbilissi : les chiffres"
 description: "Acheter un appartement à Tbilissi en 2026 : 4 245 ventes et 376 M$ en septembre (+24 %). Ce que les chiffres Colliers disent des prix, du neuf et des étrangers."
 date: 2026-11-28
 translationKey: tbilissi-ventes-septembre-2026

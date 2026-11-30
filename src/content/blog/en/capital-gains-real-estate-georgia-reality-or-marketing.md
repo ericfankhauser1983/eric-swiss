@@ -1,5 +1,6 @@
 ---
 title: "Capital gains on real estate in Georgia: reality or sales pitch?"
+seoTitle: "Capital gains on Georgian real estate: real?"
 description: "Do you really make capital gains on real estate in Georgia? Archi Central Park, Archi Universe and a client case at 36% a year, with the figures."
 date: 2026-11-09
 translationKey: plus-values-immobilier-georgie-realite-ou-marketing

@@ -1,6 +1,7 @@
 ---
 title: "Schweizer Löhne +1 % im Jahr 2027: Warum Sie Ihr Vermögen nicht mehr mit dem Lohn aufbauen"
-description: "+1 % Lohn, +0,8 % Teuerung, +5 % Krankenkassenprämien, 0,11 % auf dem Sparkonto: 2027 muss Ihr Kapital für Sie arbeiten. Meine Analyse."
+seoTitle: "Lohnerhöhung 2027 Schweiz: +1 %, was nun?"
+description: "UBS-Lohnumfrage 2027: +1 % Lohnerhöhung in der Schweiz, 0,8 % Teuerung, +5 % Krankenkassenprämien. Warum Ihr Erspartes jetzt für Sie arbeiten muss."
 date: 2026-11-08
 translationKey: salaires-suisses-2027-patrimoine
 category: immobilier

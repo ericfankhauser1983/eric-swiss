@@ -1,5 +1,6 @@
 ---
 title: "Hormus: das Öl bezahlen, nicht die Durchfahrt. Asien sucht seinen eigenen Ausweg, Europa veröffentlicht Erklärungen"
+seoTitle: "Hormus: Asien sucht seinen eigenen Ausweg"
 description: "Hormus bleibt gesperrt. Während Europa kommentiert, sucht Asien eine kommerzielle Lösung. Aus Tiflis gesehen: Was das für Investitionen in Georgien heisst."
 date: 2026-11-16
 translationKey: ormuz-asie-petrole-passage

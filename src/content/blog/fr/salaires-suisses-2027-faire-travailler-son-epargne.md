@@ -1,5 +1,6 @@
 ---
 title: "Salaires suisses +1 % en 2027 : pourquoi votre patrimoine ne se construira plus avec votre salaire"
+seoTitle: "Salaires suisses 2027 : faire travailler son épargne"
 description: "+1 % de salaire, +0,8 % d'inflation, +5 % de primes maladie, 0,11 % sur l'épargne : en 2027, c'est votre capital qui doit travailler. Mon analyse."
 date: 2026-11-08
 translationKey: salaires-suisses-2027-patrimoine

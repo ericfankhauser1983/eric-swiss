@@ -1,7 +1,8 @@
 ---
 title: "Ein Bankkonto in Georgien eröffnen: Banken, Unterlagen und Regeln für Nichtansässige"
+seoTitle: "Bankkonto in Georgien eröffnen: der Ratgeber"
 short: "Ein Bankkonto in Georgien eröffnen"
-description: "Privat oder geschäftlich, vor Ort oder aus der Ferne: die georgischen Banken, die nötigen Unterlagen, Mehrwährungskonten, die EU-Richtlinie CRD6 und die Deklarationspflichten in Ihrem Wohnsitzland."
+description: "Ein Bankkonto in Georgien eröffnen, vor Ort oder aus der Ferne: Banken, Unterlagen, Mehrwährungskonten, EU-Richtlinie CRD6 und Deklarationspflichten."
 translationKey: pilier-banque
 order: 5
 updated: 2026-11-29

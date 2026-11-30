@@ -1,7 +1,8 @@
 ---
 title: "Acheter un appartement en Géorgie : le guide complet pour un investisseur étranger"
+seoTitle: "Acheter un appartement en Géorgie : le guide"
 short: "Acheter un appartement en Géorgie"
-description: "Droit de propriété, choix du projet, financement, signature à distance, enregistrement et gestion locative : toutes les étapes pour acheter un appartement en Géorgie depuis la Suisse, la France ou la Belgique."
+description: "Acheter un appartement en Géorgie depuis la Suisse, la France ou la Belgique : droit de propriété, projet, financement, signature à distance et location."
 translationKey: pilier-acheter
 order: 1
 updated: 2026-11-29

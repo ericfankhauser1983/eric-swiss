@@ -1,7 +1,8 @@
 ---
 title: "Batumi ou Tbilissi : où investir dans l'immobilier en Géorgie ?"
+seoTitle: "Batumi ou Tbilissi : où investir en Géorgie ?"
 short: "Batumi ou Tbilissi : où investir ?"
-description: "Rendement locatif, plus-value, quartiers, type de location, profil d'investisseur : la comparaison complète entre Batumi et Tbilissi pour choisir où acheter en Géorgie."
+description: "Batumi ou Tbilissi ? Rendement locatif, plus-value, quartiers et type de location : la comparaison complète pour choisir où investir en Géorgie."
 translationKey: pilier-villes
 order: 4
 updated: 2026-11-29

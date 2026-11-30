@@ -1,5 +1,6 @@
 ---
 title: "Financer son entreprise en Géorgie : ce que change la nouvelle corporation de développement (GEDC)"
+seoTitle: "Financer son entreprise en Géorgie : la GEDC"
 description: "La Géorgie lance la GEDC : 40 milliards de lari d'investissements en dix ans. Pas un programme immobilier, mais un outil pour financer les entreprises."
 date: 2026-11-10
 translationKey: gedc-financer-entreprise-georgie

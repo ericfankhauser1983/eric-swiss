@@ -1,5 +1,6 @@
 ---
 title: "Eigenkapitalrendite: das Prinzip, das die meisten Investoren nicht verstehen"
+seoTitle: "Eigenkapitalrendite und Hebelwirkung bei Immobilien"
 description: "Warum eine Wohnung mit 12 % Rendite Ihrem Geld 24 % bringen kann: Eigenkapitalrendite und Hebelwirkung einfach erklärt, mit Zahlen aus Tiflis."
 date: 2026-11-07
 translationKey: rendement-fonds-propres-effet-de-levier

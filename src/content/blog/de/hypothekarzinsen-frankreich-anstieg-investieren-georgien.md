@@ -1,5 +1,6 @@
 ---
 title: "Hypothekarzinsen in Frankreich nahe 4 %: Wenn die Hebelwirkung nicht mehr greift, investiere ich in Georgien anders"
+seoTitle: "Hypothekarzinsen bei 4 %: in Georgien investieren"
 description: "Die Hypothekarzinsen in Frankreich steigen: 3,7 % auf 20 Jahre, OAT über 5 %. Was das für den Hebel bedeutet und wie man in Georgien ohne Kredit investiert."
 date: 2026-11-14
 translationKey: taux-credit-immobilier-france-hausse

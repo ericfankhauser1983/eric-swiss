@@ -1,5 +1,6 @@
 ---
 title: "Bezahlen mit der Handfläche: Was die Premiere von TBC über das Bankwesen in Georgien verrät"
+seoTitle: "Bezahlen per Handfläche: Banken in Georgien"
 description: "Seit dem 5. November kann man bei TBC mit der Handfläche bezahlen. Eine Premiere in Georgien, wo Amazon aufgegeben hat. Was das über Banken in Georgien sagt."
 date: 2026-11-11
 translationKey: tbc-paiement-paume-main-georgie

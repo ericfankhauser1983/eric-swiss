@@ -1,5 +1,6 @@
 ---
 title: "Middle Corridor: 30 million tonnes by 2029, the region builds what Shenzhen does not promise"
+seoTitle: "Middle Corridor: 30 million tonnes by 2029"
 description: "In Shenzhen, Trump, Xi and Putin talked energy without a word on Iran. Tbilisi, Baku and Astana push the Middle Corridor forward. What it means for business."
 date: 2026-11-26
 translationKey: corridor-median-30-millions-tonnes-2029

@@ -1,5 +1,6 @@
 ---
 title: "Swiss inflation at 1.5%, the end of zero rates in sight: why investing in Georgia from Switzerland is becoming a real calculation"
+seoTitle: "Swiss inflation at 1.5%: why invest in Georgia"
 description: "Swiss inflation hits 1.5% and the SNB may raise rates. What it changes for mortgages, and why investing in Georgia from Switzerland now deserves a real look."
 date: 2026-11-17
 translationKey: inflation-suisse-taux-zero-georgie

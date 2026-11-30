@@ -1,7 +1,8 @@
 ---
 title: "Buying an apartment in Georgia: the complete guide for foreign investors"
+seoTitle: "Buying an apartment in Georgia: the full guide"
 short: "Buying an apartment in Georgia"
-description: "Ownership rights, choosing the project, financing, remote signing, registration and rental management: every step to buy an apartment in Georgia from Switzerland, the UK or anywhere in Europe."
+description: "Buying an apartment in Georgia from Switzerland, the UK or Europe: ownership rights, choosing a project, financing, remote signing and rental management."
 translationKey: pilier-acheter
 order: 1
 updated: 2026-11-29

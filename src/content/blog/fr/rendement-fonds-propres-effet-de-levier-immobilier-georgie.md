@@ -1,5 +1,6 @@
 ---
 title: "Rendement sur fonds propres : le principe que la plupart des investisseurs ne comprennent pas"
+seoTitle: "Rendement des fonds propres et effet de levier"
 description: "Pourquoi un appartement qui rapporte 12 % peut rapporter 24 % à votre argent : le rendement sur fonds propres et l'effet de levier expliqués simplement."
 date: 2026-11-07
 translationKey: rendement-fonds-propres-effet-de-levier

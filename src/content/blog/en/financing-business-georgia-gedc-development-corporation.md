@@ -1,5 +1,6 @@
 ---
 title: "Financing a business in Georgia: what the new development corporation (GEDC) changes"
+seoTitle: "Financing a business in Georgia: the new GEDC"
 description: "Georgia launches the GEDC to back 40 billion lari of investment over ten years. It is not a real estate programme: it is a tool to finance businesses."
 date: 2026-11-10
 translationKey: gedc-financer-entreprise-georgie

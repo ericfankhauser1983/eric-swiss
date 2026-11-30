@@ -1,5 +1,6 @@
 ---
 title: "Inflation suisse à 1,5 %, fin du taux zéro en vue : pourquoi investir en Géorgie depuis la Suisse devient un vrai calcul"
+seoTitle: "Inflation suisse à 1,5 % : investir en Géorgie"
 description: "L'inflation suisse atteint 1,5 % et la BNS pourrait remonter ses taux. Ce que ça change pour les hypothèques et pourquoi investir en Géorgie depuis la Suisse."
 date: 2026-11-17
 translationKey: inflation-suisse-taux-zero-georgie

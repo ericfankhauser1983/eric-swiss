@@ -1,5 +1,6 @@
 ---
 title: "Impôt sur la fortune : l'Europe relance la taxe sur le patrimoine, pourquoi la fiscalité immobilière en Géorgie compte encore plus"
+seoTitle: "Impôt sur la fortune en Europe et immobilier géorgien"
 description: "Hongrie, Pays-Bas, Parlement européen : la taxe sur le patrimoine revient en Europe. Ce qu'elle coûte à un bien locatif, et la fiscalité immobilière en Géorgie."
 date: 2026-11-24
 translationKey: impot-fortune-europe-georgie

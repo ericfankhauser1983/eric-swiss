@@ -1,5 +1,6 @@
 ---
 title: "Running a company in Georgia day to day: the tax calendar a Swiss business owner needs to know"
+seoTitle: "Running a company in Georgia: the tax calendar"
 description: "Business taxation in Georgia day to day: filings on the 15th, VAT, payroll, property tax, annual accounts. The calendar to keep and the mistakes to avoid."
 date: 2026-11-23
 translationKey: gerer-societe-georgie-calendrier-fiscal

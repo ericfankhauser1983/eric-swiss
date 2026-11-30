@@ -1,5 +1,6 @@
 ---
 title: "Schweizer Inflation bei 1,5 %, das Ende des Nullzinses naht: Warum es sich rechnet, von der Schweiz aus in Georgien zu investieren"
+seoTitle: "Inflation Schweiz 1,5 %: in Georgien investieren"
 description: "Die Schweizer Inflation erreicht 1,5 %, die SNB könnte die Zinsen erhöhen. Was das für Hypotheken heisst und warum es sich lohnt, in Georgien zu investieren."
 date: 2026-11-17
 translationKey: inflation-suisse-taux-zero-georgie

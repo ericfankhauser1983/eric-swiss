@@ -1,5 +1,6 @@
 ---
 title: "11. Januar 2027: Was die CRD6-Richtlinie für Ihr Bankkonto in Georgien wirklich ändert"
+seoTitle: "CRD6 ab 11. Januar 2027: Ihr Bankkonto in Georgien"
 description: "Ab dem 11. Januar 2027 dürfen Banken außerhalb der EU Europäer nicht mehr aktiv umwerben. Ein Bankkonto in Georgien bleibt möglich – so gelten die Regeln."
 date: 2026-11-05
 translationKey: crd6-compte-bancaire-georgie

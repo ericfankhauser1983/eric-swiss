@@ -1,5 +1,6 @@
 ---
-title: "Vermögenssteuer: Europa holt die Steuer auf das Vermögen zurück, und warum die Immobiliensteuer in Georgien umso wichtiger wird"
+title: "Vermögenssteuer: Europa holt die Steuer auf das Vermögen zurück, und warum die Besteuerung von Immobilien in Georgien umso wichtiger wird"
+seoTitle: "Vermögenssteuer in Europa, Immobilien in Georgien"
 description: "Ungarn, die Niederlande, das EU-Parlament: Die Vermögenssteuer kehrt nach Europa zurück. Was sie eine Mietwohnung kostet und wie Georgien Immobilien besteuert."
 date: 2026-11-24
 translationKey: impot-fortune-europe-georgie

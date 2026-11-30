@@ -5,6 +5,7 @@ import Simulator from '../components/Simulator.astro';
 import Team from '../components/Team.astro';
 import Faq from '../components/Faq.astro';
 import GuideOffer from '../components/GuideOffer.astro';
+import PillarLinks from '../components/PillarLinks.astro';
 import InvestProcess from '../components/InvestProcess.astro';
 import { SITE, CALENDLY, PHOTOS, HERO_VIDEOS, path, type Lang } from '../config/site';
 import { t } from '../i18n/ui';
@@ -135,6 +136,8 @@ const d = await page(lang, 'invest');
 <InvestProcess lang={lang} />
 
 <Team lang={lang} filter={['Eric Fankhauser', 'Adrien Boucher', 'Léo Lawless']} title={d.teamTitle} />
+
+<PillarLinks lang={lang} keys={['pilier-acheter', 'pilier-villes', 'pilier-fiscalite', 'pilier-banque']} />
 
 <Faq eyebrow={d.faq.eyebrow} title={d.faq.title} items={d.faq.items} />
 

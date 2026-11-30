@@ -1,5 +1,6 @@
 ---
 title: "Investir en Géorgie : ce que le budget 2027 dit vraiment du pays (dette à 31,6 % du PIB)"
+seoTitle: "Investir en Géorgie : ce que dit le budget 2027"
 description: "Budget 2027 de la Géorgie : dette à 31,6 % du PIB, déficit de 2,5 %, 8,4 milliards de lari d'investissements. Ce que ça change pour investir en Géorgie."
 date: 2026-11-12
 translationKey: budget-2027-georgie-investir

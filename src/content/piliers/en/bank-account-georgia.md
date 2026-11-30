@@ -1,7 +1,8 @@
 ---
 title: "Opening a bank account in Georgia: banks, documents and rules for non-residents"
+seoTitle: "Opening a bank account in Georgia: the guide"
 short: "Opening a bank account in Georgia"
-description: "Personal or business, on site or remotely: Georgian banks, the documents you need, multi-currency accounts, the EU CRD6 directive and reporting obligations in your country of residence."
+description: "Opening a bank account in Georgia, on site or remotely: Georgian banks, documents, multi-currency accounts, the EU CRD6 directive and reporting rules."
 translationKey: pilier-banque
 order: 5
 updated: 2026-11-29

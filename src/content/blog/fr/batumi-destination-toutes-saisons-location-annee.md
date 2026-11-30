@@ -1,5 +1,6 @@
 ---
 title: "Immobilier à Batumi : la ville élue destination « toutes saisons » pour la 4e fois, ce que ça change pour louer à l'année"
+seoTitle: "Immobilier à Batumi : louer toute l’année"
 description: "Immobilier à Batumi : élue destination toutes saisons d'Europe pour la 4e année. Fréquentation, saisonnalité des loyers et comment louer 12 mois sur 12."
 date: 2026-11-25
 translationKey: batumi-toutes-saisons-location

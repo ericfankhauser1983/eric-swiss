@@ -1,7 +1,8 @@
 ---
 title: "Property taxation in Georgia: rent, capital gains and tax treaties with Switzerland, France, Belgium and the UK"
+seoTitle: "Real estate taxation in Georgia: the guide"
 short: "Property taxation in Georgia"
-description: "5% on rent, 0% on capital gains after two years, no wealth tax: how property taxation works in Georgia, and how to declare your property in your country of residence."
+description: "Property taxation in Georgia: 5% on rent, 0% on capital gains after two years, no wealth tax, and how to declare the property where you live."
 translationKey: pilier-fiscalite
 order: 2
 updated: 2026-11-29

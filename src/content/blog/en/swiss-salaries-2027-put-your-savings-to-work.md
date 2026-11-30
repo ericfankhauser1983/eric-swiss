@@ -1,5 +1,6 @@
 ---
 title: "Swiss salaries +1% in 2027: why your wealth will no longer be built on your salary"
+seoTitle: "Swiss salaries 2027: +1%, put your savings to work"
 description: "+1% pay, +0.8% inflation, +5% health premiums, 0.11% on savings: in 2027, it is your capital that has to do the work. My analysis from Tbilisi."
 date: 2026-11-08
 translationKey: salaires-suisses-2027-patrimoine

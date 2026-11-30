@@ -1,5 +1,6 @@
 ---
 title: "French mortgage rates near 4%: when leverage stops working, why I invest in Georgia differently"
+seoTitle: "French mortgage rates near 4%: invest in Georgia"
 description: "French mortgage rates are rising: 3.7% over 20 years, OAT above 5%. What it means for leverage, and how to invest in Georgia without relying on bank credit."
 date: 2026-11-14
 translationKey: taux-credit-immobilier-france-hausse

@@ -1,5 +1,6 @@
 ---
 title: "Crédit immobilier à près de 4 % en France : quand l'effet de levier ne joue plus, pourquoi j'investis en Géorgie autrement"
+seoTitle: "Crédit immobilier à 4 % : investir en Géorgie"
 description: "Crédit immobilier en hausse en France : 3,7 % sur 20 ans, OAT au-dessus de 5 %. Ce que ça change pour le levier, et comment investir en Géorgie sans crédit."
 date: 2026-11-14
 translationKey: taux-credit-immobilier-france-hausse

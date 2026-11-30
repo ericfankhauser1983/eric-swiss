@@ -1,7 +1,8 @@
 ---
 title: "Fiscalità immobiliare in Georgia: affitti, plusvalenze e convenzioni con la Svizzera e l’Italia"
+seoTitle: "Fiscalità immobiliare in Georgia: la guida"
 short: "La fiscalità immobiliare in Georgia"
-description: "5% sugli affitti, 0% sulla plusvalenza dopo due anni, nessuna imposta patrimoniale: come funziona la fiscalità immobiliare in Georgia e come dichiarare l’immobile in Svizzera o in Italia."
+description: "Fiscalità immobiliare in Georgia: 5% sugli affitti, 0% sulla plusvalenza dopo due anni, nessuna patrimoniale e come dichiarare l’immobile in Svizzera o Italia."
 translationKey: pilier-fiscalite
 order: 2
 updated: 2026-11-29

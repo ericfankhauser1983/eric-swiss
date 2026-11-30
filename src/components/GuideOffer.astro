@@ -7,8 +7,9 @@
  * Adresses des pages du guide : GUIDE_PAGES (src/config/site.ts).
  */
 import { path, type Lang } from '../config/site';
-interface Props { lang?: Lang; source?: string; tone?: 'sand' | 'navy' }
-const { lang = 'fr', source = '', tone = 'navy' } = Astro.props;
+interface Props { lang?: Lang; source?: string; tone?: 'sand' | 'navy'; /** true sur la page dédiée au guide : le titre devient le H1 */ main?: boolean }
+const { lang = 'fr', source = '', tone = 'navy', main = false } = Astro.props;
+const Heading = main ? 'h1' : 'h2';
 const T = {
   fr: {
     pdf: '/docs/guide-georgie-2027-k7q4m.pdf', cover: '/images/guide-cover.jpg',
@@ -65,7 +66,7 @@ const msgs = { err: T.err, fail: T.fail };
     </div>
     <div class="guide__txt reveal">
       <p class="eyebrow">{T.eyebrow}</p>
-      <h2>{T.title}</h2>
+      <Heading class="guide__h">{T.title}</Heading>
       <p class="lead">{T.lead}</p>
       <ul class="guide__list">{T.list.map((l) => <li>{l}</li>)}</ul>
       <div data-guide-body>
@@ -122,7 +123,7 @@ const msgs = { err: T.err, fail: T.fail };
   .guide--sand { background: var(--sand); }
   .guide__in { display: grid; grid-template-columns: minmax(200px, 0.8fr) 1.4fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
   .guide__cover img { width: 100%; max-width: 380px; display: block; margin: 0 auto; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(173, 142, 104, 0.35); transform: rotate(-2deg); }
-  .guide h2 { font-weight: 400; margin: 14px 0 18px; }
+  .guide__h { font-weight: 400; margin: 14px 0 18px; font-size: clamp(1.9rem, 3.6vw, 3rem); }
   .guide--navy .lead { color: var(--muted-light); }
   .guide__list { list-style: none; padding: 0; margin: 24px 0 28px; display: grid; gap: 10px; }
   .guide__list li { padding-left: 26px; position: relative; }

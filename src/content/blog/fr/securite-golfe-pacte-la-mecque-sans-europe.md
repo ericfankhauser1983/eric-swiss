@@ -1,5 +1,6 @@
 ---
 title: "Bruxelles veut « plus de pression » sur Téhéran, Riyad, Ankara et Islamabad s'organisent : la sécurité du Golfe se construit sans l'Europe"
+seoTitle: "Sécurité du Golfe : un pacte sans l’Europe"
 description: "Drone au Koweït, raffinerie touchée à Jazan : l'Europe publie des déclarations, le pacte de La Mecque s'organise. Ce que ça change pour investir, vu du Caucase."
 date: 2026-11-30
 translationKey: securite-golfe-pacte-mecque

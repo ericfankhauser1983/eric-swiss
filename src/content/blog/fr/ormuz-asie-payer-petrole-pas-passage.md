@@ -1,5 +1,6 @@
 ---
 title: "Ormuz : payer le pétrole, pas le passage. L'Asie cherche sa propre sortie de crise, l'Europe publie des communiqués"
+seoTitle: "Ormuz : l’Asie cherche sa propre sortie de crise"
 description: "Ormuz reste fermé. Pendant que l'Europe commente, l'Asie cherche une solution commerciale. Vue de Tbilissi, ce que ça change pour investir en Géorgie."
 date: 2026-11-16
 translationKey: ormuz-asie-petrole-passage

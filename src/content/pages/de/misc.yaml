@@ -1,7 +1,7 @@
 # Weitere Seiten — DE: Rechner, Termin, Blog, Impressum, Datenschutz
 simulator:
   seo:
-    title: "Investitionsrechner für Immobilien in Georgien — Barzahlung, Zahlungsplan oder Kredit"
+    title: "Investitionsrechner für Immobilien in Georgien"
     description: "Berechnen Sie Eigenkapital, Mieteinnahmen, Wertsteigerung, ROE und IRR Ihrer Immobilien-Investition in Georgien je nach Finanzierungsart."
   eyebrow: "Rechner"
   title: "Simulieren Sie Ihre Immobilien-Investition in Georgien"
@@ -23,8 +23,8 @@ contact:
 
 blog:
   seo:
-    title: "Blog — Immobilien-Investment, Georgien und Unternehmensstrategie"
-    description: "Artikel von Eric Fankhauser zu Immobilien-Investments in Georgien, Strategie und KMU-Entwicklung."
+    title: "Blog: Immobilien, Georgien und Unternehmensstrategie"
+    description: "Die Analysen von Eric Fankhauser zu Immobilien-Investments in Georgien, Firmengründung, Geopolitik im Kaukasus und Strategie für Schweizer KMU."
 
 legal:
   seo:

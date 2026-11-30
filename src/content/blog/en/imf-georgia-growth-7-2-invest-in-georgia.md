@@ -1,5 +1,6 @@
 ---
 title: "The IMF raises Georgia's growth to 7.2%: what it means for investing in Georgia"
+seoTitle: "IMF: 7.2% growth, investing in Georgia"
 description: "The IMF now expects 7.2% growth in Georgia for 2026, up from 5.3% in April. What the figures say, and what I watch closely, when investing in Georgia."
 date: 2026-11-27
 translationKey: fmi-croissance-georgie-7-2

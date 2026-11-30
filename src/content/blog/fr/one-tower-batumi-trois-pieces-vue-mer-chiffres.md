@@ -1,6 +1,7 @@
 ---
 title: "Immobilier à Batumi : comment je chiffre un trois-pièces vue mer à One Tower, du premier versement au loyer"
-description: "Immobilier à Batumi : un T3 vue mer à One Tower chiffré ligne par ligne. Plan de paiement, crédit TBC, loyers attendus et hypothèses à ne pas tenir pour acquises."
+seoTitle: "One Tower Batumi : un trois-pièces vue mer chiffré"
+description: "Immobilier à Batumi : un T3 vue mer à One Tower chiffré ligne par ligne. Plan de paiement, crédit TBC, loyers attendus et hypothèses de calcul."
 date: 2026-11-22
 translationKey: one-tower-batumi-t3-chiffres
 category: immobilier

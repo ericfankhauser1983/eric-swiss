@@ -1,5 +1,6 @@
 ---
 title: "Eine Wohnung in Tiflis kaufen: 376 Millionen Dollar Umsatz im September, was die Zahlen wirklich sagen"
+seoTitle: "Wohnung kaufen in Tiflis: die Verkaufszahlen"
 description: "Eine Wohnung in Tiflis kaufen 2026: 4245 Verkäufe und 376 Mio. $ im September (+24 %). Was die Colliers-Daten über Preise, Neubau und Ausländer sagen."
 date: 2026-11-28
 translationKey: tbilissi-ventes-septembre-2026

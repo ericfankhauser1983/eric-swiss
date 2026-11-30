@@ -1,5 +1,6 @@
 ---
 title: "Mittlerer Korridor: Während Europa über Georgien debattiert, baut Asien die Route, die durch das Land führt"
+seoTitle: "Mittlerer Korridor: die Route durch Georgien"
 description: "Gipfel in Ankara, Bahn bis zur georgischen Grenze elektrifiziert, Häfen auf Zehnjahreshoch: was der Mittlere Korridor für Investitionen in Georgien bedeutet."
 date: 2026-11-03
 translationKey: corridor-median-georgie

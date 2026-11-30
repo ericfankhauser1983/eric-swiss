@@ -1,5 +1,6 @@
 ---
 title: "Return on equity: the principle most investors don't understand"
+seoTitle: "Return on equity and leverage in real estate"
 description: "Why an apartment that yields 12% can earn 24% on your money: return on equity and leverage explained simply, with real figures from Tbilisi."
 date: 2026-11-07
 translationKey: rendement-fonds-propres-effet-de-levier

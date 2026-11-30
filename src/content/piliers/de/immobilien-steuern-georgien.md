@@ -1,7 +1,8 @@
 ---
 title: "Immobiliensteuern in Georgien: Mieten, Gewinne und Doppelbesteuerungsabkommen mit der Schweiz, Deutschland und Österreich"
+seoTitle: "Immobilien in Georgien: Besteuerung und DBA"
 short: "Immobiliensteuern in Georgien"
-description: "5 % auf Mieten, 0 % auf den Gewinn nach zwei Jahren, keine Vermögenssteuer: So funktioniert die Besteuerung von Immobilien in Georgien, und so deklarieren Sie Ihre Wohnung in Ihrem Wohnsitzland."
+description: "Immobiliensteuern in Georgien: 5 % auf Mieten, 0 % auf den Gewinn nach zwei Jahren, keine Vermögenssteuer, und so deklarieren Sie Ihre Wohnung."
 translationKey: pilier-fiscalite
 order: 2
 updated: 2026-11-29

@@ -1,5 +1,6 @@
 ---
 title: "In Georgien investieren: Was das Budget 2027 wirklich über das Land verrät (Schulden bei 31,6 % des BIP)"
+seoTitle: "Budget 2027: was es fürs Investieren in Georgien heisst"
 description: "Georgiens Budget 2027: Staatsschulden bei 31,6 % des BIP, 2,5 % Defizit, 8,4 Milliarden Lari Investitionen. Was das für Investitionen in Georgien heisst."
 date: 2026-11-12
 translationKey: budget-2027-georgie-investir

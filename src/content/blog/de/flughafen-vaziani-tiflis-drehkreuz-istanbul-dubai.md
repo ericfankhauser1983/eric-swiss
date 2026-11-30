@@ -1,5 +1,6 @@
 ---
 title: "Neuer Flughafen Tiflis in Vaziani: Was mich Istanbul und Dubai über die Zukunft Georgiens lehren"
+seoTitle: "Neuer Flughafen Tiflis in Vaziani: das Drehkreuz"
 description: "Vaziani soll 20 Millionen Passagiere abfertigen. Was Istanbul und Dubai ihre Drehkreuze brachten und was das für Investitionen in Georgien bedeutet."
 date: 2026-11-20
 translationKey: aeroport-vaziani-tbilissi-hub

@@ -1,7 +1,8 @@
 ---
 title: "Batumi oder Tiflis: Wo in georgische Immobilien investieren?"
+seoTitle: "Batumi oder Tiflis: wo in Georgien investieren?"
 short: "Batumi oder Tiflis: wo investieren?"
-description: "Mietrendite, Wertsteigerung, Quartiere, Art der Vermietung, Investorenprofil: der vollständige Vergleich zwischen Batumi und Tiflis, um zu entscheiden, wo Sie in Georgien kaufen."
+description: "Batumi oder Tiflis? Mietrendite, Wertsteigerung, Quartiere und Art der Vermietung: der vollständige Vergleich, um zu entscheiden, wo Sie investieren."
 translationKey: pilier-villes
 order: 4
 updated: 2026-11-29

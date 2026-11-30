@@ -1,5 +1,6 @@
 ---
 title: "Der IWF hebt Georgiens Wachstum auf 7,2 %: Was das fürs Investieren in Georgien bedeutet"
+seoTitle: "IWF: 7,2 % Wachstum, in Georgien investieren"
 description: "Der IWF erwartet für Georgien 2026 nun 7,2 % Wachstum, nach 5,3 % im April. Was die Zahlen sagen und was ich beim Investieren in Georgien im Blick behalte."
 date: 2026-11-27
 translationKey: fmi-croissance-georgie-7-2

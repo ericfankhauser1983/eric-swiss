@@ -1,5 +1,6 @@
 ---
 title: "Corridor médian : pendant que l'Europe débat de la Géorgie, l'Asie construit la route qui la traverse"
+seoTitle: "Corridor médian : la route qui traverse la Géorgie"
 description: "Sommet d'Ankara, rail électrifié jusqu'à la frontière géorgienne, ports au plus haut depuis dix ans : ce que le corridor médian change pour investir en Géorgie."
 date: 2026-11-03
 translationKey: corridor-median-georgie

@@ -1,7 +1,8 @@
 ---
 title: "Créer une société en Géorgie : statuts, fiscalité et démarches pour un entrepreneur étranger"
+seoTitle: "Créer une société en Géorgie : le guide complet"
 short: "Créer une société en Géorgie"
-description: "LLC au modèle estonien, entrepreneur individuel à 1 % du chiffre d'affaires, création en un jour, compte bancaire, substance : le guide pour créer et piloter une société en Géorgie depuis la Suisse, la France ou la Belgique."
+description: "Créer une société en Géorgie depuis la Suisse, la France ou la Belgique : LLC au modèle estonien, statut à 1 %, création en un jour, banque et substance."
 translationKey: pilier-societe
 order: 3
 updated: 2026-11-29

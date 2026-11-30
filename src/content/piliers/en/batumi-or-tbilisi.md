@@ -1,7 +1,8 @@
 ---
 title: "Batumi or Tbilisi: where to invest in Georgian real estate?"
+seoTitle: "Batumi or Tbilisi: where to invest in Georgia?"
 short: "Batumi or Tbilisi: where to invest?"
-description: "Rental yield, capital growth, districts, type of letting, investor profile: the complete comparison between Batumi and Tbilisi to choose where to buy in Georgia."
+description: "Batumi or Tbilisi? Rental yield, capital growth, districts and type of letting: the complete comparison to choose where to invest in Georgia."
 translationKey: pilier-villes
 order: 4
 updated: 2026-11-29

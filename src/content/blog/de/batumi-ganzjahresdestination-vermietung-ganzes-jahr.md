@@ -1,5 +1,6 @@
 ---
 title: "Immobilien in Batumi: zum 4. Mal «Ganzjahresdestination» Europas, was das für die Vermietung über das ganze Jahr bedeutet"
+seoTitle: "Immobilien Batumi: ganzjährig vermieten"
 description: "Immobilien in Batumi: zum 4. Mal beste Ganzjahresdestination Europas. Besucherzahlen, Saisonalität der Mieten und wie man 12 Monate im Jahr vermietet."
 date: 2026-11-25
 translationKey: batumi-toutes-saisons-location

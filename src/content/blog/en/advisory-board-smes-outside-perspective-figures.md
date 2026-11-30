@@ -1,5 +1,6 @@
 ---
 title: "Advisory board for SMEs: what an outside perspective really changes, backed by figures"
+seoTitle: "Advisory board for SMEs: the value, in figures"
 description: "+67% sales growth within three years of creating an advisory board, according to a BDC study. What an outside view brings to SMEs, and how to use it well."
 date: 2026-11-19
 translationKey: advisory-board-pme-eclairage-externe

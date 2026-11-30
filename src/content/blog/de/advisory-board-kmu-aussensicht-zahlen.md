@@ -1,5 +1,6 @@
 ---
 title: "Advisory Board für KMU: Was die Aussensicht wirklich bewirkt, mit Zahlen belegt"
+seoTitle: "Advisory Board für KMU: was die Aussensicht bringt"
 description: "+67 % Umsatz in drei Jahren nach der Gründung eines Advisory Boards, so eine BDC-Studie. Was eine Aussensicht KMU bringt und wie man sie richtig nutzt."
 date: 2026-11-19
 translationKey: advisory-board-pme-eclairage-externe

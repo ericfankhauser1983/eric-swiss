@@ -1,5 +1,6 @@
 ---
 title: "Batumi real estate: named Europe's 'all-season' destination for the 4th time, what it means for renting year-round"
+seoTitle: "Batumi real estate: renting all year round"
 description: "Batumi real estate: named Europe's leading all-season destination for the 4th year. Visitor numbers, rental seasonality and how to let a flat 12 months a year."
 date: 2026-11-25
 translationKey: batumi-toutes-saisons-location

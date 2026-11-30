@@ -1,5 +1,6 @@
 ---
 title: "Mittlerer Korridor: 30 Millionen Tonnen bis 2029, die Region baut, was Shenzhen nicht verspricht"
+seoTitle: "Mittlerer Korridor: 30 Mio. Tonnen bis 2029"
 description: "In Shenzhen sprachen Trump, Xi und Putin über Energie, kein Wort zum Iran. Tiflis, Baku und Astana treiben den Mittleren Korridor voran. Was das bedeutet."
 date: 2026-11-26
 translationKey: corridor-median-30-millions-tonnes-2029

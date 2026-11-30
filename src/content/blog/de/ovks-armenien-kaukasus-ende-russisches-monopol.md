@@ -1,6 +1,7 @@
 ---
 title: "Die OVKS entzieht Armenien das Stimmrecht: Europa sieht eine Wende zur EU, der Kaukasus das Ende des russischen Monopols"
-description: "Am 11. November setzte die OVKS Armeniens Stimmrecht aus. Aus Tiflis gesehen kein Seitenwechsel, sondern ein Kaukasus mit vielen Partnern, eine Chance für Georgien."
+seoTitle: "OVKS und Armenien: Ende des russischen Monopols"
+description: "Am 11. November setzte die OVKS Armeniens Stimmrecht aus. Aus Tiflis gesehen kein Seitenwechsel, sondern ein Kaukasus mit vielen Partnern: Chance für Georgien."
 date: 2026-11-13
 translationKey: otsc-armenie-caucase
 category: geopolitique

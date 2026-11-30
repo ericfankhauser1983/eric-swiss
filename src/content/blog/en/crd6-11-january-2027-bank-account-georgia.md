@@ -1,5 +1,6 @@
 ---
 title: "11 January 2027: what the CRD6 directive really changes for your bank account in Georgia"
+seoTitle: "CRD6 from 11 January 2027: bank accounts in Georgia"
 description: "From 11 January 2027, non-EU banks can no longer solicit Europeans. Opening a bank account in Georgia is still possible: here is how the rules work."
 date: 2026-11-05
 translationKey: crd6-compte-bancaire-georgie

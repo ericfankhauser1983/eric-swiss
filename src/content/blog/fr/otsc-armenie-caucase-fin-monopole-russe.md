@@ -1,5 +1,6 @@
 ---
 title: "L'OTSC retire son droit de vote à l'Arménie : l'Europe y voit un virage pro-UE, le Caucase y lit la fin du monopole russe"
+seoTitle: "OTSC et Arménie : la fin du monopole russe"
 description: "Le 11 novembre, l'OTSC a suspendu le vote de l'Arménie. Vue de Tbilissi, ce n'est pas un basculement vers l'Ouest, mais un Caucase à plusieurs partenaires."
 date: 2026-11-13
 translationKey: otsc-armenie-caucase

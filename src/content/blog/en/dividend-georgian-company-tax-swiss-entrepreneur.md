@@ -1,5 +1,6 @@
 ---
 title: "Paying yourself a dividend from your Georgian company: what a Swiss entrepreneur should know before year-end"
+seoTitle: "Dividends from a Georgian company: the tax rules"
 description: "Business taxation in Georgia: 15% on distributed profit, 5% withholding on dividends. Dividend, salary or reinvestment: how I run the numbers with clients."
 date: 2026-11-29
 translationKey: dividende-societe-georgie

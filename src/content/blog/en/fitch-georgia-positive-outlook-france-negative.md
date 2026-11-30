@@ -1,5 +1,6 @@
 ---
 title: "Fitch raises Georgia's outlook the day it cuts France's: what the BB rating changes for investing in Georgia"
+seoTitle: "Fitch: positive outlook for Georgia’s BB rating"
 description: "On 30 October, Fitch moved Georgia to a positive outlook and France to negative. What it changes for investing in Georgia: reserves, growth, credit, currency."
 date: 2026-11-15
 translationKey: fitch-georgie-perspective-positive

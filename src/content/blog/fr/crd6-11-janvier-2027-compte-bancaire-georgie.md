@@ -1,10 +1,20 @@
 ---
 title: "11 janvier 2027 : ce que la directive CRD6 change vraiment pour votre compte bancaire en Géorgie"
+seoTitle: "CRD6 au 11 janvier 2027 : compte bancaire en Géorgie"
 description: "Dès le 11 janvier 2027, les banques hors UE ne pourront plus démarcher les Européens. Un compte bancaire en Géorgie reste possible : voici les règles."
 date: 2026-11-05
 translationKey: crd6-compte-bancaire-georgie
 category: immobilier
 tags: ["Géorgie", "Banque", "CRD6", "Patrimoine", "Réglementation UE"]
+faq:
+  - q: "Peut-on encore ouvrir un compte bancaire en Géorgie après le 11 janvier 2027 ?"
+    a: "Oui. La directive CRD6 impose une obligation aux banques établies hors de l'Union, pas aux particuliers. Si vous contactez vous-même une banque géorgienne, elle peut vous ouvrir un compte : c'est l'exception de sollicitation inversée."
+  - q: "Les virements vers la Géorgie sont-ils concernés par CRD6 ?"
+    a: "Non. Les services de paiement et les transferts internationaux relèvent d'autres régimes. Vous pouvez toujours payer un promoteur à Tbilissi ou à Batumi depuis votre banque européenne."
+  - q: "Mon compte géorgien existant est-il touché ?"
+    a: "Un compte ou un crédit signé avant le 11 juillet 2026 n'est pas touché, tant qu'il n'est pas modifié de façon substantielle (prolongation, tirage supplémentaire ou changement de nature)."
+  - q: "Un résident suisse est-il concerné ?"
+    a: "Non. La Suisse ne fait pas partie de l'Union européenne : un résident suisse n'est pas visé par l'article 21 quater de la directive."
 draft: false
 ---
 

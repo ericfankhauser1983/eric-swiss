@@ -1,5 +1,6 @@
 ---
 title: "Eine Firma in Georgien im Alltag führen: der Steuerkalender, den ein Schweizer Unternehmer kennen muss"
+seoTitle: "Firma in Georgien führen: der Steuerkalender"
 description: "Unternehmenssteuern in Georgien im Alltag: Erklärungen am 15., MWST, Löhne, Liegenschaftssteuer, Jahresabschluss. Der Kalender und die häufigsten Fehler."
 date: 2026-11-23
 translationKey: gerer-societe-georgie-calendrier-fiscal

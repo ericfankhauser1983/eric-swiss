@@ -1,7 +1,7 @@
 # Secondary pages — EN: simulator, booking, blog, legal notice, privacy
 simulator:
   seo:
-    title: "Georgia real estate investment simulator — cash, payment plan or bank loan"
+    title: "Georgia real estate investment simulator"
     description: "Calculate the capital required, rental income, capital gain, ROE and IRR of your real estate investment in Georgia depending on the financing option."
   eyebrow: "Simulator"
   title: "Simulate your real estate investment in Georgia"
@@ -23,8 +23,8 @@ contact:
 
 blog:
   seo:
-    title: "Blog — Real estate investment, Georgia and business strategy"
-    description: "Articles by Eric Fankhauser on real estate investment in Georgia, strategy and SME growth."
+    title: "Blog: real estate, Georgia and business strategy"
+    description: "Eric Fankhauser’s analysis of real estate investment in Georgia, company formation, the geopolitics of the Caucasus and strategy for SMEs."
 
 legal:
   seo:

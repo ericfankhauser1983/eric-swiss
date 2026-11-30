@@ -1,7 +1,8 @@
 ---
 title: "Setting up a company in Georgia: structures, taxation and steps for a foreign entrepreneur"
+seoTitle: "Setting up a company in Georgia: the guide"
 short: "Setting up a company in Georgia"
-description: "Estonian-model LLC, individual entrepreneur at 1% of turnover, registration in one day, bank account, substance: the guide to setting up and running a company in Georgia from Switzerland or anywhere in Europe."
+description: "Setting up a company in Georgia from Switzerland or Europe: Estonian-model LLC, 1% small business status, one-day registration, bank account and substance."
 translationKey: pilier-societe
 order: 3
 updated: 2026-11-29

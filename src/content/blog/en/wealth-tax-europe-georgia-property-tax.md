@@ -1,6 +1,7 @@
 ---
-title: "Wealth tax: Europe is bringing back the tax on assets, and why property tax in Georgia matters even more"
-description: "Hungary, the Netherlands, the European Parliament: the wealth tax is back in Europe. What it costs a rental property, and how property tax in Georgia compares."
+title: "Wealth tax: Europe is bringing back the tax on assets, and why real estate taxation in Georgia matters even more"
+seoTitle: "Wealth tax in Europe and real estate in Georgia"
+description: "Hungary, the Netherlands, the EU Parliament: the wealth tax is back in Europe. What it costs a rental property, and how Georgia taxes real estate."
 date: 2026-11-24
 translationKey: impot-fortune-europe-georgie
 category: immobilier

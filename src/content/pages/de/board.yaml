@@ -1,7 +1,7 @@
 # Advisory Board — DE
 seo:
-  title: "Advisory Board für Schweizer KMU — ein Expertengremium für CHF 2’500 pro Monat"
-  description: "The Advisory Board gibt Schweizer KMU-Unternehmern Zugang zu einem Expertengremium: jährliche Standortbestimmung und 4 Strategiesitzungen pro Jahr, für CHF 2’500 pro Monat."
+  title: "Advisory Board: externe Berater für Schweizer KMU"
+  description: "Externe Berater für Ihr KMU: The Advisory Board bietet ein Expertengremium, eine jährliche Standortbestimmung und 4 Strategiesitzungen für CHF 2’500/Monat."
 
 hero:
   eyebrow: "Advisory Board"
@@ -54,5 +54,18 @@ panel:
 booking:
   title: "Ist Ihr Unternehmen bereit? Sprechen wir darüber"
   text: "Buchen Sie ein Gespräch, um es zu besprechen und zu prüfen, ob in Ihrer Branche noch ein Platz frei ist."
+
+faq:
+  eyebrow: "Häufige Fragen"
+  title: "Externe Berater für KMU: Ihre Fragen zum Advisory Board"
+  items:
+    - q: "Was ist ein Advisory Board für ein KMU?"
+      a: "Ein Gremium externer Berater, das den Unternehmer bei strategischen Entscheidungen begleitet, ohne den Formalismus und die Kosten eines erweiterten Verwaltungsrats. Es bringt eine Aussensicht in sechs Bereichen: Strategie, Markt, HR und Mindset, Finanzen, operative Effizienz und Technologie."
+    - q: "Was kostet ein externer Berater für mein KMU mit The Advisory Board?"
+      a: "CHF 2’500 pro Monat bei einer Laufzeit von 12 Monaten. Darin enthalten sind eine jährliche Standortbestimmung, um den Bedarf zu beurteilen und die Strategie anzupassen, sowie 4 Advisory-Board-Sitzungen pro Jahr."
+    - q: "Wie laufen die Sitzungen ab?"
+      a: "Die Sitzungen finden per Videokonferenz statt, mit einem Expertenpanel, das auf Ihr Unternehmen und seine Herausforderungen abgestimmt ist."
+    - q: "Wie viele Unternehmen begleiten Sie?"
+      a: "Die Plätze sind auf 7 Unternehmen begrenzt, mit nur einem Unternehmen pro Branche."
 
 teamTitle: "Der Verwaltungsrat, den Ihr KMU noch nicht hat"

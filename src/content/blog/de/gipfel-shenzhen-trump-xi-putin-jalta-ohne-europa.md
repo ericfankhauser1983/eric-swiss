@@ -1,5 +1,6 @@
 ---
 title: "Trump, Xi und Putin in Shenzhen: ein «Jalta» ohne Europa, und ein Schweigen zum Iran, das der Kaukasus und der Golf genau gehört haben"
+seoTitle: "Gipfel in Shenzhen: ein «Jalta» ohne Europa"
 description: "Erster Dreiergipfel Trump–Xi–Putin in Shenzhen, ohne Europa und ohne ein Wort zum Iran. Aus Tiflis gesehen: was das für Investitionen in Georgien heisst."
 date: 2026-11-21
 translationKey: sommet-shenzhen-trump-xi-poutine
