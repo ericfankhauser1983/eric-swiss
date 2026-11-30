@@ -5,7 +5,7 @@ date: 2026-11-30
 translationKey: securite-golfe-pacte-mecque
 category: geopolitique
 tags: ["Golf", "Iran", "Türkei", "Saudi-Arabien", "Pakistan", "Georgien"]
-draft: true
+draft: false
 ---
 
 Am Donnerstag, 26. November, wurden in Kuwait zwei italienische Techniker von Rheinmetall Italia durch einen Drohnenangriff getötet, während sie ein Luftabwehrsystem warteten. Das kuwaitische Verteidigungsministerium sprach von einem iranischen Angriff. Teheran bestritt jede Operation in der Region. Am selben Tag tötete ein den Huthis zugeschriebener Angriff einen Arbeiter in der saudischen Raffinerie Jazan und erzwang die vorübergehende Abschaltung eines Teils der Anlage.

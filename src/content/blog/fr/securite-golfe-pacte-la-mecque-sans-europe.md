@@ -5,7 +5,7 @@ date: 2026-11-30
 translationKey: securite-golfe-pacte-mecque
 category: geopolitique
 tags: ["Golfe", "Iran", "Turquie", "Arabie saoudite", "Pakistan", "Géorgie"]
-draft: true
+draft: false
 ---
 
 Jeudi 26 novembre, deux techniciens italiens de Rheinmetall Italia ont été tués au Koweït par une attaque de drone, alors qu'ils assuraient la maintenance d'un système de défense aérienne. Le ministère koweïtien de la Défense parle d'une attaque iranienne. Téhéran dément toute opération dans la région. Le même jour, une frappe attribuée aux Houthis a tué un ouvrier dans la raffinerie saoudienne de Jazan et forcé l'arrêt temporaire d'une partie des installations.

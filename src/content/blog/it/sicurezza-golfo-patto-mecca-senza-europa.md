@@ -5,7 +5,7 @@ date: 2026-11-30
 translationKey: securite-golfe-pacte-mecque
 category: geopolitique
 tags: ["Golfo", "Iran", "Turchia", "Arabia Saudita", "Pakistan", "Georgia"]
-draft: true
+draft: false
 ---
 
 Giovedì 26 novembre due tecnici italiani di Rheinmetall Italia sono stati uccisi in Kuwait da un attacco di drone, mentre facevano la manutenzione di un sistema di difesa aerea. Il ministero della Difesa kuwaitiano parla di un attacco iraniano. Teheran smentisce qualsiasi operazione nella regione. Lo stesso giorno un attacco attribuito agli Houthi ha ucciso un operaio nella raffineria saudita di Jazan e ha costretto a fermare temporaneamente una parte degli impianti.
