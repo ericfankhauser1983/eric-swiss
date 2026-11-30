@@ -115,7 +115,8 @@ const photo: Record<string, string> = { invest: PHOTOS.invest, consulting: PHOTO
   .stats strong { display: block; font-family: var(--f-title); font-weight: 400; font-size: clamp(1.5rem, 2.6vw, 2.1rem); color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 6px; }
   .stats span { display: block; font-size: 0.82rem; line-height: 1.45; color: var(--muted-light); }
   @media (max-width: 560px) { .stats { grid-template-columns: 1fr; gap: 14px; } .stats li { display: grid; grid-template-columns: 7.5rem 1fr; align-items: baseline; gap: 12px; } .stats strong { margin: 0; } }
-  .paths__head { max-width: 860px; margin-bottom: clamp(36px, 5vw, 64px); }
+  .paths__head { margin-bottom: clamp(36px, 5vw, 64px); }
+  .paths__head > * { max-width: 860px; }
   .paths__head h2 { margin: 0 0 18px; }
   .paths__head .lead { color: var(--muted); margin: 0; }
   .intro__photo { max-width: 440px; justify-self: end; width: 100%; }
