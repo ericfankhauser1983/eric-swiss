@@ -6,7 +6,7 @@ translationKey: tourisme-georgie-record-t3-2026
 category: immobilier
 tags: ["In Georgien investieren", "Vermietung in Batumi", "Tiflis", "Tourismus", "Mietrendite"]
 source: "https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions"
-draft: true
+draft: false
 ---
 
 Von Juli bis September 2026 zählte Georgien 2 131 908 touristische Aufenthalte mit mindestens einer Übernachtung. Das sind 4,7 % mehr als ein Jahr zuvor und das beste je erfasste Quartal, laut der nationalen Tourismusbehörde, Zahlen aufgegriffen von [FFI](https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions). Der Rekord macht eine gute Schlagzeile. Doch wer **in Georgien investieren** und eine Wohnung in Batumi oder Tiflis vermieten will, sollte auf andere Zahlen schauen: wie lange die Gäste bleiben, woher sie kommen und wie viel sie ausgeben.

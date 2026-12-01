@@ -6,7 +6,7 @@ translationKey: tourisme-georgie-record-t3-2026
 category: immobilier
 tags: ["Investire in Georgia", "Affitto a Batumi", "Tbilisi", "Turismo", "Rendimento locativo"]
 source: "https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions"
-draft: true
+draft: false
 ---
 
 Da luglio a settembre 2026 la Georgia ha accolto 2.131.908 soggiorni turistici con almeno un pernottamento. È il 4,7% in più rispetto a un anno prima e il miglior trimestre mai registrato, secondo l'Amministrazione nazionale del turismo, dati ripresi da [FFI](https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions). Il record fa un bel titolo. Ma per chi vuole **investire in Georgia** e affittare un appartamento a Batumi o a Tbilisi, non è il dato più importante. Conta quanto tempo restano i visitatori, da dove vengono e quanto spendono.
