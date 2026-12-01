@@ -53,7 +53,7 @@ Due osservazioni per leggere questa tabella.
 
 **Il tasso nominale e il tasso effettivo non sono la stessa cosa.** Il tasso effettivo include i costi. È quello da confrontare tra una banca e l'altra.
 
-**Per un non residente, contate piuttosto su 10 anni.** Le durate di 20 anni riguardano soprattutto i prestiti in lari. In euro o in dollari, diverse banche si fermano a 10 anni, ed è la durata che FFI osserva più spesso per i clienti stranieri. Su un immobile che produce affitti, 10 anni bastano ampiamente, come si vedrà nell'esempio più sotto.
+**I mutui arrivano fino a 20 anni.** È la durata massima offerta da Bank of Georgia, TBC e Basisbank, anche agli investitori stranieri. Alcune banche limitano a 10 anni i prestiti in valuta estera: conviene quindi confrontare. Più lunga è la durata, più bassa è la rata, e più facilmente l'affitto la copre.
 
 Per mettere questi tassi in prospettiva: la Banca nazionale della Georgia ha fissato il tasso di riferimento all'[8,25%](https://nbg.gov.ge/en/monetary-policy/committee-decisions?mid=948). Un'economia che cresce di oltre il 7% all'anno, secondo le previsioni del FMI, non ha tassi a zero. Per questo il calcolo deve sempre partire dall'affitto, non dal tasso.
 
@@ -108,7 +108,7 @@ Riprendiamo l'esempio del [mio articolo sul cash flow](/it/blog/cash-flow-immobi
 
 **Opzione A: contanti.** Versate 60.000 $. Incassate 7.215 $, cioè il **12% netto** sul vostro denaro.
 
-**Opzione B: mutuo con il 20% di anticipo.** Versate 12.000 $ e prendete in prestito 48.000 $ su 10 anni all'8% (ipotesi vicina ai tassi in dollari e in euro della tabella).
+**Opzione B: mutuo con il 20% di anticipo.** Versate 12.000 $ e prendete in prestito 48.000 $ su 10 anni all'8% (ipotesi vicina ai tassi in dollari e in euro della tabella). Su 20 anni la rata scende a circa 400 $, cioè circa 4.820 $ all'anno: dopo la rata resterebbero così circa 2.400 $ di affitti netti all'anno.
 
 - Rata: circa 582 $, cioè 6.988 $ all'anno
 - Gli affitti netti coprono tutta la rata, con circa **230 $ di avanzo all'anno**

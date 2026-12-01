@@ -53,7 +53,7 @@ Deux remarques pour lire ce tableau.
 
 **Le taux nominal et le taux effectif ne sont pas la même chose.** Le taux effectif inclut les frais. C'est lui qu'il faut comparer d'une banque à l'autre.
 
-**Pour un non-résident, comptez plutôt sur 10 ans.** Les durées de 20 ans concernent surtout les prêts en lari. En euros ou en dollars, plusieurs banques plafonnent à 10 ans, et c'est la durée que FFI observe le plus souvent pour ses clients étrangers. Sur un bien qui produit des loyers, 10 ans restent largement suffisants, comme on le verra dans l'exemple plus bas.
+**Les prêts vont jusqu'à 20 ans.** C'est la durée maximale proposée par Bank of Georgia, TBC et Basisbank, y compris aux investisseurs étrangers. Certaines banques limitent les prêts en devises à 10 ans : il vaut donc la peine de comparer. Plus la durée est longue, plus la mensualité est basse, et plus le loyer la couvre facilement.
 
 Pour mettre ces taux en perspective : la Banque nationale de Géorgie a fixé son taux directeur à [8,25 %](https://nbg.gov.ge/en/monetary-policy/committee-decisions?mid=948). Une économie qui croît de plus de 7 % par an, comme je l'expliquais dans [mon article sur la prévision du FMI](/fr/blog/fmi-croissance-georgie-7-2-investir-en-georgie/), n'a pas des taux à zéro. C'est pourquoi le calcul doit toujours partir du loyer, pas du taux.
 
@@ -108,7 +108,7 @@ Reprenons l'exemple de [mon article sur le cash flow](/fr/blog/cash-flow-immobil
 
 **Option A : comptant.** Vous apportez 60 000 $. Vous encaissez 7 215 $, soit **12 % net** sur votre argent.
 
-**Option B : crédit avec 20 % d'apport.** Vous apportez 12 000 $ et empruntez 48 000 $ sur 10 ans, à 8 % (hypothèse proche des taux en dollars et en euros du tableau).
+**Option B : crédit avec 20 % d'apport.** Vous apportez 12 000 $ et empruntez 48 000 $ sur 10 ans, à 8 % (hypothèse proche des taux en dollars et en euros du tableau). Sur 20 ans, la mensualité tombe à environ 400 $, soit environ 4 820 $ par an : il resterait alors environ 2 400 $ de loyers nets par an après la mensualité.
 
 - Mensualité : environ 582 $, soit 6 988 $ par an
 - Les loyers nets couvrent toute la mensualité, avec environ **230 $ de reste par an**

@@ -53,7 +53,7 @@ Zwei Hinweise zum Lesen dieser Tabelle.
 
 **Nominalzins und Effektivzins sind nicht dasselbe.** Der Effektivzins enthält die Gebühren. Nur ihn sollten Sie zwischen Banken vergleichen.
 
-**Als Nichtansässiger rechnen Sie besser mit 10 Jahren.** Die 20-jährigen Laufzeiten gelten vor allem für Kredite in Lari. In Euro oder Dollar begrenzen mehrere Banken auf 10 Jahre, und diese Laufzeit sieht FFI bei ausländischen Kunden am häufigsten. Bei einer Wohnung, die Miete abwirft, reichen 10 Jahre locker, wie das Beispiel weiter unten zeigt.
+**Kredite laufen bis zu 20 Jahre.** Das ist die maximale Laufzeit bei Bank of Georgia, TBC und Basisbank, auch für ausländische Investoren. Einige Banken begrenzen Kredite in Fremdwährung auf 10 Jahre, ein Vergleich lohnt sich also. Je länger die Laufzeit, desto tiefer die Monatsrate und desto leichter deckt die Miete sie.
 
 Zur Einordnung: Die Nationalbank Georgiens hat ihren Leitzins auf [8,25 %](https://nbg.gov.ge/en/monetary-policy/committee-decisions?mid=948) festgelegt. Eine Wirtschaft, die jedes Jahr um mehr als 7 % wächst, wie ich in [meinem Artikel zur IWF-Prognose](/de/blog/iwf-wachstum-georgien-7-2-in-georgien-investieren/) erklärt habe, hat keine Nullzinsen. Darum muss die Rechnung immer bei der Miete beginnen, nicht beim Zins.
 
@@ -108,7 +108,7 @@ Nehmen wir das Beispiel aus [meinem Artikel zum Cashflow](/de/blog/cashflow-immo
 
 **Option A: bar.** Sie bringen 60'000 $ ein. Sie erhalten 7'215 $, also **12 % netto** auf Ihr Geld.
 
-**Option B: Kredit mit 20 % Eigenkapital.** Sie bringen 12'000 $ ein und leihen 48'000 $ über 10 Jahre zu 8 % (eine Annahme nahe an den Dollar- und Euro-Zinsen der Tabelle).
+**Option B: Kredit mit 20 % Eigenkapital.** Sie bringen 12'000 $ ein und leihen 48'000 $ über 10 Jahre zu 8 % (eine Annahme nahe an den Dollar- und Euro-Zinsen der Tabelle). Über 20 Jahre sinkt die Monatsrate auf etwa 400 $, also rund 4'820 $ pro Jahr: Nach der Rate blieben dann etwa 2'400 $ Nettomiete pro Jahr übrig.
 
 - Monatsrate: rund 582 $, also 6'988 $ pro Jahr
 - Die Nettomieten decken die ganze Rate, mit rund **230 $ Überschuss pro Jahr**

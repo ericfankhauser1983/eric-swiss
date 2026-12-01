@@ -53,7 +53,7 @@ Two notes on reading this table.
 
 **The nominal rate and the effective rate are not the same thing.** The effective rate includes fees. That is the one to compare between banks.
 
-**As a non-resident, plan on 10 years.** The 20-year terms mainly apply to lari loans. In euros or dollars, several banks cap the term at 10 years, and that is the term FFI sees most often for its foreign clients. On a property that produces rent, 10 years is more than enough, as the example below shows.
+**Loans run up to 20 years.** That is the maximum term offered by Bank of Georgia, TBC and Basisbank, including to foreign investors. Some banks cap foreign-currency loans at 10 years, so it pays to compare. The longer the term, the lower the monthly payment, and the more easily the rent covers it.
 
 To put these rates in perspective: the National Bank of Georgia has set its policy rate at [8.25%](https://nbg.gov.ge/en/monetary-policy/committee-decisions?mid=948). An economy growing by more than 7% a year, as I explained in [my article on the IMF forecast](/en/blog/imf-georgia-growth-7-2-invest-in-georgia/), does not have zero rates. That is why the calculation must always start from the rent, not from the rate.
 
@@ -108,7 +108,7 @@ Let's take the example from [my article on cash flow](/en/blog/real-estate-cash-
 
 **Option A: cash.** You put in $60,000. You collect $7,215, i.e. **12% net** on your money.
 
-**Option B: loan with 20% down.** You put in $12,000 and borrow $48,000 over 10 years at 8% (an assumption close to the dollar and euro rates in the table).
+**Option B: loan with 20% down.** You put in $12,000 and borrow $48,000 over 10 years at 8% (an assumption close to the dollar and euro rates in the table). Over 20 years, the monthly payment drops to about $400, or roughly $4,820 a year: you would then keep about $2,400 of net rent a year after the payment.
 
 - Monthly payment: about $582, i.e. $6,988 per year
 - Net rent covers the entire payment, with about **$230 left over per year**
