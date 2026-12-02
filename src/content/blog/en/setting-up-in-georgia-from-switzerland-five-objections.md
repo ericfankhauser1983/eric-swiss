@@ -5,7 +5,7 @@ date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Georgia", "Setting up in Georgia", "Switzerland", "Company formation in Georgia", "SMEs"]
-draft: true
+draft: false
 ---
 
 When a Swiss entrepreneur talks to me about **setting up in Georgia from Switzerland**, the conversation almost always follows the same path. First comes curiosity, then a series of objections. They are legitimate. I had them too before I moved to Tbilisi.

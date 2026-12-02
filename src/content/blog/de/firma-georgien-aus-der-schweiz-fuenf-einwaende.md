@@ -5,7 +5,7 @@ date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Georgien", "In Georgien Fuss fassen", "Schweiz", "Firmengründung in Georgien", "KMU"]
-draft: true
+draft: false
 ---
 
 Wenn ein Schweizer Unternehmer mit mir darüber spricht, **von der Schweiz aus in Georgien Fuss zu fassen**, verläuft das Gespräch fast immer gleich. Zuerst kommt die Neugier, dann eine Reihe von Einwänden. Sie sind berechtigt. Ich hatte sie auch, bevor ich nach Tiflis gezogen bin.

@@ -5,7 +5,7 @@ date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Georgia", "Insediarsi in Georgia", "Svizzera", "Aprire una società in Georgia", "PMI"]
-draft: true
+draft: false
 ---
 
 Quando un imprenditore svizzero mi parla di **aprire una società in Georgia dalla Svizzera**, la conversazione segue quasi sempre lo stesso percorso. Prima arriva la curiosità, poi una serie di obiezioni. Sono legittime. Le avevo anch'io prima di trasferirmi a Tbilisi.

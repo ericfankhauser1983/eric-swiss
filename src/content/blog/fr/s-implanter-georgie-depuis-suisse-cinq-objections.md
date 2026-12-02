@@ -5,7 +5,7 @@ date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Géorgie", "S'implanter en Géorgie", "Suisse", "Créer une société en Géorgie", "PME"]
-draft: true
+draft: false
 ---
 
 Quand un entrepreneur suisse me parle de **s'implanter en Géorgie depuis la Suisse**, la conversation suit presque toujours le même chemin. Il y a d'abord de la curiosité, puis une série d'objections. Elles sont légitimes. Je les ai eues moi aussi avant de m'installer à Tbilissi.
