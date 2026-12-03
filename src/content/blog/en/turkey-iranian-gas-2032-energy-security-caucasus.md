@@ -5,7 +5,7 @@ date: 2026-12-03
 translationKey: turquie-gaz-iran-2032
 category: geopolitique
 tags: ["Turkey", "Iran", "Gas", "Caucasus", "Middle Corridor", "Georgia"]
-draft: true
+draft: false
 ---
 
 On 27 November, Bloomberg reported a piece of news that went almost unnoticed in Europe. Turkey has reportedly extended its contract to buy Iranian gas until 2032. It did so in the middle of a war, days after new US sanctions against Tehran, and while being a NATO member.

@@ -5,7 +5,7 @@ date: 2026-12-03
 translationKey: turquie-gaz-iran-2032
 category: geopolitique
 tags: ["Türkei", "Iran", "Gas", "Kaukasus", "Mittlerer Korridor", "Georgien"]
-draft: true
+draft: false
 ---
 
 Am 27. November meldete Bloomberg eine Nachricht, die in Europa fast unbemerkt blieb. Die Türkei soll ihren Vertrag über den Kauf von iranischem Gas bis 2032 verlängert haben. Und das mitten im Krieg, wenige Tage nach neuen US-Sanktionen gegen Teheran, als NATO-Mitglied.
