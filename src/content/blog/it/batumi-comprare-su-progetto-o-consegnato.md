@@ -6,7 +6,7 @@ translationKey: batumi-sur-plan-ou-livre
 category: immobilier
 tags: ["Georgia", "Immobili Batumi", "Investire in Georgia", "Su progetto", "Rendimento locativo"]
 source: "https://www.francefinance.ae/articles-blog/batumi-acheter-sur-plan-ou-appartement-livre"
-draft: true
+draft: false
 ---
 
 È la domanda che mi fanno più spesso quando si parla di **immobili a Batumi**: conviene comprare su progetto o un appartamento già consegnato? Entrambi i campi hanno i loro argomenti, e ognuno crede di avere ragione. Per me, la risposta giusta non dipende dal mercato. Dipende da cosa vi aspettate dal vostro denaro.

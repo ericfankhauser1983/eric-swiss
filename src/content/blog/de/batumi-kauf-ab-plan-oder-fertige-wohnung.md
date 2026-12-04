@@ -6,7 +6,7 @@ translationKey: batumi-sur-plan-ou-livre
 category: immobilier
 tags: ["Georgien", "Immobilien Batumi", "In Georgien investieren", "Kauf ab Plan", "Mietrendite"]
 source: "https://www.francefinance.ae/articles-blog/batumi-acheter-sur-plan-ou-appartement-livre"
-draft: true
+draft: false
 ---
 
 Das ist die Frage, die ich am häufigsten höre, wenn es um **Immobilien in Batumi** geht: Soll man ab Plan kaufen oder eine bereits fertige Wohnung? Beide Lager haben ihre Argumente, und jedes glaubt, recht zu haben. Für mich hängt die richtige Antwort nicht vom Markt ab. Sie hängt davon ab, was Sie von Ihrem Geld erwarten.
