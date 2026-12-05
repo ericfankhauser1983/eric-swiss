@@ -5,7 +5,7 @@ date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "PME", "Gouvernance", "Conseil d'administration", "Suisse"]
-draft: true
+draft: false
 ---
 
 Quand je présente l'**Advisory Board pour PME** à un dirigeant suisse, la première réaction est souvent la même : « J'ai déjà un conseil d'administration. » Je lui demande alors qui y siège. La réponse revient presque toujours : lui-même, un proche, parfois le fiduciaire. Et je lui pose une deuxième question : « Quand ce conseil vous a-t-il fait changer d'avis pour la dernière fois ? »

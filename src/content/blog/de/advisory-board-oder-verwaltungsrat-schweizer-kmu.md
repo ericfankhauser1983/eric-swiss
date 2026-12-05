@@ -5,7 +5,7 @@ date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "KMU", "Governance", "Verwaltungsrat", "Schweiz"]
-draft: true
+draft: false
 ---
 
 Wenn ich einem Schweizer Unternehmer das **Advisory Board für KMU** vorstelle, ist die erste Reaktion oft dieselbe: «Ich habe schon einen Verwaltungsrat.» Ich frage dann, wer darin sitzt. Die Antwort ist fast immer gleich: er selbst, ein Angehöriger, manchmal der Treuhänder. Und ich stelle eine zweite Frage: «Wann hat Sie dieser Verwaltungsrat zuletzt dazu gebracht, Ihre Meinung zu ändern?»

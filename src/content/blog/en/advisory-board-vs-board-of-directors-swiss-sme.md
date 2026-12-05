@@ -5,7 +5,7 @@ date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "SMEs", "Governance", "Board of directors", "Switzerland"]
-draft: true
+draft: false
 ---
 
 When I present the **SME advisory board** to a Swiss business owner, the first reaction is often the same: "I already have a board of directors." So I ask who sits on it. The answer almost always comes back: themselves, a relative, sometimes the trustee. Then I ask a second question: "When did that board last make you change your mind?"

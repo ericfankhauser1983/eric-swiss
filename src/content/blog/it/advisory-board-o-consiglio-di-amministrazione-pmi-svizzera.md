@@ -5,7 +5,7 @@ date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "PMI", "Governance", "Consiglio di amministrazione", "Svizzera"]
-draft: true
+draft: false
 ---
 
 Quando presento l'**Advisory Board per PMI** a un imprenditore svizzero, la prima reazione è spesso la stessa: «Ho già un consiglio di amministrazione.» Allora gli chiedo chi ne fa parte. La risposta è quasi sempre: lui stesso, un familiare, a volte il fiduciario. E gli faccio una seconda domanda: «Quando è stata l'ultima volta che questo consiglio vi ha fatto cambiare idea?»
