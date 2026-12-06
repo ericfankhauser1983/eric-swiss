@@ -43,7 +43,7 @@ Données Search Console disponibles jusqu'au 28/11/2026 (décalage habituel de 2
 2. [fait 30/11] Titles trop longs (la majorité des articles fait 75 à 150 caractères avec le suffixe « | Eric Fankhauser ») : ajouter un champ optionnel `seoTitle` au schéma du blog, et ne plus ajouter le suffixe au-delà de 60 caractères. Effort moyen.
 3. [fait 30/11] Page pilier immobilier FR : faire apparaître « Investir dans l'immobilier en Géorgie » dans le H1, et ajouter un lien vers la page pilier depuis l'article « chiffres clés » (cannibalisation sur « investir en géorgie »). Effort faible.
 4. [fait 30/11] Guides piliers (créer une société, compte bancaire, acheter un appartement, fiscalité immobilière, Batumi ou Tbilissi) : ajouter des liens directs depuis les pages Conseil / Immobilier et depuis les articles concernés, dans les 4 langues. Effort faible à moyen.
-5. [validé — action d'Eric dans Search Console] Search Console (action d'Eric) : soumettre à nouveau le sitemap et demander l'indexation des guides piliers FR/DE/EN et de l'accueil IT. Effort faible.
+5. [fait 06/12 par Eric, voir n° 21] Search Console (action d'Eric) : soumettre à nouveau le sitemap et demander l'indexation des guides piliers FR/DE/EN et de l'accueil IT. Effort faible.
 6. [fait 30/11] Pages guide PDF (/fr/guide-investir-georgie/ et équivalents EN/DE/IT) : ajouter un H1 (actuellement aucun). Effort faible.
 7. [fait 30/11] Meta descriptions de plus de 160 caractères (accueils FR/EN/DE/IT, pages piliers, guides jusqu'à 229 car.) : les raccourcir à 140–160 caractères. Effort faible.
 8. [fait 30/11] Article DE « Schweizer Löhne 2027 » (207 impr., CTR 1,4 %) : title et meta orientés « Lohnerhöhung 2027 Schweiz » / « UBS-Lohnumfrage ». Effort faible.
@@ -113,7 +113,7 @@ Données Search Console disponibles jusqu'au 04/12/2026. Semaine analysée : 28/
 18. [fait 06/12] Entité « Eric Fankhauser » (GEO) : enrichir le schéma Person (jobTitle, worksFor FFI et The Advisory Board, knowsAbout, image, description), ajouter /llms.txt (qui est Eric, 3 activités, pages piliers par langue), et dans /fr/parcours remplacer « associé de FFI » par « co-propriétaire et directeur de FFI ». Effort faible.
 19. [fait 06/12] Page FR Advisory Board (pos. 50–68, H1 sans mot-clé) : H1 « Advisory Board pour PME suisses : … », et idem DE/EN/IT. Effort faible.
 20. [fait 06/12] BreadcrumbList manquant sur 15 pages index/hub (/fr/guides/, /en/guides/, /de/ratgeber/, /it/guide/, pages guide PDF, guides immobiliers). Effort faible.
-21. [validé — action d'Eric dans Search Console, impossible depuis la tâche : Windsor.ai ne propose aucune action d'écriture] Recommandation 5 (action d'Eric) toujours d'actualité pour les demandes d'indexation : guide EN compte bancaire, guides FR créer une société et compte bancaire, accueil IT. Le sitemap est relu par Google (05/12), une nouvelle soumission n'est plus indispensable. Effort faible.
+21. [fait 06/12 par Eric : indexation demandée pour les 5 URL (guide EN compte bancaire, guides FR créer une société et compte bancaire, accueil IT, page pilier immobilier FR)] Recommandation 5 (action d'Eric) toujours d'actualité pour les demandes d'indexation : guide EN compte bancaire, guides FR créer une société et compte bancaire, accueil IT. Le sitemap est relu par Google (05/12), une nouvelle soumission n'est plus indispensable. Effort faible.
 
 ### Mise en œuvre du 06/12/2026 (validation d'Eric : 13 à 21)
 
