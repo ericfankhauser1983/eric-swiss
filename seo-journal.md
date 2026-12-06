@@ -66,3 +66,51 @@ Données Search Console disponibles jusqu'au 28/11/2026 (décalage habituel de 2
 - 11 : « Co-owner & director of FFI » / « Mitinhaber & Direktor FFI » (about, équipe, landing EN/DE).
 - 12 : photos, texture, couvertures presse et logo EF convertis en WebP (gain d'environ 45 %), références mises à jour (originaux conservés).
 - Titres EN/DE de l'article impôt sur la fortune : « property tax in Georgia » / « Immobiliensteuer » remplacés par « real estate taxation » / « Besteuerung von Immobilien ».
+
+---
+
+## Analyse du 06/12/2026
+
+Données Search Console disponibles jusqu'au 04/12/2026. Semaine analysée : 28/11–04/12 (comparée au 21–27/11). L'abonnement Windsor.ai (essai) ne donne accès qu'aux 30 derniers jours.
+
+### Chiffres clés
+
+| Période | Clics | Impressions | CTR | Position moy. |
+|---|---|---|---|---|
+| 7 j (28/11–04/12) | 10 | 706 | 1,4 % | 13,4 |
+| 7 j précédents (21–27/11) | 12 | 334 | 3,6 % | 11,2 |
+| 28 j (07/11–04/12) | 62 | 1 738 | 3,6 % | 10,8 |
+
+- Impressions x2,1 en une semaine (plus de 100 par jour depuis le 30/11). Clics stables. La baisse de position moyenne vient des nouvelles impressions en page 3–5 (guide EN compte bancaire, 86 impr. en position 30).
+- Pays (7 j) : Suisse 4 clics / 147 impr. ; France 3 / 97 ; États-Unis 0 / 93 ; Allemagne 0 / 83 ; Géorgie 1 / 65 ; Italie 0 / 31 ; Royaume-Uni 1 / 21 ; Belgique 0 / 1.
+- Appareils (7 j) : mobile 6 clics / 383 impr. ; desktop 4 / 321 ; tablette 0 / 2.
+- Langues (7 j, somme par page) : EN 2 clics / 304 impr. ; DE 1 / 213 ; FR 4 / 165 ; IT 0 / 39 ; racine 2 / 30.
+- Marque : requêtes contenant le nom (Fankhauser, Frankhauser, Erik) 24 impressions sur 706 (3 %) ; « eric fankhauser » position 6,2 (5,4 sur 28 j).
+- Sitemap : https://eric.swiss/sitemap.xml, 173 URL soumises, 0 erreur, 0 avertissement, téléchargé par Google le 05/12 (177 URL dans le sitemap actuel).
+
+### Top requêtes (28 j)
+
+| Requête | Clics | Impr. | Position |
+|---|---|---|---|
+| eric fankhauser | 6 | 134 | 5,4 |
+| ubs lohnumfrage 2027 | 0 | 40 | 7,8 |
+| lohnerhöhung 2027 | 0 | 21 | 11,3 |
+| investir en géorgie / georgie | 2 | 21 | 12,6–14,2 |
+| eric frankhauser / erik (f)rankhauser | 1 | 33 | 4,6–6,5 |
+| externer berater kmu | 0 | 13 | 37,7 |
+| crd6 / 11 janvier 2027 banque | 0 | 17 | 7,9–8,4 |
+| imf georgia | 0 | 10 | 5,2 |
+| teuerung schweiz 2027 | 0 | 9 | 12,1 |
+| bank account / open bank account georgia (non resident, remotely, LLC, brokerage : environ 20 variantes, 7 j) | 0 | 63 | 15–67 |
+
+### Recommandations
+
+13. [proposé] Articles publiés depuis le 01/12 (6 sujets x 4 langues = 24 articles) et brouillons programmés (16) : aucun `seoTitle` (title de 73 à 144 caractères en ligne), aucune `faq`, meta souvent à 164–175 caractères. Renseigner seoTitle (≤ 60), faq (3–4 questions) et meta (140–160) sur ces 40 fichiers, et ajouter un avertissement au build quand un article publié n'a pas de seoTitle ou dépasse 160 caractères de meta ; remonter la règle SEO en tête de BLOG.md (checklist obligatoire). Effort moyen.
+14. [proposé] Guide EN compte bancaire (86 impr./7 j, position 30) : title « Open a Bank Account in Georgia as a Non-Resident (Remotely) », sections H2 « Business account for a Georgian LLC » et « Brokerage account in Georgia for non-residents », FAQ (non-résident, à distance, Bank of Georgia/TBC) ; même logique « à distance / non-résident » dans les titles FR/DE/IT. Effort moyen.
+15. [proposé] Cannibalisation « investir en Géorgie » (3 pages FR : guide PDF pos. 9,7, article chiffres clés pos. 14–15, page pilier pos. 27,5) : désigner la page pilier comme cible (title commençant par « Investir en Géorgie : »), lien avec cette ancre depuis le guide PDF et l'article chiffres clés, et article chiffres clés recentré sur « chiffres clés / rendement ». Effort faible.
+16. [proposé] Article FR CRD6 (27 impr./7 j, pos. 7, 0 clic) : seoTitle « CRD6 et 11 janvier 2027 : banques hors UE et compte en Géorgie » ; meta avec « CRD6 » au début. Effort faible.
+17. [proposé] Article DE Löhne (95 impr./7 j, pos. 9,7, 0 clic, hors cible) : seoTitle « UBS-Lohnumfrage 2027: +1 % Lohnerhöhung – was tun? » et encadré vers la page Immobilien-Investment Georgien pour convertir ce trafic. Effort faible.
+18. [proposé] Entité « Eric Fankhauser » (GEO) : enrichir le schéma Person (jobTitle, worksFor FFI et The Advisory Board, knowsAbout, image, description), ajouter /llms.txt (qui est Eric, 3 activités, pages piliers par langue), et dans /fr/parcours remplacer « associé de FFI » par « co-propriétaire et directeur de FFI ». Effort faible.
+19. [proposé] Page FR Advisory Board (pos. 50–68, H1 sans mot-clé) : H1 « Advisory Board pour PME suisses : … », et idem DE/EN/IT. Effort faible.
+20. [proposé] BreadcrumbList manquant sur 15 pages index/hub (/fr/guides/, /en/guides/, /de/ratgeber/, /it/guide/, pages guide PDF, guides immobiliers). Effort faible.
+21. [proposé] Recommandation 5 (action d'Eric) toujours d'actualité pour les demandes d'indexation : guide EN compte bancaire, guides FR créer une société et compte bancaire, accueil IT. Le sitemap est relu par Google (05/12), une nouvelle soumission n'est plus indispensable. Effort faible.
