@@ -7,6 +7,15 @@ translationKey: gedc-financer-entreprise-georgie
 category: entrepreneuriat
 tags: ["Georgia", "Company formation in Georgia", "Financing", "GEDC", "SMEs"]
 source: "https://www.francefinance.ae/articles-blog/georgie-corporation-developpement-economique-40-milliards-lari"
+faq:
+  - q: "What is the Georgia Economic Development Corporation (GEDC)?"
+    a: "A body presented by the Georgian government on 20 October to improve access to finance for the private sector. It takes over Enterprise Georgia, absorbs the functions of the Georgian Development Fund and aims to support up to 40 billion lari of investment over ten years."
+  - q: "Which sectors will the GEDC finance?"
+    a: "The sectors highlighted are local manufacturing, energy as the pilot sector, and logistics and infrastructure. Housing and residential development are not among the listed priorities."
+  - q: "What financing tools will the GEDC offer businesses?"
+    a: "Where Enterprise Georgia mostly subsidised interest rates on bank loans, the GEDC plans direct loans, equity stakes, project co-financing, investments in funds and a factoring platform."
+  - q: "How can an entrepreneur prepare to benefit from the GEDC?"
+    a: "Structure the project so it creates value in Georgia, in manufacturing, energy, logistics or exports, and keep a clean, up-to-date Georgian company with reliable accounts. Count on public financing only once the detailed conditions are in writing and the application has been accepted."
 draft: false
 ---
 

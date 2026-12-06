@@ -6,6 +6,15 @@ date: 2026-11-03
 translationKey: corridor-median-georgie
 category: geopolitique
 tags: ["Georgien", "Mittlerer Korridor", "Logistik", "Zentralasien", "Türkei"]
+faq:
+  - q: "Was ist der Mittlere Korridor?"
+    a: "Die Handelsroute zwischen China und Europa, die Russland über das Kaspische Meer und den Kaukasus umgeht. Laut Kasachstan stieg die Fracht darauf in den ersten neun Monaten 2026 um 30 %, der Transit um 90 %."
+  - q: "Welche Rolle spielt Georgien im Mittleren Korridor?"
+    a: "Die Waren des Korridors durchqueren am Ende Georgien. Die georgischen Häfen erzielten mit 9,7 Millionen Tonnen (+22 %) das beste erste Halbjahr seit zehn Jahren, und die Kapazität der Bahnstrecke Baku–Tiflis–Kars stieg im Juni 2026 von 1 auf 5 Millionen Tonnen pro Jahr."
+  - q: "Wann wird der Tiefseehafen Anaklia in Betrieb genommen?"
+    a: "Anaklia wurde im Juli nach einem Landlord-Modell neu aufgelegt: Der Staat finanziert die Infrastruktur, private Betreiber finanzieren die Terminals. Die Baggerarbeiten haben begonnen, die Inbetriebnahme ist für 2029 geplant."
+  - q: "Welche Investitionschancen bietet der Mittlere Korridor in Georgien?"
+    a: "Logistik und Lagerhaltung rund um Tiflis, Poti und Kutaissi, Handel und Verarbeitung für den Kaukasus und Zentralasien sowie Büros und Wohnungen für Führungskräfte in Tiflis. Das georgische Steuersystem besteuert Gewinne erst bei der Ausschüttung und begünstigt damit Reinvestitionen."
 draft: false
 ---
 

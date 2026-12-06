@@ -125,3 +125,11 @@ Données Search Console disponibles jusqu'au 04/12/2026. Semaine analysée : 28/
 - 18 : schéma Person enrichi (description, alternateName « Éric Fankhauser », knowsAbout) ; /llms.txt créé ; meta /fr/parcours : « co-propriétaire de FFI ».
 - 19 : H1 des pages Advisory Board (4 langues) avec « Advisory Board pour PME suisses » / « for Swiss SMEs » / « für Schweizer KMU » / « per PMI svizzere ».
 - 20 : BreadcrumbList par défaut (accueil de la langue → page) pour toutes les pages indexables qui n'en avaient pas.
+
+### Ajouts du 06/12/2026 (demande d'Eric : points 3, 4 et 5 de la liste « autres améliorations »)
+
+22. [fait 06/12] FAQ (4 questions, FAQPage) ajoutée aux 13 anciens articles qui ont des impressions : salaires 2027 (FR, EN, DE), budget 2027 EN, FMI EN/DE, impôt sur la fortune EN/DE, Vaziani EN, dividende EN, ventes Tbilissi EN, corridor médian DE, GEDC EN.
+23. [fait 06/12] IndexNow (Bing, qui alimente ChatGPT et Copilot) : clé public/5678258dc4e221985a12175bc5caa417.txt et fonction Netlify `deploy-succeeded` qui signale après chaque déploiement les accueils, les pages blog et les articles publiés depuis 3 jours (lus dans les flux RSS). Limite : le flux RSS IT liste les articles anglais, donc les articles IT ne sont pas encore signalés.
+24. [en attente d'Eric] Connecteurs Windsor.ai « google_pagespeed » (clé API Google PageSpeed) et « bing_webmaster » (clé API Bing Webmaster Tools) à connecter pour les intégrer à l'analyse hebdomadaire.
+25. [proposé] Guide « Créer une société en Géorgie » (4 langues) : tableau étapes / délais / frais et section « à distance », au lieu d'un nouvel article blog sur le même sujet (proposition envoyée le 06/12, en attente de validation).
+26. [proposé] Blog IT : la page /it/blog/ et le flux RSS IT affichent les articles anglais (réglage d'avant le lancement de l'italien, `blogLang` dans src/lib/content.ts) ; le texte d'introduction dit encore « Gli articoli sono pubblicati in inglese ».

@@ -7,6 +7,15 @@ translationKey: aeroport-vaziani-tbilissi-hub
 category: immobilier
 tags: ["Georgia", "Tbilisi", "Airport", "Aviation", "Tourism", "Invest in Georgia"]
 source: "https://www.francefinance.ae/articles-blog/georgie-nouvel-aeroport-tbilissi-vaziani-20-millions-passagers"
+faq:
+  - q: "Where will Tbilisi's new airport be built?"
+    a: "On the former Vaziani military base, about twenty kilometres east of Tbilisi, between the capital and Rustavi. The project targets 20 million passengers a year, about four times the current airport."
+  - q: "When will the new Vaziani airport open?"
+    a: "The latest date mentioned is an opening in 2032. In the meantime, works worth $150 million launched in July 2026 are due to raise the current airport's capacity to 10 million passengers by 2028."
+  - q: "Who could operate Tbilisi's new airport?"
+    a: "Changi Airports International, the operator of Singapore's airport, confirmed in September its interest in operating and investing in it, though there is no contract yet. The feasibility study was awarded to the Berlin firm amd.sigma, under a tender backed by the Asian Development Bank."
+  - q: "What does the new airport mean for investing in Georgia?"
+    a: "Air traffic is growing every year: up 14% over the first nine months of 2025, and 32% in Batumi. More visitors mean more demand for short-term rentals in Tbilisi, and the east of Tbilisi, between the city and Rustavi, deserves close watching for the long term."
 draft: false
 ---
 

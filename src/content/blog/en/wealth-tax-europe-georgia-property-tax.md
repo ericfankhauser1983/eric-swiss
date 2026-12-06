@@ -7,6 +7,15 @@ translationKey: impot-fortune-europe-georgie
 category: immobilier
 tags: ["Property tax Georgia", "Wealth tax", "Invest in Georgia", "Rental yield", "Europe"]
 source: "https://www.francefinance.ae/articles-blog/impot-sur-la-fortune-europe-hongrie-pays-bas-parlement-europeen"
+faq:
+  - q: "Which European countries are introducing a wealth tax?"
+    a: "Hungary has announced a wealth tax from 1 January 2027: 1% a year above one billion forints and 1.5% above 100 billion. The Netherlands is tightening the taxation of assets with its box 3 reform, and the European Parliament is studying a minimum tax of 2% on fortunes above 100 million euros."
+  - q: "How does a wealth tax affect rental yield?"
+    a: "A wealth tax is paid with the income that wealth produces. On an apartment yielding 2% net, a 1% wealth tax absorbs half of the income, and at 4% net it still takes a quarter."
+  - q: "Does Georgia have a wealth tax?"
+    a: "No, Georgia has no wealth tax. Its tax rules are short, readable and stable, which makes diversifying part of a property portfolio there a form of insurance."
+  - q: "How are rental income and apartment sales taxed in Georgia?"
+    a: "Residential rent is taxed at 5% on the gross amount if no expenses are deducted. There is no capital gains tax when you sell a home held for more than two years; before two years, the gain is taxed at 5%."
 draft: false
 ---
 

@@ -7,6 +7,15 @@ translationKey: tbilissi-ventes-septembre-2026
 category: immobilier
 tags: ["Tbilisi", "Buying an apartment in Tbilisi", "Invest in Georgia", "Georgia real estate", "Property market"]
 source: "https://www.francefinance.ae/articles-blog/tbilissi-ventes-appartements-septembre-2026-hausse-24-pourcent"
+faq:
+  - q: "How many apartments were sold in Tbilisi in September 2026?"
+    a: "4,245 apartments changed hands in Tbilisi in September 2026, for a total of $376 million, according to Colliers Georgia. That is 6.4% more transactions and 24.1% more value than a year earlier."
+  - q: "Are apartment prices rising in Tbilisi?"
+    a: "Yes. Year on year, the weighted average price is up 11.9% for new builds sold by developers, 10% for resales of recent homes and 14% for older stock. New-build prices are rising fastest, by 15%, in the districts adjacent to the centre."
+  - q: "Which districts of Tbilisi are most in demand?"
+    a: "In 2025, Didi Dighomi, Saburtalo and Samgori alone accounted for 61% of supply and demand. The districts adjacent to the centre currently offer the best balance between entry price, rental demand and potential for appreciation."
+  - q: "What share of Tbilisi apartment buyers are foreigners?"
+    a: "Foreign buyers accounted for 12% of transactions in Tbilisi in September 2026, against 48% in Batumi. The Tbilisi market rests first on solid local demand, and in 2025, 86% of foreign purchases there were in new developments."
 draft: false
 ---
 

@@ -7,6 +7,15 @@ translationKey: fmi-croissance-georgie-7-2
 category: immobilier
 tags: ["Georgia", "IMF", "Growth", "Invest in Georgia", "Lari", "Inflation"]
 source: "https://www.francefinance.ae/articles-blog/georgie-fmi-croissance-7-2-dette-33-pourcent"
+faq:
+  - q: "What growth does the IMF forecast for Georgia in 2026?"
+    a: "After its mission to Tbilisi from 9 to 13 November 2026, the IMF expects Georgia to grow by 7.2% in 2026, up from the 5.3% it forecast in April. It forecasts 5.7% for 2027."
+  - q: "What is Georgia's public debt according to the IMF?"
+    a: "The IMF expects public debt to fall to about 33% of GDP, with a fiscal deficit of about 1.5% of GDP in 2026. Foreign exchange reserves reached a record $8.2 billion at the end of October."
+  - q: "Has Georgia beaten its growth forecasts before?"
+    a: "Yes. The IMF forecast 5.7% in April 2024 against more than 9% achieved, and around 6% in early 2025 against 7.5% achieved. Georgia benefits from Middle Corridor transit, tourism, and the capital and entrepreneurs who settle there."
+  - q: "What does strong growth mean for real estate in Georgia?"
+    a: "Rental demand follows growth, with more managers, entrepreneurs and business travellers to house in Tbilisi and Batumi. Individuals' rental income is taxed at 5%, and record reserves support the lari."
 draft: false
 ---
 

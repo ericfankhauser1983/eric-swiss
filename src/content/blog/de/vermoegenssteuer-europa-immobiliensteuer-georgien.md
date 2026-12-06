@@ -7,6 +7,15 @@ translationKey: impot-fortune-europe-georgie
 category: immobilier
 tags: ["Immobiliensteuer Georgien", "Vermögenssteuer", "In Georgien investieren", "Mietrendite", "Europa"]
 source: "https://www.francefinance.ae/articles-blog/impot-sur-la-fortune-europe-hongrie-pays-bas-parlement-europeen"
+faq:
+  - q: "Welche Länder in Europa führen eine Vermögenssteuer ein?"
+    a: "Ungarn hat eine Vermögenssteuer ab dem 1. Januar 2027 angekündigt: 1 % pro Jahr über einer Milliarde Forint und 1,5 % über 100 Milliarden. Die Niederlande verschärfen mit der «Box 3»-Reform die Besteuerung des Vermögens, und das Europäische Parlament prüft eine Mindeststeuer von 2 % auf Vermögen über 100 Millionen Euro."
+  - q: "Wie wirkt sich eine Vermögenssteuer auf die Mietrendite aus?"
+    a: "Eine Vermögenssteuer wird mit dem Einkommen bezahlt, das das Vermögen abwirft. Bei einer Wohnung mit 2 % Nettorendite frisst eine Vermögenssteuer von 1 % die Hälfte des Einkommens, bei 4 % netto immer noch ein Viertel."
+  - q: "Gibt es in Georgien eine Vermögenssteuer?"
+    a: "Nein, Georgien hat keine Vermögenssteuer. Seine Steuerregeln sind kurz, verständlich und stabil, was einen Teil des Immobilienvermögens ausserhalb der EU zu einer Art Versicherung macht."
+  - q: "Wie werden Mieteinnahmen und Wohnungsverkäufe in Georgien besteuert?"
+    a: "Wohnungsmieten werden mit 5 % auf den Bruttobetrag besteuert, wenn keine Kosten abgezogen werden. Beim Verkauf einer Wohnung nach mehr als zwei Jahren Haltedauer fällt keine Steuer auf den Gewinn an, vorher wird er mit 5 % besteuert."
 draft: false
 ---
 

@@ -6,6 +6,15 @@ date: 2026-11-08
 translationKey: salaires-suisses-2027-patrimoine
 category: immobilier
 tags: ["Switzerland", "Salaries", "Purchasing power", "Savings", "Investing in Georgia"]
+faq:
+  - q: "How much will Swiss salaries rise in 2027?"
+    a: "According to the UBS survey of nearly 400 companies, Swiss salaries will rise by 1.0% on average in 2027. Once expected inflation of 0.8% is deducted, the real gain is only 0.2%."
+  - q: "What interest does a Swiss savings account pay?"
+    a: "The average savings account rate in Switzerland is 0.11% a year, according to moneyland.ch. With 0.8% inflation, money left sleeping loses purchasing power every year."
+  - q: "How much will Swiss health insurance premiums rise in 2027?"
+    a: "Health insurance premiums rise by 5% on average in 2027, and the average premium reaches 412 francs a month. For many households, this increase alone swallows the pay rise."
+  - q: "Why invest in Georgia to put your savings to work?"
+    a: "Georgia recorded economic growth of 7.9% in the first half of 2026, rents are high relative to prices, and taxation is simple: 5% on residential rent and no capital gains tax after two years of ownership. Investing outside Switzerland also means your wealth no longer depends on a single economy, currency and job market."
 draft: false
 ---
 

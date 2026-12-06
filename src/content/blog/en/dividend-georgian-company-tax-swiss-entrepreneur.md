@@ -6,6 +6,15 @@ date: 2026-11-29
 translationKey: dividende-societe-georgie
 category: entrepreneuriat
 tags: ["Georgia", "Business taxation in Georgia", "Dividend", "Company formation in Georgia", "Switzerland"]
+faq:
+  - q: "How are dividends from a Georgian company taxed?"
+    a: "Two layers apply: 15% at company level on the grossed-up value of the distribution, then a 5% withholding tax on the dividend. Out of GEL 100,000 released, the shareholder receives GEL 80,750 net, a total burden of about 19.25%."
+  - q: "Does a Georgian company pay tax on retained profit?"
+    a: "No. Under the Estonian model, in force since 2017, a company pays no tax on the profit it keeps. The tax only falls when money leaves the company."
+  - q: "Dividend or salary: which is better for a Georgian company owner?"
+    a: "For the same GEL 100,000 cost to the company, a dividend leaves about GEL 80,750 net against about GEL 76,470 for a salary. Salary brings a regular income, proof of income and retirement savings, so combining a reasonable salary for real work with an annual dividend often works well."
+  - q: "How is a Georgian dividend taxed for a Swiss resident?"
+    a: "The Switzerland–Georgia tax treaty caps Georgian withholding at 10%, so the domestic 5% rate applies, and Article 23 provides relief in Switzerland for the tax levied in Georgia. The dividend remains taxable in Switzerland, with partial taxation for holdings of at least 10%."
 draft: false
 ---
 

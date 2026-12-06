@@ -7,6 +7,15 @@ translationKey: fmi-croissance-georgie-7-2
 category: immobilier
 tags: ["Georgien", "IWF", "Wachstum", "In Georgien investieren", "Lari", "Inflation"]
 source: "https://www.francefinance.ae/articles-blog/georgie-fmi-croissance-7-2-dette-33-pourcent"
+faq:
+  - q: "Welches Wachstum erwartet der IWF 2026 für Georgien?"
+    a: "Nach seiner Mission in Tiflis vom 9. bis 13. November 2026 erwartet der IWF für Georgien 2026 ein Wachstum von 7,2 %, nach 5,3 % in der Prognose vom April. Für 2027 rechnet er mit 5,7 %."
+  - q: "Wie hoch sind Georgiens Staatsschulden laut IWF?"
+    a: "Der IWF erwartet, dass die Staatsschulden auf etwa 33 % des BIP sinken, bei einem Haushaltsdefizit von rund 1,5 % des BIP im Jahr 2026. Die Devisenreserven erreichten Ende Oktober einen Rekord von 8,2 Milliarden Dollar."
+  - q: "Hat Georgien die Wachstumsprognosen schon früher übertroffen?"
+    a: "Ja. Im April 2024 prognostizierte der IWF 5,7 %, erreicht wurden mehr als 9 %; Anfang 2025 waren es rund 6 % gegenüber 7,5 % erreicht. Georgien profitiert vom Transit auf dem Mittleren Korridor, vom Tourismus sowie von Kapital und Unternehmern, die sich hier niederlassen."
+  - q: "Was bedeutet das starke Wachstum für Immobilien in Georgien?"
+    a: "Die Mietnachfrage folgt dem Wachstum: Mehr Führungskräfte, Unternehmer und Geschäftsreisende wollen in Tiflis und Batumi wohnen. Mieteinnahmen von Privatpersonen werden mit 5 % besteuert, und Rekordreserven stützen den Lari."
 draft: false
 ---
 

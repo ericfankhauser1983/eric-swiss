@@ -6,6 +6,15 @@ date: 2026-11-08
 translationKey: salaires-suisses-2027-patrimoine
 category: immobilier
 tags: ["Schweiz", "Löhne", "Kaufkraft", "Sparen", "In Georgien investieren"]
+faq:
+  - q: "Um wie viel steigen die Löhne in der Schweiz 2027?"
+    a: "Laut der UBS-Lohnumfrage bei fast 400 Unternehmen planen die Schweizer Firmen für 2027 eine nominale Erhöhung von durchschnittlich 1,0 %. Nach Abzug der erwarteten Teuerung von 0,8 % bleibt ein Reallohnplus von nur 0,2 %."
+  - q: "Wie viel Zins bringt ein Sparkonto in der Schweiz?"
+    a: "Der durchschnittliche Zins auf Sparkonten in der Schweiz liegt laut moneyland.ch bei 0,11 % pro Jahr. Bei 0,8 % Teuerung verliert ruhendes Erspartes damit jedes Jahr an Kaufkraft."
+  - q: "Wie stark steigen die Krankenkassenprämien 2027?"
+    a: "Die Krankenkassenprämien steigen 2027 um durchschnittlich 5 %, die mittlere Prämie erreicht 412 Franken pro Monat. Für viele Haushalte frisst allein dieser Anstieg die Lohnerhöhung auf."
+  - q: "Warum in Georgien investieren, um das Ersparte arbeiten zu lassen?"
+    a: "Georgien verzeichnete im ersten Halbjahr 2026 ein Wirtschaftswachstum von 7,9 %, die Mieten sind im Verhältnis zu den Preisen hoch, und die Besteuerung ist einfach: 5 % auf Wohnmieten und keine Steuer auf den Wertzuwachs nach zwei Jahren Besitz. Zudem hängt das Vermögen nicht mehr von einer einzigen Volkswirtschaft, Währung und einem einzigen Arbeitsmarkt ab."
 draft: false
 ---
 

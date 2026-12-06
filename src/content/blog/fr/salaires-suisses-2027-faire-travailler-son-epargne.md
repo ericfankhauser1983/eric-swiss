@@ -6,6 +6,15 @@ date: 2026-11-08
 translationKey: salaires-suisses-2027-patrimoine
 category: immobilier
 tags: ["Suisse", "Salaires", "Pouvoir d'achat", "Épargne", "Investir en Géorgie"]
+faq:
+  - q: "De combien les salaires suisses augmentent-ils en 2027 ?"
+    a: "Selon l'enquête d'UBS menée auprès de près de 400 entreprises, les salaires suisses augmentent de 1,0 % en moyenne en 2027. Une fois l'inflation attendue de 0,8 % déduite, le gain réel n'est que de 0,2 %."
+  - q: "Combien rapporte un compte d'épargne en Suisse ?"
+    a: "Le taux moyen des comptes d'épargne en Suisse est de 0,11 % par an, selon moneyland.ch. Avec 0,8 % d'inflation, l'argent qui dort perd chaque année du pouvoir d'achat."
+  - q: "De combien augmentent les primes d'assurance maladie en 2027 ?"
+    a: "Les primes d'assurance maladie augmentent de 5 % en moyenne en 2027, et la prime moyenne atteint 412 francs par mois. Pour beaucoup de ménages, cette hausse avale à elle seule l'augmentation de salaire."
+  - q: "Pourquoi investir en Géorgie pour faire travailler son épargne ?"
+    a: "La Géorgie a enregistré une croissance économique de 7,9 % au premier semestre 2026, les loyers sont élevés par rapport aux prix et la fiscalité est simple : 5 % sur les loyers résidentiels et aucun impôt sur la plus-value après deux ans de détention. Investir hors de Suisse permet aussi de diversifier son patrimoine entre plusieurs économies, monnaies et marchés du travail."
 draft: false
 ---
 
