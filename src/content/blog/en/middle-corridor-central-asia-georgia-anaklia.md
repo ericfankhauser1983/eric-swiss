@@ -5,7 +5,7 @@ date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Georgia", "Middle Corridor", "Central Asia", "Anaklia", "Uzbekistan", "Kazakhstan"]
-draft: true
+draft: false
 ---
 
 In Europe, Georgia is mostly discussed from Brussels. But you only need to read the Central Asian press to see a different map. In recent weeks, Tashkent, Astana, Beijing and even Tallinn have talked about the Middle Corridor, the trade route linking China to Europe across the Caspian. And on that route, Georgia is the gateway to the Black Sea.

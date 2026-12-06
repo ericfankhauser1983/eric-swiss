@@ -5,7 +5,7 @@ date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Georgia", "Corridoio di mezzo", "Asia centrale", "Anaklia", "Uzbekistan", "Kazakistan"]
-draft: true
+draft: false
 ---
 
 In Europa si parla della Georgia soprattutto da Bruxelles. Ma basta leggere la stampa dell'Asia centrale per vedere un'altra carta. Nelle ultime settimane, Tashkent, Astana, Pechino e persino Tallinn hanno parlato del corridoio di mezzo, la rotta commerciale che collega la Cina all'Europa attraverso il Caspio. E su questa rotta, la Georgia è il passaggio verso il Mar Nero.

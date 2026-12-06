@@ -5,7 +5,7 @@ date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Géorgie", "Corridor médian", "Asie centrale", "Anaklia", "Ouzbékistan", "Kazakhstan"]
-draft: true
+draft: false
 ---
 
 En Europe, on parle de la Géorgie surtout depuis Bruxelles. Mais il suffit de lire la presse d'Asie centrale pour voir une autre carte. Ces dernières semaines, Tachkent, Astana, Pékin et même Tallinn ont parlé du corridor médian, la route commerciale qui relie la Chine à l'Europe par la Caspienne. Et sur cette route, la Géorgie est le passage vers la mer Noire.

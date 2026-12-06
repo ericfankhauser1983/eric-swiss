@@ -5,7 +5,7 @@ date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Georgien", "Mittlerer Korridor", "Zentralasien", "Anaklia", "Usbekistan", "Kasachstan"]
-draft: true
+draft: false
 ---
 
 In Europa wird über Georgien vor allem aus Brüssel gesprochen. Doch ein Blick in die Presse Zentralasiens zeigt eine andere Karte. In den letzten Wochen haben Taschkent, Astana, Peking und sogar Tallinn über den Mittleren Korridor gesprochen, die Handelsroute, die China über das Kaspische Meer mit Europa verbindet. Und auf dieser Route ist Georgien das Tor zum Schwarzen Meer.
