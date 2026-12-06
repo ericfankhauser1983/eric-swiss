@@ -1,7 +1,7 @@
 ---
 title: "Sommet de l'OCE à Téhéran : Ankara, Bakou et l'Asie centrale ménagent l'Iran sans rompre avec Washington, et pourquoi investir dans le Caucase passe par la Géorgie"
 seoTitle: "Investir dans le Caucase : ce que dit le sommet de Téhéran"
-description: "Investir dans le Caucase après le sommet de l'OCE à Téhéran : la diplomatie à deux portes de la région, le Sud bloqué, et la Géorgie qui devient la porte de la mer Noire."
+description: "Investir dans le Caucase après le sommet de l’OCE à Téhéran : une diplomatie à deux portes, le Sud bloqué, et la Géorgie, porte de la mer Noire."
 date: 2026-12-23
 translationKey: sommet-oce-teheran-caucase-georgie
 category: geopolitique

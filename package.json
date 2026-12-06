@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/seo-check.mjs && astro build",
     "preview": "astro preview"
   },
   "dependencies": {

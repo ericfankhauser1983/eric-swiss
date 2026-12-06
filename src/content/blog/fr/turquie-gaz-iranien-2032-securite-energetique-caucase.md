@@ -1,10 +1,20 @@
 ---
 title: "Ankara prolonge le gaz iranien jusqu'en 2032 malgré Washington : la Turquie achète d'abord sa sécurité énergétique"
-description: "La Turquie prolongerait son contrat de gaz iranien jusqu'en 2032 malgré les sanctions américaines. Ce que ce choix dit du Caucase, et ce qu'il change pour investir."
+seoTitle: "Gaz iranien : la Turquie prolonge son contrat jusqu'en 2032"
+description: "La Turquie prolongerait son contrat de gaz iranien jusqu'en 2032 malgré les sanctions américaines. Ce que ce choix dit du Caucase et change pour investir."
 date: 2026-12-03
 translationKey: turquie-gaz-iran-2032
 category: geopolitique
 tags: ["Turquie", "Iran", "Gaz", "Caucase", "Corridor médian", "Géorgie"]
+faq:
+  - q: "La Turquie a-t-elle prolongé son contrat de gaz avec l'Iran ?"
+    a: "Selon Bloomberg, BOTAŞ et la National Iranian Gas Company auraient prolongé leur contrat jusqu'en 2032. L'information vient de sources anonymes et n'a pas été annoncée officiellement."
+  - q: "Quelle part du gaz importé par la Turquie vient d'Iran ?"
+    a: "En 2025, l'Iran a fourni 13,5 % des importations de gaz turques, au quatrième rang derrière la Russie, l'Azerbaïdjan et les États-Unis."
+  - q: "Pourquoi la Turquie garde-t-elle le gaz iranien malgré les sanctions ?"
+    a: "Ankara fait passer sa sécurité énergétique avant l'alignement et diversifie ses sources : GNL, gaz américain, russe, azerbaïdjanais et iranien. Le gaz par gazoduc reste probablement moins cher que le GNL."
+  - q: "Qu'est-ce que cela change pour la Géorgie ?"
+    a: "Le gaz azerbaïdjanais vers la Turquie et le corridor médian traversent la Géorgie. Le pays tire sa force de la multiplicité de ses partenaires et modernise la ligne Bakou–Tbilissi–Kars."
 draft: false
 ---
 

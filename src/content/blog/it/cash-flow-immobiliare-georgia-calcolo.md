@@ -1,11 +1,21 @@
 ---
 title: "Cash flow immobiliare: raro in Francia senza capitale proprio, raggiungibile in Georgia. Come lo calcolo davvero"
+seoTitle: "Cash flow immobiliare in Georgia: come calcolarlo"
 description: "Cash flow immobiliare in Georgia: affitti tassati al 5%, acquisto in contanti o a rate. Il mio metodo per calcolare un vero cash flow, con un esempio a Batumi."
 date: 2026-12-08
 translationKey: cash-flow-immobilier-georgie
 category: immobilier
 tags: ["Georgia", "Investire in Georgia", "Cash flow", "Rendimento locativo Georgia", "Batumi"]
 source: "https://www.francefinance.ae/articles-blog/cash-flow-immobilier-definition-calcul-et-realite"
+faq:
+  - q: "Come si calcola un vero cash flow immobiliare?"
+    a: "Si parte dagli affitti e si sottraggono mutuo e spese. Un calcolo serio include anche le spese correnti, le imposte sugli affitti, gli accantonamenti per manutenzione e arredamento, e il valore di rivendita."
+  - q: "Perché in Georgia il cash flow immobiliare è più facile da ottenere?"
+    a: "Per tre motivi: affitti tassati al 5% per un privato registrato, acquisti spesso in contanti o a rate al costruttore senza mutuo, e affitti alti rispetto ai prezzi."
+  - q: "Quanto rende un appartamento in affitto a Batumi?"
+    a: "FFI indica un rendimento netto dall'8 al 12% per un appartamento consegnato e affidato a un gestore. Nel mio esempio illustrativo, gestione e imposta incluse, il cash flow è di circa 600 $ al mese."
+  - q: "Quali domande fare prima di comprare per affittare in Georgia?"
+    a: "Chiedete il tasso di occupazione reale su dodici mesi, la commissione del gestore, le spese condominiali, il costo del rinnovo dell'arredamento e il prezzo di rivendita di immobili simili nel quartiere."
 draft: true
 ---
 

@@ -1,10 +1,20 @@
 ---
 title: "Aprire una società in Georgia dalla Svizzera: le cinque obiezioni dei miei clienti, e cosa rispondo"
+seoTitle: "Aprire una società in Georgia dalla Svizzera: 5 obiezioni"
 description: "Aprire una società in Georgia dalla Svizzera: rischio politico, UE, banca, distanza, tasse. Le cinque obiezioni più frequenti, e le mie risposte in cifre."
 date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Georgia", "Insediarsi in Georgia", "Svizzera", "Aprire una società in Georgia", "PMI"]
+faq:
+  - q: "Uno svizzero può aprire un conto aziendale in una banca georgiana?"
+    a: "Sì, le banche georgiane aprono conti aziendali a stranieri, con controlli rigorosi come tutte le banche serie. Con un business plan chiaro, i clienti previsti, la provenienza del capitale e un appuntamento di persona, l'apertura diventa una formalità."
+  - q: "Come viene tassata una società in Georgia?"
+    a: "La società non paga imposte sull'utile che reinveste. L'imposta del 15% scatta solo al momento della distribuzione, secondo il modello estone."
+  - q: "Esiste una convenzione contro la doppia imposizione tra Svizzera e Georgia?"
+    a: "Sì. La convenzione tra la Svizzera e la Georgia limita la ritenuta sui dividendi e prevede uno sgravio in Svizzera. Il punto decisivo resta la residenza fiscale dell'imprenditore e il luogo in cui la società è effettivamente diretta."
+  - q: "Si può gestire una società georgiana vivendo in Svizzera?"
+    a: "Sì, con un calendario preciso e dei rituali: dichiarazioni mensili, contabilità continua, una persona di fiducia sul posto e un cruscotto condiviso ogni settimana. Attenzione però: una società gestita di fatto dalla Svizzera può essere considerata svizzera."
 draft: false
 ---
 

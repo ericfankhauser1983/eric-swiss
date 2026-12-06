@@ -1,10 +1,20 @@
 ---
 title: "Advisory Board ou conseil d'administration : ce qui change vraiment pour une PME suisse"
-description: "Advisory Board PME ou conseil d'administration ? Le premier conseille, le second porte la loi. Ce que chacun fait dans une PME suisse, et pourquoi ils se complètent."
+seoTitle: "Advisory Board ou conseil d'administration : PME suisse"
+description: "Advisory Board PME ou conseil d'administration ? Le premier conseille, le second porte la loi. Leur rôle dans une PME suisse, et pourquoi ils se complètent."
 date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "PME", "Gouvernance", "Conseil d'administration", "Suisse"]
+faq:
+  - q: "Quelle est la différence entre un Advisory Board et un conseil d'administration ?"
+    a: "Le conseil d'administration est un organe obligatoire de la société anonyme suisse, avec des tâches légales et une responsabilité personnelle. L'Advisory Board ne décide rien : ses membres conseillent et le dirigeant tranche."
+  - q: "Un Advisory Board peut-il remplacer le conseil d'administration ?"
+    a: "Non. Le conseil d'administration garde ses attributions légales, l'Advisory Board aide le dirigeant à mieux décider. L'un regarde la conformité, l'autre la stratégie : ils se complètent."
+  - q: "Quelles sont les tâches du conseil d'administration d'une SA suisse ?"
+    a: "L'article 716a CO lui confie notamment la haute direction, l'organisation, la comptabilité et le plan financier, la nomination des dirigeants et la haute surveillance. Il établit aussi le rapport de gestion et avise le tribunal en cas de surendettement."
+  - q: "Comment savoir si ma PME a besoin d'un Advisory Board ?"
+    a: "Demandez-vous qui vous contredit aujourd'hui, si votre conseil parle de stratégie ou surtout de conformité, quelles compétences vous manquent et si une décision majeure approche dans les deux ans."
 draft: false
 ---
 

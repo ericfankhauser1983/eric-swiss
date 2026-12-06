@@ -1,11 +1,21 @@
 ---
 title: "Tourism in Georgia: a record quarter of 2.13 million stays, and what longer visits mean for renting in Batumi"
+seoTitle: "Georgia tourism record: what it means for Batumi rentals"
 description: "Renting in Batumi and Tbilisi: 2.13 million stays in Q3 2026, 6.4 nights on average, Europeans up 20%. What these figures mean for investing in Georgia."
 date: 2026-12-01
 translationKey: tourisme-georgie-record-t3-2026
 category: immobilier
 tags: ["Invest in Georgia", "Renting in Batumi", "Tbilisi", "Tourism", "Rental yield"]
 source: "https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions"
+faq:
+  - q: "How many tourists visited Georgia in the third quarter of 2026?"
+    a: "Georgia welcomed 2,131,908 tourist stays with at least one overnight from July to September 2026, 4.7% more than a year earlier and the best quarter ever recorded."
+  - q: "How long do tourists stay in Georgia on average?"
+    a: "According to Geostat, a foreign visitor stayed 6.44 nights on average in the third quarter of 2026. Over 2025 the average was 5.63 nights, against 4.11 in 2019."
+  - q: "Is renting out an apartment in Batumi a good investment?"
+    a: "Tourist demand in Georgia is changing in nature: more visitors sleep over, stay longer, come from further away and spend more, which makes a rental more stable and easier to manage. Always calculate the yield with real costs: management, cleaning, tax and vacancy."
+  - q: "Are more European tourists coming to Georgia?"
+    a: "Yes. Over nine months, visits from the European Union and the United Kingdom rose 20.1% to 473,620, and their spending grew 29.1% to USD 665 million."
 draft: false
 ---
 

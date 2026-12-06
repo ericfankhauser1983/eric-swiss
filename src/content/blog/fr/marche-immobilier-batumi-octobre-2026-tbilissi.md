@@ -1,7 +1,7 @@
 ---
 title: "Marché immobilier à Batumi : +19 % en valeur en octobre, 46 % d'acheteurs étrangers, et Tbilissi prépare 10 000 logements, ce que je lis dans les chiffres"
 seoTitle: "Marché immobilier Batumi : les chiffres d'octobre 2026"
-description: "Marché immobilier à Batumi : ventes +19 % en valeur en octobre 2026, 46 % d'acheteurs étrangers, prix +9 %. Tbilissi suit. Ce que ces chiffres changent pour investir."
+description: "Marché immobilier à Batumi : ventes +19 % en valeur en octobre 2026, 46 % d’acheteurs étrangers, prix +9 %. Tbilissi suit. Ce que ça change pour investir."
 date: 2026-12-24
 translationKey: marche-immobilier-batumi-octobre-2026
 category: immobilier

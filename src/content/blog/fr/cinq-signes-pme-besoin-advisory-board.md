@@ -1,10 +1,20 @@
 ---
 title: "Les cinq signes qu'une PME a besoin d'un Advisory Board"
-description: "Advisory Board PME : décisions prises seul, croissance qui plafonne, grande échéance en vue. Les cinq signes qui montrent qu'il est temps de s'entourer d'experts."
+seoTitle: "Advisory Board PME : 5 signes qu'il vous en faut un"
+description: "Advisory Board PME : décisions prises seul, croissance qui plafonne, grande échéance en vue. Les cinq signes qui montrent qu'il est temps de s'entourer."
 date: 2026-12-07
 translationKey: advisory-board-cinq-signes
 category: entrepreneuriat
 tags: ["Advisory Board", "PME", "Stratégie", "Dirigeants", "Suisse"]
+faq:
+  - q: "Comment savoir si ma PME a besoin d'un Advisory Board ?"
+    a: "Cinq signes reviennent souvent : vous êtes le seul à décider, votre croissance plafonne, vous travaillez dans l'entreprise plus que sur l'entreprise, une grande décision approche et vos chiffres arrivent trop tard."
+  - q: "Combien de PME ont un Advisory Board ?"
+    a: "Selon l'étude de la BDC, seules 6 % des PME disposent d'un Advisory Board, alors que beaucoup plus d'entreprises en auraient besoin."
+  - q: "Un Advisory Board décide-t-il à la place du dirigeant ?"
+    a: "Non. Le dirigeant reste le patron et tranche. Le panel lui apporte plus de recul, plus d'options et plus de confiance."
+  - q: "Par où commencer pour mettre en place un Advisory Board ?"
+    a: "Notez les trois décisions les plus importantes des deux prochaines années, identifiez les compétences qui vous manquent, puis faites un diagnostic de départ avec un regard externe."
 draft: true
 ---
 

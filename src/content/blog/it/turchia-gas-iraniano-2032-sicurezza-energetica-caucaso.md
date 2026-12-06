@@ -1,10 +1,20 @@
 ---
 title: "Ankara proroga il gas iraniano fino al 2032 nonostante Washington: la Turchia compra prima di tutto la sua sicurezza energetica"
+seoTitle: "Turchia e gas iraniano fino al 2032: sicurezza energetica"
 description: "La Turchia avrebbe prorogato il gas iraniano fino al 2032 malgrado le sanzioni USA. Cosa dice questa scelta del Caucaso e cosa cambia per investire."
 date: 2026-12-03
 translationKey: turquie-gaz-iran-2032
 category: geopolitique
 tags: ["Turchia", "Iran", "Gas", "Caucaso", "Corridoio di Mezzo", "Georgia"]
+faq:
+  - q: "La Turchia ha prorogato il contratto del gas con l'Iran?"
+    a: "Secondo Bloomberg, che cita fonti anonime, BOTAŞ e la compagnia iraniana del gas avrebbero prorogato il contratto fino al 2032. Nulla è stato annunciato ufficialmente."
+  - q: "Quanto gas importa la Turchia dall'Iran?"
+    a: "Il contratto precedente, scaduto a luglio 2026, riguardava 10 miliardi di metri cubi all'anno. Nel 2025 l'Iran ha fornito il 13,5% delle importazioni di gas turche."
+  - q: "Perché la Turchia continua a comprare gas iraniano?"
+    a: "Per la sua sicurezza energetica: diversifica tra GNL, gas americano, russo, azero e iraniano. Il gas via gasdotto resta probabilmente meno caro del GNL."
+  - q: "Che ruolo ha la Georgia nella sicurezza energetica del Caucaso?"
+    a: "Il gas azero diretto in Turchia attraversa la Georgia, così come il Corridoio di Mezzo. La Georgia lavora con Baku, Ankara, Astana, il Golfo e l'Asia e modernizza la linea Baku–Tbilisi–Kars per restare la rotta più rapida e affidabile della regione."
 draft: false
 ---
 

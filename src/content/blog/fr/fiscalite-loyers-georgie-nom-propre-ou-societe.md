@@ -1,7 +1,7 @@
 ---
 title: "Fiscalité des loyers en Géorgie : louer en nom propre à 5 % ou via une société, le calcul que je fais avec mes clients suisses"
 seoTitle: "Fiscalité des loyers en Géorgie : nom propre ou société ?"
-description: "Fiscalité des loyers en Géorgie : 5 % sur le loyer brut en nom propre, ou 15 % sur le bénéfice distribué via une société. Mon calcul chiffré pour un investisseur suisse."
+description: "Fiscalité des loyers en Géorgie : 5 % sur le loyer brut en nom propre, ou 15 % sur le bénéfice distribué via une société. Mon calcul pour un Suisse."
 date: 2026-12-19
 translationKey: fiscalite-loyers-georgie-nom-propre-societe
 category: entrepreneuriat

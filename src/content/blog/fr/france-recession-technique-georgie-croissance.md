@@ -1,10 +1,20 @@
 ---
 title: "La France en récession technique, la Géorgie au-dessus de 7 % : ce que le contraste change pour l'épargnant et l'entrepreneur"
-description: "L'Insee confirme la récession technique en France, la Géorgie croît de plus de 7 %. Vu de Tbilissi, pourquoi diversifier son patrimoine et ses marchés devient urgent."
+seoTitle: "France en récession, Géorgie à +7 % : pourquoi diversifier"
+description: "L'Insee confirme la récession technique en France, la Géorgie croît de plus de 7 %. Vu de Tbilissi, pourquoi diversifier patrimoine et marchés devient urgent."
 date: 2026-12-10
 translationKey: france-recession-georgie
 category: geopolitique
 tags: ["France", "Récession", "Géorgie", "Investir en Géorgie", "Croissance", "Patrimoine"]
+faq:
+  - q: "La France est-elle en récession technique ?"
+    a: "Oui. Selon l'Insee, le PIB français a reculé de 0,2 % au troisième trimestre 2026. Avec la révision du trimestre précédent, la France est en récession technique."
+  - q: "Quelle est la croissance de la Géorgie en 2026 ?"
+    a: "La Géorgie a progressé de 7,4 % sur les neuf premiers mois de 2026, après 7,5 % en 2025. Le FMI prévoit 7,2 % pour l'année."
+  - q: "Pourquoi diversifier son patrimoine hors de France ?"
+    a: "Quand l'économie française ralentit, l'épargnant français est exposé deux fois : par son activité et par son patrimoine. Placer une partie de son épargne dans un pays qui croît vite, avec des loyers solides et une fiscalité légère, permet de rééquilibrer."
+  - q: "Quels impôts paie-t-on en Géorgie sur une société ou des loyers ?"
+    a: "En Géorgie, l'impôt de 15 % ne frappe que les bénéfices distribués, et les loyers des particuliers sont imposés à 5 %."
 draft: true
 ---
 

@@ -1,10 +1,20 @@
 ---
 title: "Iran war: the Gulf pays the bill, America cashes in"
+seoTitle: "Iran war: the Gulf pays the bill, America cashes in"
 description: "Gulf GDP down 4.8%, Qatari gas stranded, record US exports: who loses and who wins from the Iran war, and what it teaches anyone investing in the region."
 date: 2026-11-04
 translationKey: guerre-iran-golfe-amerique
 category: geopolitique
 tags: ["Iran", "Gulf", "Oil", "LNG", "United States", "Georgia"]
+faq:
+  - q: "How has the Iran war affected Gulf economies?"
+    a: "The IMF expects Gulf GDP to shrink by 4.8% in 2026, after growing 4.5% in 2025. Kuwait (−16.7%) and Qatar (−15.6%) are hit hardest, while Oman grows by 4.1% thanks to ports outside the Strait of Hormuz."
+  - q: "Who benefits from the Iran war on energy markets?"
+    a: "American oil and gas producers. US exports of crude and refined products hit a record 13.6 million barrels a day in April, and US LNG exports rose 23% in the first half."
+  - q: "Why is Qatar buying American LNG?"
+    a: "An Iranian strike on Ras Laffan knocked out about 17% of Qatar's liquefaction capacity. To hedge against a strait that can close overnight, QatarEnergy signed a twenty-year contract for up to 3 million tonnes a year from Louisiana LNG, making it the largest buyer of US LNG."
+  - q: "What does the Iran war mean for Georgia?"
+    a: "Georgia's exports to Iran grew more than eightfold over the first eight months of the year, and the Caucasus acts as a safety valve. Georgia applies US sanctions, and compliance is not negotiable."
 draft: false
 ---
 

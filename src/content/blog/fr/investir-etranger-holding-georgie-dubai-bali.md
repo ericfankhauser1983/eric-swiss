@@ -1,7 +1,7 @@
 ---
 title: "Investir à l'étranger via une holding : Géorgie, Dubaï ou Bali, ce que change le budget 2027 et comment je structure un achat en Géorgie"
 seoTitle: "Investir à l'étranger via une holding : Géorgie, Dubaï, Bali"
-description: "Investir à l'étranger via une holding : taxe de 2 %, apport-cession, régime mère-fille. Je compare Géorgie, Dubaï et Bali et j'explique comment je structure un achat."
+description: "Investir à l’étranger via une holding : taxe de 2 %, apport-cession, régime mère-fille. Géorgie, Dubaï ou Bali, et comment je structure un achat."
 date: 2026-12-21
 translationKey: holding-investir-etranger-georgie
 category: immobilier

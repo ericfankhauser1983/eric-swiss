@@ -15,6 +15,14 @@
 | `geopolitique` | Géopolitique | Un regard **qui se distancie de la vision mainstream européenne** : la lecture du Caucase, du Golfe, de l'Asie, de la Turquie ou du Sud global sur l'actualité, vue de Tbilissi. On questionne le consensus européen avec des faits sourcés. On ne donne jamais un fait inventé ou non vérifié comme acquis, pas de propagande, pas d'attaque personnelle. Le lien avec l'investisseur ou l'entrepreneur doit rester concret. |
 | `entrepreneuriat` | Entrepreneuriat | Le vécu d'entrepreneur d'Eric : création et revente de Swiss Auto Glass, Carglass, restructurations, Advisory Board, implantation en Géorgie. Conseils concrets aux dirigeants de PME : stratégie, organisation, développement, performance, mental de compétiteur. |
 
+## Checklist SEO obligatoire avant chaque commit d'article (FR, EN, DE, IT)
+
+1. `seoTitle` présent, **60 caractères au plus**, mot-clé principal au début.
+2. `description` de **140 à 160 caractères**.
+3. `faq` de 3 à 4 questions, réponses tirées de l'article.
+4. Premier paragraphe : réponse directe en 2 ou 3 phrases.
+5. Lancer `node scripts/seo-check.mjs` : il doit afficher « articles conformes ». Le même contrôle s'affiche en avertissement à chaque `npm run build`.
+
 ## Priorité SEO
 
 Le référencement du site vise deux thèmes : **l'investissement immobilier en Géorgie** et **le conseil d'entreprise et l'implantation en Géorgie**.

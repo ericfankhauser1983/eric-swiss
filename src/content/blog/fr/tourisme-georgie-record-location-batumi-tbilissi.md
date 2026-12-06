@@ -1,11 +1,21 @@
 ---
 title: "Tourisme en Géorgie : un trimestre record à 2,13 millions de séjours, ce que la durée moyenne change pour la location à Batumi"
+seoTitle: "Tourisme en Géorgie : record et location à Batumi"
 description: "Location à Batumi et Tbilissi : 2,13 millions de séjours au T3 2026, 6,4 nuits en moyenne, Européens +20 %. Ce que ça change pour investir en Géorgie."
 date: 2026-12-01
 translationKey: tourisme-georgie-record-t3-2026
 category: immobilier
 tags: ["Investir en Géorgie", "Location à Batumi", "Tbilissi", "Tourisme", "Rendement locatif"]
 source: "https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions"
+faq:
+  - q: "Combien de touristes la Géorgie a-t-elle accueillis au troisième trimestre 2026 ?"
+    a: "De juillet à septembre 2026, la Géorgie a enregistré 2 131 908 séjours touristiques avec au moins une nuitée, 4,7 % de plus qu'un an plus tôt. C'est le meilleur trimestre jamais enregistré."
+  - q: "Combien de temps les touristes restent-ils en Géorgie ?"
+    a: "Selon Geostat, un visiteur étranger est resté en moyenne 6,44 nuits au troisième trimestre 2026, contre 4,11 nuits en 2019."
+  - q: "Les Européens visitent-ils davantage la Géorgie ?"
+    a: "Oui. Sur neuf mois, l'Union européenne et le Royaume-Uni représentent 473 620 visites, en hausse de 20,1 %, et leurs dépenses progressent de 29,1 % à 665 millions de dollars."
+  - q: "La location à Batumi est-elle intéressante pour un investisseur ?"
+    a: "La demande change de nature : plus de visiteurs dorment sur place, restent plus longtemps, viennent de plus loin et dépensent plus. Ce profil rend une location plus stable et plus simple à gérer."
 draft: false
 ---
 

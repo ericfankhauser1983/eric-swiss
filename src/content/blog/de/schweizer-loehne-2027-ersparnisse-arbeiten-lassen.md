@@ -1,6 +1,6 @@
 ---
 title: "Schweizer Löhne +1 % im Jahr 2027: Warum Sie Ihr Vermögen nicht mehr mit dem Lohn aufbauen"
-seoTitle: "Lohnerhöhung 2027 Schweiz: +1 %, was nun?"
+seoTitle: "UBS-Lohnumfrage 2027: +1 % Lohnerhöhung – was tun?"
 description: "UBS-Lohnumfrage 2027: +1 % Lohnerhöhung in der Schweiz, 0,8 % Teuerung, +5 % Krankenkassenprämien. Warum Ihr Erspartes jetzt für Sie arbeiten muss."
 date: 2026-11-08
 translationKey: salaires-suisses-2027-patrimoine
@@ -45,7 +45,7 @@ Ich lebe in Tiflis und sehe jeden Tag, was hier geschieht. Das Land verzeichnete
 
 Ausserhalb der Schweiz zu investieren hat einen weiteren Vorteil: Ihr Vermögen hängt nicht mehr von einer einzigen Volkswirtschaft, einer einzigen Währung und einem einzigen Arbeitsmarkt ab. Das ist Diversifikation im konkretesten Sinn.
 
-Natürlich will eine Investition im Ausland vorbereitet sein. Man muss das richtige Quartier, den richtigen Bauträger und die richtige Finanzierung wählen. Genau das ist mein Beruf.
+Natürlich will eine Investition im Ausland vorbereitet sein. Man muss das richtige Quartier, den richtigen Bauträger und die richtige Finanzierung wählen. Genau das ist mein Beruf: Wie das konkret abläuft, zeige ich auf der Seite [in Immobilien in Georgien investieren](/de/immobilien-investment-georgien/), und die wichtigsten Kennzahlen finden Sie im Ratgeber [Wohnung kaufen in Georgien](/de/ratgeber/wohnung-kaufen-georgien/).
 
 ## Mein Rat für 2027
 

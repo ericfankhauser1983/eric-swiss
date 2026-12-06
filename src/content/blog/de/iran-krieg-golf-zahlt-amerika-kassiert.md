@@ -1,10 +1,20 @@
 ---
 title: "Iran-Krieg: Der Golf zahlt die Rechnung, Amerika kassiert"
+seoTitle: "Iran-Krieg: Der Golf zahlt die Rechnung, Amerika kassiert"
 description: "BIP am Golf minus 4,8 %, Katars Gas blockiert, US-Exporte auf Rekordniveau: Wer im Iran-Krieg verliert, wer gewinnt und was Anleger daraus lernen."
 date: 2026-11-04
 translationKey: guerre-iran-golfe-amerique
 category: geopolitique
 tags: ["Iran", "Golfstaaten", "Öl", "LNG", "USA", "Georgien"]
+faq:
+  - q: "Wie stark schrumpft die Wirtschaft am Golf wegen des Iran-Kriegs?"
+    a: "Laut IWF dürfte das BIP der Golfstaaten 2026 um 4,8 % schrumpfen, nach einem Wachstum von 4,5 % im Jahr 2025. Kuwait (−16,7 %) und Katar (−15,6 %) trifft es am stärksten, Oman wächst dank seiner Häfen ausserhalb der Meerenge."
+  - q: "Wer profitiert wirtschaftlich vom Iran-Krieg?"
+    a: "Vor allem die amerikanischen Öl- und Gasproduzenten: Im April exportierten die USA 13,6 Millionen Barrel Rohöl und Raffinerieprodukte pro Tag, ein Rekord, und die LNG-Exporte stiegen im ersten Halbjahr um 23 %. Die amerikanischen Verbraucher zahlen dagegen ebenfalls mehr."
+  - q: "Warum kauft Katar amerikanisches LNG?"
+    a: "Ein iranischer Angriff auf Ras Laffan hat rund 17 % seiner Verflüssigungskapazität ausgeschaltet. Mit einem Zwanzigjahresvertrag über bis zu 3 Millionen Tonnen pro Jahr aus Louisiana LNG sichert sich QatarEnergy gegen eine Meerenge ab, die über Nacht schliessen kann."
+  - q: "Was bedeutet der Iran-Krieg für Georgien?"
+    a: "Alternative Routen gewinnen an Wert: Georgiens Exporte in den Iran haben sich in den ersten acht Monaten des Jahres mehr als verachtfacht. Der Kaukasus dient als Ventil, und Georgien wendet dabei die US-Sanktionen an."
 draft: false
 ---
 

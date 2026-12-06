@@ -1,10 +1,20 @@
 ---
 title: "Was in einer Advisory-Board-Sitzung wirklich passiert, von der Diagnose bis zum Aktionsplan"
-description: "Advisory Board für KMU: Diagnose, Vorbereitung, Sitzung und Nachverfolgung. Wie die Begleitung konkret abläuft und was der Unternehmer bei jedem Schritt gewinnt."
+seoTitle: "Advisory-Board-Sitzung: von der Diagnose zum Aktionsplan"
+description: "Advisory Board für KMU: Diagnose, Vorbereitung, Sitzung und Nachverfolgung. Wie die Begleitung konkret abläuft und was der Unternehmer bei jedem Schritt erhält."
 date: 2026-12-09
 translationKey: advisory-board-session
 category: entrepreneuriat
 tags: ["Advisory Board", "KMU", "Strategie", "Governance", "Schweiz"]
+faq:
+  - q: "Wie läuft eine Advisory-Board-Sitzung ab?"
+    a: "Die Sitzung folgt einem roten Faden: zuerst die Zahlen gegenüber den Zielen, dann die Nachverfolgung der beschlossenen Massnahmen, danach die Themen des Unternehmers und am Schluss die Entscheide. Der Unternehmer entscheidet, das Panel berät."
+  - q: "Was wird bei der Diagnose eines Advisory Boards geprüft?"
+    a: "Das Unternehmen wird in sechs Bereichen betrachtet: strategische Planung, Marktverständnis, Personal und Mindset, Finanzplanung, operative Effizienz und technologische Entwicklung. Ziel ist, die grössten Hebel zu finden und sich auf drei Prioritäten für das Jahr zu beschränken."
+  - q: "Wie bereitet man sich auf eine Advisory-Board-Sitzung vor?"
+    a: "Einige Tage vorher schickt der Unternehmer seine Kennzahlen wie Umsatz, Marge und Liquidität im Vergleich zu den Zielen sowie die zwei oder drei Fragen, zu denen er die Meinung des Panels will."
+  - q: "Wie oft trifft sich das Advisory Board?"
+    a: "Nach der jährlichen Diagnose finden vier Sitzungen pro Jahr per Videokonferenz statt. Jede Sitzung endet mit einem klaren Aktionsplan: was, wer, bis wann."
 draft: true
 ---
 

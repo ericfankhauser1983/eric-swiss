@@ -1,10 +1,20 @@
 ---
 title: "Frankreich in der technischen Rezession, Georgien über 7 %: Was der Kontrast für Sparer und Unternehmer bedeutet"
-description: "Das INSEE bestätigt Frankreichs technische Rezession, Georgien wächst um über 7 %. Von Tiflis aus: warum es dringend wird, Vermögen und Märkte zu diversifizieren."
+seoTitle: "Technische Rezession in Frankreich, Georgien wächst über 7 %"
+description: "Frankreich in technischer Rezession laut INSEE, Georgien wächst um über 7 %. Von Tiflis aus: warum es dringend wird, Vermögen und Märkte zu diversifizieren."
 date: 2026-12-10
 translationKey: france-recession-georgie
 category: geopolitique
 tags: ["Frankreich", "Rezession", "Georgien", "In Georgien investieren", "Wachstum", "Vermögen"]
+faq:
+  - q: "Ist Frankreich in einer Rezession?"
+    a: "Ja, in einer technischen Rezession. Laut INSEE sank das BIP im dritten Quartal 2026 um 0,2 %, und mit der Revision des Vorquartals ist die Definition erfüllt."
+  - q: "Wie stark wächst die Wirtschaft Georgiens?"
+    a: "Georgien wuchs 2025 um 7,5 % und in den ersten neun Monaten 2026 um 7,4 %. Der IWF erwartet 7,2 % für das ganze Jahr."
+  - q: "Warum sollte man sein Vermögen geografisch diversifizieren?"
+    a: "Wer Lohn und Vermögen von einer einzigen Volkswirtschaft abhängig macht, ist bei einer Abschwächung doppelt exponiert. Einen Teil der Ersparnisse in einem schnell wachsenden Land mit soliden Mieten und leichter Besteuerung anzulegen, stellt das Gleichgewicht wieder her."
+  - q: "Wie werden Gewinne und Mieten in Georgien besteuert?"
+    a: "Firmen zahlen 15 % nur auf ausgeschüttete Gewinne. Mieteinnahmen von Privatpersonen werden mit 5 % besteuert."
 draft: true
 ---
 

@@ -1,10 +1,20 @@
 ---
 title: "Che cosa succede davvero in una sessione di Advisory Board, dalla diagnosi al piano d'azione"
+seoTitle: "Sessione di Advisory Board: dalla diagnosi al piano d'azione"
 description: "Advisory Board per PMI: diagnosi, preparazione, sessione e follow-up. Come si svolge in concreto l'accompagnamento e cosa ne ricava l'imprenditore a ogni tappa."
 date: 2026-12-09
 translationKey: advisory-board-session
 category: entrepreneuriat
 tags: ["Advisory Board", "PMI", "Strategia", "Governance", "Svizzera"]
+faq:
+  - q: "Come si svolge una sessione di Advisory Board?"
+    a: "Si parte dal punto sui numeri rispetto agli obiettivi, poi dal follow-up delle azioni precedenti. Il cuore della seduta sono i temi dell'imprenditore, che alla fine decide: il panel consiglia, non decide mai al posto suo."
+  - q: "Che cosa si analizza nella diagnosi di un Advisory Board?"
+    a: "L'azienda viene passata in rassegna in sei ambiti: pianificazione strategica, mercato, risorse umane e mindset, pianificazione finanziaria, efficienza operativa ed evoluzione tecnologica. Lo scopo è individuare le leve più grandi e fissare tre priorità per l'anno."
+  - q: "Come prepararsi a una sessione di Advisory Board?"
+    a: "Qualche giorno prima l'imprenditore trasmette i suoi dati chiave, confrontati con gli obiettivi, e i due o tre temi su cui vuole il parere del panel."
+  - q: "Quante sessioni di Advisory Board si fanno all'anno?"
+    a: "The Advisory Board prevede una diagnosi annuale e quattro sessioni all'anno, in videoconferenza, ognuna conclusa da un piano d'azione: che cosa, chi, entro quando."
 draft: true
 ---
 

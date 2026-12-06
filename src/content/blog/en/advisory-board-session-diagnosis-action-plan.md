@@ -1,10 +1,20 @@
 ---
 title: "What really happens in an advisory board session, from diagnosis to action plan"
+seoTitle: "SME advisory board session: from diagnosis to action plan"
 description: "SME advisory board: diagnosis, preparation, session and follow-up. How the programme actually works, and what the business owner gains at each step."
 date: 2026-12-09
 translationKey: advisory-board-session
 category: entrepreneuriat
 tags: ["Advisory Board", "SMEs", "Strategy", "Governance", "Switzerland"]
+faq:
+  - q: "How does an SME advisory board session work?"
+    a: "Each session follows a simple thread: a review of the figures against targets, follow-up on the actions decided last time, the owner's own topics, then decisions. The panel advises; the owner always decides."
+  - q: "What should a business owner prepare before an advisory board session?"
+    a: "A few days before, the owner sends their key figures (revenue, margin, cash and business-specific indicators compared with targets) and the two or three questions on which they want the panel's view."
+  - q: "What does the diagnosis at the start of an advisory board programme cover?"
+    a: "It reviews the company across six areas: strategic planning, market understanding, human resources and mindset, financial planning, operational efficiency and technological change. The owner leaves with clear priorities for the year, ideally three."
+  - q: "How often does The Advisory Board meet, and how much does it cost?"
+    a: "The programme includes an annual diagnosis and four sessions a year by video conference, for CHF 2,500 a month with a twelve-month commitment. It works with a maximum of seven companies, one per industry."
 draft: true
 ---
 

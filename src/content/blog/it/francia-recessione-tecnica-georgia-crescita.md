@@ -1,10 +1,20 @@
 ---
 title: "La Francia in recessione tecnica, la Georgia sopra il 7%: che cosa cambia questo contrasto per il risparmiatore e l'imprenditore"
-description: "L'Insee conferma la recessione tecnica in Francia, la Georgia cresce di oltre il 7%. Visto da Tbilisi, perché diversificare patrimonio e mercati diventa urgente."
+seoTitle: "Francia in recessione tecnica, Georgia sopra il 7%"
+description: "L'Insee conferma la recessione tecnica in Francia, la Georgia cresce di oltre il 7%. Visto da Tbilisi, perché diversificare patrimonio e mercati è urgente."
 date: 2026-12-10
 translationKey: france-recession-georgie
 category: geopolitique
 tags: ["Francia", "Recessione", "Georgia", "Investire in Georgia", "Crescita", "Patrimonio"]
+faq:
+  - q: "La Francia è in recessione tecnica?"
+    a: "Sì. Secondo l'Insee il PIL francese è calato dello 0,2% nel terzo trimestre 2026 e, con la revisione del secondo trimestre, la Francia è in recessione tecnica."
+  - q: "Quanto cresce l'economia della Georgia?"
+    a: "La Georgia è cresciuta del 7,5% nel 2025 e del 7,4% nei primi nove mesi del 2026. Il FMI prevede il 7,2% per l'anno."
+  - q: "Perché diversificare il patrimonio in Georgia?"
+    a: "Per non far dipendere tutto da una sola economia. La Georgia cresce in fretta, offre affitti solidi e una fiscalità leggera, con il 5% sugli affitti dei privati."
+  - q: "Cosa cambia la recessione francese per un imprenditore?"
+    a: "Un'azienda che vende solo in Francia subisce la recessione francese. Sviluppare anche il Caucaso, l'Asia centrale o il Golfo, con la Georgia come punto d'appoggio, permette di ripartire il rischio."
 draft: true
 ---
 

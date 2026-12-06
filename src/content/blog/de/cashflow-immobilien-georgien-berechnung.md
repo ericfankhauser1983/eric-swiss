@@ -1,11 +1,21 @@
 ---
 title: "Cashflow bei Immobilien: in Frankreich ohne Eigenkapital selten, in Georgien erreichbar. So rechne ich wirklich"
-description: "Cashflow bei Immobilien in Georgien: Mieten zu 5 % besteuert, Kauf bar oder in Raten. Meine Methode für einen echten Cashflow, mit einem Rechenbeispiel aus Batumi."
+seoTitle: "Cashflow Immobilien Georgien: So rechne ich wirklich"
+description: "Cashflow bei Immobilien in Georgien: Mieten zu 5 % besteuert, Kauf bar oder in Raten. Meine Methode für einen echten Cashflow, mit Rechenbeispiel aus Batumi."
 date: 2026-12-08
 translationKey: cash-flow-immobilier-georgie
 category: immobilier
 tags: ["Georgien", "In Georgien investieren", "Cashflow", "Mietrendite Georgien", "Batumi"]
 source: "https://www.francefinance.ae/articles-blog/cash-flow-immobilier-definition-calcul-et-realite"
+faq:
+  - q: "Wie berechnet man den Cashflow einer Immobilie?"
+    a: "Mieten minus Kredit und Kosten ergibt den Cashflow. Eine echte Rechnung enthält zudem die laufenden Kosten, die Steuern auf die Mieteinnahmen, Rückstellungen für Unterhalt und Möbel sowie den Ausstieg."
+  - q: "Warum ist ein positiver Cashflow in Georgien leichter erreichbar?"
+    a: "Mieteinnahmen einer registrierten Privatperson werden mit 5 % besteuert, viele Käufer zahlen bar oder in Raten an den Bauträger statt mit Bankkredit, und die Mieten sind im Verhältnis zu den Preisen hoch."
+  - q: "Welchen Cashflow kann eine Wohnung in Batumi bringen?"
+    a: "In meinem illustrativen Rechenbeispiel, bar gekauft und einem Verwalter übergeben, bleiben rund 600 $ pro Monat, also 12 % netto bezogen auf den Kaufpreis. Das ist eine Annahme, kein Renditeversprechen."
+  - q: "Welche Fragen sollte man vor dem Kauf dem Verwalter stellen?"
+    a: "Ich frage nach der tatsächlichen Auslastung über zwölf Monate, den Gebühren des Verwalters, den Nebenkosten des Gebäudes, den Kosten für den Ersatz der Möbel und den Wiederverkaufspreisen vergleichbarer Wohnungen im Quartier."
 draft: true
 ---
 

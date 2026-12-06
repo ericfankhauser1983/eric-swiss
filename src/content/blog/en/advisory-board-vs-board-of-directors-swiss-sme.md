@@ -1,10 +1,20 @@
 ---
 title: "Advisory board or board of directors: what really changes for a Swiss SME"
+seoTitle: "SME advisory board vs board of directors in Switzerland"
 description: "SME advisory board or board of directors? One advises, the other carries legal duties. What each does in a Swiss SME, and why they complement each other."
 date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "SMEs", "Governance", "Board of directors", "Switzerland"]
+faq:
+  - q: "What is the difference between an advisory board and a board of directors?"
+    a: "The board of directors is a mandatory body with legal duties and personal liability; it makes sure the company is well run. The advisory board decides nothing: it advises the owner, who decides, and helps them make better decisions."
+  - q: "Is a board of directors mandatory for a Swiss SME?"
+    a: "In a Swiss company limited by shares (AG/SA), yes: the Code of Obligations gives it duties it can neither delegate nor be stripped of, in Article 716a CO. In a limited liability company (GmbH/Sàrl), the managing officers carry these obligations."
+  - q: "Can an advisory board replace a board of directors?"
+    a: "No. The two complement each other: the board of directors keeps its legal duties and looks at compliance, while the advisory board focuses on strategy and prepares big decisions such as a key hire, a new market, an acquisition or succession."
+  - q: "Do advisory board members have legal liability?"
+    a: "No. Advisory board members are not corporate bodies and sign nothing. That freedom lets them focus on what would move the company forward and say what employees do not dare to say."
 draft: false
 ---
 

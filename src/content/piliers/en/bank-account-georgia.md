@@ -1,11 +1,11 @@
 ---
 title: "Opening a bank account in Georgia: banks, documents and rules for non-residents"
-seoTitle: "Opening a bank account in Georgia: the guide"
+seoTitle: "Open a Bank Account in Georgia as a Non-Resident"
 short: "Opening a bank account in Georgia"
-description: "Opening a bank account in Georgia, on site or remotely: Georgian banks, documents, multi-currency accounts, the EU CRD6 directive and reporting rules."
+description: "How to open a bank account in Georgia as a non-resident, on site or remotely: Bank of Georgia, TBC, documents, LLC business accounts and the EU CRD6 rules."
 translationKey: pilier-banque
 order: 5
-updated: 2026-11-29
+updated: 2026-12-06
 faq:
   - q: "Can a non-resident open a bank account in Georgia?"
     a: "Yes. A non-resident foreigner can open a personal account with a Georgian bank using their passport. On site, opening often takes less than an hour."
@@ -13,6 +13,10 @@ faq:
     a: "No. You can pay the developer by international transfer from your bank in Europe. A local account becomes useful afterwards, to collect rent and pay charges."
   - q: "Can I open an account remotely?"
     a: "For individuals, physical presence is generally required for the first opening. For companies, it depends on the bank and the profile. Plan a trip to Georgia, or at least an interview with the bank."
+  - q: "Can I open a business account for my Georgian LLC?"
+    a: "Yes. Georgian banks open accounts for LLCs owned by foreigners. Expect the registration extract, the director's and shareholders' passports, the beneficial owners and a clear description of the business. The director is often asked to attend in person."
+  - q: "Can a non-resident open a brokerage account in Georgia?"
+    a: "Yes, through the investment arms of the large banks, such as Galt & Taggart (Bank of Georgia group) or TBC Capital. The same identity and source-of-funds checks as for a bank account apply."
   - q: "Does the EU CRD6 directive prevent opening an account in Georgia?"
     a: "No. From 11 January 2027, non-EU banks can no longer solicit EU residents, but a client who approaches a bank on their own initiative remains free to open an account. Swiss and UK residents are not covered by the directive."
   - q: "Do I need to declare my Georgian account?"
@@ -52,7 +56,7 @@ Georgian banks offer **multi-currency** accounts. One account can hold lari (GEL
 
 This is very practical for an investor: new-build prices are generally quoted in dollars, rent can be collected in dollars or lari, and you can keep your savings in the currency of your choice.
 
-## Opening a personal account
+## Opening a personal account as a non-resident
 
 ### Conditions
 
@@ -75,7 +79,15 @@ The account is opened at a branch, **in person**. According to FFI, it often tak
 
 It is the ideal opportunity to combine opening the account with a scouting trip, the signing of a purchase or the handover of your apartment.
 
-## Opening a business account
+## Can you open a Georgian bank account remotely?
+
+This is the question we hear most often. For an individual, the honest answer is: **plan to be there for the first opening**. Georgian banks generally want to meet a new non-resident client in person, check the passport and understand the source of the funds. Once the account is open, everything else is done remotely: mobile app, transfers, cards and statements.
+
+For a company, it depends on the bank and on the profile of the business. Some files can be largely prepared in advance, but the director is often asked to attend at least once, or to hold an interview with the bank.
+
+Our advice: **combine the opening with a trip** you are making anyway, to visit projects, sign a purchase or register your company. A well-prepared file usually means a single visit.
+
+## Opening a business account for a Georgian LLC
 
 For a Georgian company, the process is more demanding. Banks want to understand exactly who is behind the company and what it does.
 
@@ -91,6 +103,12 @@ You should generally plan for:
 The director is often asked to attend in person. A clear business, with contracts and real substance in Georgia, makes things much easier. Conversely, a company with no visible activity or with flows that are hard to explain may be refused.
 
 This is a point we prepare in advance with the entrepreneurs I support. See also our guide [Setting up a company in Georgia](/en/guides/company-formation-georgia/).
+
+## Brokerage account in Georgia for non-residents
+
+Some investors also want to hold securities in Georgia, for example Georgian government bonds in lari or shares listed locally. The large banking groups offer this through their investment arms, such as **Galt & Taggart** (Bank of Georgia group) and **TBC Capital**.
+
+The approach is the same as for a bank account: passport, source of funds, an interview with the institution, and the usual reporting obligations in your country of residence. A brokerage account comes on top of a bank account; it does not replace it.
 
 ## What the EU CRD6 directive changes
 

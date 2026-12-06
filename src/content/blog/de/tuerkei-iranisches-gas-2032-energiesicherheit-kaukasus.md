@@ -1,10 +1,20 @@
 ---
 title: "Ankara verlängert iranisches Gas bis 2032 trotz Washington: Die Türkei kauft zuerst Energiesicherheit"
+seoTitle: "Türkei verlängert iranisches Gas bis 2032: Energiesicherheit"
 description: "Die Türkei soll ihren Gasvertrag mit Iran trotz US-Sanktionen bis 2032 verlängert haben. Was das über den Kaukasus sagt und was es für Investoren bedeutet."
 date: 2026-12-03
 translationKey: turquie-gaz-iran-2032
 category: geopolitique
 tags: ["Türkei", "Iran", "Gas", "Kaukasus", "Mittlerer Korridor", "Georgien"]
+faq:
+  - q: "Hat die Türkei ihren Gasvertrag mit Iran verlängert?"
+    a: "Laut Bloomberg haben BOTAŞ und die National Iranian Gas Company ihren Vertrag bis 2032 verlängert. Die Information stammt aus anonymen Quellen, offiziell angekündigt wurde nichts."
+  - q: "Wie viel Gas importiert die Türkei aus Iran?"
+    a: "Der vorherige Vertrag umfasste 10 Milliarden Kubikmeter pro Jahr. 2025 lieferte Iran 13,5 % der türkischen Gasimporte, auf Rang vier hinter Russland, Aserbaidschan und den USA."
+  - q: "Wie vereinbart die Türkei das Gas aus Iran mit den US-Sanktionen?"
+    a: "Laut Finanzminister Mehmet Şimşek gehen die Gaszahlungen auf ein streng kontrolliertes Konto, im Rahmen einer Vereinbarung mit den USA. Das Geld darf nur für Lebensmittel und Medikamente verwendet werden."
+  - q: "Was bedeutet das für Georgien?"
+    a: "Aserbaidschanisches Gas in die Türkei und der Mittlere Korridor laufen über georgisches Gebiet. Als unverzichtbare Passage stützt das langfristig die Wirtschaft, die Arbeitsplätze und die Immobilien entlang der Achsen Tiflis und Batumi."
 draft: false
 ---
 

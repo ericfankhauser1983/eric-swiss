@@ -1,11 +1,21 @@
 ---
 title: "Tourismus in Georgien: ein Rekordquartal mit 2,13 Millionen Aufenthalten, und was die längere Verweildauer für die Vermietung in Batumi bedeutet"
+seoTitle: "Tourismus Georgien: Rekordquartal und Vermietung in Batumi"
 description: "Vermietung in Batumi und Tiflis: 2,13 Mio. Aufenthalte im Q3 2026, 6,4 Nächte im Schnitt, Europäer +20 %. Was die Zahlen fürs Investieren in Georgien heissen."
 date: 2026-12-01
 translationKey: tourisme-georgie-record-t3-2026
 category: immobilier
 tags: ["In Georgien investieren", "Vermietung in Batumi", "Tiflis", "Tourismus", "Mietrendite"]
 source: "https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions"
+faq:
+  - q: "Wie viele Touristen besuchten Georgien im dritten Quartal 2026?"
+    a: "Von Juli bis September 2026 zählte Georgien 2 131 908 touristische Aufenthalte mit mindestens einer Übernachtung, 4,7 % mehr als ein Jahr zuvor und das beste je erfasste Quartal."
+  - q: "Wie lange bleiben Touristen in Georgien?"
+    a: "Laut Geostat blieb ein ausländischer Besucher im dritten Quartal 2026 durchschnittlich 6,44 Nächte. 2019 lag der Schnitt noch bei 4,11 Nächten."
+  - q: "Was bedeuten längere Aufenthalte für die Vermietung in Batumi?"
+    a: "Längere Aufenthalte bedeuten weniger Wechsel, eine stabilere Auslastung und eine Tür zur mittelfristigen Vermietung. Ich rechne die Rendite deshalb mit fünf bis sieben Nächten pro Aufenthalt und mit den echten Kosten."
+  - q: "Kommen mehr Europäer nach Georgien?"
+    a: "Ja. In neun Monaten kamen aus der EU und dem Vereinigten Königreich 473 620 Besuche, ein Plus von 20,1 %, und ihre Ausgaben stiegen um 29,1 % auf 665 Millionen Dollar."
 draft: false
 ---
 

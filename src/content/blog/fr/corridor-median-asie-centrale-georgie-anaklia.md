@@ -1,10 +1,20 @@
 ---
 title: "Tachkent, Astana et Pékin misent sur le corridor médian : l'Asie centrale vient chercher la Géorgie"
-description: "Ouzbékistan, Kazakhstan, Chine et Estonie misent sur le corridor médian, et la Géorgie en est le passage. Avec Anaklia, ce qui se prépare pour investir en Géorgie."
+seoTitle: "Corridor médian : l'Asie centrale mise sur la Géorgie"
+description: "Corridor médian : Ouzbékistan, Kazakhstan, Chine et Estonie misent sur cette route, dont la Géorgie est le passage. Anaklia : ce qui se prépare pour investir."
 date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Géorgie", "Corridor médian", "Asie centrale", "Anaklia", "Ouzbékistan", "Kazakhstan"]
+faq:
+  - q: "Qu'est-ce que le corridor médian ?"
+    a: "C'est la route commerciale qui relie la Chine à l'Europe par la Caspienne. Sur cette route, la Géorgie est le passage vers la mer Noire."
+  - q: "Quel est le rôle du port d'Anaklia ?"
+    a: "Anaklia est le port en eaux profondes de la Géorgie sur la mer Noire. L'État construit les infrastructures, les terminaux sont loués à des opérateurs étrangers, et le port pourra accueillir de plus grands navires que Poti et Batoumi."
+  - q: "Combien la Géorgie investit-elle dans le port d'Anaklia ?"
+    a: "Le gouvernement géorgien prévoit d'investir environ 1,1 milliard de dollars, selon le nouveau modèle choisi en juillet 2026."
+  - q: "Pourquoi le corridor médian intéresse-t-il les investisseurs en Géorgie ?"
+    a: "La logistique crée de l'activité, l'activité crée de la demande de logements et de bureaux à Tbilissi et sur la côte, et la Géorgie devient un point d'appui régional pour les entreprises."
 draft: false
 ---
 

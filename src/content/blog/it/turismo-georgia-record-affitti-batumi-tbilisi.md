@@ -1,11 +1,21 @@
 ---
 title: "Turismo in Georgia: un trimestre record a 2,13 milioni di soggiorni, cosa cambia la durata media per l'affitto a Batumi"
+seoTitle: "Turismo in Georgia record: cosa cambia per affitti a Batumi"
 description: "Affitti a Batumi e Tbilisi: 2,13 milioni di soggiorni nel T3 2026, 6,4 notti in media, europei +20%. Cosa cambia per chi vuole investire in Georgia oggi."
 date: 2026-12-01
 translationKey: tourisme-georgie-record-t3-2026
 category: immobilier
 tags: ["Investire in Georgia", "Affitto a Batumi", "Tbilisi", "Turismo", "Rendimento locativo"]
 source: "https://www.francefinance.ae/articles-blog/georgie-tourisme-trimestre-record-2-13-millions"
+faq:
+  - q: "Quanti turisti ha accolto la Georgia nel 2026?"
+    a: "Nel terzo trimestre 2026 la Georgia ha accolto 2.131.908 soggiorni turistici, il miglior trimestre mai registrato. Su nove mesi i soggiorni sono 4,40 milioni, in crescita del 2,3%."
+  - q: "Quanto restano in media i turisti in Georgia?"
+    a: "Secondo Geostat, un visitatore straniero è rimasto in media 6,44 notti nel terzo trimestre 2026. Nel 2019 la media era di 4,11 notti."
+  - q: "Perché soggiorni più lunghi favoriscono l'affitto a Batumi?"
+    a: "Meno rotazioni significano meno pulizie, consegne di chiavi e commissioni a parità di notti affittate. I soggiorni lunghi stabilizzano anche il tasso di occupazione e aprono al medio termine."
+  - q: "Da dove vengono i turisti in Georgia?"
+    a: "Le visite da UE e Regno Unito crescono del 20,1% su nove mesi, con un aumento in tutti i 27 paesi dell'UE. Il mercato attira anche visitatori del Golfo, di Israele, della Turchia e dell'Asia."
 draft: false
 ---
 

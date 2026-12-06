@@ -1,10 +1,20 @@
 ---
 title: "Setting up in Georgia from Switzerland: my clients' five objections, and how I answer them"
+seoTitle: "Setting up in Georgia from Switzerland: five objections"
 description: "Setting up in Georgia from Switzerland: political risk, the EU, banking, distance, taxes. The five objections I hear most often, and my answers with figures."
 date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Georgia", "Setting up in Georgia", "Switzerland", "Company formation in Georgia", "SMEs"]
+faq:
+  - q: "Can a Swiss resident open a business bank account in Georgia?"
+    a: "Yes. Georgian banks open business accounts for foreigners but apply strict checks. Prepare the file like a loan application: a one-page business plan, expected clients or contracts, the source of your capital and a meeting in person."
+  - q: "Will I pay tax twice with a Georgian company as a Swiss resident?"
+    a: "The Georgian company pays 15% tax only when profit is distributed, and the treaty between Switzerland and Georgia prevents double taxation. The real issue is your tax residence and where the company is actually managed."
+  - q: "Is there a free trade agreement between Switzerland and Georgia?"
+    a: "Yes. Trade relations rest on the EFTA–Georgia free trade agreement, in force since 1 May 2018."
+  - q: "Is Georgia economically stable?"
+    a: "The IMF expects 7.2% growth in 2026, and on 30 October Fitch affirmed Georgia's BB rating and moved the outlook to positive."
 draft: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Advisory Board et PME familiale : préparer la succession cinq ans avant, avec un regard externe"
 seoTitle: "Advisory Board PME familiale : préparer la succession"
-description: "Advisory Board pour PME familiale : pourquoi la succession se prépare cinq ans avant, et comment un regard externe aide le fondateur et le successeur à réussir le passage."
+description: "Advisory Board pour PME familiale : pourquoi la succession se prépare cinq ans avant, et comment un regard externe aide le fondateur et son successeur."
 date: 2026-12-25
 translationKey: advisory-board-pme-familiale-succession
 category: entrepreneuriat

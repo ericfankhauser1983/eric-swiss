@@ -1,10 +1,20 @@
 ---
 title: "Tashkent, Astana e Pechino puntano sul corridoio di mezzo: l'Asia centrale viene a cercare la Georgia"
+seoTitle: "Corridoio di mezzo: l'Asia centrale punta sulla Georgia"
 description: "Uzbekistan, Kazakistan, Cina ed Estonia puntano sul corridoio di mezzo, e la Georgia ne è il passaggio. Con Anaklia, cosa si prepara per investire in Georgia."
 date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Georgia", "Corridoio di mezzo", "Asia centrale", "Anaklia", "Uzbekistan", "Kazakistan"]
+faq:
+  - q: "Che cos'è il corridoio di mezzo?"
+    a: "È la rotta commerciale che collega la Cina all'Europa attraverso il Caspio. Su questa rotta la Georgia è il passaggio verso il Mar Nero."
+  - q: "Che cos'è il porto di Anaklia in Georgia?"
+    a: "È il porto in acque profonde per cui Tbilisi ha scelto un nuovo modello nel luglio 2026: lo Stato costruisce le infrastrutture e affitta i terminal a operatori stranieri. Il governo prevede di investire circa 1,1 miliardi di dollari e il porto potrà accogliere navi più grandi di Poti e Batumi."
+  - q: "Quali Paesi investono nel corridoio di mezzo?"
+    a: "L'Uzbekistan potenzia la logistica e i treni blocco, mentre il Kazakistan discute con la Cina un fondo comune fino a 200 milioni di dollari. Anche l'Estonia vede nel corridoio nuove opportunità per l'Europa."
+  - q: "Perché il corridoio di mezzo interessa chi investe in Georgia?"
+    a: "La logistica crea attività, e l'attività crea domanda di alloggi, uffici e servizi a Tbilisi e sulla costa. La Georgia diventa così un punto d'appoggio regionale per le imprese."
 draft: false
 ---
 

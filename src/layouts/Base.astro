@@ -42,7 +42,9 @@ const person = {
   '@type': 'Person',
   '@id': `${SITE.url}/#eric`,
   name: 'Eric Fankhauser',
+  alternateName: 'Éric Fankhauser',
   url: SITE.url,
+  description: 'Swiss entrepreneur based in Tbilisi: co-owner and director of FFI (real estate investment in Georgia), adviser for company formation and business set-up in Georgia, and adviser to Swiss SMEs through The Advisory Board (advisoryboard.ch).',
   image: absolute('/images/og-default.png'),
   jobTitle: 'Real Estate Asset Manager & Strategic Advisor',
   nationality: { '@type': 'Country', name: 'Switzerland' },
@@ -51,6 +53,7 @@ const person = {
   email: `mailto:${SITE.email}`,
   telephone: SITE.phone,
   knowsLanguage: ['fr', 'de', 'en', 'it'],
+  knowsAbout: ['Real estate investment in Georgia', 'Batumi real estate', 'Tbilisi real estate', 'Company formation in Georgia', 'Business set-up in Georgia', 'Advisory boards for SMEs', 'Swiss SMEs'],
   worksFor: [
     { '@type': 'Organization', name: 'FFI', url: SITE.partners.ffi },
     { '@type': 'Organization', name: 'The Advisory Board', url: SITE.partners.advisoryBoard },
@@ -66,7 +69,16 @@ const website = {
   inLanguage: ['fr', 'en', 'de', 'it'],
   publisher: { '@id': `${SITE.url}/#eric` },
 };
-const jsonld = { '@context': 'https://schema.org', '@graph': [person, website, ...schema] };
+// Fil d'Ariane par défaut (accueil de la langue → page) quand la page n'en fournit pas
+const hasCrumbs = schema.some((x) => x['@type'] === 'BreadcrumbList');
+const homePath = path('home', lang);
+const crumbs = !hasCrumbs && !noindex && Astro.url.pathname !== homePath && Astro.url.pathname !== '/'
+  ? [{ '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Eric Fankhauser', item: absolute(homePath) },
+      { '@type': 'ListItem', position: 2, name: title, item: canonical },
+    ] }]
+  : [];
+const jsonld = { '@context': 'https://schema.org', '@graph': [person, website, ...schema, ...crumbs] };
 ---
 <!doctype html>
 <html lang={lang}>

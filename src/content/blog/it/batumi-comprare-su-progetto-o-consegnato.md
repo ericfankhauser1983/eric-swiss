@@ -1,11 +1,21 @@
 ---
 title: "Immobili a Batumi: comprare su progetto o un appartamento consegnato? Come scelgo in base all'obiettivo"
-description: "Immobili a Batumi: 10.883 vendite in otto mesi, 72% di acquirenti stranieri nel nuovo. Su progetto o consegnato: la mia griglia per scegliere in base allo scopo."
+seoTitle: "Immobili a Batumi: su progetto o consegnato?"
+description: "Immobili a Batumi: 10.883 vendite in otto mesi, 72% di acquirenti stranieri nel nuovo. Su progetto o consegnato: la mia griglia per scegliere secondo lo scopo."
 date: 2026-12-04
 translationKey: batumi-sur-plan-ou-livre
 category: immobilier
 tags: ["Georgia", "Immobili Batumi", "Investire in Georgia", "Su progetto", "Rendimento locativo"]
 source: "https://www.francefinance.ae/articles-blog/batumi-acheter-sur-plan-ou-appartement-livre"
+faq:
+  - q: "Conviene comprare a Batumi su progetto o un appartamento consegnato?"
+    a: "Dipende dall'obiettivo. Il progetto su carta è adatto a chi vuole far crescere un capitale e può aspettare due o tre anni; il consegnato a chi vuole un reddito da affitto dal primo mese."
+  - q: "Come si paga un appartamento su progetto a Batumi?"
+    a: "I costruttori propongono spesso il 20% alla prenotazione e il saldo in 30-40 mesi, oppure il 30% all'inizio e poi rate mensili fino alla consegna."
+  - q: "Uno straniero può comprare un appartamento a Batumi?"
+    a: "Sì, in Georgia uno straniero può comprare in piena proprietà, anche a distanza. Gli stranieri rappresentano il 72% degli acquisti nei progetti nuovi a Batumi."
+  - q: "Come sono tassati affitti e plusvalenze in Georgia?"
+    a: "Gli affitti di un privato registrato sono tassati al 5%. La plusvalenza è tassata al 5% in caso di rivendita prima di due anni, e non è tassata oltre."
 draft: false
 ---
 

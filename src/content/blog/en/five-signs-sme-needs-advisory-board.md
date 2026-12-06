@@ -1,10 +1,20 @@
 ---
 title: "Five signs your SME needs an advisory board"
+seoTitle: "SME advisory board: five signs your company needs one"
 description: "SME advisory board: decisions taken alone, growth that plateaus, a major milestone ahead. The five signs that show it is time to surround yourself with experts."
 date: 2026-12-07
 translationKey: advisory-board-cinq-signes
 category: entrepreneuriat
 tags: ["Advisory Board", "SMEs", "Strategy", "Business owners", "Switzerland"]
+faq:
+  - q: "How do I know if my SME needs an advisory board?"
+    a: "The most common signs are making every decision alone, growth that has plateaued, working in the business rather than on it, a big decision coming up, and figures that arrive too late."
+  - q: "How many SMEs have an advisory board?"
+    a: "Only 6% of SMEs have an advisory board, according to a BDC study, even though many more companies would benefit from one."
+  - q: "Does an advisory board take decisions in place of the owner?"
+    a: "No. An advisory board does not take your place: you remain the boss and you decide, simply with more perspective, more options and more confidence."
+  - q: "Where should I start before setting up an advisory board?"
+    a: "Write down the three most important decisions you will face in the next two years, identify the skills you lack to take them with confidence, and carry out an initial diagnostic with an outside view."
 draft: true
 ---
 

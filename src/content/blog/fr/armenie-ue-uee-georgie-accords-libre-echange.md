@@ -1,7 +1,7 @@
 ---
 title: "Poutine somme Erevan de choisir entre l'UE et l'UEE : vu de Tbilissi, la Géorgie commerce avec les deux, et ses accords de libre-échange deviennent un atout d'investisseur"
-seoTitle: "Accords de libre-échange Géorgie : l'atout face au choix arménien"
-description: "Accords de libre-échange de la Géorgie : UE, AELE, Chine, CEI, Émirats. Pendant que Moscou somme Erevan de choisir, Tbilissi commerce avec tous. Ce que ça change."
+seoTitle: "Libre-échange : l'atout de la Géorgie face au choix arménien"
+description: "Accords de libre-échange de la Géorgie : UE, AELE, Chine, CEI, Émirats. Moscou somme Erevan de choisir, Tbilissi commerce avec tous. Ce que ça change."
 date: 2026-12-17
 translationKey: armenie-ue-uee-georgie-libre-echange
 category: geopolitique

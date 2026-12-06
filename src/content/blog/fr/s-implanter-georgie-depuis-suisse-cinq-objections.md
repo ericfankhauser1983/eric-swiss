@@ -1,10 +1,20 @@
 ---
 title: "S'implanter en Géorgie depuis la Suisse : les cinq objections de mes clients, et ce que je leur réponds"
+seoTitle: "S'implanter en Géorgie depuis la Suisse : 5 objections"
 description: "S'implanter en Géorgie depuis la Suisse : risque politique, UE, banque, distance, impôts. Les cinq objections que j'entends le plus, et mes réponses chiffrées."
 date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Géorgie", "S'implanter en Géorgie", "Suisse", "Créer une société en Géorgie", "PME"]
+faq:
+  - q: "La Géorgie est-elle un pays stable pour une entreprise suisse ?"
+    a: "Les chiffres sont solides : le FMI prévoit 7,2 % de croissance en 2026, et le 30 octobre Fitch a confirmé la note BB en passant la perspective à « positive »."
+  - q: "Quel accord commercial lie la Suisse et la Géorgie ?"
+    a: "Les relations commerciales reposent sur l'accord de libre-échange AELE–Géorgie, en vigueur depuis le 1er mai 2018."
+  - q: "Un étranger peut-il ouvrir un compte bancaire d'entreprise en Géorgie ?"
+    a: "Oui, les banques géorgiennes ouvrent des comptes d'entreprise à des étrangers, avec des contrôles stricts. Un plan d'activité clair, les clients prévus, la provenance du capital et un rendez-vous en personne rendent l'ouverture simple."
+  - q: "Vais-je payer des impôts deux fois entre la Suisse et la Géorgie ?"
+    a: "En Géorgie, l'impôt de 15 % ne tombe qu'au moment de la distribution, et la convention entre la Suisse et la Géorgie évite la double imposition. Le point clé reste votre résidence fiscale et le lieu où la société est réellement dirigée."
 draft: false
 ---
 

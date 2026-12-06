@@ -1,11 +1,21 @@
 ---
 title: "Batumi real estate: buy off-plan or a completed apartment? How I choose based on the goal"
+seoTitle: "Batumi real estate: off-plan or completed apartment?"
 description: "Batumi real estate: 10,883 sales in eight months, 72% foreign buyers in new builds. Off-plan or completed: my framework to choose according to your goal."
 date: 2026-12-04
 translationKey: batumi-sur-plan-ou-livre
 category: immobilier
 tags: ["Georgia", "Batumi real estate", "Invest in Georgia", "Off-plan", "Rental yield"]
 source: "https://www.francefinance.ae/articles-blog/batumi-acheter-sur-plan-ou-appartement-livre"
+faq:
+  - q: "Is it better to buy off-plan or a completed apartment in Batumi?"
+    a: "It depends on your goal. Off-plan suits someone who wants to grow capital and can wait two to three years without income; a completed apartment suits someone who wants rental income from the first month."
+  - q: "How do off-plan payment plans work in Batumi?"
+    a: "You buy at the launch price and pay in instalments during construction. Developers often offer 20% on reservation and the balance over 30 to 40 months, or 30% upfront and monthly payments until completion."
+  - q: "Can a foreigner buy property in Batumi?"
+    a: "Yes. In Georgia, a foreigner can buy freehold, even remotely. Foreigners account for 72% of purchases in new projects in Batumi."
+  - q: "How is rental income taxed in Georgia?"
+    a: "Rental income for a registered individual is taxed at 5%. Capital gains are taxed at 5% if you resell within two years and are not taxed after that, whether you bought off-plan or completed."
 draft: false
 ---
 

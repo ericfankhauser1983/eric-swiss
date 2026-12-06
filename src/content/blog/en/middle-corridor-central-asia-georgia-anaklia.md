@@ -1,10 +1,20 @@
 ---
 title: "Tashkent, Astana and Beijing bet on the Middle Corridor: Central Asia comes looking for Georgia"
-description: "Uzbekistan, Kazakhstan, China and Estonia are betting on the Middle Corridor, and Georgia is its gateway. With Anaklia, what is taking shape for investing in Georgia."
+seoTitle: "Middle Corridor: Central Asia turns to Georgia and Anaklia"
+description: "Middle Corridor: Uzbekistan, Kazakhstan, China and Estonia are betting on it, and Georgia is its gateway. With Anaklia, what it means for investing in Georgia."
 date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Georgia", "Middle Corridor", "Central Asia", "Anaklia", "Uzbekistan", "Kazakhstan"]
+faq:
+  - q: "What is the Middle Corridor?"
+    a: "It is the trade route linking China to Europe across the Caspian. On that route, Georgia is the gateway to the Black Sea."
+  - q: "What is the Anaklia port project?"
+    a: "Anaklia is Georgia's future deep-sea port. Under the model chosen in July 2026, the state owns and builds the maritime infrastructure and its road and rail links, terminals are leased to foreign operators, and the government plans to invest around 1.1 billion dollars."
+  - q: "Which countries are investing in the Middle Corridor?"
+    a: "Uzbekistan is expanding its wagon fleet and finalising freight agreements with Georgia, Azerbaijan and Turkmenistan, while Kazakhstan and China are discussing a joint fund of up to 200 million dollars. Estonia also sees the corridor as an opportunity for Europe."
+  - q: "How does the Middle Corridor benefit investors in Georgia?"
+    a: "Logistics creates activity in warehouses, transport, business services and banks, and that activity creates demand for housing and offices in Tbilisi and on the coast. Georgia is becoming a regional base for the Caucasus and Central Asia."
 draft: false
 ---
 

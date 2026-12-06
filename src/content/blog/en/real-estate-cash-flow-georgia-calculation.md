@@ -1,11 +1,21 @@
 ---
 title: "Real estate cash flow: rare in France without a deposit, achievable in Georgia. How I really calculate it"
+seoTitle: "Real estate cash flow in Georgia: how to calculate it"
 description: "Real estate cash flow in Georgia: rent taxed at 5%, cash or staged purchase. My method for calculating a real cash flow, with a worked example in Batumi."
 date: 2026-12-08
 translationKey: cash-flow-immobilier-georgie
 category: immobilier
 tags: ["Georgia", "Invest in Georgia", "Cash flow", "Rental yield Georgia", "Batumi"]
 source: "https://www.francefinance.ae/articles-blog/cash-flow-immobilier-definition-calcul-et-realite"
+faq:
+  - q: "How do you calculate real estate cash flow?"
+    a: "Cash flow is rent minus loan payments and costs. A real calculation must also include running costs, taxes on rental income, provisions for maintenance and furniture, and the property's exit value."
+  - q: "Why is positive cash flow easier to achieve in Georgia than in France?"
+    a: "Three parameters change everything: rental income for a registered individual is taxed at 5%, many buyers pay cash or in instalments to the developer so there is no mortgage after delivery, and rents are high relative to prices."
+  - q: "What net yield can a rental apartment in Batumi generate?"
+    a: "In an illustrative example, a furnished apartment bought for cash and handed to a manager yields about 12% net after management and tax, the top of the 8 to 12% range FFI quotes for this type of property."
+  - q: "What should you ask before buying a rental property in Georgia?"
+    a: "Ask for the real occupancy rate over twelve months, the manager's fees and what they include, the building's service charges, the cost of replacing furniture, and the resale price of comparable properties nearby."
 draft: true
 ---
 

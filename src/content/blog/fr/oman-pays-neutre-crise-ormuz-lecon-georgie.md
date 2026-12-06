@@ -1,7 +1,7 @@
 ---
 title: "Oman, le petit pays neutre qui grandit pendant la crise d'Ormuz : 4,5 % de croissance, dette ramenée à 30 % du PIB, la leçon du Golfe pour la Géorgie"
 seoTitle: "Économie d'Oman 2026 : le pays neutre qui gagne à Ormuz"
-description: "Économie d'Oman 2026 : seule croissance du Golfe (+4,5 %), ports hors d'Ormuz, dette à 30 % du PIB. Vu de Tbilissi, ce que ce modèle neutre apprend à la Géorgie."
+description: "Économie d’Oman 2026 : seule croissance du Golfe (+4,5 %), ports hors d’Ormuz, dette à 30 % du PIB. Ce que ce modèle neutre apprend à la Géorgie."
 date: 2026-12-12
 translationKey: oman-pays-neutre-ormuz-georgie
 category: geopolitique

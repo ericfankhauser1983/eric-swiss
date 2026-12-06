@@ -1,10 +1,20 @@
 ---
 title: "Advisory Board oder Verwaltungsrat: Was sich für ein Schweizer KMU wirklich ändert"
-description: "Advisory Board für KMU oder Verwaltungsrat? Das eine berät, das andere trägt gesetzliche Pflichten. Was beide in einem Schweizer KMU leisten und warum sie sich ergänzen."
+seoTitle: "Advisory Board oder Verwaltungsrat: Was braucht ein KMU?"
+description: "Advisory Board für KMU oder Verwaltungsrat? Das eine berät, das andere trägt gesetzliche Pflichten. Was beide im Schweizer KMU leisten, warum sie sich ergänzen."
 date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "KMU", "Governance", "Verwaltungsrat", "Schweiz"]
+faq:
+  - q: "Was ist der Unterschied zwischen Advisory Board und Verwaltungsrat?"
+    a: "Der Verwaltungsrat ist in einer Schweizer Aktiengesellschaft ein zwingendes Organ mit unübertragbaren Aufgaben nach Art. 716a OR und persönlicher Verantwortung. Das Advisory Board entscheidet nichts: Seine Mitglieder beraten, und der Unternehmer entscheidet."
+  - q: "Ersetzt ein Advisory Board den Verwaltungsrat?"
+    a: "Nein. Der Verwaltungsrat sorgt dafür, dass das Unternehmen gut geführt wird, das Advisory Board hilft dem Unternehmer, besser zu entscheiden. Ein gut geführtes KMU braucht beides."
+  - q: "Welche Aufgaben hat der Verwaltungsrat einer Schweizer AG?"
+    a: "Dazu gehören laut Art. 716a OR unter anderem die Oberleitung der Gesellschaft, die Festlegung der Organisation, die Finanzplanung, die Oberaufsicht über die Geschäftsführung und die Benachrichtigung des Gerichts bei Überschuldung. Verletzt er seine Pflichten, kann er für den Schaden haften."
+  - q: "Wie funktioniert The Advisory Board für Schweizer KMU?"
+    a: "Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr per Videokonferenz, mit Eric Fankhauser, Patrick Grobéty und einem dritten Experten. Um Vertrauen zu garantieren, arbeitet das Panel nur mit sieben Unternehmen, eines pro Branche."
 draft: false
 ---
 

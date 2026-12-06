@@ -1,10 +1,20 @@
 ---
 title: "Von der Schweiz aus in Georgien Fuss fassen: die fünf Einwände meiner Kunden und meine Antworten"
+seoTitle: "Firma in Georgien aus der Schweiz: 5 Einwände, 5 Antworten"
 description: "Von der Schweiz aus in Georgien Fuss fassen: politisches Risiko, EU, Bank, Distanz, Steuern. Die fünf häufigsten Einwände und meine Antworten mit Zahlen."
 date: 2026-12-02
 translationKey: implanter-georgie-objections
 category: entrepreneuriat
 tags: ["Georgien", "In Georgien Fuss fassen", "Schweiz", "Firmengründung in Georgien", "KMU"]
+faq:
+  - q: "Kann ein Schweizer in Georgien ein Firmenkonto eröffnen?"
+    a: "Ja. Georgische Banken eröffnen Firmenkonten für Ausländer, prüfen aber streng. Mit einem einseitigen Businessplan, geplanten Verträgen oder Kunden, der Herkunft des Kapitals und einem persönlichen Termin wird die Eröffnung zur Formalität."
+  - q: "Zahlt man mit einer georgischen Firma zweimal Steuern?"
+    a: "Das Abkommen zwischen der Schweiz und Georgien verhindert die Doppelbesteuerung und begrenzt die Quellensteuer auf Dividenden. Entscheidend sind der Steuerwohnsitz des Unternehmers und der Ort, an dem die Firma tatsächlich geführt wird."
+  - q: "Wie hoch ist die Gewinnsteuer in Georgien?"
+    a: "Nach dem estnischen Modell zahlt die Firma keine Steuer auf den Gewinn, den sie reinvestiert. Die 15 % fallen erst bei der Ausschüttung an."
+  - q: "Gibt es ein Freihandelsabkommen zwischen der Schweiz und Georgien?"
+    a: "Ja. Die Handelsbeziehungen beruhen auf dem Freihandelsabkommen EFTA–Georgien, das seit dem 1. Mai 2018 in Kraft ist."
 draft: false
 ---
 

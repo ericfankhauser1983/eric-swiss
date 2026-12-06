@@ -1,10 +1,20 @@
 ---
 title: "Ankara extends Iranian gas to 2032 despite Washington: Turkey buys its energy security first"
+seoTitle: "Turkey extends Iranian gas deal to 2032: what it means"
 description: "Turkey has reportedly extended its Iranian gas contract to 2032 despite US sanctions. What this says about the Caucasus, and what it changes for investors."
 date: 2026-12-03
 translationKey: turquie-gaz-iran-2032
 category: geopolitique
 tags: ["Turkey", "Iran", "Gas", "Caucasus", "Middle Corridor", "Georgia"]
+faq:
+  - q: "Has Turkey extended its gas contract with Iran?"
+    a: "According to Bloomberg, citing anonymous sources, BOTAŞ and the National Iranian Gas Company have extended their contract to 2032. Nothing has been announced officially."
+  - q: "How much gas does Turkey import from Iran?"
+    a: "The previous 25-year contract covered 10 billion cubic metres a year. In 2025, Iran supplied 13.5% of Turkey's gas imports, behind Russia, Azerbaijan and the United States."
+  - q: "How does Turkey pay for Iranian gas despite US sanctions?"
+    a: "According to Finance Minister Mehmet Şimşek, gas payments go into a strictly regulated account under an arrangement with the United States, and the money can only be used to buy essential goods, food and medicine."
+  - q: "What does Turkey's energy strategy mean for Georgia?"
+    a: "Azerbaijani gas to Turkey and the Middle Corridor both cross Georgia. Working with Baku, Ankara, Astana, the Gulf and Asia, and modernising its railway, Georgia draws its strength from many partners."
 draft: false
 ---
 

@@ -1,10 +1,20 @@
 ---
 title: "Advisory Board o consiglio di amministrazione: cosa cambia davvero per una PMI svizzera"
+seoTitle: "Advisory Board o consiglio di amministrazione in una PMI"
 description: "Advisory Board PMI o consiglio di amministrazione? Uno consiglia, l'altro risponde per legge. Cosa fa ciascuno in una PMI svizzera e perché servono entrambi."
 date: 2026-12-05
 translationKey: advisory-board-vs-conseil-administration
 category: entrepreneuriat
 tags: ["Advisory Board", "PMI", "Governance", "Consiglio di amministrazione", "Svizzera"]
+faq:
+  - q: "Qual è la differenza tra Advisory Board e consiglio di amministrazione?"
+    a: "Il consiglio di amministrazione è un organo obbligatorio che vigila sulla conformità e risponde per legge dei propri compiti. L'Advisory Board non decide nulla: consiglia l'imprenditore, che resta l'unico a decidere."
+  - q: "Un Advisory Board può sostituire il consiglio di amministrazione?"
+    a: "No. Uno non sostituisce l'altro: il consiglio di amministrazione mantiene le sue attribuzioni legali, mentre l'Advisory Board alimenta la strategia e prepara le grandi decisioni."
+  - q: "I membri di un Advisory Board hanno una responsabilità legale?"
+    a: "No. I membri di un Advisory Board non sono organi della società e non firmano nulla. Per questo possono concentrarsi su ciò che fa avanzare l'azienda e dire al titolare ciò che i collaboratori non osano dirgli."
+  - q: "Quali compiti ha il consiglio di amministrazione in una SA svizzera?"
+    a: "L'art. 716a CO gli affida compiti intrasmissibili, tra cui l'alta direzione, l'organizzazione, la contabilità e il piano finanziario, la nomina dei dirigenti e l'alta vigilanza su di loro. Questi compiti comportano una responsabilità personale."
 draft: false
 ---
 

@@ -1,10 +1,20 @@
 ---
 title: "Ce qui se passe vraiment dans une session d'Advisory Board, du diagnostic au plan d'action"
-description: "Advisory Board PME : diagnostic, préparation, session et suivi. Comment se déroule concrètement l'accompagnement, et ce que le dirigeant en retire à chaque étape."
+seoTitle: "Session d'Advisory Board : du diagnostic au plan d'action"
+description: "Advisory Board PME : diagnostic, préparation, session et suivi. Comment se déroule l'accompagnement, et ce que le dirigeant en retire à chaque étape."
 date: 2026-12-09
 translationKey: advisory-board-session
 category: entrepreneuriat
 tags: ["Advisory Board", "PME", "Stratégie", "Gouvernance", "Suisse"]
+faq:
+  - q: "Comment se déroule une session d'Advisory Board ?"
+    a: "La session fait le point sur les chiffres, suit les actions décidées la fois précédente, traite les sujets du dirigeant, puis se conclut par ses décisions. Le panel conseille, il ne décide jamais à sa place."
+  - q: "Que contient le diagnostic d'un Advisory Board ?"
+    a: "Il passe en revue six domaines : planification stratégique, compréhension du marché, ressources humaines et mindset, planification financière, efficacité opérationnelle et évolution technologique. Le dirigeant repart avec ses priorités pour l'année."
+  - q: "Comment préparer une session d'Advisory Board ?"
+    a: "Quelques jours avant, le dirigeant transmet ses chiffres clés comparés aux objectifs, et les deux ou trois sujets sur lesquels il veut l'avis du panel."
+  - q: "Qui participe aux sessions de The Advisory Board ?"
+    a: "Eric Fankhauser et Patrick Grobéty sont présents à chaque session, rejoints par un troisième expert choisi selon les besoins de l'entreprise. Les sessions ont lieu en visioconférence, quatre fois par an."
 draft: true
 ---
 

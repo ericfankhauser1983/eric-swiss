@@ -1,10 +1,20 @@
 ---
 title: "Taschkent, Astana und Peking setzen auf den Mittleren Korridor: Zentralasien sucht Georgien"
-description: "Usbekistan, Kasachstan, China und Estland setzen auf den Mittleren Korridor, und Georgien ist sein Tor. Mit Anaklia: Was sich für Investitionen in Georgien abzeichnet."
+seoTitle: "Mittlerer Korridor: Zentralasien sucht Georgien und Anaklia"
+description: "Mittlerer Korridor: Usbekistan, Kasachstan, China und Estland setzen darauf, und Georgien ist sein Tor. Mit Anaklia: was sich für Investitionen abzeichnet."
 date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
 category: geopolitique
 tags: ["Georgien", "Mittlerer Korridor", "Zentralasien", "Anaklia", "Usbekistan", "Kasachstan"]
+faq:
+  - q: "Was ist der Mittlere Korridor?"
+    a: "Der Mittlere Korridor ist die Handelsroute, die China über das Kaspische Meer mit Europa verbindet. Georgien ist auf dieser Route das Tor zum Schwarzen Meer."
+  - q: "Was ist das neue Modell für den Hafen Anaklia?"
+    a: "Seit Juli 2026 besitzt und baut der Staat die maritime Infrastruktur sowie die Strassen- und Bahnanbindungen, die Terminals werden an ausländische Betreiber vermietet. Die Regierung plant Investitionen von rund 1,1 Milliarden Dollar."
+  - q: "Welche Länder setzen auf den Mittleren Korridor?"
+    a: "Usbekistan baut Ganzzüge und seinen Wagenpark aus, Kasachstan verhandelt mit China über einen gemeinsamen Investitionsfonds von bis zu 200 Millionen Dollar, und auch Estland sieht im Korridor neue Chancen für Europa."
+  - q: "Was bedeutet der Mittlere Korridor für Investitionen in Georgien?"
+    a: "Logistik schafft Wirtschaftstätigkeit, und diese schafft Nachfrage nach Wohnungen, Büros und Dienstleistungen in Tiflis und an der Küste. Für ein Schweizer KMU wird Georgien zum regionalen Stützpunkt."
 draft: false
 ---
 

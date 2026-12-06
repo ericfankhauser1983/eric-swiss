@@ -1,10 +1,20 @@
 ---
 title: "I cinque segnali che una PMI ha bisogno di un Advisory Board"
+seoTitle: "Advisory Board per PMI: i 5 segnali che ne avete bisogno"
 description: "Advisory Board per PMI: decisioni prese da soli, crescita che si ferma, una grande scadenza in vista. I cinque segnali che è ora di circondarsi di esperti."
 date: 2026-12-07
 translationKey: advisory-board-cinq-signes
 category: entrepreneuriat
 tags: ["Advisory Board", "PMI", "Strategia", "Imprenditori", "Svizzera"]
+faq:
+  - q: "Quando una PMI ha bisogno di un Advisory Board?"
+    a: "I segnali più frequenti sono: decidere da soli, una crescita che si ferma, lavorare nell'azienda invece che sull'azienda, una grande decisione in vista e numeri che arrivano troppo tardi."
+  - q: "Quante PMI hanno un Advisory Board?"
+    a: "Secondo uno studio della BDC, solo il 6% delle PMI dispone di un Advisory Board, mentre molte più aziende ne avrebbero bisogno."
+  - q: "Farsi consigliare da un Advisory Board è un segno di debolezza?"
+    a: "No. Come i grandi sportivi hanno un allenatore, gli imprenditori che durano si circondano di persone che li spingono più in là. Il titolare resta lui e decide lui, con più distacco e più opzioni."
+  - q: "Da dove cominciare per creare un Advisory Board?"
+    a: "Annotate le tre decisioni più importanti dei prossimi due anni, individuate le competenze che vi mancano e fate una diagnosi di partenza con uno sguardo esterno."
 draft: true
 ---
 

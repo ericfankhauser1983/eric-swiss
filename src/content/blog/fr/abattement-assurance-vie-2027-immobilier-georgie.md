@@ -1,7 +1,7 @@
 ---
 title: "Assurance-vie : le Sénat ramène l'abattement à 100 000 € dès 2027, pourquoi je diversifie une partie de la transmission vers l'immobilier en Géorgie"
 seoTitle: "Abattement assurance-vie 2027 : 100 000 €, et après ?"
-description: "Abattement assurance-vie 2027 : le Sénat vote 100 000 € au lieu de 152 500 € pour les primes versées dès 2027. Qui est touché, et pourquoi je diversifie en Géorgie."
+description: "Abattement assurance-vie 2027 : le Sénat vote 100 000 € au lieu de 152 500 € pour les primes versées dès 2027. Qui est touché, et pourquoi je diversifie."
 date: 2026-12-18
 translationKey: abattement-assurance-vie-2027-georgie
 category: immobilier

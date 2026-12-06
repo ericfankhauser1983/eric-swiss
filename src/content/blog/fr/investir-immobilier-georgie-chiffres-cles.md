@@ -1,7 +1,7 @@
 ---
 title: "Investir dans l’immobilier en Géorgie : les chiffres clés à connaître"
-seoTitle: "Investir en Géorgie : les chiffres clés de l’immobilier"
-description: "Investir en Géorgie : croissance, fiscalité, rendements locatifs et plus-value, les chiffres clés qui rendent l’immobilier géorgien si attractif."
+seoTitle: "Immobilier en Géorgie : les chiffres clés à connaître"
+description: "Les chiffres clés de l’immobilier en Géorgie : croissance, 5 % d’impôt sur les loyers, rendements locatifs et plus-value, ce que je montre à mes clients."
 date: 2026-10-31
 translationKey: georgia-key-figures
 category: immobilier
@@ -17,7 +17,7 @@ faq:
     a: "Trois options : payer comptant pour obtenir la meilleure remise, utiliser le plan de paiement sans intérêts du promoteur, ou faire jouer l'effet de levier d'un crédit bancaire géorgien à la livraison."
 ---
 
-La Géorgie s’est imposée en quelques années comme une destination de choix pour les investisseurs immobiliers européens. Derrière cet engouement, il y a des fondamentaux solides. Voici les chiffres que je présente systématiquement à mes clients avant d’aborder un projet.
+La Géorgie s’est imposée en quelques années comme une destination de choix pour les investisseurs immobiliers européens. Derrière cet engouement, il y a des fondamentaux solides. Voici les chiffres que je présente systématiquement à mes clients avant d’aborder un projet. Pour la démarche complète, de la sélection du bien à la revente, voir ma page [investir en Géorgie](/fr/investissement-immobilier-georgie/).
 
 ## Une économie en forte croissance
 

@@ -1,10 +1,20 @@
 ---
 title: "France in technical recession, Georgia above 7%: what the contrast means for savers and entrepreneurs"
+seoTitle: "France in technical recession, Georgia growing above 7%"
 description: "INSEE confirms France's technical recession while Georgia grows by more than 7%. Seen from Tbilisi, why diversifying your wealth and your markets is now urgent."
 date: 2026-12-10
 translationKey: france-recession-georgie
 category: geopolitique
 tags: ["France", "Recession", "Georgia", "Invest in Georgia", "Growth", "Wealth"]
+faq:
+  - q: "Is France in a technical recession?"
+    a: "Yes. According to INSEE, French GDP fell by 0.2% in the third quarter of 2026, after a second quarter revised to a very slight decline, which puts France in technical recession."
+  - q: "How fast is the Georgian economy growing?"
+    a: "Georgia grew by 7.5% in 2025 and by 7.4% over the first nine months of 2026. The IMF forecasts 7.2% for the year."
+  - q: "Why diversify your savings outside France?"
+    a: "When their economy slows, French savers are exposed twice: through their income and through wealth often concentrated in France. Putting part of your savings in a fast-growing country with solid rents and light taxation helps rebalance that risk."
+  - q: "How are companies taxed in Georgia?"
+    a: "Taxation is simple: 15% on distributed profits only, and 5% on rental income for individuals. Setting up a company there is fast."
 draft: true
 ---
 

@@ -1,11 +1,21 @@
 ---
 title: "Cash flow immobilier : rare en France sans apport, atteignable en Géorgie. Comment je le calcule vraiment"
-description: "Cash flow immobilier en Géorgie : loyers imposés à 5 %, achat comptant ou échelonné. Ma méthode pour calculer un vrai cash flow, avec un exemple chiffré à Batumi."
+seoTitle: "Cash flow immobilier en Géorgie : comment le calculer"
+description: "Cash flow immobilier en Géorgie : loyers imposés à 5 %, achat comptant ou échelonné. Ma méthode pour calculer un vrai cash flow, avec un exemple à Batumi."
 date: 2026-12-08
 translationKey: cash-flow-immobilier-georgie
 category: immobilier
 tags: ["Géorgie", "Investir en Géorgie", "Cash flow", "Rendement locatif Géorgie", "Batumi"]
 source: "https://www.francefinance.ae/articles-blog/cash-flow-immobilier-definition-calcul-et-realite"
+faq:
+  - q: "Comment calculer le cash flow d'un investissement immobilier ?"
+    a: "La formule de base est : loyers, moins crédit et charges. Un vrai calcul intègre aussi les frais courants, l'impôt sur les loyers, les provisions pour l'entretien et le mobilier, et la valeur de sortie du bien."
+  - q: "Pourquoi le cash flow est-il plus facile à atteindre en Géorgie qu'en France ?"
+    a: "En Géorgie, les loyers d'un particulier enregistré sont imposés à 5 %, beaucoup d'acheteurs paient comptant ou en plusieurs fois au promoteur, et les loyers sont élevés par rapport aux prix."
+  - q: "Quel rendement net viser pour un appartement à Batumi ?"
+    a: "FFI annonce un rendement net de 8 à 12 % pour un bien livré de ce type à Batumi. Dans mon exemple illustratif, un appartement acheté comptant et géré dégage environ 12 % net après gestion et impôt."
+  - q: "Quelles questions poser avant d'acheter un bien locatif en Géorgie ?"
+    a: "Demandez le taux d'occupation réel sur douze mois, la commission du gestionnaire, les charges de l'immeuble, le coût du renouvellement du mobilier et le prix de revente des biens comparables."
 draft: true
 ---
 

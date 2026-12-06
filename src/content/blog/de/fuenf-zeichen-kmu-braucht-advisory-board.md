@@ -1,10 +1,20 @@
 ---
 title: "Fünf Zeichen, dass Ihr KMU ein Advisory Board braucht"
-description: "Advisory Board für KMU: Entscheide im Alleingang, stagnierendes Wachstum, ein grosser Schritt steht an. Die fünf Zeichen, dass es Zeit ist, sich mit Experten zu umgeben."
+seoTitle: "Advisory Board für KMU: 5 Zeichen, dass Sie eines brauchen"
+description: "Advisory Board für KMU: Entscheide im Alleingang, stagnierendes Wachstum, ein grosser Schritt steht an. Fünf Zeichen, dass es Zeit für ein Expertenpanel ist."
 date: 2026-12-07
 translationKey: advisory-board-cinq-signes
 category: entrepreneuriat
 tags: ["Advisory Board", "KMU", "Strategie", "Unternehmer", "Schweiz"]
+faq:
+  - q: "Wann braucht ein KMU ein Advisory Board?"
+    a: "Typische Zeichen sind: Sie entscheiden allein, das Wachstum stagniert, Sie arbeiten im statt am Unternehmen, ein grosser Entscheid steht bevor oder Ihre Zahlen kommen zu spät. Wer sich in zwei oder mehr wiedererkennt, sollte handeln."
+  - q: "Wie viele KMU haben ein Advisory Board?"
+    a: "Laut der BDC-Studie haben nur 6 % der KMU ein Advisory Board, obwohl viel mehr Unternehmen davon profitieren würden."
+  - q: "Ist ein Advisory Board ein Eingeständnis von Schwäche?"
+    a: "Nein. Sie bleiben der Chef und entscheiden, nur mit mehr Abstand, mehr Optionen und mehr Zuversicht. Auch alle Spitzensportler haben einen Trainer."
+  - q: "Wie fängt man mit einem Advisory Board an?"
+    a: "Schreiben Sie die drei wichtigsten Entscheide der nächsten zwei Jahre auf, bestimmen Sie die Kompetenzen, die Ihnen fehlen, und machen Sie eine Anfangsdiagnose mit einem Blick von aussen."
 draft: true
 ---
 
