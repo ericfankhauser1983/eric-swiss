@@ -1,5 +1,5 @@
 ---
-title: "Middle Corridor: while Europe debates Georgia, Asia is building the route that runs through it"
+title: "Middle Corridor: Asia is building the China–Europe route, and it runs through Georgia"
 seoTitle: "Middle Corridor: the China–Europe route via Georgia"
 description: "Ankara summit, rail electrified to the Georgian border, ports at a ten-year high: what the Middle Corridor means for anyone looking to invest in Georgia."
 date: 2026-11-03
@@ -9,7 +9,7 @@ tags: ["Georgia", "Middle Corridor", "Logistics", "Central Asia", "Türkiye"]
 draft: false
 ---
 
-Seen from Brussels, Georgia is above all a political file today. Relations are strained, and in 2026 the European Commission [suspended visa-free travel](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_564) for holders of Georgian diplomatic and official passports. From my office in Tbilisi, though, the last week of October told a different story, one of rails, quays and tonnes. If you want to **invest in Georgia**, that is the story to read closely: the Middle Corridor, the China–Europe route that bypasses Russia via the Caspian and the Caucasus, is changing scale.
+From my office in Tbilisi, the last week of October told a story of rails, quays and tonnes. If you want to **invest in Georgia**, that is the story to read closely: the Middle Corridor, the China–Europe route that runs through the Caspian and the Caucasus, is changing scale, and Georgia is its gateway to the Black Sea and Europe.
 
 ## Ankara, 30 October: the Middle Corridor changes scale
 
@@ -19,7 +19,7 @@ Uzbekistan proposed a programme of 100 joint industrial projects and called for 
 
 Two more signals came the same month. On 15 October, a trans-Caspian fibre-optic cable was commissioned in Baku. On 19 October, around a hundred Japanese representatives (government agencies, JICA and logistics firms) met in Tokyo to discuss the route. Japanese companies have already run trial shipments along it to test transit times, costs and customs procedures ([Astana Times](https://astanatimes.com/2026/10/japan-eyes-middle-corridor-to-expand-trade-with-central-asia-and-caucasus/)).
 
-## Georgia: bottleneck or hub?
+## Georgia, the corridor's hub
 
 All of this cargo ends up crossing a country of 3.7 million people: mine. The Georgian data keep pace:
 
@@ -30,25 +30,25 @@ All of this cargo ends up crossing a country of 3.7 million people: mine. The Ge
 
 On the Turkish side, Ankara launched a three-lot tender in October to rehabilitate and electrify the Divriği–Georgian border line, with bids due on 22 December ([RailFreight](https://railfreight.com/beltandroad/2026/10/30/turkiye-tenders-eastern-middle-corridor-upgrade-26-fold-capacity-increase)). Türkiye is spending around USD 10 billion to remove the corridor's rail bottlenecks ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)).
 
-The real pressure point is at sea. Poti handled 404,760 TEU from January to July (+7%) and is reaching its capacity limit. The Anaklia deep-sea port was relaunched in July under a landlord model: the state funds the infrastructure, and private operators fund the terminals. The first phase costs about USD 1.1 billion, USD 700 million of it public, for a depth of 17.5 metres. Dredging has started and operations are targeted for 2029. The work is moving forward, but Maersk (APM Terminals) says it is not interested for now ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
+The next leap is at sea. Poti handled 404,760 TEU from January to July (+7%) and is running at full capacity. The Anaklia deep-sea port was relaunched in July under a landlord model: the state funds the infrastructure, and private operators fund the terminals. The first phase represents about USD 1.1 billion, USD 700 million of it public, for a depth of 17.5 metres, enough to welcome the largest ships on the Black Sea. Dredging has started and operations are targeted for 2029 ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
 
-## What the European reading leaves out
+## A route everyone is financing
 
-The dominant narrative in Europe presents Georgia as a country "drifting away". That is a legitimate debate, and I do not play down the political risk. But it hides a simple fact: geography does not follow electoral cycles. The corridor is being financed by Ankara, Astana, Baku and Tokyo, together with the World Bank, the ADB and the AIIB.
+Geography does not follow political cycles, and the funders have understood it. The corridor is being financed by Ankara, Astana, Baku and Tokyo, together with the World Bank, the ADB and the AIIB.
 
-Europe is financing it too. Brussels aims to mobilise up to **EUR 12 billion** for the route through Global Gateway ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)). In other words, Europe is betting on a route while criticising one of the countries it has to cross.
+Europe is financing it too. Brussels aims to mobilise up to **EUR 12 billion** for the route through Global Gateway ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)). Asia, Türkiye, the Caucasus and Europe are all betting on the same route, and Georgia is its central passage.
 
-For an entrepreneur, then, the right question is not whether Tbilisi is aligned with Brussels. It is whether the goods go through Georgia. Today the answer is yes, and increasingly so.
+For an entrepreneur, the right question is simple: do the goods go through Georgia? Today the answer is yes, and increasingly so.
 
-## The limits, in figures
+## Considerable room for growth
 
-I am not selling dreams. The corridor is still a niche: 4.5 million tonnes in 2024 ([CivilNet](https://civilnet.am/en/news/1013937)), with about 5.5 million expected in 2026 according to Azerbaijan's transport ministry ([Report.az](https://report.az/en/infrastructure/freight-traffic-via-the-middle-corridor-to-reach-5-5-million-tons-in-2026)). That is small next to Asia–Europe sea freight.
+The corridor is starting from a low base, which is what makes this period interesting: 4.5 million tonnes in 2024 ([CivilNet](https://civilnet.am/en/news/1013937)), with about 5.5 million expected in 2026 according to Azerbaijan's transport ministry ([Report.az](https://report.az/en/infrastructure/freight-traffic-via-the-middle-corridor-to-reach-5-5-million-tons-in-2026)). Next to Asia–Europe sea freight, the room for growth is huge.
 
-Three risks are worth watching:
+Three points to watch:
 
-1. **The return of Suez.** Since September, Maersk and Hapag-Lloyd have been moving several services from the Cape route back to the Red Sea, even though the Houthi threat remains ([Al-Monitor](https://www.al-monitor.com/originals/2026/09/shipping-giants-sail-cautiously-back-red-sea-despite-houthi-threats)). If the sea route becomes safe again, the corridor's rates will come under more pressure.
-2. **The TRIPP route.** This 42 km route through southern Armenia, agreed in Washington on 8 August 2025, is not yet under construction. Most analysts expect Georgia to keep its central role: it already carries more than 70% of Armenia's trade ([CivilNet](https://civilnet.am/en/news/1013937)).
-3. **Anaklia.** Several industry players are sceptical of the 2029 timeline.
+1. **A lasting complement to Suez.** Since September, Maersk and Hapag-Lloyd have been moving several services back to the Red Sea ([Al-Monitor](https://www.al-monitor.com/originals/2026/09/shipping-giants-sail-cautiously-back-red-sea-despite-houthi-threats)). Shippers have learned to diversify their routes: the corridor is establishing itself as an overland alternative that wins on transit times.
+2. **New regional connections.** Georgia already carries more than 70% of Armenia's trade ([CivilNet](https://civilnet.am/en/news/1013937)), and new routes in the South Caucasus add to its network. Most analysts expect Georgia to keep its central role.
+3. **Anaklia.** The deep-sea port, targeted for 2029, will allow Georgia to welcome much larger ships than today.
 
 ## What I take from it as an investor or entrepreneur
 

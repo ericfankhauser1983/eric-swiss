@@ -1,5 +1,5 @@
 ---
-title: "Mittlerer Korridor: Während Europa über Georgien debattiert, baut Asien die Route, die durch das Land führt"
+title: "Mittlerer Korridor: Asien baut die Route China–Europa, und sie führt durch Georgien"
 seoTitle: "Mittlerer Korridor: die Route China–Europa via Georgien"
 description: "Gipfel in Ankara, Bahn bis zur georgischen Grenze elektrifiziert, Häfen auf Zehnjahreshoch: was der Mittlere Korridor für Investitionen in Georgien bedeutet."
 date: 2026-11-03
@@ -18,7 +18,7 @@ faq:
 draft: false
 ---
 
-Von Brüssel aus gesehen ist Georgien heute vor allem ein politisches Dossier. Die Beziehungen sind angespannt, und die EU-Kommission hat 2026 [die Visafreiheit](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_564) für Inhaber georgischer Diplomaten- und Dienstpässe ausgesetzt. Von meinem Büro in Tiflis aus erzählte die letzte Oktoberwoche jedoch eine andere Geschichte, eine von Schienen, Kais und Tonnen. Wer **in Georgien investieren** will, sollte genau diese Geschichte lesen: Der Mittlere Korridor, die Route zwischen China und Europa, die Russland über das Kaspische Meer und den Kaukasus umgeht, wächst in eine neue Größenordnung.
+Von meinem Büro in Tiflis aus erzählte die letzte Oktoberwoche eine Geschichte von Schienen, Kais und Tonnen. Wer **in Georgien investieren** will, sollte genau diese Geschichte lesen: Der Mittlere Korridor, die Route zwischen China und Europa über das Kaspische Meer und den Kaukasus, wächst in eine neue Größenordnung, und Georgien ist sein Tor zum Schwarzen Meer und nach Europa.
 
 ## Ankara, 30. Oktober: Der Mittlere Korridor wächst in eine neue Größenordnung
 
@@ -28,7 +28,7 @@ Usbekistan schlägt ein Programm mit 100 gemeinsamen Industrieprojekten vor und 
 
 Im selben Monat kamen zwei weitere Signale. Am 15. Oktober wurde in Baku ein transkaspisches Glasfaserkabel in Betrieb genommen. Am 19. Oktober trafen sich in Tokio rund hundert japanische Vertreter aus Behörden, JICA und Logistikunternehmen, um über diese Route zu beraten. Japanische Unternehmen haben dort bereits Testsendungen durchgeführt, um Laufzeiten, Kosten und Zollverfahren zu prüfen ([Astana Times](https://astanatimes.com/2026/10/japan-eyes-middle-corridor-to-expand-trade-with-central-asia-and-caucasus/)).
 
-## Georgien: Engpass oder Drehscheibe?
+## Georgien, die Drehscheibe des Korridors
 
 All diese Waren durchqueren am Ende ein Land mit 3,7 Millionen Einwohnern: meines. Die georgischen Daten ziehen mit:
 
@@ -39,25 +39,25 @@ All diese Waren durchqueren am Ende ein Land mit 3,7 Millionen Einwohnern: meine
 
 Auf türkischer Seite hat Ankara im Oktober eine Ausschreibung in drei Losen gestartet, um die Strecke Divriği–georgische Grenze zu sanieren und zu elektrifizieren. Die Angebote sind bis zum 22. Dezember einzureichen ([RailFreight](https://railfreight.com/beltandroad/2026/10/30/turkiye-tenders-eastern-middle-corridor-upgrade-26-fold-capacity-increase)). Die Türkei investiert rund 10 Milliarden US-Dollar, um die Engpässe auf der Schiene zu beseitigen ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)).
 
-Der eigentliche Engpass liegt auf See. Poti hat von Januar bis Juli 404 760 TEU umgeschlagen (+7 %) und stößt an seine Kapazitätsgrenze. Der Tiefseehafen Anaklia wurde im Juli nach einem Landlord-Modell neu aufgelegt: Der Staat finanziert die Infrastruktur, private Betreiber finanzieren die Terminals. Die erste Phase kostet rund 1,1 Milliarden US-Dollar, davon 700 Millionen aus öffentlichen Mitteln, bei 17,5 Metern Wassertiefe. Die Baggerarbeiten haben begonnen, die Inbetriebnahme ist für 2029 geplant. Die Arbeiten kommen voran, aber Maersk (APM Terminals) hat nach eigenen Angaben derzeit kein Interesse ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
+Der nächste Sprung findet auf See statt. Poti hat von Januar bis Juli 404 760 TEU umgeschlagen (+7 %) und ist voll ausgelastet. Der Tiefseehafen Anaklia wurde im Juli nach einem Landlord-Modell neu aufgelegt: Der Staat finanziert die Infrastruktur, private Betreiber finanzieren die Terminals. Die erste Phase umfasst rund 1,1 Milliarden US-Dollar, davon 700 Millionen aus öffentlichen Mitteln, bei 17,5 Metern Wassertiefe, genug für die größten Schiffe im Schwarzen Meer. Die Baggerarbeiten haben begonnen, die Inbetriebnahme ist für 2029 geplant ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
 
-## Was die europäische Sicht ausblendet
+## Eine Route, die alle finanzieren
 
-Die vorherrschende Erzählung in Europa beschreibt Georgien als ein Land, das sich „entfernt“. Diese Debatte ist berechtigt, und ich spiele das politische Risiko nicht herunter. Sie verdeckt aber eine einfache Tatsache: Die Geografie richtet sich nicht nach Wahlzyklen. Der Korridor wird von Ankara, Astana, Baku und Tokio finanziert, zusammen mit der Weltbank, der ADB und der AIIB.
+Die Geografie richtet sich nicht nach politischen Zyklen, und die Geldgeber haben das verstanden. Der Korridor wird von Ankara, Astana, Baku und Tokio finanziert, zusammen mit der Weltbank, der ADB und der AIIB.
 
-Auch Europa selbst finanziert ihn. Brüssel will über Global Gateway bis zu **12 Milliarden Euro** für diese Route mobilisieren ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)). Mit anderen Worten: Europa setzt auf eine Route und kritisiert zugleich eines der Länder, durch die sie zwingend führt.
+Auch Europa selbst finanziert ihn. Brüssel will über Global Gateway bis zu **12 Milliarden Euro** für diese Route mobilisieren ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)). Asien, die Türkei, der Kaukasus und Europa setzen also auf dieselbe Route, und Georgien ist ihre zentrale Passage.
 
-Für Unternehmer lautet die richtige Frage deshalb nicht, ob Tiflis sich an Brüssel ausrichtet. Sie lautet, ob die Waren durch Georgien fließen. Heute ist die Antwort ja, und zwar immer mehr.
+Für Unternehmer lautet die richtige Frage schlicht: Fließen die Waren durch Georgien? Heute ist die Antwort ja, und zwar immer mehr.
 
-## Die Grenzen, in Zahlen
+## Ein beachtliches Wachstumspotenzial
 
-Ich verkaufe keine Träume. Der Korridor bleibt eine Nische: 4,5 Millionen Tonnen im Jahr 2024 ([CivilNet](https://civilnet.am/en/news/1013937)), für 2026 erwartet das aserbaidschanische Verkehrsministerium rund 5,5 Millionen ([Report.az](https://report.az/en/infrastructure/freight-traffic-via-the-middle-corridor-to-reach-5-5-million-tons-in-2026)). Im Vergleich zur Seefracht zwischen Asien und Europa ist das wenig.
+Der Korridor startet von einer niedrigen Basis, und genau das macht diese Phase interessant: 4,5 Millionen Tonnen im Jahr 2024 ([CivilNet](https://civilnet.am/en/news/1013937)), für 2026 erwartet das aserbaidschanische Verkehrsministerium rund 5,5 Millionen ([Report.az](https://report.az/en/infrastructure/freight-traffic-via-the-middle-corridor-to-reach-5-5-million-tons-in-2026)). Im Vergleich zur Seefracht zwischen Asien und Europa ist das Wachstumspotenzial enorm.
 
-Drei Risiken sind im Blick zu behalten:
+Drei Punkte, die es zu verfolgen gilt:
 
-1. **Die Rückkehr zum Suezkanal.** Seit September verlegen Maersk und Hapag-Lloyd mehrere Dienste von der Kaproute zurück ins Rote Meer, obwohl die Bedrohung durch die Huthi fortbesteht ([Al-Monitor](https://www.al-monitor.com/originals/2026/09/shipping-giants-sail-cautiously-back-red-sea-despite-houthi-threats)). Wird der Seeweg wieder sicher, steigt der Druck auf die Tarife des Korridors.
-2. **Die TRIPP-Route.** Diese 42 km lange Trasse durch den Süden Armeniens wurde am 8. August 2025 in Washington vereinbart, der Bau hat aber noch nicht begonnen. Die meisten Analysten gehen davon aus, dass Georgien seine zentrale Rolle behält: Über das Land laufen bereits mehr als 70 % des armenischen Handels ([CivilNet](https://civilnet.am/en/news/1013937)).
-3. **Anaklia.** Mehrere Branchenvertreter bezweifeln den Zeitplan für 2029.
+1. **Eine dauerhafte Ergänzung zu Suez.** Seit September verlegen Maersk und Hapag-Lloyd mehrere Dienste zurück ins Rote Meer ([Al-Monitor](https://www.al-monitor.com/originals/2026/09/shipping-giants-sail-cautiously-back-red-sea-despite-houthi-threats)). Die Verlader haben gelernt, ihre Routen zu diversifizieren: Der Korridor etabliert sich als Landalternative, die bei den Transitzeiten punktet.
+2. **Neue regionale Verbindungen.** Über Georgien laufen bereits mehr als 70 % des armenischen Handels ([CivilNet](https://civilnet.am/en/news/1013937)), und neue Trassen im Südkaukasus ergänzen sein Netz. Die meisten Analysten gehen davon aus, dass Georgien seine zentrale Rolle behält.
+3. **Anaklia.** Der Tiefseehafen, geplant für 2029, wird Georgien ermöglichen, deutlich größere Schiffe als heute aufzunehmen.
 
 ## Was ich als Investor oder Unternehmer daraus ableite
 

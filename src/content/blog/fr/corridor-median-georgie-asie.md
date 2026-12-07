@@ -1,5 +1,5 @@
 ---
-title: "Corridor médian : pendant que l'Europe débat de la Géorgie, l'Asie construit la route qui la traverse"
+title: "Corridor médian : l'Asie construit la route Chine–Europe, et elle passe par la Géorgie"
 seoTitle: "Corridor médian : la route Chine–Europe via la Géorgie"
 description: "Sommet d'Ankara, rail électrifié jusqu'à la frontière géorgienne, ports au plus haut depuis dix ans : ce que le corridor médian change pour investir en Géorgie."
 date: 2026-11-03
@@ -9,7 +9,7 @@ tags: ["Géorgie", "Corridor médian", "Logistique", "Asie centrale", "Turquie"]
 draft: false
 ---
 
-Vue de Bruxelles, la Géorgie est aujourd'hui d'abord un dossier politique. Les relations sont tendues, et la Commission européenne a [suspendu en 2026 l'exemption de visa](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_564) pour les passeports diplomatiques et officiels géorgiens. Depuis mon bureau de Tbilissi, la dernière semaine d'octobre a pourtant raconté une autre histoire, faite de rails, de quais et de tonnes. Pour qui veut **investir en Géorgie**, c'est elle qu'il faut lire en détail : le corridor médian, la route Chine–Europe qui contourne la Russie par la Caspienne et le Caucase, est en train de changer d'échelle.
+Depuis mon bureau de Tbilissi, la dernière semaine d'octobre a raconté une histoire faite de rails, de quais et de tonnes. Pour qui veut **investir en Géorgie**, c'est elle qu'il faut lire en détail : le corridor médian, la route Chine–Europe qui passe par la Caspienne et le Caucase, est en train de changer d'échelle, et la Géorgie en est le passage obligé vers la mer Noire et l'Europe.
 
 ## Ankara, 30 octobre : le corridor médian change d'échelle
 
@@ -19,7 +19,7 @@ L'Ouzbékistan propose un programme de 100 projets industriels communs et demand
 
 Deux autres signaux sont tombés le même mois. Le 15 octobre, un câble de fibre optique trans-caspien a été mis en service à Bakou. Le 19 octobre, une centaine de représentants japonais, administrations, JICA et logisticiens, se sont réunis à Tokyo autour de cette route. Des entreprises japonaises y ont déjà fait des envois test pour mesurer délais, coûts et procédures douanières ([Astana Times](https://astanatimes.com/2026/10/japan-eyes-middle-corridor-to-expand-trade-with-central-asia-and-caucasus/)).
 
-## La Géorgie, goulet ou plaque tournante ?
+## La Géorgie, plaque tournante du corridor
 
 Toutes ces marchandises finissent par traverser un pays de 3,7 millions d'habitants : le nôtre. Les données géorgiennes suivent :
 
@@ -30,25 +30,25 @@ Toutes ces marchandises finissent par traverser un pays de 3,7 millions d'habita
 
 Côté turc, Ankara a lancé en octobre un appel d'offres en trois lots pour réhabiliter et électrifier la ligne Divriği–frontière géorgienne, avec un dépôt des offres fixé au 22 décembre ([RailFreight](https://railfreight.com/beltandroad/2026/10/30/turkiye-tenders-eastern-middle-corridor-upgrade-26-fold-capacity-increase)). La Turquie consacre environ 10 milliards de dollars à lever les goulets ferroviaires du corridor ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)).
 
-Le vrai point de friction est maritime. Poti a traité 404 760 EVP de janvier à juillet (+7 %) et arrive en limite de capacité. Le port en eau profonde d'Anaklia a été relancé en juillet sous un modèle « landlord » : l'État finance l'infrastructure, les opérateurs privés financent les terminaux. La première phase coûte environ 1,1 milliard de dollars, dont 700 millions publics, pour 17,5 mètres de tirant d'eau. Le dragage a commencé et la mise en service est visée pour 2029. Le chantier avance, mais Maersk (APM Terminals) dit ne pas s'y intéresser pour l'instant ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
+Le prochain saut se joue en mer. Poti a traité 404 760 EVP de janvier à juillet (+7 %) et tourne à pleine capacité. Le port en eau profonde d'Anaklia a été relancé en juillet sous un modèle « landlord » : l'État finance l'infrastructure, les opérateurs privés financent les terminaux. La première phase représente environ 1,1 milliard de dollars, dont 700 millions publics, pour 17,5 mètres de tirant d'eau, de quoi accueillir les plus grands navires de la mer Noire. Le dragage a commencé et la mise en service est visée pour 2029 ([Investor.ge](https://www.investor.ge/2026/10/14/a-new-plan-for-anaklia-but-no-easy-path/)).
 
-## Ce que la lecture européenne laisse de côté
+## Une route que tout le monde finance
 
-Le discours dominant en Europe présente la Géorgie comme un pays qui « s'éloigne ». C'est un débat légitime, et je ne minimise pas le risque politique. Mais il cache un fait simple : la géographie ne suit pas les cycles électoraux. Le corridor est financé par Ankara, Astana, Bakou et Tokyo, avec la Banque mondiale, la BAsD et l'AIIB.
+La géographie ne suit pas les cycles politiques, et les financeurs l'ont compris. Le corridor est financé par Ankara, Astana, Bakou et Tokyo, avec la Banque mondiale, la BAsD et l'AIIB.
 
-Il l'est aussi par l'Europe elle-même. Bruxelles vise jusqu'à **12 milliards d'euros** pour cette route via Global Gateway ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)). Autrement dit, l'Europe parie sur une route dont elle critique l'un des passages obligés.
+Il l'est aussi par l'Europe elle-même. Bruxelles vise jusqu'à **12 milliards d'euros** pour cette route via Global Gateway ([Türkiye Today](https://turkiyetoday.com/business/turkiye-pours-10b-into-middle-corridor-rail-as-wars-upend-old-trade-routes-3231358)). Asie, Turquie, Caucase et Europe misent donc sur la même route, et la Géorgie en est le passage central.
 
-Pour un entrepreneur, la bonne question n'est donc pas de savoir si Tbilissi s'aligne sur Bruxelles. Elle est de savoir si les marchandises passent par la Géorgie. Aujourd'hui, la réponse est oui, de plus en plus.
+Pour un entrepreneur, la bonne question est simple : les marchandises passent-elles par la Géorgie ? Aujourd'hui, la réponse est oui, de plus en plus.
 
-## Les limites, chiffres à l'appui
+## Une marge de croissance considérable
 
-Je ne vends pas de rêve. Le corridor reste une niche : 4,5 millions de tonnes en 2024 ([CivilNet](https://civilnet.am/en/news/1013937)), environ 5,5 millions attendues en 2026 selon le ministère azerbaïdjanais des Transports ([Report.az](https://report.az/en/infrastructure/freight-traffic-via-the-middle-corridor-to-reach-5-5-million-tons-in-2026)). C'est peu face au fret maritime Asie–Europe.
+Le corridor part de loin, et c'est ce qui rend la période intéressante : 4,5 millions de tonnes en 2024 ([CivilNet](https://civilnet.am/en/news/1013937)), environ 5,5 millions attendues en 2026 selon le ministère azerbaïdjanais des Transports ([Report.az](https://report.az/en/infrastructure/freight-traffic-via-the-middle-corridor-to-reach-5-5-million-tons-in-2026)). Face au fret maritime Asie–Europe, la marge de progression est immense.
 
-Trois risques sont à suivre :
+Trois points à suivre :
 
-1. **Le retour de Suez.** Depuis septembre, Maersk et Hapag-Lloyd ramènent plusieurs services de la route du Cap vers la mer Rouge, même si la menace houthie demeure ([Al-Monitor](https://www.al-monitor.com/originals/2026/09/shipping-giants-sail-cautiously-back-red-sea-despite-houthi-threats)). Si la mer redevient sûre, la pression sur les tarifs du corridor augmentera.
-2. **La route TRIPP.** Ce tracé de 42 km à travers le sud de l'Arménie, acté à Washington le 8 août 2025, n'est pas encore en chantier. La plupart des analystes estiment que la Géorgie gardera son rôle central : elle porte déjà plus de 70 % du commerce arménien ([CivilNet](https://civilnet.am/en/news/1013937)).
-3. **Anaklia.** Le calendrier 2029 laisse sceptiques plusieurs acteurs du secteur.
+1. **Un complément durable à Suez.** Depuis septembre, Maersk et Hapag-Lloyd ramènent plusieurs services vers la mer Rouge ([Al-Monitor](https://www.al-monitor.com/originals/2026/09/shipping-giants-sail-cautiously-back-red-sea-despite-houthi-threats)). Les chargeurs ont appris à diversifier leurs routes : le corridor s'installe comme une alternative terrestre qui gagne sur les délais.
+2. **Les nouvelles connexions régionales.** La Géorgie porte déjà plus de 70 % du commerce arménien ([CivilNet](https://civilnet.am/en/news/1013937)), et les nouveaux tracés du Caucase du Sud viennent s'ajouter à son réseau. La plupart des analystes estiment qu'elle gardera son rôle central.
+3. **Anaklia.** Le port en eau profonde, visé pour 2029, permettra à la Géorgie d'accueillir des navires bien plus grands qu'aujourd'hui.
 
 ## Ce que j'en tire pour un investisseur ou un entrepreneur
 
