@@ -15,7 +15,7 @@ faq:
     a: "No. An advisory board does not take your place: you remain the boss and you decide, simply with more perspective, more options and more confidence."
   - q: "Where should I start before setting up an advisory board?"
     a: "Write down the three most important decisions you will face in the next two years, identify the skills you lack to take them with confidence, and carry out an initial diagnostic with an outside view."
-draft: true
+draft: false
 ---
 
 Few business owners wake up one morning thinking: "I need an advisory board." The idea tends to come in small steps. A decision that drags on, growth that slows, an evening spent redoing the same calculations. At Swiss Auto Glass, I went through those moments. Looking back, I know they were signals.

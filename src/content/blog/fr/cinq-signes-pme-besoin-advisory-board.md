@@ -15,7 +15,7 @@ faq:
     a: "Non. Le dirigeant reste le patron et tranche. Le panel lui apporte plus de recul, plus d'options et plus de confiance."
   - q: "Par où commencer pour mettre en place un Advisory Board ?"
     a: "Notez les trois décisions les plus importantes des deux prochaines années, identifiez les compétences qui vous manquent, puis faites un diagnostic de départ avec un regard externe."
-draft: true
+draft: false
 ---
 
 Peu de dirigeants se réveillent un matin en se disant : « Il me faut un Advisory Board. » L'idée vient plutôt par petites touches. Une décision qui traîne, une croissance qui ralentit, une soirée passée à refaire les mêmes calculs. Chez Swiss Auto Glass, j'ai connu ces moments. Avec le recul, je sais qu'ils étaient des signaux.

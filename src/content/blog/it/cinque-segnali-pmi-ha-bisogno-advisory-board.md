@@ -15,7 +15,7 @@ faq:
     a: "No. Come i grandi sportivi hanno un allenatore, gli imprenditori che durano si circondano di persone che li spingono più in là. Il titolare resta lui e decide lui, con più distacco e più opzioni."
   - q: "Da dove cominciare per creare un Advisory Board?"
     a: "Annotate le tre decisioni più importanti dei prossimi due anni, individuate le competenze che vi mancano e fate una diagnosi di partenza con uno sguardo esterno."
-draft: true
+draft: false
 ---
 
 Pochi imprenditori si svegliano una mattina pensando: «Mi serve un Advisory Board.» L'idea arriva piuttosto a piccoli tocchi. Una decisione che si trascina, una crescita che rallenta, una serata passata a rifare gli stessi calcoli. Alla Swiss Auto Glass ho vissuto questi momenti. Col senno di poi, so che erano segnali.

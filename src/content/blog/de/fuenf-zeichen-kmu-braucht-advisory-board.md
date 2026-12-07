@@ -15,7 +15,7 @@ faq:
     a: "Nein. Sie bleiben der Chef und entscheiden, nur mit mehr Abstand, mehr Optionen und mehr Zuversicht. Auch alle Spitzensportler haben einen Trainer."
   - q: "Wie fängt man mit einem Advisory Board an?"
     a: "Schreiben Sie die drei wichtigsten Entscheide der nächsten zwei Jahre auf, bestimmen Sie die Kompetenzen, die Ihnen fehlen, und machen Sie eine Anfangsdiagnose mit einem Blick von aussen."
-draft: true
+draft: false
 ---
 
 Kaum ein Unternehmer wacht eines Morgens auf und denkt: «Ich brauche ein Advisory Board.» Die Idee kommt eher in kleinen Schritten. Ein Entscheid, der sich hinzieht, ein Wachstum, das sich verlangsamt, ein Abend, an dem man dieselben Rechnungen zum dritten Mal macht. Bei Swiss Auto Glass habe ich solche Momente erlebt. Rückblickend weiss ich, dass es Signale waren.
