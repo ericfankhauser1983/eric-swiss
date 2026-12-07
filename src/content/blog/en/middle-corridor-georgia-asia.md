@@ -1,6 +1,6 @@
 ---
 title: "Middle Corridor: while Europe debates Georgia, Asia is building the route that runs through it"
-seoTitle: "Middle Corridor: the route through Georgia"
+seoTitle: "Middle Corridor: the China–Europe route via Georgia"
 description: "Ankara summit, rail electrified to the Georgian border, ports at a ten-year high: what the Middle Corridor means for anyone looking to invest in Georgia."
 date: 2026-11-03
 translationKey: corridor-median-georgie
@@ -56,5 +56,11 @@ Three risks are worth watching:
 - **Trading and processing.** The growth in domestic exports shows that producing or assembling in Georgia for the Caucasus and Central Asia is becoming credible. Georgia's tax regime, which taxes profits only when they are distributed, encourages reinvestment.
 - **Commercial property.** Offices and housing for logistics managers in Tbilisi will follow this trend, more slowly than the cargo flows.
 - **Time horizon.** I think in terms of five to ten years, with two scenarios: a safe Suez and an unstable Suez. A project that only works in the second one is not a good project.
+
+## My analyses of the Middle Corridor
+
+- [30 million tonnes by 2029: the transit targets](/en/blog/middle-corridor-30-million-tonnes-2029-georgia/)
+- [Tashkent, Astana and Beijing bet on Georgia and the port of Anaklia](/en/blog/middle-corridor-central-asia-georgia-anaklia/)
+
 
 Are you considering setting up along this route, or investing in it? I can help you structure the project on the ground: [business consulting in Georgia](/en/business-consulting-georgia/), or [let's book a meeting](/en/book-a-meeting/).

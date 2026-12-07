@@ -78,7 +78,7 @@ Die Lebensversicherung ist nicht das Einzige, was sich bewegt. Laut der Zusammen
 - **die Beibehaltung der Pauschalsteuer auf Kapitalerträge bei 31,4 %**, seit der Erhöhung der CSG-Sozialabgabe auf Kapitaleinkommen ([Meilleurtaux](https://placement.meilleurtaux.com/placement-financier/actualites/2026-avril/flat-tax-a-31-4-ce-qui-change-depuis-janvier-2026.html));
 - **eine Obergrenze für den 10-%-Abzug der Rentner von 1000 €**, gegenüber heute 4439 €.
 
-Diese Bewegung habe ich bereits in [meinem Artikel über die Rückkehr der Vermögenssteuer in Europa](/de/blog/vermoegenssteuer-europa-immobiliensteuer-georgien/) und in [meinem Artikel über die technische Rezession in Frankreich](/de/blog/frankreich-technische-rezession-georgien-wachstum/) beschrieben. Ein Staat, der Einnahmen sucht, schaut zuerst dorthin, wo das Ersparte liegt.
+Diese Bewegung habe ich bereits in [meinem Artikel über die Rückkehr der Vermögenssteuer in Europa](/de/blog/vermoegenssteuer-europa-besteuerung-immobilien-georgien/) und in [meinem Artikel über die technische Rezession in Frankreich](/de/blog/frankreich-technische-rezession-georgien-wachstum/) beschrieben. Ein Staat, der Einnahmen sucht, schaut zuerst dorthin, wo das Ersparte liegt.
 
 > Sie möchten den Markt verstehen, bevor Sie investieren? Laden Sie meinen **[kostenlosen Ratgeber «In Immobilien in Georgien investieren»](/de/immobilien-ratgeber-georgien/)** herunter: Markt, Steuern, Finanzierung und Kaufschritte in einem Dokument.
 

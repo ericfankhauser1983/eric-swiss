@@ -20,6 +20,8 @@ draft: false
 
 When a Swiss entrepreneur talks to me about **setting up in Georgia from Switzerland**, the conversation almost always follows the same path. First comes curiosity, then a series of objections. They are legitimate. I had them too before I moved to Tbilisi.
 
+For the steps, timelines and fees, everything is set out in my guide to [company formation in Georgia](/en/guides/company-formation-georgia/).
+
 My job is not to brush them aside. My job is to answer them with facts. Here are the five I hear most often.
 
 ## Objection 1: "Is the country stable?"

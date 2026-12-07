@@ -12,7 +12,7 @@ const { lang } = Astro.props;
 const ui = t(lang);
 const d = await page(lang, 'consulting');
 ---
-<PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.consulting} video={HERO_VIDEOS.consulting}>
+<PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.consulting} photoAlt={({"fr": "Poignée de main entre deux entrepreneurs : conseil stratégique et implantation en Géorgie", "en": "Two business leaders shaking hands: strategy consulting and setting up in Georgia", "de": "Handschlag zweier Unternehmer: Strategieberatung und Firmenansiedlung in Georgien", "it": "Stretta di mano tra due imprenditori: consulenza strategica e insediamento in Georgia"} as Record<string, string>)[lang]} video={HERO_VIDEOS.consulting}>
   <a class="btn" href="#rendez-vous">{ui.cta.bookAdvisory} <span class="arrow">↓</span></a>
 </PageHero>
 

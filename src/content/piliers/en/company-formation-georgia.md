@@ -1,11 +1,11 @@
 ---
 title: "Setting up a company in Georgia: structures, taxation and steps for a foreign entrepreneur"
-seoTitle: "Setting up a company in Georgia: the guide"
+seoTitle: "Company formation in Georgia: steps, timeline and fees"
 short: "Setting up a company in Georgia"
 description: "Setting up a company in Georgia from Switzerland or Europe: Estonian-model LLC, 1% small business status, one-day registration, bank account and substance."
 translationKey: pilier-societe
 order: 3
-updated: 2026-11-29
+updated: 2026-12-07
 faq:
   - q: "Can a foreigner set up a company in Georgia?"
     a: "Yes. A foreigner can own 100% of a Georgian company, with no local partner and no minimum capital. The company can be registered on site in one day, or remotely through a power of attorney."
@@ -15,6 +15,8 @@ faq:
     a: "An individual entrepreneur (IE) with small business status pays 1% of turnover up to 500,000 lari a year, then 3% above. Some activities are excluded from this status, so eligibility must be checked before registering."
   - q: "Do I need to live in Georgia to set up a company?"
     a: "No, but the company's tax residence depends on where it is actually managed. A Georgian company run from Switzerland or France may be taxed there. Substance in Georgia is therefore essential."
+  - q: "How much does it cost to set up a company in Georgia?"
+    a: "Registering an LLC costs GEL 200 in one working day, or GEL 400 the same day. Registering an individual entrepreneur costs GEL 26, or GEL 75 the same day. Depending on the case, add translation and apostille of documents, the legal address and accounting."
   - q: "How long does it take to set up a company?"
     a: "Registration at the Public Service Hall usually takes one working day. You then need a few days to open the bank account and complete the tax registration."
 ---
@@ -88,6 +90,20 @@ The status is not automatic. You first register as an individual entrepreneur, t
 
 Watch your country of residence too. If you remain tax resident in Switzerland, France, Belgium or the UK, your individual entrepreneur income generally remains taxable there, according to the tax treaty. The 1% regime makes full sense when both the activity and the residence are genuinely in Georgia.
 
+## Company formation in Georgia: steps, timeline and fees
+
+Here is what to plan for, at a glance. Registration fees are those published by the National Agency of Public Registry ([NAPR](https://napr.gov.ge/EN/page/fees-and-terms/business-registration-fee)).
+
+| Step | Indicative timeline | Fees |
+|---|---|---|
+| Choosing the structure, checking eligibility for the 1% status | A few days of preparation | Depends on the support you choose |
+| Documents: passports, articles, legal address, power of attorney if needed | 1 to 2 weeks if documents must be apostilled and translated | Translations, notary and apostille, case by case |
+| Registering an LLC | 1 working day, or same day | GEL 200, or GEL 400 same day |
+| Registering an individual entrepreneur (IE) | 1 working day, or same day | GEL 26, or GEL 75 same day |
+| Applying for small business status (IE) | After registration | No additional registration fee |
+| Opening the business bank account | A few days, depending on the bank and the file | Depends on the bank |
+| Accounting and monthly filings | Ongoing | Fees of a local accountant |
+
 ## Setting up, step by step
 
 ### 1. Prepare the project
@@ -119,6 +135,12 @@ This is the step that requires the most preparation. Georgian banks apply strict
 In Georgia, filing is **monthly** for tax on distributed profits and payroll. Returns are due on the 15th of the following month. You need accounts kept continuously by a local accountant. I set out this calendar in [this article on running a company in Georgia](/en/blog/running-company-georgia-tax-calendar-monthly-filings/).
 
 VAT applies at 18%. Registration becomes mandatory above 100,000 lari of taxable turnover over twelve months.
+
+## Setting up a company in Georgia remotely
+
+It is possible, and common. Registration can be done **through a representative** holding a notarised and apostilled power of attorney: you do not need to be in Tbilisi on the day the company is created. Since 2026, applications to register an LLC or an IE can also be filed at TBC and Bank of Georgia branches, with the option of requesting the business account right afterwards ([Revera](https://georgia.revera.legal/?p=2155)).
+
+Two steps usually require a trip, or at least an interview: **opening the bank account**, and **building substance**, meaning the real management of the company in Georgia. My advice: prepare the whole file remotely, then come for a few days for the bank and the first meetings.
 
 ## Substance: the point people forget
 

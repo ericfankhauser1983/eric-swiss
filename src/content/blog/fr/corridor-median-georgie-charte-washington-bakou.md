@@ -1,6 +1,6 @@
 ---
 title: "Washington signe une charte stratégique avec Bakou : le corridor médian devient une priorité américaine, et la Géorgie, sa porte vers la mer Noire, en affiche déjà les records"
-seoTitle: "Corridor médian Géorgie : ce que change la charte USA–Bakou"
+seoTitle: "Charte USA–Bakou : ce qu'elle change pour la Géorgie"
 description: "Corridor médian et Géorgie : la charte signée par Washington et Bakou le 1er décembre, les records du rail et des ports géorgiens, et ce que j'en retiens."
 date: 2026-12-14
 translationKey: charte-washington-bakou-corridor-median-georgie
@@ -20,6 +20,8 @@ draft: true
 ---
 
 **Le 1er décembre, à la Maison-Blanche, Donald Trump et Ilham Aliyev ont signé une charte de partenariat stratégique global entre les États-Unis et l'Azerbaïdjan. Avec ce texte, le corridor médian, la route qui relie l'Asie centrale à l'Europe par la Caspienne et le Caucase, devient une priorité américaine. Pour la Géorgie, seul pays du Caucase du Sud ouvert sur la mer Noire, c'est une excellente nouvelle : ses chemins de fer et ses ports, qui battent déjà leurs records, sont le débouché naturel de cette route.**
+
+Pour le tableau d'ensemble, lisez mon analyse de fond sur le [corridor médian](/fr/blog/corridor-median-georgie-asie/), la route Chine–Europe qui traverse la Géorgie.
 
 En Europe, on a surtout lu cette signature comme un rapprochement entre Washington et Bakou, voire comme une affaire de défense. Vu de Tbilissi, je la lis autrement. Les États-Unis rejoignent la Chine, l'Asie centrale, la Turquie et le Golfe dans un même pari : faire du Caucase un carrefour commercial. Et sur ce carrefour, la Géorgie occupe la position du portier.
 

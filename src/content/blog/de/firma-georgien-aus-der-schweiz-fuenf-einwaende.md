@@ -20,6 +20,8 @@ draft: false
 
 Wenn ein Schweizer Unternehmer mit mir darüber spricht, **von der Schweiz aus in Georgien Fuss zu fassen**, verläuft das Gespräch fast immer gleich. Zuerst kommt die Neugier, dann eine Reihe von Einwänden. Sie sind berechtigt. Ich hatte sie auch, bevor ich nach Tiflis gezogen bin.
 
+Schritte, Fristen und Kosten finden Sie in meinem Ratgeber [Firma in Georgien gründen](/de/ratgeber/firma-gruenden-georgien/).
+
 Meine Aufgabe ist nicht, sie wegzuwischen. Meine Aufgabe ist, sie mit Fakten zu beantworten. Hier sind die fünf, die ich am häufigsten höre.
 
 ## Einwand 1: «Ist das Land stabil?»

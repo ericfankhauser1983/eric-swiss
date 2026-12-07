@@ -1,6 +1,6 @@
 ---
 title: "Middle Corridor: 30 million tonnes by 2029, the region builds what Shenzhen does not promise"
-seoTitle: "Middle Corridor: 30 million tonnes by 2029"
+seoTitle: "30 million tonnes by 2029: Georgia's transit boom"
 description: "In Shenzhen, Trump, Xi and Putin talked energy without a word on Iran. Tbilisi, Baku and Astana push the Middle Corridor forward. What it means for business."
 date: 2026-11-26
 translationKey: corridor-median-30-millions-tonnes-2029
@@ -10,6 +10,8 @@ draft: false
 ---
 
 On 19 November in Shenzhen, Donald Trump, Xi Jinping and Vladimir Putin signed a four-point "peace declaration". One point pledges to increase the supply of refined petroleum products and stresses the importance of "stable energy flows". According to Reuters, the text says nothing about the war with Iran. It does not mention Hormuz either, although the strait is still closed ([Reuters, via Club of Mozambique](https://clubofmozambique.com/news/trump-xi-and-putin-release-peace-declaration-from-unprecedented-summit/); [NTD](https://www.ntd.com/trump-xi-putin-agree-to-peace-declaration-pledge-nuclear-risk-talks_1186323.html)). Three days earlier in Tbilisi, a Georgian minister had announced a concrete target for the **Middle Corridor**. Seen from here, the contrast says a lot. The great powers talk about stability. The region is building the routes that make it possible.
+
+For the big picture, read my in-depth analysis of the [Middle Corridor](/en/blog/middle-corridor-georgia-asia/), the China–Europe route that runs through Georgia.
 
 ## What Tbilisi announced
 

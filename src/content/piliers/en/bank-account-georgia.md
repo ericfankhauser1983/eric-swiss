@@ -1,16 +1,18 @@
 ---
 title: "Opening a bank account in Georgia: banks, documents and rules for non-residents"
-seoTitle: "Open a Bank Account in Georgia as a Non-Resident"
+seoTitle: "Open a Bank Account in Georgia: Bank of Georgia or TBC"
 short: "Opening a bank account in Georgia"
 description: "How to open a bank account in Georgia as a non-resident, on site or remotely: Bank of Georgia, TBC, documents, LLC business accounts and the EU CRD6 rules."
 translationKey: pilier-banque
 order: 5
-updated: 2026-12-06
+updated: 2026-12-07
 faq:
   - q: "Can a non-resident open a bank account in Georgia?"
     a: "Yes. A non-resident foreigner can open a personal account with a Georgian bank using their passport. On site, opening often takes less than an hour."
   - q: "Do I need a Georgian account to buy an apartment?"
     a: "No. You can pay the developer by international transfer from your bank in Europe. A local account becomes useful afterwards, to collect rent and pay charges."
+  - q: "How do I open an account with Bank of Georgia or TBC?"
+    a: "Both banks open personal accounts for non-residents at a branch, with a passport, a phone number and information on the source of funds. According to FFI, it often takes less than an hour. The account is then managed in English through the mobile app."
   - q: "Can I open an account remotely?"
     a: "For individuals, physical presence is generally required for the first opening. For companies, it depends on the bank and the profile. Plan a trip to Georgia, or at least an interview with the bank."
   - q: "Can I open a business account for my Georgian LLC?"
@@ -37,6 +39,21 @@ The sector is dominated by two large banks, both listed on the London Stock Exch
 - **Bank of Georgia**, its main competitor.
 
 Other institutions, such as Liberty Bank, Basisbank and ProCredit, complete the picture. The sector is supervised by the National Bank of Georgia, and individuals' deposits are covered by a public deposit insurance scheme.
+
+## Bank of Georgia or TBC: which bank to choose?
+
+Both leaders welcome non-resident clients, and the opening process is very similar:
+
+| | TBC Bank | Bank of Georgia |
+|---|---|---|
+| Position | Largest bank in the country | Its main competitor |
+| Listing | London Stock Exchange | London Stock Exchange |
+| Account for a non-resident | Yes, at a branch, with a passport | Yes, at a branch, with a passport |
+| Multi-currency account (GEL, USD, EUR…) | Yes | Yes |
+| Mobile app in English | Yes | Yes |
+| Investment arm | TBC Capital | Galt & Taggart |
+
+In practice, there is no wrong choice. I usually recommend the bank of the branch that is most convenient during your trip, or the one already used by your rental manager or your developer, which makes transfers even simpler. Nothing prevents you from opening an account at both.
 
 ## Why open an account in Georgia
 
@@ -133,7 +150,7 @@ Opening an account in Georgia is perfectly legal. But it must be declared in you
 - **In Belgium**, the existence of a foreign account must be mentioned in the tax return and reported to the Central Point of Contact of the National Bank.
 - **In the UK**, interest and other income from the account must be reported on your tax return if you are taxed on your worldwide income.
 
-Income received on this account, such as your rent, follows the rules of the tax treaty. Everything is explained in our guide on [property taxation in Georgia](/en/guides/georgia-property-tax-guide/).
+Income received on this account, such as your rent, follows the rules of the tax treaty. Everything is explained in our guide on [property taxation in Georgia](/en/guides/georgia-real-estate-taxation/).
 
 ## Mistakes to avoid
 

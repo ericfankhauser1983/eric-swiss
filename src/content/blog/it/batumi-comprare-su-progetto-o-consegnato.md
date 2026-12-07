@@ -21,6 +21,8 @@ draft: false
 
 È la domanda che mi fanno più spesso quando si parla di **immobili a Batumi**: conviene comprare su progetto o un appartamento già consegnato? Entrambi i campi hanno i loro argomenti, e ognuno crede di avere ragione. Per me, la risposta giusta non dipende dal mercato. Dipende da cosa vi aspettate dal vostro denaro.
 
+Per la procedura completa, vedete la mia guida per [acquistare casa in Georgia](/it/guide/acquistare-casa-georgia/) e, per la scelta della città, [Batumi o Tbilisi](/it/guide/batumi-o-tbilisi/).
+
 Parto qui dall'analisi pubblicata da FFI il 28 novembre, che riprendo con la mia griglia.
 
 ## Il mercato di Batumi nel 2026: numeri che hanno cambiato scala

@@ -11,7 +11,7 @@ const { lang } = Astro.props;
 const ui = t(lang);
 const d = await page(lang, 'board');
 ---
-<PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.board} video={HERO_VIDEOS.board}>
+<PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.board} photoAlt={({"fr": "Échange entre dirigeants lors d'une rencontre Advisory Board pour PME suisses", "en": "Business leaders talking at an Advisory Board meeting for Swiss SMEs", "de": "Unternehmer im Gespräch bei einem Advisory-Board-Treffen für Schweizer KMU", "it": "Imprenditori a colloquio durante un incontro di Advisory Board per PMI svizzere"} as Record<string, string>)[lang]} video={HERO_VIDEOS.board}>
   <a class="btn" href="#rendez-vous">{ui.cta.bookAdvisory} <span class="arrow">↓</span></a>
   <a class="btn btn--ghost" href={SITE.partners.advisoryBoard} target="_blank" rel="noopener">advisoryboard.ch ↗</a>
 </PageHero>

@@ -93,7 +93,7 @@ Diversifying outside Switzerland does not mean selling everything. For most of m
 | Growth | Over 7% expected in 2026 according to the IMF |
 | Entry ticket | Far lower than for a property in Switzerland |
 
-The tax details are in my [guide to real estate taxation in Georgia](/en/guides/georgia-property-tax-guide/). On financing, I explained in [my article on mortgages in Georgia for foreigners](/en/blog/georgia-mortgage-for-foreigners/) how I put together a file with a 20% deposit.
+The tax details are in my [guide to real estate taxation in Georgia](/en/guides/georgia-real-estate-taxation/). On financing, I explained in [my article on mortgages in Georgia for foreigners](/en/blog/georgia-mortgage-for-foreigners/) how I put together a file with a 20% deposit.
 
 The point that resonates most with Swiss investors is **return on equity**. With low Swiss interest rates on savings, every franc placed in a rented property in Georgia works differently. I set out that calculation in [my article on return on equity and leverage](/en/blog/return-on-equity-leverage-real-estate-georgia/).
 

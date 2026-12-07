@@ -21,6 +21,8 @@ draft: false
 
 It is the question I hear most often when we talk about **Batumi real estate**: should you buy off-plan or an apartment that is already completed? Both camps have their arguments, and each believes it is right. For me, the right answer does not depend on the market. It depends on what you expect from your money.
 
+For the full process, see my guide to [buying property in Georgia](/en/guides/buying-property-georgia/), and to choose the city, [Batumi or Tbilisi](/en/guides/batumi-or-tbilisi/).
+
 I start here from the analysis published by FFI on 28 November, which I revisit with my own framework.
 
 ## The Batumi market in 2026: figures on a new scale

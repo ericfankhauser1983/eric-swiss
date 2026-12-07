@@ -139,7 +139,7 @@ Fees remain modest:
 | Borrower life insurance | required by some banks |
 | Transfer tax | none for the buyer |
 
-No transfer tax, 5% tax on rental income and no capital gains tax after two years: it is all detailed in our [guide to property taxation in Georgia](/en/guides/georgia-property-tax-guide/).
+No transfer tax, 5% tax on rental income and no capital gains tax after two years: it is all detailed in our [guide to property taxation in Georgia](/en/guides/georgia-real-estate-taxation/).
 
 ## My advice
 

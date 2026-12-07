@@ -1,6 +1,6 @@
 ---
 title: "Washington firma una carta strategica con Baku: il Corridoio di Mezzo diventa una priorità americana, e la Georgia, sua porta sul Mar Nero, registra già dei record"
-seoTitle: "Corridoio di Mezzo Georgia: cosa cambia la carta USA–Baku"
+seoTitle: "Carta USA–Baku: cosa cambia per la Georgia"
 description: "Corridoio di Mezzo e Georgia: la carta firmata da Washington e Baku il 1° dicembre, i record di ferrovia e porti georgiani e cosa significa per gli investitori."
 date: 2026-12-14
 translationKey: charte-washington-bakou-corridor-median-georgie

@@ -92,7 +92,7 @@ A poorly designed holding can cost more than it brings in. Here are the three po
 
 **The cost of the structure.** Accounting in France, accounting in Georgia, monthly returns, bank fees: for a small project, these costs can absorb the tax advantage. That is why I always start by costing the own-name scenario, before talking about a holding.
 
-Finally, for financing, the holding does not change everything. In Georgia, I rely first on developer payment plans during construction, then on a loan case by case. I explain how in [my article on getting a mortgage in Georgia as a foreigner](/en/blog/georgia-mortgage-for-foreigners/). And for all the tax rules, everything is in my [guide to property tax in Georgia](/en/guides/georgia-property-tax-guide/).
+Finally, for financing, the holding does not change everything. In Georgia, I rely first on developer payment plans during construction, then on a loan case by case. I explain how in [my article on getting a mortgage in Georgia as a foreigner](/en/blog/georgia-mortgage-for-foreigners/). And for all the tax rules, everything is in my [guide to property tax in Georgia](/en/guides/georgia-real-estate-taxation/).
 
 ## My advice
 

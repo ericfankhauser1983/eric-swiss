@@ -1,6 +1,6 @@
 ---
 title: "Tachkent, Astana et Pékin misent sur le corridor médian : l'Asie centrale vient chercher la Géorgie"
-seoTitle: "Corridor médian : l'Asie centrale mise sur la Géorgie"
+seoTitle: "Anaklia : l'Asie centrale mise sur la Géorgie"
 description: "Corridor médian : Ouzbékistan, Kazakhstan, Chine et Estonie misent sur cette route, dont la Géorgie est le passage. Anaklia : ce qui se prépare pour investir."
 date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
@@ -19,6 +19,8 @@ draft: false
 ---
 
 En Europe, on parle de la Géorgie surtout depuis Bruxelles. Mais il suffit de lire la presse d'Asie centrale pour voir une autre carte. Ces dernières semaines, Tachkent, Astana, Pékin et même Tallinn ont parlé du corridor médian, la route commerciale qui relie la Chine à l'Europe par la Caspienne. Et sur cette route, la Géorgie est le passage vers la mer Noire.
+
+Pour le tableau d'ensemble, lisez mon analyse de fond sur le [corridor médian](/fr/blog/corridor-median-georgie-asie/), la route Chine–Europe qui traverse la Géorgie.
 
 Vu de Tbilissi, ce mouvement est l'un des plus importants pour l'avenir du pays. Et pour un investisseur, il se lit très concrètement.
 

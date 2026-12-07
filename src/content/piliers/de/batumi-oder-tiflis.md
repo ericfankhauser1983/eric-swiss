@@ -9,6 +9,8 @@ updated: 2026-11-29
 faq:
   - q: "Welche Stadt bringt mehr, Batumi oder Tiflis?"
     a: "Bei den Mieteinnahmen bietet Batumi dank Kurzzeitvermietung in der Regel die höchsten Renditen, die wir auf 10 bis 15 % netto pro Jahr schätzen. Tiflis bietet 6 bis 10 % bei Langzeitvermietung, dafür eine regelmässigere Nachfrage und ein starkes Wertsteigerungspotenzial."
+  - q: "Lohnt sich eine Investition in Batumi?"
+    a: "Ja, für die Mietrendite. Batumi bietet dank Kurzzeitvermietung einige der höchsten Renditen Georgiens, die wir auf 10 bis 15 % netto pro Jahr schätzen, mit einer Saison, die jedes Jahr länger wird, und einer internationalen Kundschaft, die den Wiederverkauf erleichtert."
   - q: "Kann man in Batumi das ganze Jahr vermieten?"
     a: "Ja, immer mehr. Die Saison wird jedes Jahr länger, dank Kongressen, Veranstaltungen und Skifahren in Goderdzi im Winter. Batumi wurde 2026 zur besten Ganzjahresdestination Europas gewählt."
   - q: "Welche Quartiere in Tiflis eignen sich am besten für eine Investition?"
@@ -62,6 +64,10 @@ Was Batumi stark macht:
 - **Eine Saison, die jedes Jahr länger wird**: Sommer, Kongresse, Veranstaltungen, Skifahren in Goderdzi im Winter. Mehr dazu in [diesem Artikel über Batumi als Ganzjahresdestination](/de/blog/batumi-ganzjahresdestination-vermietung-ganzes-jahr/).
 - **Zugängliche Einstiegspreise**, mit vielen Neubauprojekten und attraktiven Zahlungsplänen.
 - **Eine internationale Kundschaft**, was den Wiederverkauf an Ausländer erleichtert.
+
+### Lohnt sich eine Investition in Batumi?
+
+Ja, für Anleger, die Mietrendite suchen. Batumi vereint einige der höchsten Renditen Georgiens (wir schätzen sie bei Kurzzeitvermietung auf 10 bis 15 % netto pro Jahr), eine Tourismussaison, die jedes Jahr länger wird, und eine internationale Kundschaft, die den Wiederverkauf erleichtert. Entscheidend sind die richtige Lage und ein Projekt mit guter Vermietungsbilanz.
 
 ### Die wichtigsten Lagen
 

@@ -1,11 +1,11 @@
 ---
 title: "Costituire una società in Georgia: forme giuridiche, fiscalità e procedure per l’imprenditore straniero"
-seoTitle: "Costituire una società in Georgia: la guida"
+seoTitle: "Costituire una società in Georgia: tappe, tempi e costi"
 short: "Costituire una società in Georgia"
 description: "Costituire una società in Georgia dalla Svizzera o dall’Italia: LLC con modello estone, regime all’1%, costituzione in un giorno, conto bancario e sostanza."
 translationKey: pilier-societe
 order: 3
-updated: 2026-11-29
+updated: 2026-12-07
 faq:
   - q: "Uno straniero può costituire una società in Georgia?"
     a: "Sì. Uno straniero può detenere il 100% di una società georgiana, senza socio locale e senza capitale minimo. La costituzione può avvenire sul posto in un giorno o a distanza tramite procura."
@@ -15,6 +15,8 @@ faq:
     a: "Un imprenditore individuale (IE) con lo status di piccola impresa paga l’1% del fatturato fino a 500'000 lari all’anno, poi il 3% oltre. Alcune attività sono escluse, quindi l’idoneità va verificata prima della registrazione."
   - q: "Bisogna vivere in Georgia per costituire una società?"
     a: "No, ma la residenza fiscale della società dipende da dove è effettivamente gestita. Una società georgiana diretta dalla Svizzera o dall’Italia può essere tassata in quel paese. La sostanza in Georgia è quindi essenziale."
+  - q: "Quanto costa costituire una società in Georgia?"
+    a: "La registrazione di una LLC costa 200 lari in un giorno lavorativo, o 400 lari in giornata. Quella di un imprenditore individuale costa 26 lari, o 75 lari in giornata. Secondo i casi si aggiungono traduzione e apostille dei documenti, indirizzo legale e contabilità."
   - q: "Quanto tempo serve per costituire una società?"
     a: "La registrazione alla Public Service Hall richiede di norma un giorno lavorativo. Servono poi alcuni giorni per l’apertura del conto bancario e la registrazione fiscale."
 ---
@@ -88,6 +90,20 @@ Lo status non si ottiene automaticamente. Bisogna prima registrarsi come imprend
 
 Attenzione anche al paese di residenza. Se resta fiscalmente residente in Svizzera o in Italia, i suoi redditi di imprenditore individuale vi restano di norma imponibili, secondo la convenzione fiscale. Il regime all’1% ha pieno senso quando attività e residenza sono realmente in Georgia.
 
+## Costituire una società in Georgia: tappe, tempi e costi
+
+Ecco, in sintesi, cosa prevedere. Le tariffe di registrazione sono quelle pubblicate dall'Agenzia nazionale del registro pubblico ([NAPR](https://napr.gov.ge/EN/page/fees-and-terms/business-registration-fee)).
+
+| Tappa | Tempi indicativi | Costi |
+|---|---|---|
+| Scelta della struttura, verifica dell'idoneità al regime all'1% | Alcuni giorni di preparazione | Secondo l'accompagnamento scelto |
+| Documenti: passaporti, statuto, indirizzo legale, procura se necessaria | 1-2 settimane se i documenti vanno apostillati e tradotti | Traduzioni, notaio e apostille, caso per caso |
+| Registrazione di una LLC | 1 giorno lavorativo, o in giornata | 200 lari, o 400 lari in giornata |
+| Registrazione di un imprenditore individuale (IE) | 1 giorno lavorativo, o in giornata | 26 lari, o 75 lari in giornata |
+| Richiesta dello status di piccola impresa (IE) | Dopo la registrazione | Nessuna tariffa di registrazione aggiuntiva |
+| Apertura del conto bancario aziendale | Alcuni giorni, secondo la banca e la pratica | Secondo la banca |
+| Contabilità e dichiarazioni mensili | Continuativo | Onorario di un commercialista locale |
+
 ## Le procedure di costituzione, passo dopo passo
 
 ### 1. Preparare il progetto
@@ -119,6 +135,12 @@ La registrazione può avvenire **sul posto o a distanza**, tramite un mandatario
 In Georgia le dichiarazioni sono **mensili** per l’imposta sugli utili distribuiti e per gli stipendi, con scadenza il 15 del mese successivo. Serve una contabilità tenuta in modo continuo da un commercialista locale.
 
 L’IVA si applica con aliquota del 18%. La registrazione diventa obbligatoria oltre i 100'000 lari di fatturato imponibile su dodici mesi.
+
+## Costituire una società in Georgia a distanza
+
+È possibile, ed è anzi frequente. La registrazione può avvenire **tramite un mandatario** munito di procura notarile apostillata: non serve essere a Tbilisi il giorno in cui la società viene costituita. Dal 2026 le domande di registrazione di una LLC o di un IE si possono presentare anche nelle filiali di TBC e Bank of Georgia, con la possibilità di chiedere subito dopo il conto aziendale ([Revera](https://georgia.revera.legal/?p=2155)).
+
+Due tappe richiedono in pratica un viaggio, o almeno un colloquio: l'**apertura del conto bancario** e la **costruzione della sostanza**, cioè la direzione effettiva della società in Georgia. Il mio consiglio: preparare tutta la pratica a distanza, poi venire qualche giorno per la banca e i primi incontri.
 
 ## La sostanza: il punto che si dimentica
 

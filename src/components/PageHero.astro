@@ -1,8 +1,8 @@
 ---
 import Photo from './Photo.astro';
 import HeroBg from './HeroBg.astro';
-interface Props { eyebrow?: string; title: string; lead?: string; size?: 'xl' | 'md'; photo?: string; video?: string }
-const { eyebrow, title, lead, size = 'md', photo, video } = Astro.props;
+interface Props { eyebrow?: string; title: string; lead?: string; size?: 'xl' | 'md'; photo?: string; photoAlt?: string; video?: string }
+const { eyebrow, title, lead, size = 'md', photo, photoAlt = '', video } = Astro.props;
 const withPhoto = photo !== undefined;
 ---
 <section class:list={['hero', `hero--${size}`, { 'hero--photo': withPhoto }]}>
@@ -15,7 +15,7 @@ const withPhoto = photo !== undefined;
     {lead && <p class="lead">{lead}</p>}
     <div class="hero__actions"><slot /></div>
    </div>
-   {withPhoto && <div class="hero__photo"><Photo src={photo} alt="" ratio="4 / 5" eager /></div>}
+   {withPhoto && <div class="hero__photo"><Photo src={photo} alt={photoAlt} ratio="4 / 5" eager /></div>}
   </div>
 </section>
 

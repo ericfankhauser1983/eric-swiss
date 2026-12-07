@@ -43,4 +43,4 @@ Pay cash to secure the best discount, spread payments with the developer’s int
 
 To measure it on your own project, use the [investment simulator](/en/investment-simulator/) — then let’s discuss it together.
 
-To go further, see how to approach [real estate investment in Georgia with FFI](/en/real-estate-investment-georgia/), and read our guides to [buying an apartment in Georgia](/en/guides/buying-property-georgia/) and [property taxation in Georgia](/en/guides/georgia-property-tax-guide/).
+To go further, see how to approach [real estate investment in Georgia with FFI](/en/real-estate-investment-georgia/), and read our guides to [buying an apartment in Georgia](/en/guides/buying-property-georgia/) and [property taxation in Georgia](/en/guides/georgia-real-estate-taxation/).

@@ -97,7 +97,7 @@ The Batumi market figures, which I analysed in [my article on the October 2026 m
 
 ### Taxes: a reassuring common ground
 
-Whether you buy a villa or an apartment, Georgian taxation is the same for a private individual: **5% on gross rent** if you let it for residential use, and **no capital gains tax** after two years of ownership. Everything is explained in the [Georgia property tax guide](/en/guides/georgia-property-tax-guide/).
+Whether you buy a villa or an apartment, Georgian taxation is the same for a private individual: **5% on gross rent** if you let it for residential use, and **no capital gains tax** after two years of ownership. Everything is explained in the [Georgia property tax guide](/en/guides/georgia-real-estate-taxation/).
 
 ## How I approach this kind of purchase with my clients
 

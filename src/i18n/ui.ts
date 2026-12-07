@@ -557,7 +557,7 @@ export const UI = {
     blog: {
       title: 'Blog',
       headline: 'Immobiliare, geopolitica, impresa: lo sguardo di un investitore sul campo',
-      lead: 'Analisi, mercati e strategia: le mie note su investimento immobiliare, geopolitica vista dal terreno e imprenditorialità. Gli articoli sono pubblicati in inglese.',
+      lead: 'Analisi, mercati e strategia: le mie note su investimento immobiliare, geopolitica vista dal terreno e imprenditorialità. I nuovi articoli sono pubblicati in italiano; i più vecchi sono disponibili in inglese.',
       published: 'Pubblicato il',
       minutes: 'min di lettura',
       back: '← Torna al blog',
@@ -728,7 +728,7 @@ export const UI = {
     blog: {
       title: 'Blog',
       headline: 'Immobiliare, geopolitica, impresa: lo sguardo di un investitore sul campo',
-      lead: 'Analisi, mercati e strategia: le mie note su investimento immobiliare, geopolitica vista dal terreno e imprenditorialità. Gli articoli sono pubblicati in inglese.',
+      lead: 'Analisi, mercati e strategia: le mie note su investimento immobiliare, geopolitica vista dal terreno e imprenditorialità. I nuovi articoli sono pubblicati in italiano; i più vecchi sono disponibili in inglese.',
       published: 'Pubblicato il',
       minutes: 'min di lettura',
       back: '← Torna al blog',

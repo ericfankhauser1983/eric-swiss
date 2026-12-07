@@ -16,13 +16,19 @@ export function md(s: string = ''): string {
   return marked.parse(s, { async: false }) as string;
 }
 
-/** Articles d'une langue. Le blog n'existe pas en italien : la version IT affiche les articles anglais. */
-export const blogLang = (lang: Lang): Lang => (lang === 'it' ? 'en' : lang);
+/** Articles d'une langue. En italien (blog lancé le 30/11/2026), les articles IT d'abord ;
+ *  avec `withFallback`, la page blog IT ajoute ensuite les anciens articles anglais sans version italienne. */
+export const blogLang = (lang: Lang): Lang => lang;
 
-export async function posts(lang: Lang) {
-  const src = blogLang(lang);
-  const all = await getCollection('blog', (p) => p.id.startsWith(`${src}/`) && !p.data.draft);
-  return all.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const byDate = (a: any, b: any) => b.data.date.valueOf() - a.data.date.valueOf();
+
+export async function posts(lang: Lang, opts: { withFallback?: boolean } = {}) {
+  const all = await getCollection('blog', (p) => !p.data.draft);
+  const own = all.filter((p) => p.id.startsWith(`${lang}/`)).sort(byDate);
+  if (lang !== 'it' || !opts.withFallback) return own;
+  const keys = new Set(own.map((p) => p.data.translationKey));
+  const en = all.filter((p) => p.id.startsWith('en/') && !keys.has(p.data.translationKey)).sort(byDate);
+  return [...own, ...en];
 }
 
 export function postSlug(id: string) {

@@ -21,6 +21,8 @@ draft: false
 
 C'est la question que l'on me pose le plus souvent quand on parle d'**immobilier à Batumi** : faut-il acheter sur plan ou un appartement déjà livré ? Les deux camps ont leurs arguments, et chacun croit avoir raison. Pour moi, la bonne réponse ne dépend pas du marché. Elle dépend de ce que vous attendez de votre argent.
 
+Pour la démarche complète, voyez mon guide pour [acheter un appartement en Géorgie](/fr/guides/acheter-appartement-georgie/), et pour le choix de la ville, [Batumi ou Tbilissi](/fr/guides/batumi-ou-tbilissi/).
+
 Je pars ici de l'analyse publiée par FFI le 28 novembre, que je reprends avec ma propre grille.
 
 ## Le marché de Batumi en 2026 : des chiffres qui ont changé d'échelle

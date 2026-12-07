@@ -1,11 +1,11 @@
 ---
 title: "Eine Firma in Georgien gründen: Rechtsformen, Steuern und Schritte für ausländische Unternehmer"
-seoTitle: "Firma in Georgien gründen: Ratgeber für Schweizer"
+seoTitle: "Firma in Georgien gründen: Schritte, Dauer und Kosten"
 short: "Eine Firma in Georgien gründen"
 description: "Firma in Georgien gründen aus der Schweiz, Deutschland oder Österreich: GmbH nach estnischem Modell, 1 %-Status, Gründung an einem Tag, Bank und Substanz."
 translationKey: pilier-societe
 order: 3
-updated: 2026-11-29
+updated: 2026-12-07
 faq:
   - q: "Kann ein Ausländer in Georgien eine Firma gründen?"
     a: "Ja. Ein Ausländer kann 100 % einer georgischen Gesellschaft halten, ohne lokalen Partner und ohne Mindestkapital. Die Gründung ist vor Ort an einem Tag oder aus der Ferne mit einer Vollmacht möglich."
@@ -15,6 +15,8 @@ faq:
     a: "Ein Einzelunternehmer (IE) mit dem Status als Kleinunternehmen bezahlt 1 % auf den Umsatz bis 500'000 Lari pro Jahr, darüber 3 %. Bestimmte Tätigkeiten sind ausgeschlossen, die Berechtigung muss daher vor der Registrierung geprüft werden."
   - q: "Muss ich in Georgien wohnen, um eine Firma zu gründen?"
     a: "Nein, aber die steuerliche Ansässigkeit der Gesellschaft hängt davon ab, wo sie tatsächlich geführt wird. Eine georgische Gesellschaft, die von der Schweiz oder Deutschland aus geführt wird, kann dort besteuert werden. Substanz in Georgien ist daher entscheidend."
+  - q: "Was kostet die Gründung einer Firma in Georgien?"
+    a: "Die Registrierung einer LLC kostet 200 Lari innerhalb eines Arbeitstages oder 400 Lari am selben Tag. Die Registrierung als Einzelunternehmer kostet 26 Lari oder 75 Lari am selben Tag. Je nach Fall kommen Übersetzung und Apostille der Dokumente, die Geschäftsadresse und die Buchhaltung hinzu."
   - q: "Wie lange dauert eine Gründung?"
     a: "Die Registrierung in der Public Service Hall dauert in der Regel einen Arbeitstag. Danach braucht es einige Tage für die Kontoeröffnung und die steuerliche Registrierung."
 ---
@@ -88,6 +90,20 @@ Der Status wird nicht automatisch erteilt. Man registriert sich zuerst als Einze
 
 Achten Sie auch auf Ihr Wohnsitzland. Bleiben Sie in der Schweiz, in Deutschland oder in Österreich steuerlich ansässig, sind Ihre Einkünfte als Einzelunternehmer dort gemäss Doppelbesteuerungsabkommen grundsätzlich weiterhin steuerpflichtig. Das System mit 1 % entfaltet seine volle Wirkung, wenn Tätigkeit und Wohnsitz tatsächlich in Georgien liegen.
 
+## Firma in Georgien gründen: Schritte, Dauer und Kosten
+
+Das sollten Sie auf einen Blick einplanen. Die Registrierungsgebühren sind jene, die die Nationale Agentur des öffentlichen Registers veröffentlicht ([NAPR](https://napr.gov.ge/EN/page/fees-and-terms/business-registration-fee)).
+
+| Schritt | Richtwert Dauer | Kosten |
+|---|---|---|
+| Wahl der Rechtsform, Prüfung der Eignung für den 1 %-Status | Einige Tage Vorbereitung | Je nach gewählter Begleitung |
+| Unterlagen: Pässe, Statuten, Geschäftsadresse, gegebenenfalls Vollmacht | 1 bis 2 Wochen, wenn Dokumente apostilliert und übersetzt werden müssen | Übersetzungen, Notar und Apostille, je nach Fall |
+| Registrierung einer LLC | 1 Arbeitstag oder am selben Tag | 200 Lari, am selben Tag 400 Lari |
+| Registrierung als Einzelunternehmer (IE) | 1 Arbeitstag oder am selben Tag | 26 Lari, am selben Tag 75 Lari |
+| Antrag auf Kleinunternehmensstatus (IE) | Nach der Registrierung | Keine zusätzliche Registrierungsgebühr |
+| Eröffnung des Geschäftskontos | Einige Tage, je nach Bank und Dossier | Je nach Bank |
+| Buchhaltung und monatliche Deklarationen | Laufend | Honorar eines lokalen Buchhalters |
+
 ## Die Gründung Schritt für Schritt
 
 ### 1. Das Projekt vorbereiten
@@ -119,6 +135,12 @@ Dieser Schritt verlangt die meiste Vorbereitung. Georgische Banken wenden streng
 In Georgien wird die Steuer auf Ausschüttungen und Löhne **monatlich** deklariert. Die Erklärungen sind am 15. des Folgemonats fällig. Es braucht eine laufend geführte Buchhaltung durch einen lokalen Buchhalter. Diesen Kalender beschreibe ich in [diesem Artikel über die Führung einer Firma in Georgien](/de/blog/firma-georgien-fuehren-steuerkalender-monatliche-erklaerungen/).
 
 Die Mehrwertsteuer beträgt 18 %. Die Registrierung wird ab 100'000 Lari steuerbarem Umsatz in zwölf Monaten obligatorisch.
+
+## Eine Firma in Georgien aus der Ferne gründen
+
+Das ist möglich und sogar häufig. Die Registrierung kann **über einen Bevollmächtigten** mit notariell beglaubigter und apostillierter Vollmacht erfolgen: Sie müssen am Tag der Gründung nicht in Tiflis sein. Seit 2026 lassen sich Anträge zur Registrierung einer LLC oder eines IE auch in den Filialen von TBC und Bank of Georgia einreichen, mit der Möglichkeit, gleich danach das Geschäftskonto zu beantragen ([Revera](https://georgia.revera.legal/?p=2155)).
+
+Zwei Schritte erfordern in der Praxis eine Reise oder zumindest ein Gespräch: die **Eröffnung des Bankkontos** und der **Aufbau der Substanz**, also die tatsächliche Leitung der Gesellschaft in Georgien. Mein Rat: das gesamte Dossier aus der Ferne vorbereiten und dann für einige Tage für die Bank und die ersten Termine anreisen.
 
 ## Substanz: der Punkt, den man vergisst
 

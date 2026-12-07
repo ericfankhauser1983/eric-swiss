@@ -1,6 +1,6 @@
 ---
 title: "Washington signs a strategic charter with Baku: the Middle Corridor becomes a US priority, and Georgia, its gateway to the Black Sea, is already posting records"
-seoTitle: "Middle Corridor Georgia: what the US–Baku charter changes"
+seoTitle: "US–Baku charter: what it changes for Georgia"
 description: "The Middle Corridor and Georgia: the charter Washington and Baku signed on 1 December, record rail and port volumes in Georgia, and what it means for investors."
 date: 2026-12-14
 translationKey: charte-washington-bakou-corridor-median-georgie
@@ -20,6 +20,8 @@ draft: true
 ---
 
 **On 1 December, at the White House, Donald Trump and Ilham Aliyev signed a Comprehensive Strategic Partnership Charter between the United States and Azerbaijan. With it, the Middle Corridor, the trade route linking Central Asia to Europe across the Caspian and the Caucasus, becomes an American priority. For Georgia, the only South Caucasus country with a Black Sea coast, this is excellent news: its railways and ports, already breaking records, are the natural outlet of that route.**
+
+For the big picture, read my in-depth analysis of the [Middle Corridor](/en/blog/middle-corridor-georgia-asia/), the China–Europe route that runs through Georgia.
 
 Most European coverage read the signing as a rapprochement between Washington and Baku, or as a defence story. Living in Tbilisi, I read it differently. The United States is joining China, Central Asia, Turkey and the Gulf in the same bet: turning the Caucasus into a trade crossroads. And at that crossroads, Georgia holds the door.
 

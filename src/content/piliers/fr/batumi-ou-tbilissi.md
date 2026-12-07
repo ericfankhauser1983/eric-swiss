@@ -9,6 +9,8 @@ updated: 2026-11-29
 faq:
   - q: "Quelle ville rapporte le plus, Batumi ou Tbilissi ?"
     a: "En revenus locatifs, Batumi offre en général les rendements les plus élevés grâce à la location courte durée, que nous estimons entre 10 et 15 % net par an. Tbilissi offre des rendements de 6 à 10 % en longue durée, mais une demande plus régulière et un fort potentiel de plus-value."
+  - q: "Investir à Batumi, est-ce une bonne idée ?"
+    a: "Oui, pour le rendement locatif. Batumi offre certains des rendements les plus élevés de Géorgie grâce à la location courte durée, que nous estimons à 10 à 15 % net par an, avec une saison qui s'allonge chaque année et une clientèle internationale qui facilite la revente."
   - q: "Peut-on louer toute l'année à Batumi ?"
     a: "Oui, de plus en plus. La saison s'allonge chaque année grâce aux congrès, aux événements et au ski à Goderdzi en hiver. Batumi a été élue meilleure destination toutes saisons d'Europe en 2026."
   - q: "Quels sont les meilleurs quartiers de Tbilissi pour investir ?"
@@ -62,6 +64,10 @@ Ce qui fait la force de Batumi :
 - **Une saison qui s'allonge** chaque année : été, congrès, événements, ski à Goderdzi en hiver. J'en parle dans [cet article sur Batumi, destination toutes saisons](/fr/blog/batumi-destination-toutes-saisons-location-annee/).
 - **Des tickets d'entrée accessibles**, avec de nombreux programmes neufs et des plans de paiement attractifs.
 - **Une clientèle internationale**, ce qui facilite la revente à des étrangers.
+
+### Investir à Batumi, est-ce une bonne idée ?
+
+Oui, pour un investisseur qui cherche du rendement locatif. Batumi réunit certains des rendements les plus élevés de Géorgie (nous les estimons à 10 à 15 % net par an en location courte durée), une saison touristique qui s'allonge chaque année et une clientèle internationale qui facilite la revente. La clé est de choisir le bon secteur et un projet au bon historique locatif.
 
 ### Les secteurs à connaître
 

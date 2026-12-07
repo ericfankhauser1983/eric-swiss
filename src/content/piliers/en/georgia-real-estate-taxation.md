@@ -65,7 +65,7 @@ One point to check before selling: how this gain is treated in your country of r
 
 ## No wealth tax, no transfer duty
 
-Georgia has **no wealth tax**. Your assets are not taxed simply because you own them. At a time when several European countries are reviving wealth taxation, this is no small matter. I discuss it in [this article on the return of wealth tax in Europe](/en/blog/wealth-tax-europe-georgia-property-tax/).
+Georgia has **no wealth tax**. Your assets are not taxed simply because you own them. At a time when several European countries are reviving wealth taxation, this is no small matter. I discuss it in [this article on the return of wealth tax in Europe](/en/blog/wealth-tax-europe-georgia-real-estate-taxation/).
 
 On purchase, there is **no transfer duty proportional to the price**. You pay fixed notary and registration fees. In our simulations, we use a flat amount of 5,750 USD. In France, "notary fees" are around 7 to 8% of the price for an existing property. On a 150,000-euro property, the difference runs into thousands of euros from day one.
 

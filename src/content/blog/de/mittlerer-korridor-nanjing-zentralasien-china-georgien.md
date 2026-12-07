@@ -1,6 +1,6 @@
 ---
 title: "106 Milliarden Dollar Handel und eine gemeinsame Korridorstrategie in Nanjing: Zentralasien blickt nach China und zum Schwarzen Meer, und Georgien ist das Tor"
-seoTitle: "Mittlerer Korridor Georgien: was das Forum in Nanjing ändert"
+seoTitle: "Forum in Nanjing: Zentralasien blickt nach Georgien"
 description: "Mittlerer Korridor und Georgien: In Nanjing schlägt Kasachstan China eine gemeinsame Strategie vor. Fracht +33 %, Transit +62 %: was das für Investoren heisst."
 date: 2026-12-20
 translationKey: nankin-asie-centrale-chine-corridor-georgie
@@ -19,6 +19,8 @@ draft: true
 ---
 
 **Der Mittlere Korridor führt durch Georgien, und Zentralasien hat das gerade in Nanjing bestätigt.** Am 13. Kooperationsforum China–Zentralasien Anfang Dezember schlug Kasachstan Peking eine gemeinsame Strategie für alle Verkehrskorridore vor, einschliesslich der Transkaspischen Route, die zum Schwarzen Meer führt. Auf dieser Route stieg die Fracht in den ersten zehn Monaten 2026 um 33 % und der Transit um 62 %. Für alle, die in Georgien investieren oder sich hier niederlassen, ist das eine der konkretesten Nachrichten zum Jahresende.
+
+Den Gesamtüberblick gibt meine ausführliche Analyse zum [Mittleren Korridor](/de/blog/mittlerer-korridor-georgien-asien/), der Route China–Europa durch Georgien.
 
 In Europa schaut man auf Zentralasien oft durch die russische Brille. In Tiflis sehen wir es anders: als Markt mit über 80 Millionen Menschen, der seinen Weg nach Europa und in die Türkei sucht. Und dieser Weg führt zu einem guten Teil durch Georgien.
 

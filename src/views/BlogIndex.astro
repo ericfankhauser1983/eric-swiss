@@ -8,7 +8,7 @@ import { posts, postHref } from '../lib/content';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const ui = t(lang);
-const list = await posts(lang);
+const list = await posts(lang, { withFallback: true });
 const cats = ['immobilier', 'geopolitique', 'entrepreneuriat'].filter((c) => list.some((p) => p.data.category === c));
 ---
 <PageHero eyebrow={ui.blog.title} title={ui.blog.headline} lead={ui.blog.lead} />

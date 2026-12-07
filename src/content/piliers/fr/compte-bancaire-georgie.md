@@ -2,10 +2,10 @@
 title: "Ouvrir un compte bancaire en Géorgie : banques, documents et règles pour un non-résident"
 seoTitle: "Ouvrir un compte bancaire en Géorgie à distance ou sur place"
 short: "Ouvrir un compte bancaire en Géorgie"
-description: "Ouvrir un compte bancaire en Géorgie, sur place ou à distance : banques, documents, comptes multidevises, CRD6 et déclarations en Suisse, France, Belgique."
+description: "Ouvrir un compte bancaire en Géorgie à distance ou sur place, en non-résident : Bank of Georgia ou TBC, documents, CRD6 et déclarations en Suisse et France."
 translationKey: pilier-banque
 order: 5
-updated: 2026-11-29
+updated: 2026-12-07
 faq:
   - q: "Un non-résident peut-il ouvrir un compte bancaire en Géorgie ?"
     a: "Oui. Un étranger non résident peut ouvrir un compte personnel dans une banque géorgienne avec son passeport. Sur place, l'ouverture prend souvent moins d'une heure."
@@ -33,6 +33,21 @@ Le secteur est dominé par deux grandes banques, toutes deux cotées à la Bours
 - **Bank of Georgia**, sa grande concurrente.
 
 D'autres établissements, comme Liberty Bank, Basisbank ou ProCredit, complètent le paysage. Le secteur est supervisé par la Banque nationale de Géorgie, et les dépôts des particuliers bénéficient d'un système public de garantie.
+
+## Bank of Georgia ou TBC : quelle banque choisir ?
+
+Les deux leaders accueillent les clients non-résidents, et la démarche est très proche :
+
+| | TBC Bank | Bank of Georgia |
+|---|---|---|
+| Position | Première banque du pays | Sa grande concurrente |
+| Cotation | Bourse de Londres | Bourse de Londres |
+| Compte pour un non-résident | Oui, en agence, avec un passeport | Oui, en agence, avec un passeport |
+| Compte multidevises (GEL, USD, EUR…) | Oui | Oui |
+| Application mobile en anglais | Oui | Oui |
+| Filiale d'investissement | TBC Capital | Galt & Taggart |
+
+En pratique, il n'y a pas de mauvais choix. Je recommande en général la banque dont l'agence est la plus pratique pendant votre séjour, ou celle qu'utilise déjà votre gestionnaire locatif ou votre promoteur, ce qui simplifie encore les virements. Rien n'empêche d'ouvrir un compte dans les deux.
 
 ## Pourquoi ouvrir un compte en Géorgie
 
@@ -74,6 +89,14 @@ Chaque banque applique sa propre politique de conformité. Elle peut demander de
 L'ouverture se fait en agence, **en personne**. Selon FFI, elle prend souvent **moins d'une heure** : vous repartez avec votre compte ouvert, votre accès à l'application et votre carte, parfois remise immédiatement.
 
 C'est l'occasion idéale de combiner l'ouverture du compte avec un voyage de repérage, la signature d'un achat ou la livraison de votre appartement.
+
+## Peut-on ouvrir un compte bancaire en Géorgie à distance ?
+
+C'est la question que l'on nous pose le plus souvent. Pour un particulier, la réponse honnête est : **prévoyez d'être sur place pour la première ouverture**. Les banques géorgiennes veulent en général rencontrer un nouveau client non-résident, vérifier son passeport et comprendre l'origine des fonds. Une fois le compte ouvert, tout le reste se fait à distance : application mobile, virements, cartes et relevés.
+
+Pour une société, cela dépend de la banque et du profil de l'activité. Une partie du dossier peut être préparée à l'avance, mais le gérant est souvent invité à se présenter au moins une fois, ou à passer un entretien avec la banque.
+
+Notre conseil : **combinez l'ouverture avec un voyage** que vous faites de toute façon, pour visiter des projets, signer un achat ou enregistrer votre société. Un dossier bien préparé permet en général de tout régler en une seule visite.
 
 ## Ouvrir un compte pour une société
 

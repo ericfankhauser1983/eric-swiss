@@ -30,7 +30,7 @@ Before talking about procedure, it helps to understand why so many European inve
 - **A fast-growing economy.** GDP has grown by 7 to 10% a year for several years, and the IMF still forecasts one of the highest growth rates in Europe. I go through the figures in [my article on Georgian growth](/en/blog/imf-georgia-growth-7-2-invest-in-georgia/).
 - **Sound public finances.** Public debt is around a third of GDP. Fitch and S&P both raised their outlook to "positive" in 2026.
 - **A property market still catching up.** According to the official Geostat index, home prices have risen by around 64% since 2020, close to 9% a year. Good projects do much better, as I show in [my analysis of real capital gains](/en/blog/capital-gains-real-estate-georgia-reality-or-marketing/).
-- **Very light taxation.** 5% on rent, 0% on capital gains after two years, no wealth tax. Everything is explained in our [guide to property taxation in Georgia](/en/guides/georgia-property-tax-guide/).
+- **Very light taxation.** 5% on rent, 0% on capital gains after two years, no wealth tax. Everything is explained in our [guide to property taxation in Georgia](/en/guides/georgia-real-estate-taxation/).
 - **Prices still within reach.** In Tbilisi, the average transaction is around 88,600 dollars. Thanks to the leverage of a payment plan or a loan, it is one of the most accessible markets right now.
 
 ## Can a foreigner really own property?

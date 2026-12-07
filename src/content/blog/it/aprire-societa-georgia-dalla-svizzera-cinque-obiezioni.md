@@ -20,6 +20,8 @@ draft: false
 
 Quando un imprenditore svizzero mi parla di **aprire una società in Georgia dalla Svizzera**, la conversazione segue quasi sempre lo stesso percorso. Prima arriva la curiosità, poi una serie di obiezioni. Sono legittime. Le avevo anch'io prima di trasferirmi a Tbilisi.
 
+Passaggi, tempi e costi sono descritti nella mia guida per [costituire una società in Georgia](/it/guide/costituire-societa-georgia/).
+
 Il mio ruolo non è spazzarle via. Il mio ruolo è rispondere con i fatti. Ecco le cinque che sento più spesso.
 
 ## Obiezione n. 1: «Il paese è stabile?»

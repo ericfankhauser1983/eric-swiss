@@ -78,7 +78,7 @@ Life insurance is not the only thing moving. According to the summary published 
 - **the flat tax on investment income kept at 31.4%**, since the increase in CSG social contributions on capital income ([Meilleurtaux](https://placement.meilleurtaux.com/placement-financier/actualites/2026-avril/flat-tax-a-31-4-ce-qui-change-depuis-janvier-2026.html));
 - **a cap on the 10% allowance for retirees cut to €1,000**, compared with €4,439 today.
 
-I had already described this movement in [my article on the return of wealth taxes in Europe](/en/blog/wealth-tax-europe-georgia-property-tax/) and in [my article on France's technical recession](/en/blog/france-technical-recession-georgia-growth/). A state looking for revenue looks first at where the savings are.
+I had already described this movement in [my article on the return of wealth taxes in Europe](/en/blog/wealth-tax-europe-georgia-real-estate-taxation/) and in [my article on France's technical recession](/en/blog/france-technical-recession-georgia-growth/). A state looking for revenue looks first at where the savings are.
 
 > Want to understand the market before investing? Download my **[free guide "Investing in real estate in Georgia"](/en/real-estate-guide-georgia/)**: market, tax, financing and buying steps, all in one document.
 
@@ -105,7 +105,7 @@ Georgia's appeal lies elsewhere, and it is solid:
 | Access for a foreigner | Purchase in your own name, without a local partner |
 | Currency | Prices in dollars, outside the eurozone |
 
-On the French side, the treaty provides that rent is taxable in Georgia. France includes it in your income, then grants a tax credit equal to the corresponding French tax. In practice, this rent does not bear income tax a second time, but it counts when setting your rate on your other income. The treatment of social contributions and capital gains on the French side must be checked case by case with an adviser. All the details are in my [guide to real estate taxation in Georgia](/en/guides/georgia-property-tax-guide/).
+On the French side, the treaty provides that rent is taxable in Georgia. France includes it in your income, then grants a tax credit equal to the corresponding French tax. In practice, this rent does not bear income tax a second time, but it counts when setting your rate on your other income. The treatment of social contributions and capital gains on the French side must be checked case by case with an adviser. All the details are in my [guide to real estate taxation in Georgia](/en/guides/georgia-real-estate-taxation/).
 
 ### Why it complements life insurance
 

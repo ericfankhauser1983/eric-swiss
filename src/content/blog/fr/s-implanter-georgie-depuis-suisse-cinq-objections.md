@@ -20,6 +20,8 @@ draft: false
 
 Quand un entrepreneur suisse me parle de **s'implanter en Géorgie depuis la Suisse**, la conversation suit presque toujours le même chemin. Il y a d'abord de la curiosité, puis une série d'objections. Elles sont légitimes. Je les ai eues moi aussi avant de m'installer à Tbilissi.
 
+Pour les étapes, les délais et les frais, tout est détaillé dans mon guide [créer une société en Géorgie](/fr/guides/creer-societe-georgie/).
+
 Mon rôle n'est pas de les balayer. Mon rôle est d'y répondre avec des faits. Voici les cinq que j'entends le plus souvent.
 
 ## Objection n° 1 : « Le pays est-il stable ? »

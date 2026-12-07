@@ -1,6 +1,6 @@
 ---
 title: "Tashkent, Astana and Beijing bet on the Middle Corridor: Central Asia comes looking for Georgia"
-seoTitle: "Middle Corridor: Central Asia turns to Georgia and Anaklia"
+seoTitle: "Anaklia: Central Asia turns to Georgia"
 description: "Middle Corridor: Uzbekistan, Kazakhstan, China and Estonia are betting on it, and Georgia is its gateway. With Anaklia, what it means for investing in Georgia."
 date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
@@ -19,6 +19,8 @@ draft: false
 ---
 
 In Europe, Georgia is mostly discussed from Brussels. But you only need to read the Central Asian press to see a different map. In recent weeks, Tashkent, Astana, Beijing and even Tallinn have talked about the Middle Corridor, the trade route linking China to Europe across the Caspian. And on that route, Georgia is the gateway to the Black Sea.
+
+For the big picture, read my in-depth analysis of the [Middle Corridor](/en/blog/middle-corridor-georgia-asia/), the China–Europe route that runs through Georgia.
 
 Seen from Tbilisi, this movement is one of the most important for the country's future. And for an investor, it reads very concretely.
 

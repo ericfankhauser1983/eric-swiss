@@ -1,6 +1,6 @@
 ---
 title: "106 milliards de dollars d'échanges et une stratégie commune des corridors à Nankin : l'Asie centrale regarde vers la Chine et la mer Noire, et la Géorgie en est la porte"
-seoTitle: "Corridor médian Géorgie : ce que change le forum de Nankin"
+seoTitle: "Forum de Nankin : l'Asie centrale regarde la Géorgie"
 description: "Corridor médian et Géorgie : à Nankin, le Kazakhstan propose une stratégie commune avec la Chine. Fret +33 %, transit +62 % : ce que ça change pour investir."
 date: 2026-12-20
 translationKey: nankin-asie-centrale-chine-corridor-georgie
@@ -19,6 +19,8 @@ draft: true
 ---
 
 **Le corridor médian passe par la Géorgie, et l'Asie centrale vient de le confirmer à Nankin.** Au 13e forum de coopération Chine–Asie centrale, début décembre, le Kazakhstan a proposé à Pékin une stratégie commune pour tous les corridors de transport, y compris la route transcaspienne qui mène à la mer Noire. Sur cette route, le fret a augmenté de 33 % et le transit de 62 % sur les dix premiers mois de 2026. Pour qui investit ou s'implante en Géorgie, c'est l'une des nouvelles les plus concrètes de la fin d'année.
+
+Pour le tableau d'ensemble, lisez mon analyse de fond sur le [corridor médian](/fr/blog/corridor-median-georgie-asie/), la route Chine–Europe qui traverse la Géorgie.
 
 En Europe, on regarde souvent l'Asie centrale à travers la Russie. À Tbilissi, on la regarde autrement : comme un marché de plus de 80 millions d'habitants qui cherche sa route vers l'Europe et la Turquie. Et cette route, pour une bonne partie, traverse la Géorgie.
 

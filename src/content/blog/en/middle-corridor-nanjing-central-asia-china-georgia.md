@@ -1,6 +1,6 @@
 ---
 title: "106 billion dollars in trade and a joint corridor strategy in Nanjing: Central Asia looks to China and the Black Sea, and Georgia is the gateway"
-seoTitle: "Middle Corridor Georgia: what the Nanjing forum changes"
+seoTitle: "Nanjing forum: Central Asia looks to Georgia"
 description: "Middle Corridor and Georgia: in Nanjing, Kazakhstan proposes a joint strategy with China. Freight +33%, transit +62%: what it means for investing in Georgia."
 date: 2026-12-20
 translationKey: nankin-asie-centrale-chine-corridor-georgie
@@ -19,6 +19,8 @@ draft: true
 ---
 
 **The Middle Corridor runs through Georgia, and Central Asia has just confirmed it in Nanjing.** At the 13th China–Central Asia Cooperation Forum in early December, Kazakhstan proposed to Beijing a joint strategy for all transport corridors, including the Trans-Caspian route that leads to the Black Sea. On that route, freight rose by 33% and transit by 62% over the first ten months of 2026. For anyone investing or setting up in Georgia, this is one of the most concrete pieces of news of the year's end.
+
+For the big picture, read my in-depth analysis of the [Middle Corridor](/en/blog/middle-corridor-georgia-asia/), the China–Europe route that runs through Georgia.
 
 In Europe, people often look at Central Asia through the lens of Russia. From Tbilisi, we see it differently: as a market of more than 80 million people looking for its route to Europe and Turkey. And a good part of that route crosses Georgia.
 

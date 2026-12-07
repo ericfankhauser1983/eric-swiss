@@ -14,3 +14,11 @@
 /fr/conseil-strategique/*  /fr/conseil-entreprise-georgie/  301
 /en/strategic-consulting/*  /en/business-consulting-georgia/  301
 /de/strategieberatung/*  /de/unternehmensberatung-georgien/  301
+
+# URL sans « property tax » / « Immobiliensteuer » (analyse SEO du 07/12/2026, recommandation 32)
+/en/blog/wealth-tax-europe-georgia-property-tax/  /en/blog/wealth-tax-europe-georgia-real-estate-taxation/  301
+/en/blog/wealth-tax-europe-georgia-property-tax  /en/blog/wealth-tax-europe-georgia-real-estate-taxation/  301
+/de/blog/vermoegenssteuer-europa-immobiliensteuer-georgien/  /de/blog/vermoegenssteuer-europa-besteuerung-immobilien-georgien/  301
+/de/blog/vermoegenssteuer-europa-immobiliensteuer-georgien  /de/blog/vermoegenssteuer-europa-besteuerung-immobilien-georgien/  301
+/en/guides/georgia-property-tax-guide/  /en/guides/georgia-real-estate-taxation/  301
+/en/guides/georgia-property-tax-guide  /en/guides/georgia-real-estate-taxation/  301

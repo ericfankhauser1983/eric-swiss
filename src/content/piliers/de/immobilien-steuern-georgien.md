@@ -65,7 +65,7 @@ Vor dem Verkauf sollten Sie prüfen, wie dieser Gewinn in Ihrem Wohnsitzland gem
 
 ## Keine Vermögenssteuer, keine Handänderungssteuer
 
-Georgien kennt **keine Vermögenssteuer**. Ihr Vermögen wird nicht besteuert, nur weil Sie es besitzen. In einer Zeit, in der mehrere europäische Länder die Besteuerung von Vermögen wieder aufnehmen, ist das kein Detail. Mehr dazu in [diesem Artikel über die Rückkehr der Vermögenssteuer in Europa](/de/blog/vermoegenssteuer-europa-immobiliensteuer-georgien/).
+Georgien kennt **keine Vermögenssteuer**. Ihr Vermögen wird nicht besteuert, nur weil Sie es besitzen. In einer Zeit, in der mehrere europäische Länder die Besteuerung von Vermögen wieder aufnehmen, ist das kein Detail. Mehr dazu in [diesem Artikel über die Rückkehr der Vermögenssteuer in Europa](/de/blog/vermoegenssteuer-europa-besteuerung-immobilien-georgien/).
 
 Beim Kauf gibt es **keine preisabhängige Handänderungssteuer**. Sie bezahlen feste Notar- und Registrierungskosten. In unseren Simulationen rechnen wir pauschal mit 5'750 USD. In Deutschland beträgt allein die Grunderwerbsteuer je nach Bundesland 3,5 bis 6,5 % des Kaufpreises.
 

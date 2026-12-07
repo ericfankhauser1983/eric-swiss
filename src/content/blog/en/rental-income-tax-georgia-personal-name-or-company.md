@@ -111,7 +111,7 @@ One point I always flag to my clients: **a Georgian company that is in reality m
 
 **5. Not declaring the property in Switzerland.** The Swiss exemption does not release you from declaring it. It's the most common trap, and the easiest to avoid.
 
-To go further, all the details are in my [guide to real estate taxation in Georgia](/en/guides/georgia-property-tax-guide/) and, if you opt for a structure, in my [guide to setting up a company in Georgia](/en/guides/company-formation-georgia/). And to work out the net income of a property, see [my article on real estate cash flow in Georgia](/en/blog/real-estate-cash-flow-georgia-calculation/).
+To go further, all the details are in my [guide to real estate taxation in Georgia](/en/guides/georgia-real-estate-taxation/) and, if you opt for a structure, in my [guide to setting up a company in Georgia](/en/guides/company-formation-georgia/). And to work out the net income of a property, see [my article on real estate cash flow in Georgia](/en/blog/real-estate-cash-flow-georgia-calculation/).
 
 ## My advice
 

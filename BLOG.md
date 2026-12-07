@@ -21,7 +21,9 @@
 2. `description` de **140 à 160 caractères**.
 3. `faq` de 3 à 4 questions, réponses tirées de l'article.
 4. Premier paragraphe : réponse directe en 2 ou 3 phrases.
-5. Lancer `node scripts/seo-check.mjs` : il doit afficher « articles conformes ». Le même contrôle s'affiche en avertissement à chaque `npm run build`.
+5. Dans le corps de l'article (pas seulement en bas de page), un lien vers le guide pilier lié : créer une société, compte bancaire, acheter un appartement, Batumi ou Tbilissi, fiscalité immobilière (`/fr/guides/…`, `/en/guides/…`, `/de/ratgeber/…`, `/it/guide/…`).
+6. Corridor médian (règle du 07/12/2026) : pas de nouvel article sur ce thème tant qu'Eric ne le demande pas. Tout article corridor contient un lien vers la page pivot (`/fr/blog/corridor-median-georgie-asie/`, `/en/blog/middle-corridor-georgia-asia/`, `/de/blog/mittlerer-korridor-georgien-asien/`, en IT `/it/blog/corridoio-di-mezzo-asia-centrale-georgia-anaklia/`), son `seoTitle` porte sur son angle propre (sans commencer par « Corridor médian »), et le jour de sa publication il est ajouté à la liste « Mes analyses sur le corridor médian » de la page pivot.
+7. Lancer `node scripts/seo-check.mjs` : il doit afficher « articles conformes ». Le même contrôle s'affiche en avertissement à chaque `npm run build`.
 
 ## Priorité SEO
 
@@ -31,6 +33,18 @@ Le référencement du site vise deux thèmes : **l'investissement immobilier en 
 - Rubrique entrepreneuriat, **rotation Advisory Board** (consigne d'Eric du 2026-11-29) : l'Advisory Board revient régulièrement, au moins un sujet entrepreneuriat sur trois (gouvernance de PME, regard externe, préparation des sessions, choix des experts, etc.). Expression visée : « Advisory Board PME », « conseil consultatif PME suisse ». Lien interne vers `/fr/advisory-board/`. Se baser sur l'offre décrite dans `src/content/pages/fr/board.yaml` (Patrick Grobéty et Eric, diagnostic annuel et 4 sessions, CHF 2'500 par mois, 7 entreprises maximum, une par domaine). Les trois catégories (Géorgie, Advisory Board, parcours d'Eric) tournent d'un sujet entrepreneuriat à l'autre.
 - Mettre l'expression visée dans le titre, la description, le premier paragraphe et un intertitre, de façon naturelle.
 - Ajouter au moins un lien interne vers la page Immobilier (`/fr/investissement-immobilier-georgie/`) ou Conseil (`/fr/conseil-entreprise-georgie/`), selon le sujet.
+
+## Idées SEO à proposer (transmises par l'analyse SEO hebdomadaire)
+
+Sujets tirés de vraies requêtes Google (Search Console), à glisser dans les propositions du matin quand la rubrique s'y prête. Quand un sujet est proposé, le noter dans `blog-journal.md` avec la mention « idée SEO du 07/12 » ; quand il est publié, le retirer de cette liste.
+
+| Rubrique | Sujet (angle) | Mot-clé visé | Requêtes réelles observées |
+|---|---|---|---|
+| entrepreneuriat | Bank of Georgia ou TBC : quelle banque choisir quand on est non-résident ? Comparatif vécu, particulier et société, avec lien vers le guide compte bancaire. | « Bank of Georgia ou TBC » / « TBC oder Bank of Georgia » | bank of georgia open account (pos. 2,7), tbc bank georgien konto eröffnen |
+| entrepreneuriat | Firma in Europa ansiedeln : pourquoi une PME suisse choisit la Géorgie plutôt qu'un site dans l'UE (libre-échange AELE, modèle estonien, coûts). Angle d'abord pensé pour la version DE. | « Firma in Europa ansiedeln » | firma in europa ansiedeln (pos. 34), eine firma ansiedeln |
+| immobilier | Effet de levier : financer un appartement en Géorgie depuis la Suisse (20 % d'apport, crédit jusqu'à 20 ans). Ne citer aucun budget minimum. | « Hebeleffekt Immobilien » / « effet de levier immobilier » | hebeleffekt immobilien (pos. 89) |
+| immobilier | Calculer le rendement locatif à Batumi, pas à pas avec le simulateur (loyer, taux d'occupation, charges, rendement net). | « rendement locatif Batumi » / « Investitionsrechner Immobilie » | real estate investment simulator (pos. 28), investitionsrechner immobilie (pos. 54) |
+| immobilier | Investire a Batumi : guida per gli investitori svizzeri e ticinesi. Angle d'abord pensé pour la version IT. | « investire a Batumi » | investire a batumi (pos. 8), consulenza immobiliare italiani georgia, investimenti immobiliari tbilisi |
 
 ## Style
 

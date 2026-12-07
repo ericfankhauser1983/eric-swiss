@@ -1,6 +1,6 @@
 ---
 title: "Corridor médian : pendant que l'Europe débat de la Géorgie, l'Asie construit la route qui la traverse"
-seoTitle: "Corridor médian : la route qui traverse la Géorgie"
+seoTitle: "Corridor médian : la route Chine–Europe via la Géorgie"
 description: "Sommet d'Ankara, rail électrifié jusqu'à la frontière géorgienne, ports au plus haut depuis dix ans : ce que le corridor médian change pour investir en Géorgie."
 date: 2026-11-03
 translationKey: corridor-median-georgie
@@ -56,5 +56,11 @@ Trois risques sont à suivre :
 - **Négoce et transformation.** La progression des exportations domestiques montre que produire ou assembler en Géorgie pour le Caucase et l'Asie centrale devient crédible. Le régime fiscal géorgien, qui n'impose les bénéfices qu'à leur distribution, favorise le réinvestissement.
 - **Immobilier d'activité.** Bureaux et logements pour les cadres du secteur logistique à Tbilissi suivront ce mouvement, plus lentement que les flux.
 - **Horizon.** Je raisonne sur cinq à dix ans, avec deux scénarios : Suez sûr, et Suez instable. Un projet qui ne tient que dans le second n'est pas un bon projet.
+
+## Mes analyses sur le corridor médian
+
+- [30 millions de tonnes d'ici 2029 : les objectifs de transit](/fr/blog/corridor-median-30-millions-tonnes-2029-georgie/)
+- [Tachkent, Astana et Pékin misent sur la Géorgie et le port d'Anaklia](/fr/blog/corridor-median-asie-centrale-georgie-anaklia/)
+
 
 Vous envisagez de vous implanter sur cette route, ou d'y investir ? Je vous aide à structurer le projet sur place : [conseil d'entreprise en Géorgie](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/).

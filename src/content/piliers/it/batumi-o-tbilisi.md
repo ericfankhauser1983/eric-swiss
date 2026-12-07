@@ -9,6 +9,8 @@ updated: 2026-11-29
 faq:
   - q: "Quale città rende di più, Batumi o Tbilisi?"
     a: "Sugli affitti, Batumi offre in genere i rendimenti più alti grazie all’affitto breve, che stimiamo tra il 10 e il 15% netto all’anno. Tbilisi offre il 6–10% in affitto a lungo termine, ma una domanda più regolare e un forte potenziale di plusvalenza."
+  - q: "Conviene investire a Batumi?"
+    a: "Sì, per il rendimento locativo. Batumi offre alcuni dei rendimenti più alti della Georgia grazie all'affitto breve, che stimiamo al 10-15 % netto annuo, con una stagione che si allunga ogni anno e una clientela internazionale che facilita la rivendita."
   - q: "A Batumi si può affittare tutto l’anno?"
     a: "Sì, sempre di più. La stagione si allunga ogni anno grazie a congressi, eventi e sci a Goderdzi in inverno. Batumi è stata eletta migliore destinazione per tutte le stagioni d’Europa nel 2026."
   - q: "Quali sono i migliori quartieri di Tbilisi per investire?"
@@ -62,6 +64,10 @@ I punti di forza di Batumi:
 - **Una stagione che si allunga** ogni anno: estate, congressi, eventi, sci a Goderdzi in inverno.
 - **Prezzi d’ingresso accessibili**, con molti progetti nuovi e piani di pagamento interessanti.
 - **Una clientela internazionale**, che facilita la rivendita a stranieri.
+
+### Conviene investire a Batumi?
+
+Sì, per chi cerca rendimento locativo. Batumi unisce alcuni dei rendimenti più alti della Georgia (li stimiamo al 10-15 % netto annuo con l'affitto breve), una stagione turistica che si allunga ogni anno e una clientela internazionale che facilita la rivendita. La chiave è scegliere la zona giusta e un progetto con un buon storico di affitti.
 
 ### Le zone da conoscere
 

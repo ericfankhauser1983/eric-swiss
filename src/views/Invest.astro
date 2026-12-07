@@ -15,7 +15,7 @@ const { lang } = Astro.props;
 const ui = t(lang);
 const d = await page(lang, 'invest');
 ---
-<PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.invest} video={HERO_VIDEOS.invest}>
+<PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.invest} photoAlt={({"fr": "Eric Fankhauser en conférence sur l'investissement immobilier à Batumi, en Géorgie", "en": "Eric Fankhauser speaking at a conference on real estate investment in Batumi, Georgia", "de": "Eric Fankhauser an einer Konferenz zu Immobilieninvestitionen in Batumi, Georgien", "it": "Eric Fankhauser a una conferenza sull'investimento immobiliare a Batumi, in Georgia"} as Record<string, string>)[lang]} video={HERO_VIDEOS.invest}>
   <a class="btn" href="#simulateur">{ui.cta.simulate} <span class="arrow">↓</span></a>
   <a class="btn btn--ghost" href="#rendez-vous">{ui.cta.bookInvest}</a>
   <a class="btn btn--ghost" href="#guide">{{ fr: 'Télécharger le guide gratuit', en: 'Download the free guide', de: 'Kostenlosen Ratgeber laden', it: 'Scarica la guida gratuita' }[lang]} <span class="arrow">↓</span></a>

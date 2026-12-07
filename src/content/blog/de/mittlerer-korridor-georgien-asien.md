@@ -1,6 +1,6 @@
 ---
 title: "Mittlerer Korridor: Während Europa über Georgien debattiert, baut Asien die Route, die durch das Land führt"
-seoTitle: "Mittlerer Korridor: die Route durch Georgien"
+seoTitle: "Mittlerer Korridor: die Route China–Europa via Georgien"
 description: "Gipfel in Ankara, Bahn bis zur georgischen Grenze elektrifiziert, Häfen auf Zehnjahreshoch: was der Mittlere Korridor für Investitionen in Georgien bedeutet."
 date: 2026-11-03
 translationKey: corridor-median-georgie
@@ -65,5 +65,11 @@ Drei Risiken sind im Blick zu behalten:
 - **Handel und Verarbeitung.** Das Wachstum der inländischen Exporte zeigt: Es wird glaubwürdig, in Georgien für den Kaukasus und Zentralasien zu produzieren oder zu montieren. Das georgische Steuersystem besteuert Gewinne erst bei der Ausschüttung und begünstigt damit Reinvestitionen.
 - **Gewerbeimmobilien.** Büros und Wohnungen für Führungskräfte der Logistikbranche in Tiflis werden dieser Entwicklung folgen, langsamer als die Warenströme.
 - **Zeithorizont.** Ich rechne mit fünf bis zehn Jahren und zwei Szenarien: ein sicherer Suezkanal und ein unsicherer Suezkanal. Ein Projekt, das nur im zweiten Szenario aufgeht, ist kein gutes Projekt.
+
+## Meine Analysen zum Mittleren Korridor
+
+- [30 Millionen Tonnen bis 2029: die Transitziele](/de/blog/mittlerer-korridor-30-millionen-tonnen-2029-georgien/)
+- [Taschkent, Astana und Peking setzen auf Georgien und den Hafen Anaklia](/de/blog/mittlerer-korridor-zentralasien-georgien-anaklia/)
+
 
 Sie denken darüber nach, sich an dieser Route niederzulassen oder dort zu investieren? Ich helfe Ihnen, das Projekt vor Ort zu strukturieren: [Unternehmensberatung in Georgien](/de/unternehmensberatung-georgien/), oder [vereinbaren wir einen Termin](/de/termin/).

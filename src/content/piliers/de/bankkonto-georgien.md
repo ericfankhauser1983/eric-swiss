@@ -1,16 +1,18 @@
 ---
 title: "Ein Bankkonto in Georgien eröffnen: Banken, Unterlagen und Regeln für Nichtansässige"
-seoTitle: "Bankkonto in Georgien eröffnen als Nichtansässiger"
+seoTitle: "Konto in Georgien eröffnen: Erfahrungen und Banken"
 short: "Ein Bankkonto in Georgien eröffnen"
-description: "Ein Bankkonto in Georgien eröffnen, vor Ort oder aus der Ferne: Banken, Unterlagen, Mehrwährungskonten, EU-Richtlinie CRD6 und Deklarationspflichten."
+description: "Konto in Georgien eröffnen, vor Ort oder aus der Ferne: unsere Erfahrungen, TBC oder Bank of Georgia, Unterlagen, EU-Richtlinie CRD6 und Deklarationspflichten."
 translationKey: pilier-banque
 order: 5
-updated: 2026-11-29
+updated: 2026-12-07
 faq:
   - q: "Kann eine nicht ansässige Person in Georgien ein Bankkonto eröffnen?"
     a: "Ja. Eine nicht ansässige ausländische Person kann mit ihrem Pass ein Privatkonto bei einer georgischen Bank eröffnen. Vor Ort dauert die Eröffnung oft weniger als eine Stunde."
   - q: "Brauche ich ein Konto in Georgien, um eine Wohnung zu kaufen?"
     a: "Nein. Sie können den Bauträger per internationaler Überweisung von Ihrer Bank in Europa bezahlen. Ein lokales Konto wird danach nützlich, um Mieten einzunehmen und Nebenkosten zu bezahlen."
+  - q: "Welche Erfahrungen gibt es mit der Kontoeröffnung in Georgien?"
+    a: "Mit vollständigen Unterlagen ist ein Privatkonto bei TBC oder Bank of Georgia laut FFI oft in weniger als einer Stunde eröffnet. Entscheidend sind klare Angaben zur Herkunft der Mittel. Danach läuft alles über die App."
   - q: "Kann man ein Konto aus der Ferne eröffnen?"
     a: "Für Privatpersonen wird bei der ersten Eröffnung in der Regel die persönliche Anwesenheit verlangt. Für Gesellschaften hängt es von der Bank und vom Profil ab. Planen Sie eine Reise nach Georgien oder zumindest ein Gespräch mit der Bank ein."
   - q: "Verbietet die EU-Richtlinie CRD6 ein Konto in Georgien?"
@@ -33,6 +35,21 @@ Der Sektor wird von zwei grossen Banken dominiert, beide an der Londoner Börse 
 - **Bank of Georgia**, ihre grosse Konkurrentin.
 
 Weitere Institute wie Liberty Bank, Basisbank oder ProCredit ergänzen das Bild. Der Sektor wird von der Nationalbank Georgiens beaufsichtigt, und die Einlagen von Privatpersonen sind durch eine staatliche Einlagensicherung geschützt.
+
+## TBC oder Bank of Georgia: welche Bank wählen?
+
+Beide Marktführer nehmen nicht ansässige Kunden auf, und der Ablauf ist sehr ähnlich:
+
+| | TBC Bank | Bank of Georgia |
+|---|---|---|
+| Stellung | Grösste Bank des Landes | Ihr wichtigster Mitbewerber |
+| Börsennotierung | London Stock Exchange | London Stock Exchange |
+| Konto für Nichtansässige | Ja, in der Filiale, mit Reisepass | Ja, in der Filiale, mit Reisepass |
+| Mehrwährungskonto (GEL, USD, EUR…) | Ja | Ja |
+| Mobile App auf Englisch | Ja | Ja |
+| Investmentbereich | TBC Capital | Galt & Taggart |
+
+In der Praxis gibt es keine falsche Wahl. Ich empfehle meist die Bank, deren Filiale während Ihres Aufenthalts am bequemsten liegt, oder jene, die Ihr Vermietungsverwalter oder Ihr Bauträger bereits nutzt. Das vereinfacht die Überweisungen zusätzlich. Nichts spricht dagegen, bei beiden ein Konto zu eröffnen.
 
 ## Warum ein Konto in Georgien eröffnen
 
@@ -74,6 +91,22 @@ Jede Bank hat ihre eigenen Compliance-Regeln. Sie kann zusätzliche Unterlagen v
 Die Eröffnung erfolgt in einer Filiale, **persönlich**. Laut FFI dauert sie oft **weniger als eine Stunde**: Sie gehen mit eröffnetem Konto, Zugang zur App und Ihrer Karte nach Hause, die manchmal sofort ausgehändigt wird.
 
 Ideal ist es, die Kontoeröffnung mit einer Erkundungsreise, der Unterzeichnung eines Kaufs oder der Übergabe Ihrer Wohnung zu verbinden.
+
+## Konto in Georgien eröffnen: unsere Erfahrungen
+
+Wir begleiten jedes Jahr zahlreiche Schweizer, französische und belgische Investoren bei der Kontoeröffnung. Unsere Erfahrungen sind durchweg gleich:
+
+- **Der Termin in der Filiale ist kurz.** Mit vollständigen Unterlagen ist das Konto laut FFI oft in weniger als einer Stunde eröffnet.
+- **Die Fragen zur Herkunft der Mittel sind der wichtigste Punkt.** Wer seinen Beruf, sein Vermögen und den Zweck des Kontos klar erklären kann, kommt schnell voran.
+- **Die App ersetzt danach die Filiale.** Überweisungen, Karten und Kontoauszüge laufen vollständig digital, auch von der Schweiz aus.
+
+## Kann man ein Konto in Georgien aus der Ferne eröffnen?
+
+Das ist die Frage, die wir am häufigsten hören. Für Privatpersonen lautet die ehrliche Antwort: **Planen Sie die erste Eröffnung vor Ort ein.** Georgische Banken möchten einen neuen nicht ansässigen Kunden in der Regel persönlich kennenlernen, den Reisepass prüfen und die Herkunft der Mittel verstehen. Sobald das Konto eröffnet ist, erledigen Sie alles Weitere aus der Ferne: App, Überweisungen, Karten und Auszüge.
+
+Für ein Unternehmen hängt es von der Bank und vom Profil der Tätigkeit ab. Ein Teil des Dossiers lässt sich vorbereiten, doch der Geschäftsführer wird oft gebeten, mindestens einmal persönlich zu erscheinen oder ein Gespräch mit der Bank zu führen.
+
+Unser Rat: **Verbinden Sie die Eröffnung mit einer Reise**, die Sie ohnehin machen, um Projekte zu besichtigen, einen Kauf zu unterzeichnen oder Ihre Firma zu registrieren.
 
 ## Ein Geschäftskonto eröffnen
 

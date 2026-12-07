@@ -1,6 +1,6 @@
 ---
 title: "Taschkent, Astana und Peking setzen auf den Mittleren Korridor: Zentralasien sucht Georgien"
-seoTitle: "Mittlerer Korridor: Zentralasien sucht Georgien und Anaklia"
+seoTitle: "Anaklia: Zentralasien setzt auf Georgien"
 description: "Mittlerer Korridor: Usbekistan, Kasachstan, China und Estland setzen darauf, und Georgien ist sein Tor. Mit Anaklia: was sich für Investitionen abzeichnet."
 date: 2026-12-06
 translationKey: corridor-asie-centrale-anaklia
@@ -19,6 +19,8 @@ draft: false
 ---
 
 In Europa wird über Georgien vor allem aus Brüssel gesprochen. Doch ein Blick in die Presse Zentralasiens zeigt eine andere Karte. In den letzten Wochen haben Taschkent, Astana, Peking und sogar Tallinn über den Mittleren Korridor gesprochen, die Handelsroute, die China über das Kaspische Meer mit Europa verbindet. Und auf dieser Route ist Georgien das Tor zum Schwarzen Meer.
+
+Den Gesamtüberblick gibt meine ausführliche Analyse zum [Mittleren Korridor](/de/blog/mittlerer-korridor-georgien-asien/), der Route China–Europa durch Georgien.
 
 Von Tiflis aus gesehen ist diese Bewegung eine der wichtigsten für die Zukunft des Landes. Und für einen Investor lässt sie sich sehr konkret lesen.
 

@@ -1,6 +1,6 @@
 ---
 title: "Corridor médian : 30 millions de tonnes d'ici 2029, la région construit ce que Shenzhen ne promet pas"
-seoTitle: "Corridor médian : 30 millions de tonnes en 2029"
+seoTitle: "30 millions de tonnes en 2029 : le transit géorgien"
 description: "À Shenzhen, Trump, Xi et Poutine ont parlé d'énergie sans un mot sur l'Iran. Tbilissi, Bakou et Astana avancent sur le corridor médian. Ce que ça change."
 date: 2026-11-26
 translationKey: corridor-median-30-millions-tonnes-2029
@@ -10,6 +10,8 @@ draft: false
 ---
 
 Le 19 novembre, à Shenzhen, Donald Trump, Xi Jinping et Vladimir Poutine ont signé une « déclaration de paix » en quatre points. L'un d'eux promet d'augmenter l'offre de produits pétroliers raffinés et rappelle l'importance de « flux d'énergie stables ». Ce texte ne dit pas un mot de la guerre avec l'Iran, selon Reuters. Il ne parle pas non plus d'Ormuz, alors que le détroit est toujours fermé ([Reuters, via Club of Mozambique](https://clubofmozambique.com/news/trump-xi-and-putin-release-peace-declaration-from-unprecedented-summit/) ; [NTD](https://www.ntd.com/trump-xi-putin-agree-to-peace-declaration-pledge-nuclear-risk-talks_1186323.html)). Trois jours plus tôt, à Tbilissi, une ministre géorgienne annonçait un objectif chiffré pour le **corridor médian**. Vu d'ici, le contraste dit beaucoup. Les grandes puissances parlent de stabilité. La région, elle, construit les routes qui la rendent possible.
+
+Pour le tableau d'ensemble, lisez mon analyse de fond sur le [corridor médian](/fr/blog/corridor-median-georgie-asie/), la route Chine–Europe qui traverse la Géorgie.
 
 ## Ce que Tbilissi a annoncé
 

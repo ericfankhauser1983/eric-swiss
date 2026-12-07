@@ -1,6 +1,6 @@
 ---
 title: "Washington unterzeichnet eine strategische Charta mit Baku: Der Mittlere Korridor wird zur US-Priorität, und Georgien, sein Tor zum Schwarzen Meer, meldet bereits Rekorde"
-seoTitle: "Mittlerer Korridor Georgien: Was die Charta USA–Baku ändert"
+seoTitle: "Charta USA–Baku: was sie für Georgien ändert"
 description: "Mittlerer Korridor und Georgien: die Charta von Washington und Baku vom 1. Dezember, Rekorde bei Bahn und Häfen in Georgien und was das für Investoren bedeutet."
 date: 2026-12-14
 translationKey: charte-washington-bakou-corridor-median-georgie
@@ -20,6 +20,8 @@ draft: true
 ---
 
 **Am 1. Dezember haben Donald Trump und Ilham Alijew im Weissen Haus eine Charta für eine umfassende strategische Partnerschaft zwischen den USA und Aserbaidschan unterzeichnet. Damit wird der Mittlere Korridor, die Handelsroute von Zentralasien über das Kaspische Meer und den Kaukasus nach Europa, zu einer amerikanischen Priorität. Für Georgien, das einzige Land des Südkaukasus am Schwarzen Meer, ist das eine sehr gute Nachricht: Seine Bahn und seine Häfen, die bereits Rekorde melden, sind der natürliche Ausgang dieser Route.**
+
+Den Gesamtüberblick gibt meine ausführliche Analyse zum [Mittleren Korridor](/de/blog/mittlerer-korridor-georgien-asien/), der Route China–Europa durch Georgien.
 
 In Europa wurde die Unterzeichnung vor allem als Annäherung zwischen Washington und Baku gelesen, teils als Verteidigungsthema. Von Tiflis aus sehe ich es anders. Die USA schliessen sich China, Zentralasien, der Türkei und dem Golf an, die alle auf dasselbe setzen: den Kaukasus zur Handelsdrehscheibe zu machen. Und an dieser Drehscheibe hält Georgien die Tür.
 

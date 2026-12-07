@@ -21,6 +21,8 @@ draft: false
 
 Das ist die Frage, die ich am häufigsten höre, wenn es um **Immobilien in Batumi** geht: Soll man ab Plan kaufen oder eine bereits fertige Wohnung? Beide Lager haben ihre Argumente, und jedes glaubt, recht zu haben. Für mich hängt die richtige Antwort nicht vom Markt ab. Sie hängt davon ab, was Sie von Ihrem Geld erwarten.
 
+Den gesamten Ablauf beschreibt mein Ratgeber [Wohnung in Georgien kaufen](/de/ratgeber/wohnung-kaufen-georgien/), und für die Wahl der Stadt [Batumi oder Tiflis](/de/ratgeber/batumi-oder-tiflis/).
+
 Ich gehe hier von der Analyse aus, die FFI am 28. November veröffentlicht hat, und lege mein eigenes Raster darüber.
 
 ## Der Markt in Batumi 2026: Zahlen in neuer Grössenordnung

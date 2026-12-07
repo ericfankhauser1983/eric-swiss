@@ -1,11 +1,11 @@
 ---
 title: "Créer une société en Géorgie : statuts, fiscalité et démarches pour un entrepreneur étranger"
-seoTitle: "Créer une société en Géorgie : le guide complet"
+seoTitle: "Créer une société en Géorgie : étapes, délais et frais"
 short: "Créer une société en Géorgie"
 description: "Créer une société en Géorgie depuis la Suisse, la France ou la Belgique : LLC au modèle estonien, statut à 1 %, création en un jour, banque et substance."
 translationKey: pilier-societe
 order: 3
-updated: 2026-11-29
+updated: 2026-12-07
 faq:
   - q: "Un étranger peut-il créer une société en Géorgie ?"
     a: "Oui. Un étranger peut détenir 100 % d'une société géorgienne, sans associé local et sans capital minimum. La création peut se faire sur place en un jour, ou à distance par procuration."
@@ -15,6 +15,8 @@ faq:
     a: "Un entrepreneur individuel (IE) qui obtient le statut de petite entreprise paie 1 % de son chiffre d'affaires jusqu'à 500'000 lari par an, puis 3 % au-delà. Certaines activités sont exclues de ce statut, il faut donc vérifier l'éligibilité avant de s'enregistrer."
   - q: "Faut-il habiter en Géorgie pour créer une société ?"
     a: "Non, mais la résidence fiscale de la société dépend de l'endroit où elle est réellement dirigée. Une société géorgienne pilotée depuis la Suisse ou la France peut être imposée dans ce pays. La substance en Géorgie est donc essentielle."
+  - q: "Combien coûte la création d'une société en Géorgie ?"
+    a: "L'enregistrement d'une LLC coûte 200 lari en un jour ouvrable, ou 400 lari le jour même. Celui d'un entrepreneur individuel coûte 26 lari, ou 75 lari le jour même. S'y ajoutent selon les cas la traduction et l'apostille des documents, l'adresse légale et la comptabilité."
   - q: "Combien de temps faut-il pour créer une société ?"
     a: "L'enregistrement au Public Service Hall prend en général un jour ouvrable. Il faut ensuite compter quelques jours pour l'ouverture du compte bancaire et l'enregistrement fiscal."
 ---
@@ -88,6 +90,20 @@ Le statut ne s'obtient pas automatiquement. Il faut d'abord s'enregistrer comme 
 
 Attention aussi à votre pays de résidence. Si vous restez résident fiscal en Suisse, en France ou en Belgique, vos revenus d'entrepreneur individuel y restent en principe imposables, selon la convention fiscale. Le régime à 1 % prend tout son sens quand l'activité et la résidence sont réellement en Géorgie.
 
+## Créer une société en Géorgie : étapes, délais et frais
+
+Voici, en un coup d'œil, ce qu'il faut prévoir. Les frais d'enregistrement sont ceux publiés par l'Agence nationale du registre public ([NAPR](https://napr.gov.ge/EN/page/fees-and-terms/business-registration-fee)).
+
+| Étape | Délai indicatif | Frais |
+|---|---|---|
+| Choix de la structure, vérification de l'éligibilité au statut à 1 % | Quelques jours de préparation | Selon l'accompagnement choisi |
+| Documents : passeports, statuts, adresse légale, procuration si besoin | 1 à 2 semaines si des documents doivent être apostillés et traduits | Traductions, notaire et apostille, selon les cas |
+| Enregistrement d'une LLC | 1 jour ouvrable, ou le jour même | 200 lari, ou 400 lari le jour même |
+| Enregistrement d'un entrepreneur individuel (IE) | 1 jour ouvrable, ou le jour même | 26 lari, ou 75 lari le jour même |
+| Demande du statut de petite entreprise (IE) | Après l'enregistrement | Aucun frais d'enregistrement supplémentaire |
+| Ouverture du compte bancaire professionnel | Quelques jours, selon la banque et le dossier | Selon la banque |
+| Comptabilité et déclarations mensuelles | En continu | Honoraires d'un comptable local |
+
 ## Les démarches de création, étape par étape
 
 ### 1. Préparer le projet
@@ -119,6 +135,12 @@ C'est l'étape qui demande le plus de préparation. Les banques géorgiennes app
 En Géorgie, le rythme déclaratif est **mensuel** pour l'impôt sur les bénéfices distribués et les salaires. Les déclarations sont dues le 15 du mois suivant. Il faut une comptabilité tenue en continu, par un comptable local. J'ai détaillé ce calendrier dans [cet article sur la gestion d'une société en Géorgie](/fr/blog/gerer-societe-georgie-calendrier-fiscal-declarations/).
 
 La TVA s'applique au taux de 18 %. L'enregistrement devient obligatoire au-delà de 100'000 lari de chiffre d'affaires taxable sur douze mois.
+
+## Créer une société en Géorgie à distance
+
+C'est possible, et c'est même fréquent. L'enregistrement peut se faire **par un mandataire** muni d'une procuration notariée et apostillée : vous n'avez pas besoin d'être à Tbilissi le jour où la société est créée. Depuis 2026, les dossiers de création d'une LLC ou d'un IE peuvent aussi être déposés dans les agences de TBC et de Bank of Georgia, avec la possibilité de demander le compte professionnel dans la foulée ([Revera](https://georgia.revera.legal/?p=2155)).
+
+Deux étapes demandent en pratique un déplacement, ou au moins un entretien : l'**ouverture du compte bancaire**, et la **mise en place de la substance**, c'est-à-dire la direction réelle de la société en Géorgie. Mon conseil : préparer tout le dossier à distance, puis venir quelques jours pour la banque et les premiers rendez-vous.
 
 ## La substance : le point que l'on oublie
 

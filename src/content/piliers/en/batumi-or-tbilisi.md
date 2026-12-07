@@ -9,6 +9,8 @@ updated: 2026-11-29
 faq:
   - q: "Which city yields more, Batumi or Tbilisi?"
     a: "For rental income, Batumi generally offers the highest yields thanks to short-term letting, which we estimate at 10 to 15% net a year. Tbilisi offers 6 to 10% on long-term lets, but more regular demand and strong capital growth potential."
+  - q: "Is Batumi a good place to invest?"
+    a: "Yes, for rental income. Batumi offers some of the highest yields in Georgia thanks to short-term letting, which we estimate at 10 to 15% net a year, with a season that gets longer every year and an international clientele that makes resale easier."
   - q: "Can you let all year round in Batumi?"
     a: "Yes, increasingly so. The season gets longer every year thanks to congresses, events and skiing in Goderdzi in winter. Batumi was named Europe's best all-season destination in 2026."
   - q: "What are the best districts in Tbilisi to invest in?"
@@ -62,6 +64,10 @@ What makes Batumi strong:
 - **A season that gets longer** every year: summer, congresses, events, skiing in Goderdzi in winter. I discuss it in [this article on Batumi as an all-season destination](/en/blog/batumi-all-season-destination-year-round-rental/).
 - **Accessible entry tickets**, with many new-build projects and attractive payment plans.
 - **An international clientele**, which makes resale to foreigners easier.
+
+### Is Batumi a good investment?
+
+Yes, for an investor looking for rental income. Batumi combines some of the highest yields in Georgia (we estimate 10 to 15% net a year on short-term letting), a tourist season that gets longer every year and an international clientele that makes resale easier. The key is choosing the right area and a project with a strong rental track record.
 
 ### Areas to know
 

@@ -1,6 +1,6 @@
 ---
 title: "106 miliardi di dollari di scambi e una strategia comune dei corridoi a Nanchino: l'Asia centrale guarda alla Cina e al Mar Nero, e la Georgia ne è la porta"
-seoTitle: "Corridoio di Mezzo Georgia: cosa cambia il forum di Nanchino"
+seoTitle: "Forum di Nanchino: l'Asia centrale guarda alla Georgia"
 description: "Corridoio di Mezzo e Georgia: a Nanchino il Kazakistan propone alla Cina una strategia comune. Merci +33%, transito +62%: cosa cambia per chi investe."
 date: 2026-12-20
 translationKey: nankin-asie-centrale-chine-corridor-georgie
