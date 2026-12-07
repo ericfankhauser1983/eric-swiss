@@ -25,16 +25,16 @@ Trois piliers de contenu (et seulement trois, pour que LinkedIn et Google l'iden
 2. **Diriger et développer une PME** : vécu d'entrepreneur, Advisory Board, implantation en Géorgie.
 3. **Le monde vu de Tbilissi** : l'économie et la géopolitique lues autrement que par le consensus européen, avec un lien concret pour l'investisseur ou l'entrepreneur.
 
-## 4. Les convictions clivantes (à valider par Eric)
+## 4. Les convictions clivantes (validées par Eric le 07/12/2026)
 
-Proposées le 07/12/2026 à partir de ce qu'Eric écrit déjà sur son blog. Statut : **à valider**. Une conviction validée peut être défendue sans relâche ; une conviction refusée est rayée.
+Proposées le 07/12/2026 à partir de ce qu'Eric écrit déjà sur son blog, validées et précisées par Eric le même jour. Ces convictions peuvent être défendues sans relâche, chiffres sourcés à l'appui.
 
 1. « Votre salaire ne vous rendra jamais riche en Suisse : +1 % en 2027, c'est un appauvrissement organisé. Seul le capital qui travaille compte. »
 2. « L'immobilier suisse est devenu un produit de luxe pour héritiers. Pour un actif de 40 ans, le premier achat se fait ailleurs. »
-3. « Le 3e pilier est un placement de confort, pas une stratégie patrimoniale. »
-4. « Le vrai risque, ce n'est pas d'investir à l'étranger. C'est de tout laisser en francs sur un compte à 0 %. »
+3. « Le 3e pilier dépasse très rarement l'inflation. Il sert à défiscaliser une partie de votre revenu, pas à vous rendre plus riche. » (Étayer chaque post par des chiffres sourcés et datés : taux des comptes 3a, inflation suisse ; distinguer le 3a en compte bancaire du 3a en titres pour rester inattaquable.)
+4. « Le vrai risque, ce n'est pas d'investir à l'étranger. C'est de tout laisser en francs sur un compte à 0 %, et de mettre tous ses œufs dans le même panier : le même pays. »
 5. « Un patron de PME sans contradicteur prend ses pires décisions seul. Un conseil d'administration de complaisance ne sert à rien. »
-6. « L'Europe regarde la Géorgie avec des lunettes politiques ; l'Asie la regarde avec une carte. L'investisseur doit choisir ses lunettes. »
+6. « L'Europe regarde la Géorgie avec des lunettes politiques ; l'Asie et le Moyen-Orient la regardent avec une carte. L'investisseur doit choisir ses lunettes. »
 7. « Le rendement sur fonds propres est la seule mesure qui compte, et la plupart des investisseurs ne savent pas la calculer. »
 
 ## 5. Règles de ton (toutes les routines)
