@@ -133,3 +133,50 @@ Données Search Console disponibles jusqu'au 04/12/2026. Semaine analysée : 28/
 24. [en attente d'Eric] Connecteurs Windsor.ai « google_pagespeed » (clé API Google PageSpeed) et « bing_webmaster » (clé API Bing Webmaster Tools) à connecter pour les intégrer à l'analyse hebdomadaire.
 25. [proposé] Guide « Créer une société en Géorgie » (4 langues) : tableau étapes / délais / frais et section « à distance », au lieu d'un nouvel article blog sur le même sujet (proposition envoyée le 06/12, en attente de validation).
 26. [proposé] Blog IT : la page /it/blog/ et le flux RSS IT affichent les articles anglais (réglage d'avant le lancement de l'italien, `blogLang` dans src/lib/content.ts) ; le texte d'introduction dit encore « Gli articoli sono pubblicati in inglese ».
+
+---
+
+## Analyse du 07/12/2026
+
+Données Search Console disponibles jusqu'au 05/12/2026. Semaine analysée : 29/11–05/12 (comparée au 22–28/11). Période « 28 j » : 09/11–05/12 (27 jours, limite de l'abonnement Windsor.ai). Vérification du site en ligne et PageSpeed impossibles cette semaine (accès web refusé depuis la session) : audit fait sur le build local.
+
+### Chiffres clés
+
+| Période | Clics | Impressions | CTR | Position moy. |
+|---|---|---|---|---|
+| 7 j (29/11–05/12) | 10 | 756 | 1,3 % | 13,7 |
+| 7 j précédents (22–28/11) | 12 | 355 | 3,4 % | 12,4 |
+| 28 j (09/11–05/12) | 62 | 1 790 | 3,5 % | 11,3 |
+
+- Impressions x2,1 sur la semaine, clics stables. Plus de 100 impressions par jour depuis le 30/11. Le guide EN compte bancaire pèse 100 impressions en position 29.
+- Pays (7 j) : Suisse 3 clics / 143 impr. ; France 2 / 96 ; Allemagne 1 / 91 ; États-Unis 0 / 89 ; Géorgie 1 / 56 ; Italie 0 / 36 ; Royaume-Uni 0 / 23 ; Autriche 0 / 12 ; Belgique 0 / 1.
+- Appareils (7 j, lignes non anonymisées) : desktop 5 clics, mobile 3 clics ; impressions à peu près égales.
+- Langues (7 j, somme par page) : EN 1 clic / 278 impr. ; DE 1 / 223 ; FR 3 / 151 ; IT 0 / 46 ; racine 2 / 18 ; PDF presse 1 / 1.
+- Marque : requêtes avec le nom (Fankhauser, Frankhauser, Erik, Erich) 27 impressions sur 756 (3,6 %). Le champ branded_vs_nonbranded de Windsor ne compte que le domaine « eric.swiss » (0) : inutilisable.
+- Sitemap : 181 URL dans le sitemap construit, 0 page indexable absente, 0 lien interne cassé (données sitemap Search Console non disponibles dans Windsor).
+
+### Top requêtes (28 j)
+
+| Requête | Clics | Impr. | Position |
+|---|---|---|---|
+| eric fankhauser | 6 | 127 | 5,4 |
+| ubs lohnumfrage 2027 | 0 | 40 | 7,8 |
+| lohnerhöhung 2027 | 0 | 21 | 11,3 |
+| investir en géorgie / georgie | 2 | 22 | 12,4–14,2 |
+| eric frankhauser / erik (f)rankhauser | 1 | 33 | 4,6–6,5 |
+| externer berater kmu | 0 | 13 | 37,7 |
+| crd6 / 11 janvier 2027 banque | 0 | 17 | 7,9–8,4 |
+| imf georgia | 0 | 10 | 5,2 |
+| mittlerer korridor | 0 | 10 | 10,8 (19,5 sur 7 j) |
+| bank of georgia open account | 0 | 6 | 2,7 |
+| konto georgien / konto in georgien erfahrungen | 0 | 11 | 23–33 |
+
+### Recommandations
+
+27. [proposé] Guides compte bancaire : EN, title et H2 avec « Bank of Georgia » et « TBC » (« bank of georgia open account » en position 2,7, 0 clic) ; DE, title « Konto in Georgien eröffnen: Erfahrungen, TBC & Bank of Georgia » et section « Erfahrungen » (pos. 23–33) ; FR, meta orientée « ouvrir un compte bancaire en Géorgie à distance » (pos. 14). Effort faible.
+28. [proposé] Cannibalisation « corridor médian » : 5 articles par langue (FR/EN/DE/IT). « mittlerer korridor » passe de 10,8 (28 j) à 19,5 (7 j). Désigner corridor-median-georgie-asie (et équivalents) comme page pivot : mise à jour avec un résumé et des liens vers les 4 autres, liens retour avec l'ancre « corridor médian » depuis les 4 autres, seoTitle des autres articles centrés sur leur angle propre. Consigne à la routine blog : plus de nouvel article corridor sans lien vers la page pivot. Effort faible à moyen.
+29. [proposé] Guides Batumi ou Tbilissi EN/IT/FR : question H2 + FAQ « Is Batumi a good investment? » / « Conviene investire a Batumi? » / « Investir à Batumi, une bonne idée ? » (pos. 7–11). Effort faible.
+30. [proposé] Photos des 12 pages piliers (Conseil, Immobilier, Advisory Board x 4 langues) avec alt vide : alt descriptifs avec le mot-clé de la page. Effort faible.
+31. [proposé] Liens contextuels dans le corps des articles vers le guide pilier lié (pas seulement en bas de page) : « S'implanter en Géorgie depuis la Suisse : 5 objections » → guide Créer une société ; « Acheter sur plan ou livré » → guides Acheter un appartement et Batumi ou Tbilissi (4 langues), et règle ajoutée à la checklist de BLOG.md. Effort faible.
+32. [proposé, à décider par Eric] URL contenant « property tax » / « Immobiliensteuer » (articles impôt sur la fortune EN/DE, guide EN georgia-property-tax-guide) : contraire à la règle éditoriale. Option : nouvelle URL + redirection 301. Risque : perte temporaire de positions (guide DE en position 5). Effort faible.
+- Rappel : 24 (connecteurs PageSpeed et Bing), 25 (guide Créer une société : tableau étapes / délais / frais, section « à distance » ; les pages Cyril Jarnias dominent avec des pages séparées démarches / coût / statut juridique) et 26 (blog IT qui affiche les articles anglais, /it/blog/ en position 41) toujours en attente.
