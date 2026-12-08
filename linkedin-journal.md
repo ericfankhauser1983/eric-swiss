@@ -8,4 +8,65 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 
 ## Banque d'idées
 
+Format : `pilier | jour type | accroche de départ | angle et prise de position | source (article du blog ou source primaire)`. Ajoutée le 08/12/2026. Une idée utilisée passe en « Posts » avec sa date.
+
+1. P1 | lundi | « +1 % de salaire en 2027. +5 % de primes maladie. Vous venez de perdre de l'argent. » | Conviction 1 : le salaire n'enrichit pas, seul le capital qui travaille compte. | UBS (enquête salaires 2027), OFSP via Compareprime ; article salaires-suisses-2027-faire-travailler-son-epargne
+2. P1 | lundi | « 0,11 %. C'est ce que rapporte en moyenne un compte d'épargne en Suisse. » | Conviction 4 : le vrai risque, c'est le franc qui dort ; 50 000 francs perdent environ 400 francs de pouvoir d'achat par an. | moneyland.ch ; même article
+3. P1 | lundi | « Le 3e pilier ne vous rendra pas riche. Il vous fait payer moins d'impôts. Ce n'est pas la même chose. » | Conviction 3, en distinguant 3a bancaire et 3a en titres. | À sourcer le jour même : taux moyen des comptes 3a (moneyland.ch), inflation OFS
+4. P1 | mardi (carrousel) | « Un appartement qui rapporte 12 % peut rapporter 24 % à votre argent. » | Conviction 7 : le rendement sur fonds propres, calcul pas à pas, effet de levier expliqué, risques nommés. | article rendement-fonds-propres-effet-de-levier-immobilier-georgie
+5. P1 | mardi (carrousel) | « Sur plan ou livré ? Mauvaise question. » | Ma grille en 4 points (historique du promoteur, financement bancaire du chantier, emplacement, sortie). | Galt & Taggart via FFI ; article batumi-acheter-sur-plan-ou-livre
+6. P1 | lundi | « L'immobilier suisse est devenu un produit de luxe pour héritiers. » | Conviction 2 : pour un actif de 40 ans, le premier achat se fait ailleurs. | À sourcer : taux de propriétaires (OFS), rapport prix / revenu (UBS Swiss Real Estate Bubble Index)
+7. P1 | lundi | « Investir à l'étranger, c'est risqué ? Tout laisser en francs, dans un seul pays, l'est davantage. » | Conviction 4, diversification géographique, argument adverse reconnu (risque de change, distance). | Articles inflation-suisse-fin-taux-zero et fitch-georgie-perspective-positive
+8. P2 | mercredi | « 76 % des PME suisses dépendent de leur patron. La mienne aussi, jusqu'à ce que je prépare sa vente. » | Leçon vécue Swiss Auto Glass : rendre l'entreprise transmissible cinq ans avant. | Étude UBS / HSG 2026 ; article succession-pme-suisse-transmettre-entreprise
+9. P2 | mercredi | « J'ai arrêté les entretiens annuels. Mes équipes ne s'en sont jamais plaintes. » | Feed-back continu et mutuel plutôt qu'un rituel annuel faussé par la question du salaire. | Vécu d'Eric ; article entretien-annuel-pme-feedback-continu (publié le 31/12)
+10. P2 | mercredi | « Un conseil d'administration de complaisance ne sert à rien. » | Conviction 5 : un patron sans contradicteur prend ses pires décisions seul. | Étude BDC (+67 % de ventes en trois ans) ; article advisory-board-pme-eclairage-externe-chiffres
+11. P2 | vendredi | « Vous prenez toutes les grandes décisions seul ? C'est le premier signe. » | Les cinq signes qu'une PME a besoin d'un regard externe, finir par une question. | article cinq-signes-pme-besoin-advisory-board
+12. P3 | jeudi | « Le même jour, Fitch a relevé la perspective de la Géorgie et abaissé celle de la France. » | Conviction 6 : lire les chiffres plutôt que les gros titres. | Fitch, 30/10/2026 ; article fitch-georgie-perspective-positive-france-negative
+13. P3 | jeudi | « 7,2 % de croissance. C'est la prévision du FMI pour la Géorgie en 2026. » | Ce que les investisseurs européens ne regardent pas. | FMI ; article fmi-croissance-georgie-7-2-investir-en-georgie
+14. P3 | jeudi | « 72 % des acheteurs du neuf à Batumi sont étrangers. Les Européens ne pèsent que 17 %. » | Conviction 6 : l'Asie et le Moyen-Orient regardent la Géorgie avec une carte. | Galt & Taggart via FFI ; articles batumi-acheter-sur-plan-ou-livre, investisseurs-golfe-georgie-immobilier
+15. P3 | jeudi | « 30 millions de tonnes d'ici 2029. La route Chine–Europe passe par la Géorgie. » | Le corridor médian vu de Tbilissi : ce qui se construit pendant que l'Europe débat. | Article pivot corridor-median-georgie-asie (lien en commentaire)
+16. P1 ou 2 | vendredi (sondage) | « Votre premier achat immobilier, vous le ferez où ? » | Sondage natif LinkedIn : En Suisse / Ailleurs en Europe / Hors d'Europe / Je loue et j'investis ailleurs. Eric répond en commentaire avec sa conviction 2. | Résultats réels du sondage uniquement
+17. P2 | vendredi | « Ma semaine entre Tbilissi et Batumi, sans filtre. » | Coulisses : trois rendez-vous, une décision, une erreur ; invitation à La lettre du mardi. | Vécu d'Eric (à lui demander le jeudi)
+18. P1 | lundi | « 10 % sur les plus-values en Belgique. Les investisseurs belges ont déjà fait leurs calculs. » | Pour la cible belge : diversifier avant que la règle ne change. | Article taxe-plus-values-belgique-investir-georgie
+19. P1 | mardi (carrousel) | « 2,13 millions de séjours au 3e trimestre. Voilà pourquoi je regarde la location à l'année. » | Tourisme et taux d'occupation, Batumi destination toutes saisons. | Article tourisme-georgie-record-location-batumi-tbilissi
+
 ## Comptes à commenter (20 minutes par jour)
+
+Liste établie le 08/12/2026 par WebSearch (classements Favikon « LinkedIn Top Voices Switzerland 2025 » et « Top business influencers Switzerland », classement MagicPost des créateurs finance 2026). Méthode : 3 à 5 commentaires par jour, de plus de 15 mots, qui ajoutent un chiffre, une expérience ou un désaccord argumenté ; jamais de lien ni d'autopromotion. Les profils marqués « à vérifier » n'ont pas été ouverts (LinkedIn bloque la lecture automatique) : Eric confirme qu'ils publient régulièrement et retire ceux qui ne conviennent pas.
+
+Finance et investissement, Suisse
+- Henri Monchau (Syz Group, investissements) — Suisse
+- Richard Byworth (Syz Capital, private equity) — Suisse
+- Laura Gersch (Allianz Suisse) — Suisse
+- Sergio P. Ermotti (UBS) — Suisse : grande audience, commenter tôt
+- Julian Liniger (Relai, investissement) — Suisse
+- Olga Miler (finance personnelle, SmartPurse)
+- Efi Pylarinou (fintech, finance)
+- Gilles Brodard, CFA — https://ch.linkedin.com/in/gillesbrodard — Suisse romande (à vérifier)
+
+Entrepreneurs et PME, Suisse
+- Raphaël Tobler (Swiss Startup Association, eduwo.ch) — Suisse
+- Sandra Völler (AGILITA, transformation numérique des PME) — Suisse
+- Margaux Klein (autrice de « Bonjour Richesse ») — Suisse romande
+- Méline Borrajo (entrepreneuse, indépendance financière) — Suisse
+- Matthieu Wildhaber (rhétorique, chroniqueur RTS) — Suisse romande
+- Marvin Sanginés (entrepreneur, personal branding) — Suisse
+- Dan Noël (Starterland) — Suisse
+- David Bach (IMD, stratégie et économie politique) — Suisse
+- Alexander Osterwalder (Strategyzer)
+- Yaël Meier (ZEAM) — Suisse alémanique
+
+Francophones (France), finance et entrepreneuriat
+- Mounir Laggoune (Finary) — https://www.linkedin.com/in/mounirlaggoune/
+- Maud Caillaux (Green-Got) — https://www.linkedin.com/in/maud-caillaux/
+- Éric Larchevêque — https://www.linkedin.com/in/ericlarch/
+- Anthony Bourbon (Blast.Club) — https://www.linkedin.com/in/anthony-bourbon/
+
+États-Unis (PME)
+- Codie A. Sanchez (rachat de petites entreprises) — https://www.linkedin.com/in/codiesanchez/
+
+Sources : [Favikon Top Voices Switzerland](https://www.favikon.com/blog/linkedin-top-voices-switzerland), [Favikon Top business influencers Switzerland](https://www.favikon.com/blog/top-business-influencers-switzerland), [Favikon Top 10 LinkedIn Suisse](https://www.favikon.com/fr/blog/top-10-linkedin-influencers-switzerland), [MagicPost créateurs finance 2026](https://magicpost.in/fr/blog/meilleurs-createurs-linkedin-finance) (classements d'éditeurs d'outils).
+
+## Audit du profil (08/12/2026)
+
+Fait sans navigateur (exécution dans le cloud, LinkedIn refuse la lecture automatique) : textes proposés à partir du positionnement de MARKETING.md et du site. Statut : proposé à Eric, à appliquer par lui. Détail dans le message du 08/12/2026.

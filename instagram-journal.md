@@ -7,6 +7,11 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 ## Séquences
 
 2026-12-08 | Le chiffre du lundi (exemple de démarrage) | clic vers le simulateur | quiz « Combien rapporte en moyenne un compte d'épargne en Suisse ? » 0,11 % / 1 % / 2 % | https://eric.swiss/fr/simulateur-investissement/ | préparé | —
+2026-12-09 | Coulisses (mercredi) : « Avant d'acheter à Batumi, je vérifie 4 choses » + vidéo d'Eric | messages privés | question « Quelle question poseriez-vous au promoteur ? » | aucun (action : écrire « grille » en message privé) | préparé | —
+
+## À la une (Highlights)
+
+2026-12-08 : liste et couvertures proposées à Eric (Commencer ici, Géorgie en chiffres, Coulisses, Vos questions, Entrepreneurs, Témoignages ; couvertures bleu marine, cercle et symbole dorés). Statut : proposé.
 
 ## Questions reçues (pour le rendez-vous du jeudi)
 
