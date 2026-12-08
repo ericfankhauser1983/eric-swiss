@@ -16,7 +16,7 @@ faq:
     a: "FFI indica un rendimento netto dall'8 al 12% per un appartamento consegnato e affidato a un gestore. Nel mio esempio illustrativo, gestione e imposta incluse, il cash flow è di circa 600 $ al mese."
   - q: "Quali domande fare prima di comprare per affittare in Georgia?"
     a: "Chiedete il tasso di occupazione reale su dodici mesi, la commissione del gestore, le spese condominiali, il costo del rinnovo dell'arredamento e il prezzo di rivendita di immobili simili nel quartiere."
-draft: true
+draft: false
 ---
 
 «Si autofinanzia?» Spesso è la prima domanda di un investitore. Dietro c'è un concetto semplice, ma spesso calcolato male: il **cash flow immobiliare**. In Francia, FFI ricorda che un cash flow positivo senza capitale proprio è diventato estremamente raro. In Georgia la situazione è diversa, ed è uno dei motivi per cui consiglio di investire in Georgia.

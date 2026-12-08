@@ -16,7 +16,7 @@ faq:
     a: "FFI annonce un rendement net de 8 à 12 % pour un bien livré de ce type à Batumi. Dans mon exemple illustratif, un appartement acheté comptant et géré dégage environ 12 % net après gestion et impôt."
   - q: "Quelles questions poser avant d'acheter un bien locatif en Géorgie ?"
     a: "Demandez le taux d'occupation réel sur douze mois, la commission du gestionnaire, les charges de l'immeuble, le coût du renouvellement du mobilier et le prix de revente des biens comparables."
-draft: true
+draft: false
 ---
 
 « Est-ce que ça s'autofinance ? » C'est souvent la première question d'un investisseur. Derrière, il y a une notion simple, mais souvent mal calculée : le **cash flow immobilier**. En France, FFI rappelle qu'un cash flow positif sans apport est devenu extrêmement rare. En Géorgie, la situation est différente, et c'est l'une des raisons pour lesquelles je conseille d'investir en Géorgie.

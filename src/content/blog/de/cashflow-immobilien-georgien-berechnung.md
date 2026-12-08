@@ -16,7 +16,7 @@ faq:
     a: "In meinem illustrativen Rechenbeispiel, bar gekauft und einem Verwalter übergeben, bleiben rund 600 $ pro Monat, also 12 % netto bezogen auf den Kaufpreis. Das ist eine Annahme, kein Renditeversprechen."
   - q: "Welche Fragen sollte man vor dem Kauf dem Verwalter stellen?"
     a: "Ich frage nach der tatsächlichen Auslastung über zwölf Monate, den Gebühren des Verwalters, den Nebenkosten des Gebäudes, den Kosten für den Ersatz der Möbel und den Wiederverkaufspreisen vergleichbarer Wohnungen im Quartier."
-draft: true
+draft: false
 ---
 
 «Finanziert sich das selbst?» Das ist oft die erste Frage eines Investors. Dahinter steht ein einfacher, aber oft falsch berechneter Begriff: der **Cashflow bei Immobilien**. In Frankreich, so erinnert FFI, ist ein positiver Cashflow ohne Eigenkapital äusserst selten geworden. In Georgien sieht es anders aus, und das ist einer der Gründe, warum ich empfehle, in Georgien zu investieren.

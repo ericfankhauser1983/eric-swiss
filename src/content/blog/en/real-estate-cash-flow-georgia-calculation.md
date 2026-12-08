@@ -16,7 +16,7 @@ faq:
     a: "In an illustrative example, a furnished apartment bought for cash and handed to a manager yields about 12% net after management and tax, the top of the 8 to 12% range FFI quotes for this type of property."
   - q: "What should you ask before buying a rental property in Georgia?"
     a: "Ask for the real occupancy rate over twelve months, the manager's fees and what they include, the building's service charges, the cost of replacing furniture, and the resale price of comparable properties nearby."
-draft: true
+draft: false
 ---
 
 "Does it pay for itself?" That is often an investor's first question. Behind it lies a simple but often miscalculated notion: **real estate cash flow**. In France, FFI points out that positive cash flow without a deposit has become extremely rare. In Georgia, the situation is different, and it is one of the reasons I recommend investing in Georgia.
