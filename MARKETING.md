@@ -1,6 +1,6 @@
 # Marketing eric.swiss — stratégie commune (direction marketing)
 
-Document de référence lu par **toutes** les routines : directeur marketing (quotidienne), blog (quotidienne), SEO (lundi), newsletter (lundi). Créé le 07/12/2026 à la demande d'Eric.
+Document de référence lu par **toutes** les routines : directeur marketing (quotidienne, LinkedIn et Instagram), blog (quotidienne), SEO (lundi), newsletter (lundi). Créé le 07/12/2026 à la demande d'Eric.
 
 ## 1. Objectif
 
@@ -56,6 +56,7 @@ LinkedIn teste les idées → les posts qui marchent deviennent des articles de 
 | Blog eric.swiss (FR, EN, DE, IT) | Sujets blog | 1 article par jour | Référencement, preuve d'expertise |
 | Newsletter (Brevo) | Newsletter | Mardi | Audience possédée, confiance |
 | SEO | Analyse SEO | Lundi | Données Search Console, idées de contenus |
+| Instagram Stories (@eric_fankh, FR) | Directeur marketing (kit du jour), Eric publie depuis son téléphone | Chaque jour, 3 à 6 images | Fidéliser l'audience existante et la convertir (messages privés, rendez-vous, newsletter) |
 
 ## 7. Calendrier LinkedIn type (à adapter selon la veille)
 
@@ -82,9 +83,44 @@ Fixé chaque lundi par la routine directeur marketing ; le blog et la newsletter
 
 ## 9. Indicateurs suivis (revue du lundi)
 
-LinkedIn (statistiques des posts lues sur le profil d'Eric) : impressions, commentaires, nouveaux abonnés, messages privés. Newsletter (Brevo) : abonnés, ouvertures, clics, désinscriptions. SEO (seo-journal.md) : clics, impressions, positions sur les requêtes prioritaires. Rendez-vous : nombre signalé par Eric.
+LinkedIn (statistiques des posts lues sur le profil d'Eric) : impressions, commentaires, nouveaux abonnés, messages privés. Newsletter (Brevo) : abonnés, ouvertures, clics, désinscriptions. SEO (seo-journal.md) : clics, impressions, positions sur les requêtes prioritaires. Instagram Stories (statistiques natives) : taux de complétion, votes et réponses, clics sur les liens, messages privés. Rendez-vous : nombre signalé par Eric.
 
-## 10. Playbook — apprentissages de la veille
+## 10. Instagram Stories : fidéliser et convertir (mise en place le 08/12/2026)
+
+Compte : https://www.instagram.com/eric_fankh/ — en français, vouvoiement comme sur le reste de la marque.
+
+**Rôle.** Les Stories ne servent pas à toucher de nouvelles personnes (c'est le rôle des Reels et de LinkedIn) : elles approfondissent la relation avec ceux qui suivent déjà Eric, et chaque interaction (vote, réponse, message) le fait remonter dans leur fil. On mesure donc les **réponses, les votes, les clics sur les liens et les messages privés**, pas les vues.
+
+**L'entonnoir.** Story avec un sticker → l'abonné vote ou répond → Eric répond **personnellement en message privé** → deux questions pour comprendre son projet → proposition adaptée (simulateur, guide gratuit, rendez-vous, Advisory Board) → rendez-vous dans l'agenda.
+
+**Une séquence par jour, un seul objectif.** 3 à 6 images au format 1080 x 1920, lisibles sans le son, texte court :
+1. Accroche (problème ou chiffre) ; 2. Preuve (un chiffre sourcé, une coulisse) ; 3. Sticker (quiz, sondage, curseur, question) ; 4. Réponse ou enseignement ; 5. Une seule action (lien avec « Tapez sur le lien », ou « Répondez-moi en message »).
+
+**Semaine type** (dosage : environ 70 % de valeur, 20 % de coulisses, 10 % d'offre) :
+
+| Jour | Rendez-vous | Sticker | Objectif |
+|---|---|---|---|
+| Lundi | Le chiffre du lundi (pilier 1) | Quiz | Clic vers un article ou le simulateur |
+| Mardi | Le carrousel LinkedIn de la semaine résumé en 3 images | Curseur « D'accord ? » | Abonnement LinkedIn ou newsletter |
+| Mercredi | Coulisses : chantier, visite, rendez-vous à Tbilissi ou Batumi (vidéo filmée par Eric) | Question | Messages privés |
+| Jeudi | « Vous m'avez demandé » : réponses aux questions reçues | Lien | Rendez-vous |
+| Vendredi | La conviction de la semaine | Sondage « D'accord / Pas d'accord » | Messages privés (Eric répond à ceux qui ne sont pas d'accord) |
+| Samedi | Vie à Tbilissi, entrepreneur au quotidien (léger, personnel) | Curseur ou aucun | Lien personnel, confiance |
+| Dimanche | Liste « Amis proches » (cercle vert) : avant-première, projet en cours, réflexion sans filtre | Question | Fidéliser le cercle des plus engagés |
+
+Une fois toutes les deux semaines, une Story publique invite à rejoindre le cercle « Amis proches » (« Répondez "cercle" et je vous ajoute »).
+
+**À la une (Highlights)**, à créer puis enrichir avec les meilleures séquences : « Commencer ici » (qui est Eric, les trois activités), « Géorgie en chiffres », « Coulisses », « Vos questions », « Entrepreneurs » (PME, Advisory Board), « Témoignages » (uniquement avec l'accord écrit des clients).
+
+**Réponses en message privé.** La routine fournit chaque jour 2 ou 3 modèles de réponse ; Eric les personnalise et les envoie lui-même, dans la journée. Jamais de message automatique. Deux questions de qualification : « Quel est votre projet : investir, vous implanter, structurer votre PME ? » et « À quel horizon ? ».
+
+**Règles.** Mêmes règles de ton que la section 5. Aucun faux sondage ni faux résultat, aucun compte à rebours sans vraie échéance, image générée par IA signalée comme telle, témoignages uniquement avec accord.
+
+**Production.** Chaque jour, la routine directeur marketing prépare le kit du lendemain : les images (générées avec `node scripts/instagram-story.mjs <sequence.json> <dossier>`), le texte et l'emplacement exacts de chaque sticker, le lien, ce qu'Eric doit filmer s'il s'agit de coulisses, et les modèles de réponse. Eric publie depuis son téléphone (les stickers s'ajoutent dans l'application) : environ 3 minutes.
+
+**Mesure** (statistiques natives Instagram, capture envoyée par Eric le dimanche, ou lecture dans le navigateur quand la routine a accès à son ordinateur) : taux de complétion (vues de la dernière image / première image), votes et réponses, clics sur les liens, messages privés reçus, rendez-vous obtenus.
+
+## 11. Playbook — apprentissages de la veille
 
 Chaque apprentissage : date, méthode, source, et comment on l'applique. Les sources commerciales (éditeurs d'outils LinkedIn) sont signalées comme telles.
 
@@ -95,3 +131,4 @@ Chaque apprentissage : date, méthode, source, et comment on l'applique. Les sou
 - 2026-12-07 | Contenu clivant : attaquer les idées, pas les personnes ; reconnaître l'argument adverse ; dire « dans mon expérience » ou citer des chiffres ; ne pas supprimer un post après une polémique sauf erreur factuelle. Les accroches chiffrées performent au moins autant que les accroches provocatrices. Application : règles de ton et test « dans cinq ans ». Sources : [Writio](https://writio.ai/blog/how-to-write-controversial-linkedin-posts-that-get-engagement), [Viralbrain](https://www.viralbrain.ai/blog/linkedin-algorithm-2026-what-changed), [Catalyst](https://gotcatalyst.beehiiv.com/p/2026-the-90-day-founder-led-linkedin-playbook).
 - 2026-12-07 | Marketing par le fondateur (USA) : la confiance passe par une personne, pas par une marque ; les canaux possédés (newsletter) priment ; 20 minutes par jour de commentaires sur les posts d'autres personnes de la cible ; 90 jours minimum avant de juger. Application : Eric commente 20 minutes par jour (liste de comptes suggérée par la routine), bilan au 15/03/2027. Sources : [Dreamdata](https://dreamdata.io/blog/b2b-marketing-trends-tactics-predictions-2026), [Catalyst](https://gotcatalyst.beehiiv.com/p/2026-the-90-day-founder-led-linkedin-playbook).
 - 2026-12-07 | Newsletter : tester un sujet en post LinkedIn, ne transformer en article et en newsletter que les sujets qui ont marché ; demander aux nouveaux abonnés d'où ils viennent. Application : volant ci-dessus, et question « Comment m'avez-vous connu ? » à prévoir dans le formulaire d'inscription. Source : [Growth Unhinged](https://www.growthunhinged.com/p/how-to-grow-your-b2b-newsletter).
+- 2026-12-08 | Instagram : les Stories sont un outil de relation avec les abonnés existants, pas de portée ; les stickers interactifs (sondage, quiz, question, lien) sont le levier le plus efficace et servent aussi d'étude d'audience ; un seul objectif par séquence ; répondre à chaque réponse en message privé ; liste « Amis proches » pour le cercle le plus engagé ; Highlights pour rendre durables les meilleures séquences. Application : section 10. Source : skill story-writer (synthèse des pratiques 2026, à revérifier chaque trimestre) et déclarations d'Adam Mosseri (Instagram) sur le rôle des Stories.
