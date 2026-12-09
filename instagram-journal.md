@@ -8,6 +8,7 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 
 2026-12-08 | Le chiffre du lundi (exemple de démarrage) | clic vers le simulateur | quiz « Combien rapporte en moyenne un compte d'épargne en Suisse ? » 0,11 % / 1 % / 2 % | https://eric.swiss/fr/simulateur-investissement/ | préparé | —
 2026-12-09 | Coulisses (mercredi) : « Avant d'acheter à Batumi, je vérifie 4 choses » + vidéo d'Eric | messages privés | question « Quelle question poseriez-vous au promoteur ? » | aucun (action : écrire « grille » en message privé) | préparé | —
+2026-12-10 | « Vous m'avez demandé » (jeudi) : compte bancaire en Géorgie sans y aller ? 3 réponses (sur place la 1re fois, CRD6, Bank of Georgia ou TBC) | rendez-vous | lien « Préparer mon dossier » | https://calendly.com/eric_fankh/rdv | préparé | —
 
 ## À la une (Highlights)
 
