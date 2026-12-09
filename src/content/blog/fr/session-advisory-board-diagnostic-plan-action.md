@@ -15,7 +15,7 @@ faq:
     a: "Quelques jours avant, le dirigeant transmet ses chiffres clés comparés aux objectifs, et les deux ou trois sujets sur lesquels il veut l'avis du panel."
   - q: "Qui participe aux sessions de The Advisory Board ?"
     a: "Eric Fankhauser et Patrick Grobéty sont présents à chaque session, rejoints par un troisième expert choisi selon les besoins de l'entreprise. Les sessions ont lieu en visioconférence, quatre fois par an."
-draft: true
+draft: false
 ---
 
 « Concrètement, ça se passe comment ? » C'est la question que me posent presque tous les dirigeants intéressés par un **Advisory Board pour PME**. Ils ont compris l'idée : un regard externe, des experts, du recul. Mais ils veulent savoir ce qui se passe dans la pièce, ou plutôt à l'écran, puisque nos sessions ont lieu en visioconférence.

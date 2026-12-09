@@ -15,7 +15,7 @@ faq:
     a: "Einige Tage vorher schickt der Unternehmer seine Kennzahlen wie Umsatz, Marge und Liquidität im Vergleich zu den Zielen sowie die zwei oder drei Fragen, zu denen er die Meinung des Panels will."
   - q: "Wie oft trifft sich das Advisory Board?"
     a: "Nach der jährlichen Diagnose finden vier Sitzungen pro Jahr per Videokonferenz statt. Jede Sitzung endet mit einem klaren Aktionsplan: was, wer, bis wann."
-draft: true
+draft: false
 ---
 
 «Und wie läuft das konkret ab?» Diese Frage stellen mir fast alle Unternehmer, die sich für ein **Advisory Board für KMU** interessieren. Die Idee haben sie verstanden: ein Blick von aussen, Experten, Abstand. Aber sie wollen wissen, was im Raum passiert, oder besser gesagt am Bildschirm, denn unsere Sitzungen finden per Videokonferenz statt.

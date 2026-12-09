@@ -15,7 +15,7 @@ faq:
     a: "It reviews the company across six areas: strategic planning, market understanding, human resources and mindset, financial planning, operational efficiency and technological change. The owner leaves with clear priorities for the year, ideally three."
   - q: "How often does The Advisory Board meet, and how much does it cost?"
     a: "The programme includes an annual diagnosis and four sessions a year by video conference, for CHF 2,500 a month with a twelve-month commitment. It works with a maximum of seven companies, one per industry."
-draft: true
+draft: false
 ---
 
 "So how does it actually work?" Almost every owner interested in an **SME advisory board** asks me this question. They understand the idea: an outside view, experts, perspective. But they want to know what happens in the room, or rather on screen, since our sessions take place by video conference.

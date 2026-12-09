@@ -15,7 +15,7 @@ faq:
     a: "Qualche giorno prima l'imprenditore trasmette i suoi dati chiave, confrontati con gli obiettivi, e i due o tre temi su cui vuole il parere del panel."
   - q: "Quante sessioni di Advisory Board si fanno all'anno?"
     a: "The Advisory Board prevede una diagnosi annuale e quattro sessioni all'anno, in videoconferenza, ognuna conclusa da un piano d'azione: che cosa, chi, entro quando."
-draft: true
+draft: false
 ---
 
 «In concreto, come funziona?» È la domanda che mi fanno quasi tutti gli imprenditori interessati a un **Advisory Board per PMI**. L'idea l'hanno capita: uno sguardo esterno, degli esperti, una certa distanza. Ma vogliono sapere che cosa succede nella stanza, o meglio sullo schermo, visto che le nostre sessioni si svolgono in videoconferenza.

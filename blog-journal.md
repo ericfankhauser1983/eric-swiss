@@ -107,7 +107,7 @@ Format : `AAAA-MM-JJ | rubrique | sujet | statut (proposé / validé → publica
 2026-11-29 | entrepreneuriat | S'implanter en Géorgie depuis la Suisse : les cinq objections de mes clients, et ce que je leur réponds | publié | —
 2026-11-29 | entrepreneuriat | Advisory Board ou conseil d'administration : ce qui change vraiment pour une PME suisse, et pourquoi l'un ne remplace pas l'autre (sujet Advisory Board demandé par Eric) | publié | https://www.kmu.admin.ch/fr/obligations-du-conseil-dadministration
 2026-11-29 | entrepreneuriat | Les cinq signes qu’une PME a besoin d’un Advisory Board (sujet Advisory Board demandé par Eric) | publié | —
-2026-11-29 | entrepreneuriat | Ce qui se passe vraiment dans une session d'Advisory Board, du diagnostic au plan d'action (sujet Advisory Board demandé par Eric) | validé → publication le 2026-12-09 | —
+2026-11-29 | entrepreneuriat | Ce qui se passe vraiment dans une session d'Advisory Board, du diagnostic au plan d'action (sujet Advisory Board demandé par Eric) | publié | —
 2026-11-29 | geopolitique | Tachkent, Astana et Pékin misent sur le corridor médian : l'Asie centrale vient chercher la Géorgie, et Anaklia devient son port | publié | https://www.trend.az/casia/uzbekistan/4251287.html
 2026-11-29 | immobilier | Cash flow immobilier : rare en France sans apport, atteignable en Géorgie, comment je le calcule vraiment | publié | https://www.francefinance.ae/articles-blog/cash-flow-immobilier-definition-calcul-et-realite
 2026-11-29 | geopolitique | La France en récession technique, la Géorgie au-dessus de 7 % : vu de Tbilissi, ce que le contraste change pour l'épargnant et l'entrepreneur (sujet demandé par Eric) | validé → publication le 2026-12-10 | https://www.insee.fr/fr/statistiques/9165918
