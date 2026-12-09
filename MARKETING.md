@@ -116,7 +116,7 @@ Une fois toutes les deux semaines, une Story publique invite à rejoindre le cer
 
 **Règles.** Mêmes règles de ton que la section 5. Aucun faux sondage ni faux résultat, aucun compte à rebours sans vraie échéance, image générée par IA signalée comme telle, témoignages uniquement avec accord.
 
-**Production.** Chaque jour, la routine directeur marketing prépare le kit du lendemain : les images (générées avec `node scripts/instagram-story.mjs <sequence.json> <dossier>`), le texte et l'emplacement exacts de chaque sticker, le lien, ce qu'Eric doit filmer s'il s'agit de coulisses, et les modèles de réponse. Eric publie depuis son téléphone (les stickers s'ajoutent dans l'application) : environ 3 minutes.
+**Production.** Chaque jour, la routine directeur marketing prépare le kit **avec 4 jours d'avance (J+4)** (demande d'Eric du 09/12/2026 : un kit reçu la veille ne laisse pas le temps de publier) : le jeudi prépare le lundi, le vendredi le mardi, et ainsi de suite ; le message du jour rappelle aussi la Story à publier ce jour-là. Première publication le lundi 14/12/2026. Le kit contient : les images (générées avec `node scripts/instagram-story.mjs <sequence.json> <dossier>`), le texte et l'emplacement exacts de chaque sticker, le lien, ce qu'Eric doit filmer s'il s'agit de coulisses, et les modèles de réponse. Eric publie depuis son téléphone (les stickers s'ajoutent dans l'application) : environ 3 minutes.
 
 **Mesure** (statistiques natives Instagram, capture envoyée par Eric le dimanche, ou lecture dans le navigateur quand la routine a accès à son ordinateur) : taux de complétion (vues de la dernière image / première image), votes et réponses, clics sur les liens, messages privés reçus, rendez-vous obtenus.
 
