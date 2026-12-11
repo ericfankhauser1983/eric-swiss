@@ -52,7 +52,7 @@ LinkedIn teste les idées → les posts qui marchent deviennent des articles de 
 
 | Canal | Routine | Rythme | Rôle |
 |---|---|---|---|
-| LinkedIn (profil d'Eric, FR) | Directeur marketing | 5 posts par semaine, lundi au vendredi, dès le 15/12/2026 | Visibilité, audience, positionnement clivant |
+| LinkedIn (profil d'Eric, FR) | Directeur marketing | 5 posts par semaine, lundi au vendredi, dès le lundi 14/12/2026 (date confirmée par Eric le 11/12) | Visibilité, audience, positionnement clivant |
 | Blog eric.swiss (FR, EN, DE, IT) | Sujets blog | 1 article par jour | Référencement, preuve d'expertise |
 | Newsletter (Brevo) | Newsletter | Mardi | Audience possédée, confiance |
 | SEO | Analyse SEO | Lundi | Données Search Console, idées de contenus |

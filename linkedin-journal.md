@@ -1,12 +1,12 @@
 # Journal LinkedIn — Eric Fankhauser
 
-Profil : https://www.linkedin.com/in/eric-fankhauser — publication en français, 5 posts par semaine (lundi au vendredi) dès le 15/12/2026. Chaque post est validé par Eric avant publication. Stratégie : MARKETING.md.
+Profil : https://www.linkedin.com/in/eric-fankhauser — publication en français, 5 posts par semaine (lundi au vendredi) dès le lundi 14/12/2026 (confirmé par Eric le 11/12). Chaque post est validé par Eric avant publication. Stratégie : MARKETING.md.
 
 Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | statut (proposé / validé / publié / refusé) | URL du post | statistiques à J+3 (impressions, commentaires, nouveaux abonnés)`
 
 ## Posts
 
-2026-12-11 | note | — | — | Pas de post (préparation). Carrousel recommandé pour le mardi 15/12 : idée 4 (« Un appartement qui rapporte 12 % peut rapporter 24 % à votre argent »), repris dans la Story du 15/12. Date de lancement à confirmer par Eric (le 15/12/2026 est un mardi). | — | — | —
+2026-12-11 | note | — | — | Pas de post (préparation). Carrousel recommandé pour le mardi 15/12 : idée 4 (« Un appartement qui rapporte 12 % peut rapporter 24 % à votre argent »), repris dans la Story du 15/12. Lancement confirmé par Eric le 11/12 : lundi 14/12 ; les 5 posts de la semaine sont proposés le dimanche 13/12. | — | — | —
 
 ## Banque d'idées
 
