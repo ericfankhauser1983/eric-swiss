@@ -34,7 +34,7 @@ Proposées le 07/12/2026 à partir de ce qu'Eric écrit déjà sur son blog, val
 3. « Le 3e pilier dépasse très rarement l'inflation. Il sert à défiscaliser une partie de votre revenu, pas à vous rendre plus riche. » (Étayer chaque post par des chiffres sourcés et datés : taux des comptes 3a, inflation suisse ; distinguer le 3a en compte bancaire du 3a en titres pour rester inattaquable.)
 4. « Le vrai risque, ce n'est pas d'investir à l'étranger. C'est de tout laisser en francs sur un compte à 0 %, et de mettre tous ses œufs dans le même panier : le même pays. »
 5. « Un patron de PME sans contradicteur prend ses pires décisions seul. Un conseil d'administration de complaisance ne sert à rien. »
-6. « L'Europe regarde la Géorgie avec des lunettes politiques ; l'Asie et le Moyen-Orient la regardent avec une carte. L'investisseur doit choisir ses lunettes. »
+6. « L'Europe regarde la Géorgie avec des lunettes politiques ; l'Asie et le Moyen-Orient y voient une plateforme stratégique entre deux continents, et ils investissent. L'investisseur doit choisir ses lunettes. » (formulation modifiée par Eric le 11/12/2026 : « plateforme stratégique » remplace « avec une carte »)
 7. « Le rendement sur fonds propres est la seule mesure qui compte, et la plupart des investisseurs ne savent pas la calculer. »
 
 ## 5. Règles de ton (toutes les routines)
