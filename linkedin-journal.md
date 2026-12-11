@@ -6,6 +6,8 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 
 ## Posts
 
+2026-12-11 | note | — | — | Pas de post (préparation). Carrousel recommandé pour le mardi 15/12 : idée 4 (« Un appartement qui rapporte 12 % peut rapporter 24 % à votre argent »), repris dans la Story du 15/12. Date de lancement à confirmer par Eric (le 15/12/2026 est un mardi). | — | — | —
+
 ## Banque d'idées
 
 Format : `pilier | jour type | accroche de départ | angle et prise de position | source (article du blog ou source primaire)`. Ajoutée le 08/12/2026. Une idée utilisée passe en « Posts » avec sa date.
