@@ -16,7 +16,7 @@ faq:
     a: "Au 1er décembre 2026, les banques affichent des taux à partir de 6,5 % en euros et 7,5 % en dollars chez Bank of Georgia. En lari, les taux sont plus élevés, autour de 11 à 14 % en taux effectif."
   - q: "Vaut-il mieux un crédit bancaire ou le plan de paiement du promoteur ?"
     a: "Pendant la construction, le plan de paiement du promoteur, sans intérêts, est presque toujours le meilleur levier. Le crédit bancaire est utile pour un bien livré, quand le loyer couvre la mensualité."
-draft: true
+draft: false
 ---
 
 **Oui, un étranger peut obtenir un crédit immobilier en Géorgie, sans y résider.** L'apport peut descendre à 20 % du prix, et pas seulement pour les dossiers exceptionnels. Avec 40 % d'apport dans un projet agréé, la banque ne demande même pas de justificatif de revenus ni de preuve de résidence fiscale. C'est l'un des cadres les plus ouverts que je connaisse pour un investisseur européen.

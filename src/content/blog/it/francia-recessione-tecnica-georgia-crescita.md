@@ -15,7 +15,7 @@ faq:
     a: "Per non far dipendere tutto da una sola economia. La Georgia cresce in fretta, offre affitti solidi e una fiscalità leggera, con il 5% sugli affitti dei privati."
   - q: "Cosa cambia la recessione francese per un imprenditore?"
     a: "Un'azienda che vende solo in Francia subisce la recessione francese. Sviluppare anche il Caucaso, l'Asia centrale o il Golfo, con la Georgia come punto d'appoggio, permette di ripartire il rischio."
-draft: true
+draft: false
 ---
 
 Il 27 novembre l'Insee (istituto nazionale di statistica francese) ha pubblicato un dato che molti temevano: il PIL francese è calato dello 0,2% nel terzo trimestre 2026. Con la revisione del trimestre precedente, la Francia è in recessione tecnica. Da Tbilisi leggo questo dato con un altro in testa: nei primi nove mesi dell'anno la Georgia è cresciuta del 7,4%.

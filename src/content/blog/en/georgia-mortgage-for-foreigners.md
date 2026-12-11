@@ -16,7 +16,7 @@ faq:
     a: "As of 1 December 2026, banks advertise rates from 6.5% in euros and 7.5% in dollars at Bank of Georgia. In lari, rates are higher, around 11 to 14% effective."
   - q: "Is a bank loan or a developer payment plan better?"
     a: "During construction, the developer's interest-free payment plan is almost always the best lever. A bank loan makes sense for a completed property, when the rent covers the monthly payment."
-draft: true
+draft: false
 ---
 
 **Yes, a foreigner can get a mortgage in Georgia without living there.** The down payment can be as low as 20% of the price, and not only for exceptional profiles. With 40% down in an approved project, the bank does not even ask for proof of income or tax residency. A Georgia mortgage for foreigners is one of the most open frameworks I know for an international investor.

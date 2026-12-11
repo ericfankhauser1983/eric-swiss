@@ -15,7 +15,7 @@ faq:
     a: "When their economy slows, French savers are exposed twice: through their income and through wealth often concentrated in France. Putting part of your savings in a fast-growing country with solid rents and light taxation helps rebalance that risk."
   - q: "How are companies taxed in Georgia?"
     a: "Taxation is simple: 15% on distributed profits only, and 5% on rental income for individuals. Setting up a company there is fast."
-draft: true
+draft: false
 ---
 
 On 27 November, INSEE published a figure many had feared: French GDP fell by 0.2% in the third quarter of 2026. With the revision of the previous quarter, France is in technical recession. From Tbilisi, I read that figure with another one in mind: over the first nine months of the year, Georgia grew by 7.4%.

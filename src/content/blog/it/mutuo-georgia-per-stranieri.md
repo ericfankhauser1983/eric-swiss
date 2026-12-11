@@ -16,7 +16,7 @@ faq:
     a: "Al 1° dicembre 2026, Bank of Georgia indica tassi a partire dal 6,5% in euro e dal 7,5% in dollari. In lari i tassi sono più alti, intorno all'11-14% effettivo."
   - q: "Meglio un mutuo bancario o il piano di pagamento del costruttore?"
     a: "Durante la costruzione, il piano di pagamento del costruttore, senza interessi, è quasi sempre la leva migliore. Il mutuo bancario è utile per un immobile consegnato, quando l'affitto copre la rata."
-draft: true
+draft: false
 ---
 
 **Sì, uno straniero può ottenere un mutuo in Georgia, senza viverci.** L'anticipo può scendere al 20% del prezzo, e non solo per i profili eccezionali. Con il 40% di anticipo in un progetto approvato, la banca non chiede nemmeno una prova di reddito o di residenza fiscale. Il mutuo in Georgia per stranieri è uno dei quadri più aperti che conosca per un investitore europeo.

@@ -16,7 +16,7 @@ faq:
     a: "Per 1. Dezember 2026 bietet die Bank of Georgia Zinsen ab 6,5 % in Euro und 7,5 % in Dollar an. In Lari sind die Zinsen höher, effektiv rund 11 bis 14 %."
   - q: "Ist ein Bankkredit oder der Zahlungsplan des Bauträgers besser?"
     a: "Während der Bauphase ist der zinslose Zahlungsplan des Bauträgers fast immer der beste Hebel. Der Bankkredit lohnt sich für eine fertige Wohnung, wenn die Miete die Monatsrate deckt."
-draft: true
+draft: false
 ---
 
 **Ja, ein Ausländer kann in Georgien eine Hypothek bekommen, ohne dort zu wohnen.** Das Eigenkapital kann bis auf 20 % des Kaufpreises sinken, und zwar nicht nur bei aussergewöhnlichen Dossiers. Mit 40 % Eigenkapital in einem zugelassenen Projekt verlangt die Bank nicht einmal einen Einkommensnachweis oder einen Nachweis des Steuerwohnsitzes. Die Hypothek in Georgien für Ausländer ist einer der offensten Rahmen, die ich für europäische Investoren kenne.

@@ -15,7 +15,7 @@ faq:
     a: "Quand l'économie française ralentit, l'épargnant français est exposé deux fois : par son activité et par son patrimoine. Placer une partie de son épargne dans un pays qui croît vite, avec des loyers solides et une fiscalité légère, permet de rééquilibrer."
   - q: "Quels impôts paie-t-on en Géorgie sur une société ou des loyers ?"
     a: "En Géorgie, l'impôt de 15 % ne frappe que les bénéfices distribués, et les loyers des particuliers sont imposés à 5 %."
-draft: true
+draft: false
 ---
 
 Le 27 novembre, l'Insee a publié un chiffre que beaucoup redoutaient : le PIB français a reculé de 0,2 % au troisième trimestre 2026. Avec la révision du trimestre précédent, la France est en récession technique. Depuis Tbilissi, je lis ce chiffre avec un autre en tête : sur les neuf premiers mois de l'année, la Géorgie a progressé de 7,4 %.

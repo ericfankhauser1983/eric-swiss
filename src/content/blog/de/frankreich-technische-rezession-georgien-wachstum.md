@@ -15,7 +15,7 @@ faq:
     a: "Wer Lohn und Vermögen von einer einzigen Volkswirtschaft abhängig macht, ist bei einer Abschwächung doppelt exponiert. Einen Teil der Ersparnisse in einem schnell wachsenden Land mit soliden Mieten und leichter Besteuerung anzulegen, stellt das Gleichgewicht wieder her."
   - q: "Wie werden Gewinne und Mieten in Georgien besteuert?"
     a: "Firmen zahlen 15 % nur auf ausgeschüttete Gewinne. Mieteinnahmen von Privatpersonen werden mit 5 % besteuert."
-draft: true
+draft: false
 ---
 
 Am 27. November veröffentlichte das französische Statistikamt INSEE eine Zahl, die viele befürchtet hatten: Das französische BIP ist im dritten Quartal 2026 um 0,2 % gesunken. Mit der Revision des Vorquartals befindet sich Frankreich in einer technischen Rezession. Von Tiflis aus lese ich diese Zahl mit einer anderen im Kopf: In den ersten neun Monaten des Jahres ist Georgien um 7,4 % gewachsen.
