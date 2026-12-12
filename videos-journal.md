@@ -9,6 +9,29 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 
 ## Vidéos
 
+2026-12-12 | React du jour (à filmer le 12/12, hors calendrier) | Taux BNS à 0 %, inflation 1,4 % : votre épargne paie | « 0 %. Encore. La BNS laisse son taux à zéro, et c'est votre épargne qui paie. » | proposé | — | —
+2026-12-14 | React | Salaires +1 %, primes +5 % (R1) | « +1 % de salaire. +5 % de primes. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-14 | éducative | 50 000 francs qui dorment (E1) | « 50 000 francs = 55 francs par an » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-14 | vente | Ces 50 000 francs à Tbilissi (V1) | « Les mêmes 50 000 francs, à Tbilissi » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-15 | React | Fitch : France ↓ Géorgie ↑ (R2) | « Le même jour, Fitch a abaissé la France et relevé la Géorgie » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-15 | éducative | 12 % ou 24 % : rendement sur fonds propres (E2) | « Même appartement. 12 % ou 24 %. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-15 | vente | Le levier : 2 règles (V2) | « 2 règles avant d'emprunter » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-16 | React | Succession PME : 76 % reposent sur le patron (R3) | « 76 % des patrons de PME qui veulent transmettre disent que tout repose sur eux » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-16 | éducative | Sur plan ou livré : 4 vérifications (E3) | « Sur plan ou livré ? Mauvaise question. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-16 | vente | Je refuse la majorité des projets (V3) | « Je dis non à la plupart des projets » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-17 | React | +7,4 % contre −0,1 % (R4) | « +7,4 % / −0,1 % » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-17 | éducative | 72 % d'acheteurs étrangers à Batumi (E4) | « 72 % étrangers. Européens : 17 %. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-17 | vente | Compte bancaire : la vraie erreur (V4) | « Bank of Georgia ou TBC ? Mauvaise question. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-18 | React | Primes maladie 412 francs (R5) | « 412 CHF par mois. Par personne. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-18 | éducative | Brut, net, fonds propres (E5) | « Si on ne vous dit pas lequel, fuyez » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-18 | vente | Le loyer sur 12 mois (V5) | « Le loyer d'août n'est pas votre loyer » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-19 | React | Valeur locative 2029 (R6) | « 2029 : votre calcul change » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-19 | éducative | Tourisme record 2,13 millions (E6) | « 2,13 millions de séjours. Un record. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-19 | vente | 3 critères pour louer toute l'année (V6) | « Louer 12 mois, pas 2 » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-20 | React | Dette France 119 % / Géorgie 33 % (R7) | « 119 % / 33 % » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-20 | éducative | Un étranger peut-il acheter ? (E7) | « Étranger ? Oui. À distance ? Oui. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-20 | vente | Tbilissi : le métro fait les prix (V7) | « Le métro vaut plus que la vue » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+
 ## Analyses hebdomadaires
 
 ### Point de départ (lu le 11/12/2026, 30 derniers jours, Windsor.ai)
@@ -17,3 +40,26 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 - YouTube Shorts : « La propriété est dépassée ? » 99 771 vues, 675 partages, 72 abonnés gagnés ; puis une dizaine de vidéos entre 850 et 1 400 vues (Géorgie = Dubaï 2010, crédit remboursé en 7 ans, les géants investissent en Géorgie, Batoumi record) ; la majorité sous 30 vues.
 - TikTok (7 derniers jours) : durée moyenne regardée de 4 à 10 secondes pour les vidéos Géorgie, 21 secondes pour « 3 000 euros par mois… riches » (React du 09/12).
 - Constat : la portée vient des réactions à une affirmation de société (React), les vidéos Géorgie pures restent sous 2 000 vues. D'où le rôle du React : attirer, puis renvoyer vers l'investissement en Géorgie dans la même vidéo.
+
+### Semaine du 05 au 11/12/2026 (lue le 12/12/2026, Windsor.ai, chiffres au 12/12, avant J+3 pour les dernières vidéos)
+
+Contexte : vidéos produites avant le calendrier (aucune ne vient encore des scripts de la routine, qui démarrent le 14/12). Environ 2 Reels par jour, la même vidéo sur Instagram, TikTok et YouTube, plus 2 carrousels Instagram. Messages « GÉORGIE » et rendez-vous : non mesurés (à demander à Eric).
+
+- Instagram (Reels) : base de 310 à 420 vues par vidéo, durée moyenne regardée de 3 à 7 secondes, 0 à 4 partages.
+- TikTok : 184 à 516 vues par vidéo, durée moyenne regardée de 4 à 21 secondes pour des vidéos de 25 à 98 secondes ; 1 % à 6 % des spectateurs vont jusqu'au bout ; 1 nouvel abonné sur la semaine.
+- YouTube Shorts (vues sur la période, toutes vidéos) : « On est riche à partir de 3 000 euros ? » 1 075 vues (46 % regardés, 1 abonné) ; « Un appartement pour les 18 ans de sa fille » 522 ; « Lisbonne il y a 10 ans, la Géorgie aujourd'hui » 517 ; beaucoup de Shorts sous 10 vues.
+
+Les 3 meilleures :
+1. « 3 000 euros par mois, et on te dit que tu fais partie des riches » (React, 09/12) : Instagram 58 611 vues, 30,4 s regardées en moyenne, 148 partages, 159 enregistrements ; TikTok 516 vues, 21 s ; YouTube 1 075 vues, 46 %. Pourquoi : affirmation de société qui touche le porte-monnaie, avis tranché d'Eric face caméra dès la première seconde.
+2. « On croit que tous les Suisses sont riches… » (React, 11/12) : Instagram 2 642 vues, 26,6 s, 11 partages ; TikTok 270 vues, 19 s. Pourquoi : même format React, même sujet (classe moyenne), cible suisse.
+3. Carrousel « Un an en Géorgie sans visa » (11/12) : 1 110 vues, 5 enregistrements (le carrousel retraite du 10/12 : 856 vues). Pourquoi : les carrousels dépassent de 2 à 3 fois la base des Reels non-React.
+
+Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
+1. « Quand tout le monde hésite, les prix n'attendent pas » (06/12) : 362 vues, 3,0 s. Accroche d'ambiance sans chiffre ni enjeu.
+2. « Une voiture neuve perd de la valeur… » (10/12) : 310 vues, 3,1 s. Comparaison connue, pas de chiffre, pas de visage au début.
+3. « Entre le premier appel et la remise des clés… » (10/12) : 313 vues, 3,9 s. Pas de promesse claire dans les 3 premières secondes.
+
+3 changements pour la semaine du 14/12 :
+1. Ouvrir chaque vidéo sur un chiffre ou une affirmation nette, dite par Eric face caméra dès la première seconde (plus de phrases d'ambiance).
+2. Raccourcir : éducatives de 25 à 45 secondes, vente de 30 à 45 secondes (les vidéos de 45 à 98 secondes sont abandonnées après 4 à 9 secondes).
+3. Le React part d'un sujet de société suisse ou européen (ce qui fait la portée) et ramène vers la Géorgie dans le dernier tiers ; on suit les envois et enregistrements pour 1 000 vues, pas les vues seules.

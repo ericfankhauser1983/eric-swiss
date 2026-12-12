@@ -1,6 +1,6 @@
 # Journal Instagram Stories — @eric_fankh
 
-Stratégie : MARKETING.md, section 10. Une séquence par jour, préparée la veille par la routine directeur marketing, publiée par Eric depuis son téléphone.
+Stratégie : MARKETING.md, section 10. Une séquence par jour, préparée 4 jours avant (J+4, depuis le 09/12) par la routine directeur marketing, publiée par Eric depuis son téléphone.
 
 Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien | statut (préparé / publié / non publié) | statistiques (complétion, votes ou réponses, clics, messages privés)`
 
@@ -12,6 +12,7 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 2026-12-11 | La conviction de la semaine (vendredi, demande d'Eric le jour même, version Géorgie) : « 72 % des acheteurs du neuf à Batumi sont étrangers, les Européens 17 % » + FMI 7,2 % + Fitch perspective positive (conviction 6) | messages privés | sondage « Les investisseurs européens passent à côté de la Géorgie. » D'accord / Pas d'accord | aucun (action : écrire « Géorgie » en message) | préparé le 11/12 (remplace une première version sur la conviction 5, écartée par Eric) | —
 2026-12-14 | Le chiffre du lundi : 50 000 francs qui dorment (0,11 %, 55 francs par an, environ 400 francs de pouvoir d'achat perdu) | clic vers le simulateur | quiz « Le taux moyen d'un compte d'épargne en Suisse ? » 0,11 % (bonne réponse) / 0,8 % / 1,5 % | https://eric.swiss/fr/simulateur-investissement/ (sticker « Mon simulateur ») | préparé le 11/12 (rattrapage : le kit du jeudi 10/12 n'a pas été produit) | —
 2026-12-15 | Le carrousel de la semaine : 12 % ou 24 % ? (rendement sur fonds propres, comptant contre levier, risque du levier nommé) | abonnement LinkedIn | curseur « D'accord ? » (emoji 🎯) | https://www.linkedin.com/in/eric-fankhauser/ (sticker « Le carrousel complet ») ; à publier après la mise en ligne du carrousel | préparé le 11/12 | —
+2026-12-16 | Coulisses (mercredi) : « Avant d'acheter, je vérifie 4 choses » (historique de livraison, financement bancaire du chantier, emplacement, sortie) ; image 2 remplaçable par une vidéo d'Eric | messages privés | question « Et vous, que demanderiez-vous au promoteur ? » (image 3) | aucun (action : écrire « GRILLE » en message ; Eric envoie le lien de l'article « Batumi : acheter sur plan ou livré ») | préparé le 12/12 | —
 
 ## À la une (Highlights)
 

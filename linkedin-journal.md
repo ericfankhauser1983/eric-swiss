@@ -7,6 +7,7 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 ## Posts
 
 2026-12-11 | note | — | — | Pas de post (préparation). Carrousel recommandé pour le mardi 15/12 : idée 4 (« Un appartement qui rapporte 12 % peut rapporter 24 % à votre argent »), repris dans la Story du 15/12. Lancement confirmé par Eric le 11/12 : lundi 14/12 ; les 5 posts de la semaine sont proposés le dimanche 13/12. | — | — | —
+2026-12-12 | samedi | — | — | Pas de post (samedi). Proposition des 5 posts de la semaine prévue demain, dimanche 13/12. | — | — | —
 
 ## Banque d'idées
 
