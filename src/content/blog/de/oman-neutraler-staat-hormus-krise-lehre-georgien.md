@@ -15,7 +15,7 @@ faq:
     a: "Rund 30 % des BIP Mitte 2026, gegenüber fast 68 % im Jahr 2020. Alle drei grossen Ratingagenturen stufen das Land als Investment Grade ein."
   - q: "Was haben Oman und Georgien gemeinsam?"
     a: "Beide sind kleine Transitstaaten, die auf ihre Geografie und auf gute Beziehungen zu allen Nachbarn setzen. Wenn sich Handelswege verschieben, ziehen sie die Ströme an."
-draft: true
+draft: false
 ---
 
 **2026 ist die Wirtschaft Omans die einzige am Golf, die wächst.** Der IWF erwartet für das Sultanat +4,5 %, während die Golfstaaten insgesamt um fast 5 % zurückgehen dürften. Omans Häfen liegen ausserhalb der Strasse von Hormus. Seine Neutralität macht es zu einem Vermittler, den alle akzeptieren. Und seine Schulden sind in sechs Jahren von rund 68 % auf 30 % des BIP gefallen. Von Tiflis aus sehe ich darin eine direkte Lehre für Georgien.

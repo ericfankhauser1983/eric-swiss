@@ -15,7 +15,7 @@ faq:
     a: "Environ 30 % du PIB à la mi-2026, contre près de 68 % en 2020. Les trois grandes agences de notation classent le pays en catégorie investissement."
   - q: "Quel rapport entre Oman et la Géorgie ?"
     a: "Les deux pays sont de petits États de transit qui misent sur leur géographie et de bonnes relations avec tous leurs voisins. Quand les routes se déplacent, ce sont eux qui captent les flux."
-draft: true
+draft: false
 ---
 
 **En 2026, Oman est la seule économie du Golfe en croissance.** Le FMI prévoit +4,5 % pour le sultanat, alors que l'ensemble des pays du Golfe devrait reculer de près de 5 %. Ses ports sont hors du détroit d'Ormuz, sa neutralité en fait un médiateur accepté par tous, et sa dette est passée d'environ 68 % à 30 % du PIB en six ans. Depuis Tbilissi, j'y vois une leçon directe pour la Géorgie.

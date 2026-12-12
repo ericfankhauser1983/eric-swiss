@@ -15,7 +15,7 @@ faq:
     a: "About 30% of GDP in mid-2026, down from nearly 68% in 2020. All three major rating agencies rate the country investment grade."
   - q: "What do Oman and Georgia have in common?"
     a: "Both are small transit states betting on their geography and on good relations with all their neighbours. When trade routes shift, they are the ones that capture the flows."
-draft: true
+draft: false
 ---
 
 **In 2026, the Oman economy is the only one in the Gulf that is growing.** The IMF forecasts +4.5% for the sultanate, while the Gulf as a whole is set to shrink by almost 5%. Its ports sit outside the Strait of Hormuz. Its neutrality makes it a mediator everyone accepts. And its debt has fallen from about 68% to 30% of GDP in six years. From Tbilisi, I see a direct lesson for Georgia.

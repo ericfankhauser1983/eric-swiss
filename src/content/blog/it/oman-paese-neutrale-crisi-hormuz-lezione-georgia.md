@@ -15,7 +15,7 @@ faq:
     a: "Circa il 30% del PIL a metà 2026, contro quasi il 68% nel 2020. Le tre grandi agenzie di rating classificano il paese come investment grade."
   - q: "Che cosa hanno in comune l'Oman e la Georgia?"
     a: "Sono due piccoli Stati di transito che puntano sulla loro geografia e su buone relazioni con tutti i vicini. Quando le rotte si spostano, sono loro a catturare i flussi."
-draft: true
+draft: false
 ---
 
 **Nel 2026 l'economia dell'Oman è l'unica del Golfo in crescita.** L'FMI prevede +4,5% per il sultanato, mentre i paesi del Golfo nel loro insieme dovrebbero arretrare di quasi il 5%. I suoi porti sono fuori dallo stretto di Hormuz. La sua neutralità ne fa un mediatore accettato da tutti. E il suo debito è sceso da circa il 68% al 30% del PIL in sei anni. Da Tbilisi, ci vedo una lezione diretta per la Georgia.
