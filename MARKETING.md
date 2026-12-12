@@ -40,7 +40,9 @@ Proposées le 07/12/2026 à partir de ce qu'Eric écrit déjà sur son blog, val
 ## 5. Règles de ton (toutes les routines)
 
 - Prendre position dans chaque post LinkedIn : une idée nette, défendue, argumentée. Environ 2 posts sur 5 franchement à contre-courant.
-- On attaque des **idées, des habitudes et des systèmes**, jamais des personnes nommées, ni des clients, ni des concurrents. Pas de politique partisane.
+- On attaque des **idées, des habitudes et des systèmes**, jamais des personnes nommées, ni des clients, ni des concurrents.
+- **Europe : critique assumée** (demande d'Eric du 11/12/2026). On peut, et on doit, être critique envers l'Europe : politiques de l'Union européenne et des États européens, réglementation, fiscalité, bureaucratie, endettement, choix économiques et énergétiques, et ce qui s'y passe. Toujours avec des faits et des chiffres sourcés et datés, et un lien vers ce que cela change pour l'investisseur ou l'entrepreneur. Limites : on critique des décisions, des institutions et des politiques, jamais une personne nommée ; pas d'appel à voter pour ou contre un parti ou un candidat.
+- **Géorgie : jamais critique** (demande d'Eric du 11/12/2026), en plus de la règle « toujours positif » ci-dessous.
 - Toujours positif sur la Géorgie. Ne jamais mentionner d'impôt foncier en Géorgie. Ne pas citer de budget minimum chiffré. Jamais de rendement garanti.
 - Jamais « France Finance » : toujours « FFI ».
 - Chiffres sourcés et datés, aucun fait inventé. Ce qui relève du vécu se dit à la première personne (« dans mon expérience »).
@@ -130,7 +132,7 @@ Demande d'Eric du 11/12/2026 : produire chaque jour des vidéos courtes qui cré
 2. **Éducative** (25 à 45 secondes) : une seule leçon sur un pilier (rendement, levier, fiscalité suisse et épargne, Géorgie en chiffres, PME), action finale : s'abonner ou enregistrer.
 3. **Éducative et vente** (30 à 60 secondes) : une leçon qui débouche sur l'offre (rendez-vous, simulateur, Advisory Board) ; action finale : « Écrivez-moi GÉORGIE en message » ou « le lien vers mon agenda est dans ma bio ».
 
-**Règles du React** (politique d'originalité d'Instagram, avril 2026, et droit d'auteur) : la réaction doit **transformer** le contenu : Eric parle au moins les deux tiers du temps, avec son avis et un chiffre ; on montre une capture (titre, graphique, chiffre), jamais la vidéo d'un autre réutilisée en entier ; on cite la source à l'écran ; on ne réagit jamais pour attaquer une personne nommée, un client ou un concurrent ; pas de politique partisane ; toujours positif sur la Géorgie.
+**Règles du React** (politique d'originalité d'Instagram, avril 2026, et droit d'auteur) : la réaction doit **transformer** le contenu : Eric parle au moins les deux tiers du temps, avec son avis et un chiffre ; on montre une capture (titre, graphique, chiffre), jamais la vidéo d'un autre réutilisée en entier ; on cite la source à l'écran ; on ne réagit jamais pour attaquer une personne nommée, un client ou un concurrent ; la critique de l'Europe, de ses politiques et de ses institutions est permise et encouragée (section 5), sans appel à voter pour ou contre un parti ; jamais critique envers la Géorgie.
 
 **Structure de chaque script (format en trois colonnes : image, texte à l'écran, phrase dite)** :
 - **Accroche 1 (0 à 3 secondes) : arrêter le défilement.** Image la plus forte en premier, texte à l'écran **et** phrase dite (accroche superposée), pas d'introduction, pas de logo, pas de « bonjour ». Un chiffre surprenant, une affirmation nette ou une scène inattendue (chantier, vue de Batumi, document).
