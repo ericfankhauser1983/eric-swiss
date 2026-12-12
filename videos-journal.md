@@ -2,7 +2,7 @@
 
 Stratégie : MARKETING.md, section 12. 3 vidéos par jour (1 React, 1 éducative, 1 éducative et vente), dès le lundi 14/12/2026. Calendrier envoyé le samedi matin (fichiers `videos/semaine-AAAA-MM-JJ.md`), analyse de la semaine le samedi.
 
-Comptes : Instagram @eric_fankh ; TikTok et YouTube : identifiants à confirmer par Eric.
+Comptes : TikTok @eric.invest.immo (priorité depuis le 12/12/2026) ; YouTube « Eric Fankhauser - Investir en Géorgie » ; Instagram @eric_fankh banni le 12/12/2026 (réactivation demandée).
 Connecteur d'analyse : « Windsor.ai for Social Media » choisi par Eric et installé le 11/12/2026 ; comptes reliés le 11/12/2026 : Instagram (eric_fankh) et YouTube (chaîne « Eric Fankhauser - Investir en Géorgie ») ; TikTok relié le 11/12 (« Eric · Invest en Géorgie ») : Windsor donne par vidéo la durée moyenne regardée et les partages, les vues seulement au niveau du compte. Essai Windsor : 30 jours d'historique au maximum. Lecture seule : aucune action d'écriture (publication, réponse) sans demande explicite d'Eric.
 
 Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | statut (proposé / filmé / publié) | URL (TT / IG / YT) | statistiques à J+3 (vues, durée moyenne %, partages, enregistrements, abonnés, messages GÉORGIE)`
@@ -63,3 +63,11 @@ Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
 1. Ouvrir chaque vidéo sur un chiffre ou une affirmation nette, dite par Eric face caméra dès la première seconde (plus de phrases d'ambiance).
 2. Raccourcir : éducatives de 25 à 45 secondes, vente de 30 à 45 secondes (les vidéos de 45 à 98 secondes sont abandonnées après 4 à 9 secondes).
 3. Le React part d'un sujet de société suisse ou européen (ce qui fait la portée) et ramène vers la Géorgie dans le dernier tiers ; on suit les envois et enregistrements pour 1 000 vues, pas les vues seules.
+
+### TikTok, analyse sur 30 jours (13/11 au 12/12/2026, lue le 12/12 à la demande d'Eric)
+- 18 510 abonnés (+490 en 30 jours) ; 2 000 à 8 000 vues par jour, avec des pics à 17 945 (15/11) et 20 948 (06/12) venus de l'ancien catalogue.
+- Sources des vues : 88 % « Pour toi », 5,6 % profil, 3,7 % abonnés, 0,5 % recherche. 0 clic sur le lien de la bio.
+- Audience : France 35 %, Afrique francophone environ 17 %, Belgique 2,3 %, Suisse hors des 10 premiers pays.
+- 15 au 27/11 (24 vidéos, durée médiane 37 s) : 613 vues médianes, 7,7 % jusqu'au bout, 37 abonnés. 29/11 au 11/12 (28 vidéos, durée médiane 58 s) : 270 vues médianes, 2,4 % jusqu'au bout, 10 abonnés.
+- Meilleure vidéo : « 10 000 € en France : livret A, parking ou PER » (15/11, 42 s) : 1 507 vues, 13,2 % jusqu'au bout, 7 abonnés.
+- Plan : `videos/tiktok-analyse-et-plan-viral-2026-12-12.md` (8 règles, formats, sujets suisses remplacés par T1 à T7 dans la semaine du 14/12).
