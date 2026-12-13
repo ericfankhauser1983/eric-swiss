@@ -16,7 +16,7 @@ faq:
     a: "Eagle Hills, the Abu Dhabi group founded by Mohamed Alabbar, is developing Tbilisi Waterfront and Gonio Yachts & Marina, for about $6.5 billion. AD Ports holds 60% of the Tbilisi intermodal hub, and Rotana is preparing two hotels."
   - q: "What should I check before buying in Georgia?"
     a: "The developer's track record, the legal transparency of the project, the quality of rental management and the fundamentals of the neighbourhood. These are the same criteria Gulf investors apply today."
-draft: true
+draft: false
 ---
 
 **Gulf countries no longer see Georgia only as a holiday destination: they invest in Georgia.** Gulf visitors now exceed 145,000 a year, the share of Arab buyers in Batumi almost doubled in one year, and the UAE became the country's third-largest foreign investor in Q2 2026. For an international investor, that is a strong signal. Buyers who know Dubai from the inside now look at Georgia as an investment market.

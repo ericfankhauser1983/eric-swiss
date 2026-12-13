@@ -16,7 +16,7 @@ faq:
     a: "Eagle Hills, die von Mohamed Alabbar gegründete Gruppe aus Abu Dhabi, entwickelt Tbilisi Waterfront und Gonio Yachts & Marina für rund 6,5 Milliarden Dollar. AD Ports hält 60 % des intermodalen Hubs von Tiflis, und Rotana plant zwei Hotels."
   - q: "Worauf sollte man vor einem Kauf in Georgien achten?"
     a: "Auf die Solidität des Bauträgers, die rechtliche Transparenz des Projekts, die Qualität der Mietverwaltung und die Fundamentaldaten des Quartiers. Es sind dieselben Kriterien, die Investoren vom Golf heute anwenden."
-draft: true
+draft: false
 ---
 
 **Die Golfstaaten sehen Georgien nicht mehr nur als Feriendestination: Sie investieren in Georgien.** Die Besucher vom Golf übersteigen 145'000 pro Jahr, der Anteil arabischer Käufer in Batumi hat sich in einem Jahr fast verdoppelt, und die Emirate wurden im zweiten Quartal 2026 zum drittgrössten ausländischen Investor des Landes. Für alle, die in Georgien investieren wollen, ist das ein starkes Signal. Käufer, die Dubai von innen kennen, betrachten Georgien jetzt als Investitionsmarkt.
