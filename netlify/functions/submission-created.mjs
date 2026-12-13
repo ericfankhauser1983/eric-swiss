@@ -94,7 +94,16 @@ async function guide(d) {
   const listId = listFor(d.langue, true);
   {
     // sans liste pour sa langue, le contact est tout de même créé dans Brevo (sans liste)
-    const r = await send(key, { email, attributes: { PRENOM: prenom }, ...(listId ? { listIds: [listId] } : {}), updateEnabled: true });
+    const phone = String(d.whatsapp || '').replace(/^00/, '+').replace(/[^\d+]/g, '');
+    const base = { PRENOM: prenom };
+    const withPhone = /^\+[1-9]\d{6,14}$/.test(phone) ? { ...base, SMS: phone, WHATSAPP: phone } : base;
+    const lists = listId ? { listIds: [listId] } : {};
+    let r = await send(key, { email, attributes: withPhone, ...lists, updateEnabled: true });
+    // numéro refusé par Brevo (déjà utilisé par un autre contact, format) : on garde au moins l'e-mail
+    if (!r.ok && withPhone !== base) {
+      console.warn('Guide : numéro refusé par Brevo, nouvel essai sans', r.status, await r.text());
+      r = await send(key, { email, attributes: base, ...lists, updateEnabled: true });
+    }
     if (!r.ok) console.error('Guide : erreur Brevo contact', r.status, await r.text());
     else console.log(`Guide : ${email} ajouté à Brevo${listId ? ` (liste ${listId})` : ' (sans liste)'}`);
   }
