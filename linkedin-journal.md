@@ -8,6 +8,12 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 
 2026-12-11 | note | — | — | Pas de post (préparation). Carrousel recommandé pour le mardi 15/12 : idée 4 (« Un appartement qui rapporte 12 % peut rapporter 24 % à votre argent »), repris dans la Story du 15/12. Lancement confirmé par Eric le 11/12 : lundi 14/12 ; les 5 posts de la semaine sont proposés le dimanche 13/12. | — | — | —
 2026-12-12 | samedi | — | — | Pas de post (samedi). Proposition des 5 posts de la semaine prévue demain, dimanche 13/12. | — | — | —
+2026-12-13 | dimanche | — | — | Pas de post. Les 5 posts du 14 au 18/12 proposés à Eric (textes complets dans le message du 13/12), thème « Le franc qui dort contre le capital qui travaille ». | — | — | —
+2026-12-14 | lundi | 1 | texte + image | « 0 %. Jeudi, la BNS a encore laissé son taux directeur à zéro. » (BNS 10/12/2026, inflation 1,4 % en novembre, épargne 0,11 % moneyland ; conviction 4 ; banque d'idées n° 2) | proposé | — | —
+2026-12-15 | mardi | 1 | carrousel PDF 11 pages | « 12 % ou 24 %. Même appartement à Tbilissi. » (conviction 7 ; banque d'idées n° 4 ; PDF envoyé le 13/12) | proposé | — | —
+2026-12-16 | mercredi | 2 | texte (vécu) | « 76 % des patrons de PME qui préparent leur succession… J'ai longtemps fait partie de ces 76 %. » (UBS / HSG 01/2026 ; banque d'idées n° 8 ; vécu à confirmer par Eric) | proposé | — | —
+2026-12-17 | jeudi | 3 | texte + image | « 72 % des acheteurs d'appartements neufs à Batumi sont étrangers. Les Européens ? 17 %. » (Galt & Taggart, Geostat ; conviction 6 ; banque d'idées n° 14) | proposé | — | —
+2026-12-18 | vendredi | 1 | texte + lien newsletter en 1er commentaire | « "Bank of Georgia ou TBC ?" On me pose souvent la question. C'est la mauvaise. » (CRD6, guide compte bancaire ; banque d'idées n° 24 ; post newsletter de la semaine) | proposé | — | —
 
 ## Banque d'idées
 

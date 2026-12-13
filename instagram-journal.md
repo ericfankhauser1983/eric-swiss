@@ -16,6 +16,8 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 2026-12-15 | Le carrousel de la semaine : 12 % ou 24 % ? (rendement sur fonds propres, comptant contre levier, risque du levier nommé) | abonnement LinkedIn | curseur « D'accord ? » (emoji 🎯) | https://www.linkedin.com/in/eric-fankhauser/ (sticker « Le carrousel complet ») ; à publier après la mise en ligne du carrousel | préparé le 11/12 | —
 2026-12-16 | Coulisses (mercredi) : « Avant d'acheter, je vérifie 4 choses » (historique de livraison, financement bancaire du chantier, emplacement, sortie) ; image 2 remplaçable par une vidéo d'Eric | messages privés | question « Et vous, que demanderiez-vous au promoteur ? » (image 3) | aucun (action : écrire « GRILLE » en message ; Eric envoie le lien de l'article « Batumi : acheter sur plan ou livré ») | préparé le 12/12 | —
 
+2026-12-17 | — | — | — | — | non préparé (13/12) : compte banni, kits suspendus (MARKETING.md section 10) ; à préparer dès la réactivation | —
+
 ## À la une (Highlights)
 
 2026-12-08 : liste et couvertures proposées à Eric (Commencer ici, Géorgie en chiffres, Coulisses, Vos questions, Entrepreneurs, Témoignages ; couvertures bleu marine, cercle et symbole dorés). Statut : proposé.
