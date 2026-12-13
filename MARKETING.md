@@ -45,6 +45,7 @@ Proposées le 07/12/2026 à partir de ce qu'Eric écrit déjà sur son blog, val
 - **Géorgie : jamais critique** (demande d'Eric du 11/12/2026), en plus de la règle « toujours positif » ci-dessous.
 - Toujours positif sur la Géorgie. Ne jamais mentionner d'impôt foncier en Géorgie. Ne pas citer de budget minimum chiffré. Jamais de rendement garanti.
 - Jamais « France Finance » : toujours « FFI ».
+- Prise de valeur et taux de crédit (demande d'Eric du 13/12/2026) : toute hausse de prix d'un bien (« +4 % par an ») est présentée comme un **exemple de calcul**, jamais comme une certitude ni comme une prévision appuyée sur une source (pas de « selon TBC Capital » à côté de l'hypothèse retenue). Le taux d'un crédit est toujours dit « taux de crédit retenu », jamais « hypothèse du simulateur ». Les repères de marché (rendement locatif brut, nombre de ventes) restent sourcés.
 - Chiffres sourcés et datés, aucun fait inventé. Ce qui relève du vécu se dit à la première personne (« dans mon expérience »).
 - Test avant publication : « Eric défendrait-il ce post en face, dans un débat, dans cinq ans ? » Sinon, on réécrit.
 
