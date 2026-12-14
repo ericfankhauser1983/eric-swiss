@@ -10,6 +10,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 ## Vidéos
 
 2026-12-12 | React du jour (à filmer le 12/12, hors calendrier) | Taux BNS à 0 %, inflation 1,4 % : votre épargne paie | « 0 %. Encore. La BNS laisse son taux à zéro, et c'est votre épargne qui paie. » | proposé | — | —
+2026-12-14 | React du jour (à filmer le 14/12, remplace T1 et R1, qui restent en réserve) | Dette française : 91,2 milliards d'euros d'intérêts en 2027 (budget 2027 adopté au Sénat le 09/12, de retour à l'Assemblée) | « 91,2 milliards d'euros. Juste pour les intérêts. » | proposé | — | —
 2026-12-14 | React | Salaires +1 %, primes +5 % (R1) | « +1 % de salaire. +5 % de primes. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | éducative | 50 000 francs qui dorment (E1) | « 50 000 francs = 55 francs par an » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | vente | Ces 50 000 francs à Tbilissi (V1) | « Les mêmes 50 000 francs, à Tbilissi » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
@@ -63,6 +64,14 @@ Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
 1. Ouvrir chaque vidéo sur un chiffre ou une affirmation nette, dite par Eric face caméra dès la première seconde (plus de phrases d'ambiance).
 2. Raccourcir : éducatives de 25 à 45 secondes, vente de 30 à 45 secondes (les vidéos de 45 à 98 secondes sont abandonnées après 4 à 9 secondes).
 3. Le React part d'un sujet de société suisse ou européen (ce qui fait la portée) et ramène vers la Géorgie dans le dernier tiers ; on suit les envois et enregistrements pour 1 000 vues, pas les vues seules.
+
+### Revue du lundi 14/12/2026 (semaine du 07 au 13/12, Windsor.ai, lecture seule)
+- TikTok (compte) : 27 278 vues du 07 au 12/12 (8 337 le 07/12, puis 2 100 à 3 900 par jour), 163 partages, 47 commentaires, 207 visites de profil, **0 clic sur le lien de la bio**. 17 vidéos publiées : 199 à 524 vues chacune, 1 abonné gagné attribué à une vidéo.
+- TikTok, meilleures durées regardées : les React « Voilà ce que j'en pense » (3 000 € : 524 vues, 20,9 s ; héritage, 12/12 : 415 vues, 20,8 s ; classe moyenne suisse : 284 vues, 20,6 s ; « De plus en plus de gens partent », 13/12 : 366 vues, 13,8 s, 6,3 % jusqu'au bout) ; « Trois ans de loyer en Suisse = un appartement à Batumi » (13/12) : 391 vues, 12 s, seul abonné gagné. Les vidéos d'ambiance restent à 4,5 à 7,8 s.
+- YouTube Shorts (vues du 07 au 13/12) : « On est riche à partir de 3 000 euros ? » 1 070 vues (46 %), « Les Suisses sont-ils vraiment riches ? » 1 004 (49 %), « Lisbonne il y a 10 ans » 799 (39 %, 2 abonnés) ; les autres 62 à 315 vues ; 4 abonnés gagnés au total.
+- Instagram : compte banni depuis le 12/12, pas de données utiles.
+- Messages « GÉORGIE » et rendez-vous : non mesurés (à demander à Eric).
+- Conséquence : rien ne change dans le calendrier (les scripts du 14/12 suivent déjà les règles : 35 à 45 s, chiffre à la première seconde, React d'opinion) ; priorité au lien de l'agenda dans la bio TikTok (0 clic depuis 30 jours).
 
 ### TikTok, analyse sur 30 jours (13/11 au 12/12/2026, lue le 12/12 à la demande d'Eric)
 - 18 510 abonnés (+490 en 30 jours) ; 2 000 à 8 000 vues par jour, avec des pics à 17 945 (15/11) et 20 948 (06/12) venus de l'ancien catalogue.

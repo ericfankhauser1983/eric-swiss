@@ -9,11 +9,15 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 2026-12-11 | note | — | — | Pas de post (préparation). Carrousel recommandé pour le mardi 15/12 : idée 4 (« Un appartement qui rapporte 12 % peut rapporter 24 % à votre argent »), repris dans la Story du 15/12. Lancement confirmé par Eric le 11/12 : lundi 14/12 ; les 5 posts de la semaine sont proposés le dimanche 13/12. | — | — | —
 2026-12-12 | samedi | — | — | Pas de post (samedi). Proposition des 5 posts de la semaine prévue demain, dimanche 13/12. | — | — | —
 2026-12-13 | dimanche | — | — | Pas de post. Les 5 posts du 14 au 18/12 proposés à Eric (textes complets dans le message du 13/12), thème « Le franc qui dort contre le capital qui travaille ». | — | — | —
-2026-12-14 | lundi | 1 | texte + image | « 0 %. Jeudi, la BNS a encore laissé son taux directeur à zéro. » (BNS 10/12/2026, inflation 1,4 % en novembre, épargne 0,11 % moneyland ; conviction 4 ; banque d'idées n° 2) | proposé | — | —
+2026-12-14 | lundi | 1 | texte + image | « 0 %. Jeudi, la BNS a encore laissé son taux directeur à zéro. » (BNS 10/12/2026, inflation 1,4 % en novembre, épargne 0,11 % moneyland ; conviction 4 ; banque d'idées n° 2) | proposé (texte final renvoyé le 14/12, 1 160 caractères, chiffres vérifiés dans le communiqué BNS du 10/12/2026 ; phrase Swiss Auto Glass à confirmer par Eric ; aucun lien, 0 hashtag ; publication à 11 h 15, heure de Tbilissi, si validé avant 11 h) | — | —
 2026-12-15 | mardi | 1 | carrousel PDF 11 pages | « 12 % ou 24 %. Même appartement à Tbilissi. » (conviction 7 ; banque d'idées n° 4 ; PDF envoyé le 13/12, corrigé le 13/12 à la demande d'Eric : « taux de crédit retenu », prise de valeur de 4 % présentée comme un exemple, sans référence à TBC Capital) | proposé | — | —
 2026-12-16 | mercredi | 2 | texte | « Seules 6 % des PME ont un Advisory Board. » (conviction 5 ; étude BDC citée dans l'article « Advisory Board PME : éclairage externe » ; banque d'idées n° 10 ; remplace le 13/12, à la demande d'Eric, le post succession « 76 % », remis en banque d'idées) | proposé | — | —
 2026-12-17 | jeudi | 3 | texte + image | « 72 % des acheteurs d'appartements neufs à Batumi sont étrangers. Les Européens ? 17 %. » (Galt & Taggart, Geostat ; conviction 6 ; banque d'idées n° 14) | proposé | — | —
 2026-12-18 | vendredi | 1 | texte + lien newsletter en 1er commentaire | « "Bank of Georgia ou TBC ?" On me pose souvent la question. C'est la mauvaise. » (CRD6, guide compte bancaire ; banque d'idées n° 24 ; post newsletter de la semaine) | proposé | — | —
+
+## Revues du lundi
+
+- 14/12/2026 : aucun post publié avant le lancement (premier post ce jour) : pas de statistiques LinkedIn. Lecture du profil impossible (exécution dans le cloud, sans navigateur). Premiers chiffres à J+3 (jeudi 17/12) et dans la revue du 21/12.
 
 ## Banque d'idées
 
