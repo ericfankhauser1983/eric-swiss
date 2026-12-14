@@ -71,6 +71,6 @@ Wenn Sie sehen möchten, was ein Blick von aussen in Zahlen bewirkt, lesen Sie [
 
 Behalten Sie Ihren Verwaltungsrat: Das Gesetz braucht ihn, und Ihr Unternehmen auch. Aber verlangen Sie nicht von ihm, was er nicht ist. Um besser zu entscheiden, umgeben Sie sich mit Menschen, die frei sind, Ihnen zu widersprechen.
 
-Ist Ihr KMU bereit für diesen Schritt? Entdecken Sie [The Advisory Board](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.
+Ist Ihr KMU bereit für diesen Schritt? Entdecken Sie The Advisory Board, unser Gremium [externer Berater für KMU](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.
 
 *Dieser Artikel bietet allgemeine Informationen und ersetzt keine Rechtsberatung.*

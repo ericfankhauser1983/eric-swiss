@@ -10,8 +10,8 @@ source: "https://www.francefinance.ae/articles-blog/batumi-acheter-sur-plan-ou-a
 faq:
   - q: "Is it better to buy off-plan or a completed apartment in Batumi?"
     a: "It depends on your goal. Off-plan suits someone who wants to grow capital and can wait two to three years without income; a completed apartment suits someone who wants rental income from the first month."
-  - q: "How do off-plan payment plans work in Batumi?"
-    a: "You buy at the launch price and pay in instalments during construction. Developers often offer 20% on reservation and the balance over 30 to 40 months, or 30% upfront and monthly payments until completion."
+  - q: "Is it safe to buy off-plan property in Batumi?"
+    a: "Yes, when you choose the developer carefully. I check its delivery track record, whether a bank such as TBC or Bank of Georgia finances the construction, and the location, which determines letting and resale."
   - q: "Can a foreigner buy property in Batumi?"
     a: "Yes. In Georgia, a foreigner can buy freehold, even remotely. Foreigners account for 72% of purchases in new projects in Batumi."
   - q: "How is rental income taxed in Georgia?"
@@ -57,9 +57,9 @@ The trade-off is clear: you pay today's price. Construction-phase growth has alr
 
 This choice suits someone who wants income, is preparing for retirement or wants to test the market without waiting.
 
-## My checklist for the developer and the location
+## Is it safe to buy off-plan property in Batumi? My checklist
 
-Off-plan or completed, two decisions matter more than the format: the developer and the location. Here is what I check.
+Yes, buying off-plan in Batumi is safe when you choose the developer carefully, and the best projects are financed by Georgian banks. Off-plan or completed, two decisions matter more than the format: the developer and the location. Here is what I check.
 
 1. **Delivery track record.** How many projects completed, and how late? I want to see finished, occupied buildings, not scale models.
 2. **Construction financing.** A project financed by a bank such as TBC or Bank of Georgia has passed an external review. That is one more safeguard.

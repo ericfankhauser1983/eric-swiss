@@ -1,6 +1,6 @@
 ---
 title: "Costituire una società in Georgia: forme giuridiche, fiscalità e procedure per l’imprenditore straniero"
-seoTitle: "Costituire una società in Georgia: tappe, tempi e costi"
+seoTitle: "Aprire un'azienda in Georgia: tappe, tempi e costi"
 short: "Costituire una società in Georgia"
 description: "Costituire una società in Georgia dalla Svizzera o dall’Italia: LLC con modello estone, regime all’1%, costituzione in un giorno, conto bancario e sostanza."
 translationKey: pilier-societe

@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import CtaBand from '../components/CtaBand.astro';
 import GuideOffer from '../components/GuideOffer.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { SITE, PILLAR_BASE, absolute, path, type Lang } from '../config/site';
 import { t } from '../i18n/ui';
 import { md } from '../lib/content';
@@ -50,6 +51,7 @@ if (entry.data.faq.length) schema.push({ '@type': 'FAQPage', mainEntity: entry.d
         </aside>
         <div class="prose">
           <Content />
+          <NewsletterSignup lang={lang} boxed />
           {entry.data.faq.length > 0 && (
             <section id="faq" class="faq">
               <h2>{L.faq}</h2>

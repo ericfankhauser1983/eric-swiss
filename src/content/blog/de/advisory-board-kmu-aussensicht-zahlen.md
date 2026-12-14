@@ -59,4 +59,4 @@ Das ist das Modell, das wir mit Patrick Grobéty seit Januar 2025 bei The Adviso
 
 Ein Rugbyspiel gewinnt man nicht allein, und ein KMU lässt man auch nicht allein wachsen. Ein Unternehmer braucht nicht mehr Meinungen. Er braucht einige kompetente, regelmässige und ehrliche Blicke von aussen. Die Zahlen zeigen, dass es sich auszahlt. Das Schwierigste ist, anzufangen.
 
-Ist Ihr Unternehmen bereit für ein Advisory Board? Entdecken Sie [The Advisory Board](/de/advisory-board/), meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/), oder [tauschen wir uns aus](/de/termin/).
+Ist Ihr Unternehmen bereit für ein Advisory Board? Entdecken Sie The Advisory Board, unser Gremium [externer Berater für KMU](/de/advisory-board/), meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/), oder [tauschen wir uns aus](/de/termin/).

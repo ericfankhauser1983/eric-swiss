@@ -1,6 +1,6 @@
 ---
 title: "The Gulf no longer just holidays in Georgia: what Emirati and Saudi investors change for anyone looking to invest in Georgia"
-seoTitle: "Invest in Georgia: Why Gulf Buyers Are Moving In"
+seoTitle: "Gulf Investors in Georgia: Why They Are Buying Now"
 description: "Invest in Georgia: Gulf buyers are moving from holidays to investment. Eagle Hills, prices 2.5 to 3 times below Dubai, 9% yields. Here is my take on it."
 date: 2026-12-13
 translationKey: investisseurs-golfe-georgie

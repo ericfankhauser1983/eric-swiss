@@ -18,6 +18,7 @@
 ## Checklist SEO obligatoire avant chaque commit d'article (FR, EN, DE, IT)
 
 1. `seoTitle` présent, **60 caractères au plus**, mot-clé principal au début.
+   Requêtes réservées aux pages piliers (règle SEO du 14/12/2026) : un `seoTitle` d'article ne commence jamais par « Investir en Géorgie », « Invest in Georgia », « In Georgien investieren / Investieren in Georgien », « Investire in Georgia », ni par « Créer une société en Géorgie » et ses équivalents. Ces requêtes appartiennent aux pages piliers et aux guides ; l'article les cite dans le texte avec un lien vers la page pilier.
 2. `description` de **140 à 160 caractères**.
 3. `faq` de 3 à 4 questions, réponses tirées de l'article.
 4. Premier paragraphe : réponse directe en 2 ou 3 phrases.

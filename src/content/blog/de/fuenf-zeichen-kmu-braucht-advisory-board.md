@@ -68,4 +68,4 @@ Wenn Sie sich in zwei oder mehr dieser Zeichen wiedererkennen, schlage ich Ihnen
 
 Das ist der Ansatz von The Advisory Board, das ich mit Patrick Grobéty für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz führe: eine jährliche Diagnose, dann vier Strategiesitzungen pro Jahr mit einem Panel, das auf Ihr Unternehmen zugeschnitten ist. Wir arbeiten mit höchstens sieben Unternehmen, eines pro Branche.
 
-Haben Sie sich in diesen Zeichen wiedererkannt? Entdecken Sie [The Advisory Board](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.
+Haben Sie sich in diesen Zeichen wiedererkannt? Entdecken Sie The Advisory Board, unser Gremium [externer Berater für KMU](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.

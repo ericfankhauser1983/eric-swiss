@@ -1,12 +1,13 @@
 ---
 /**
- * Inscription à la newsletter (pied de page de toutes les pages).
+ * Inscription à la newsletter (pied de page de toutes les pages, et encadré `boxed`
+ * après le corps des articles et des guides : analyse SEO du 14/12/2026, recommandation 35).
  * Netlify Forms, formulaire « newsletter » → la fonction submission-created ajoute le contact
  * à la liste Brevo de la langue (FR : BREVO_LIST_ID ; autres langues : BREVO_LIST_ID_EN/_DE/_IT ou BREVO_LIST_ID_INTL).
  */
 import { path, type Lang } from '../config/site';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; boxed?: boolean }
+const { lang, boxed = false } = Astro.props;
 const T = {
   fr: { title: 'La lettre du mardi', text: 'Chaque semaine, l’essentiel de l’investissement en Géorgie, en 3 minutes de lecture.', ph: 'Votre e-mail', btn: 'Je m’inscris', ok: 'Merci ! Vous êtes inscrit.', err: 'Adresse e-mail invalide.', fail: 'L’envoi a échoué, réessayez.', legal: 'Désinscription en un clic.', privacy: 'Confidentialité' },
   en: { title: 'The Tuesday letter', text: 'Every week, the essentials of investing in Georgia, in a 3-minute read.', ph: 'Your e-mail', btn: 'Subscribe', ok: 'Thank you! You are subscribed.', err: 'Invalid e-mail address.', fail: 'Sending failed, please try again.', legal: 'Unsubscribe in one click.', privacy: 'Privacy' },
@@ -14,7 +15,7 @@ const T = {
   de: { title: 'Der Dienstagsbrief', text: 'Jede Woche das Wichtigste zum Investieren in Georgien, in 3 Minuten gelesen.', ph: 'Ihre E-Mail', btn: 'Anmelden', ok: 'Danke! Sie sind angemeldet.', err: 'Ungültige E-Mail-Adresse.', fail: 'Senden fehlgeschlagen, bitte erneut versuchen.', legal: 'Abmeldung mit einem Klick.', privacy: 'Datenschutz' },
 }[lang];
 ---
-<div class="nl" data-nl>
+<div class:list={["nl", { "nl--boxed": boxed }]} data-nl>
   <div class="nl__txt">
     <p class="nl__t">{T.title}</p>
     <p class="nl__p">{T.text}</p>
@@ -35,6 +36,8 @@ const T = {
 
 <script define:vars={{ T }}>
   document.querySelectorAll('[data-nl-form]').forEach((form) => {
+    if (form.dataset.nlBound) return; // plusieurs encadrés sur la page : un seul écouteur par formulaire
+    form.dataset.nlBound = '1';
     const msg = form.querySelector('[data-nl-msg]');
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -62,5 +65,9 @@ const T = {
   .nl__msg { margin: 10px 0 0; color: var(--gold-light); font-size: 0.92rem; }
   .nl__s { margin: 10px 0 0; font-size: 0.75rem; color: var(--muted-light); }
   .nl__s a { color: inherit; }
-  @media (max-width: 760px) { .nl { grid-template-columns: 1fr; } .nl__row { flex-direction: column; } }
+  .nl--boxed { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); background: var(--navy); border: 0; border-radius: var(--radius); padding: clamp(24px, 4vw, 40px); margin: clamp(32px, 5vw, 56px) 0 0; }
+  .nl--boxed > * { min-width: 0; }
+  .nl--boxed form { margin: 0; }
+  .nl--boxed .nl__row button { flex: none; }
+  @media (max-width: 760px) { .nl, .nl--boxed { grid-template-columns: minmax(0, 1fr); } .nl__row { flex-direction: column; } .nl__row input { flex: none; width: 100%; } }
 </style>

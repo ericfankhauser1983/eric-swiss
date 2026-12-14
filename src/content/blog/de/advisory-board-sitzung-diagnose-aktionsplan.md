@@ -72,4 +72,4 @@ Diese Wirkungen decken sich mit den Ergebnissen der BDC-Studie, die ich in [dies
 
 The Advisory Board richtet sich an KMU mit Sitz in der Schweiz und mindestens CHF 500'000 Jahresumsatz. Die Begleitung umfasst eine jährliche Diagnose und vier Sitzungen pro Jahr, für CHF 2'500 pro Monat bei einer Verpflichtung von zwölf Monaten. Wir arbeiten mit höchstens sieben Unternehmen, eines pro Branche, um Vertrauen und Exklusivität zu garantieren.
 
-Möchten Sie eine Sitzung von innen erleben? Entdecken Sie [The Advisory Board](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.
+Möchten Sie eine Sitzung von innen erleben? Entdecken Sie The Advisory Board, unser Gremium [externer Berater für KMU](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.

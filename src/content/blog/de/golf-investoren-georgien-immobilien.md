@@ -1,6 +1,6 @@
 ---
 title: "Der Golf kommt nicht mehr nur für die Ferien nach Georgien: Was Investoren aus den Emiraten und Saudi-Arabien für alle ändern, die in Georgien investieren wollen"
-seoTitle: "In Georgien investieren: Warum der Golf jetzt kauft"
+seoTitle: "Golf-Investoren in Georgien: Warum sie jetzt kaufen"
 description: "In Georgien investieren: Käufer vom Golf wechseln von Ferien zu Investitionen. Eagle Hills, Preise 2,5- bis 3-mal unter Dubai, 9 % Rendite. Meine Einschätzung."
 date: 2026-12-13
 translationKey: investisseurs-golfe-georgie

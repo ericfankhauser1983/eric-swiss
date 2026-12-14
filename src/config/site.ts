@@ -62,7 +62,9 @@ export const PHOTOS = {
  */
 export const SOCIAL = {
   linkedin: 'https://www.linkedin.com/in/eric-fankhauser/',
-  instagram: 'https://www.instagram.com/eric_fankh/',
+  // Compte banni : lien retiré le 14/12/2026 (analyse SEO, recommandation 39). Remettre
+  // 'https://www.instagram.com/eric_fankh/' quand Eric confirme la réactivation.
+  instagram: '',
   tiktok: 'https://www.tiktok.com/@eric.invest.immo',
   youtube: 'https://www.youtube.com/@ericfankh',
 };

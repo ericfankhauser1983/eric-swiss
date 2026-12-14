@@ -1,6 +1,6 @@
 ---
 title: "Le Golfe ne vient plus seulement en vacances en Géorgie : ce que l'arrivée des investisseurs émiratis et saoudiens change pour investir en Géorgie"
-seoTitle: "Investir en Géorgie : pourquoi le Golfe passe à l'achat"
+seoTitle: "Investisseurs du Golfe en Géorgie : pourquoi ils achètent"
 description: "Investir en Géorgie : les acheteurs du Golfe passent des vacances à l’investissement. Eagle Hills, prix 2,5 à 3 fois sous Dubaï, 9 % de rendement."
 date: 2026-12-13
 translationKey: investisseurs-golfe-georgie
