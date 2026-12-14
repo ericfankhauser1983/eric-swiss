@@ -16,7 +16,7 @@ faq:
     a: "C'est le seul pays du Caucase du Sud qui a une façade sur la mer Noire. Le rail géorgien a transporté 12,4 millions de tonnes de janvier à octobre 2026, son plus haut niveau depuis 12 ans, et les ports ont battu leur record sur dix ans."
   - q: "Qu'est-ce que cela change pour un entrepreneur qui s'implante en Géorgie ?"
     a: "Plus de flux signifie plus de besoins en entrepôts, transport, services et bureaux. Pour une PME suisse qui vise le Caucase et l'Asie centrale, Tbilissi devient une base régionale logique."
-draft: true
+draft: false
 ---
 
 **Le 1er décembre, à la Maison-Blanche, Donald Trump et Ilham Aliyev ont signé une charte de partenariat stratégique global entre les États-Unis et l'Azerbaïdjan. Avec ce texte, le corridor médian, la route qui relie l'Asie centrale à l'Europe par la Caspienne et le Caucase, devient une priorité américaine. Pour la Géorgie, seul pays du Caucase du Sud ouvert sur la mer Noire, c'est une excellente nouvelle : ses chemins de fer et ses ports, qui battent déjà leurs records, sont le débouché naturel de cette route.**

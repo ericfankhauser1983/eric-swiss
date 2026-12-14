@@ -16,7 +16,7 @@ faq:
     a: "It is the only South Caucasus country with a Black Sea coastline. Georgian Railways carried 12.4 million tonnes from January to October 2026, its highest level in 12 years, and the ports set a ten-year record."
   - q: "What does this mean for an entrepreneur setting up in Georgia?"
     a: "More cargo means more demand for warehousing, transport, services and offices. For a Swiss or European SME targeting the Caucasus and Central Asia, Tbilisi becomes a logical regional base."
-draft: true
+draft: false
 ---
 
 **On 1 December, at the White House, Donald Trump and Ilham Aliyev signed a Comprehensive Strategic Partnership Charter between the United States and Azerbaijan. With it, the Middle Corridor, the trade route linking Central Asia to Europe across the Caspian and the Caucasus, becomes an American priority. For Georgia, the only South Caucasus country with a Black Sea coast, this is excellent news: its railways and ports, already breaking records, are the natural outlet of that route.**

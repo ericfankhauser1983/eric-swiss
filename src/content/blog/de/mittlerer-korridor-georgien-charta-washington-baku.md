@@ -16,7 +16,7 @@ faq:
     a: "Georgien ist das einzige Land des Südkaukasus mit Zugang zum Schwarzen Meer. Die georgische Bahn beförderte von Januar bis Oktober 2026 12,4 Millionen Tonnen, so viel wie seit 12 Jahren nicht mehr, und die Häfen erzielten einen Zehnjahresrekord."
   - q: "Was bedeutet das für Unternehmer, die sich in Georgien niederlassen?"
     a: "Mehr Warenströme bedeuten mehr Bedarf an Lagern, Transport, Dienstleistungen und Büros. Für ein Schweizer KMU mit Blick auf Kaukasus und Zentralasien wird Tiflis zur logischen regionalen Basis."
-draft: true
+draft: false
 ---
 
 **Am 1. Dezember haben Donald Trump und Ilham Alijew im Weissen Haus eine Charta für eine umfassende strategische Partnerschaft zwischen den USA und Aserbaidschan unterzeichnet. Damit wird der Mittlere Korridor, die Handelsroute von Zentralasien über das Kaspische Meer und den Kaukasus nach Europa, zu einer amerikanischen Priorität. Für Georgien, das einzige Land des Südkaukasus am Schwarzen Meer, ist das eine sehr gute Nachricht: Seine Bahn und seine Häfen, die bereits Rekorde melden, sind der natürliche Ausgang dieser Route.**

@@ -16,7 +16,7 @@ faq:
     a: "È l'unico Paese del Caucaso meridionale affacciato sul Mar Nero. Le ferrovie georgiane hanno trasportato 12,4 milioni di tonnellate da gennaio a ottobre 2026, il livello più alto in 12 anni, e i porti hanno battuto il record decennale."
   - q: "Che cosa cambia per un imprenditore che si stabilisce in Georgia?"
     a: "Più merci significano più domanda di magazzini, trasporti, servizi e uffici. Per una PMI svizzera che guarda al Caucaso e all'Asia centrale, Tbilisi diventa una base regionale logica."
-draft: true
+draft: false
 ---
 
 **Il 1° dicembre, alla Casa Bianca, Donald Trump e Ilham Aliyev hanno firmato una carta di partenariato strategico globale tra Stati Uniti e Azerbaigian. Con questo testo il Corridoio di Mezzo, la rotta che collega l'Asia centrale all'Europa attraverso il Caspio e il Caucaso, diventa una priorità americana. Per la Georgia, unico Paese del Caucaso meridionale affacciato sul Mar Nero, è un'ottima notizia: la sua ferrovia e i suoi porti, che già battono record, sono lo sbocco naturale di questa rotta.**
