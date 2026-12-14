@@ -194,3 +194,55 @@ Données Search Console disponibles jusqu'au 05/12/2026. Semaine analysée : 29/
 - Idées de contenus SEO transmises à la routine blog : section « Idées SEO à proposer » dans BLOG.md, et consigne ajoutée à la tâche planifiée « Sujets blog eric.swiss » (demande d'Eric).
 - 07/12, demande d'Eric : article de fond « corridor médian » (FR/EN/DE) réécrit en version positive (titre, introduction sans les tensions avec Bruxelles ni la suspension des visas, sections « Une route que tout le monde finance » et « Une marge de croissance considérable », Anaklia présenté sans scepticisme). Les faits et sources sont conservés.
 - 07/12, demande d'Eric : à partir de l'analyse du 14/12, les idées de contenus SEO sont ajoutées directement à la section « Idées SEO à proposer » de BLOG.md, sans attendre sa validation (consigne de la tâche planifiée mise à jour).
+
+---
+
+## Analyse du 14/12/2026
+
+Données Search Console disponibles jusqu'au 12/12/2026. Semaine analysée : 06–12/12 (comparée au 29/11–05/12). Période « 28 j » : 16/11–12/12 (27 jours, limite de l'abonnement Windsor.ai). Vérification du site en ligne et PageSpeed impossibles cette semaine encore (accès web non autorisé pendant la tâche planifiée) : audit fait sur le build local (227 pages, build sans erreur, seo-check conforme).
+
+### Chiffres clés
+
+| Période | Clics | Impressions | CTR | Position moy. |
+|---|---|---|---|---|
+| 7 j (06–12/12) | 7 | 584 | 1,2 % | 12,0 |
+| 7 j précédents (29/11–05/12) | 10 | 756 | 1,3 % | 13,7 |
+| 28 j (16/11–12/12) | 41 | 1 959 | 2,1 % | 12,1 |
+
+- Impressions -23 % sur la semaine (pic du 01/12 à 137 par jour, retombé à 60–100). Une partie de la baisse vient de sujets d'actualité qui s'éteignent (« imf georgia » 10 → 0, Löhne DE 92 → 55). Position moyenne en progrès (13,7 → 12,0).
+- Progressions : guide EN compte bancaire position 29,1 → 15,1 (65 impr., 1 clic) ; guide FR créer une société 5 → 18 impr., position 15 → 7,4 ; page pilier FR immobilier position 21,3 → 7,8 ; « georgia brokerage account for non-residents » 51 → 11.
+- Pays (7 j) : Suisse 1 clic / 123 impr. ; France 1 / 94 ; États-Unis 1 / 79 ; Allemagne 1 / 60 ; Géorgie 0 / 41 ; Italie 0 / 39 ; Royaume-Uni 0 / 19 ; Autriche 2 / 14 ; Belgique 0 / 2.
+- Appareils (7 j) : mobile 3 clics / 313 impr. ; desktop 4 / 264 ; tablette 0 / 7.
+- Langues (7 j, somme par page) : EN 4 clics / 239 impr. ; DE 1 / 176 ; FR 2 / 136 ; IT 0 / 45 ; racine 0 / 14.
+- Marque : requêtes avec le nom (Fankhauser, Frankhauser, Frankauser, Erik, Erich) environ 42 impressions sur 584 (7 %, contre 3,6 % la semaine précédente) ; « eric fankhauser » 104 impr. sur 28 j, position 5,0.
+- Moteurs IA (AI Overviews / AI Mode, 28 j) : environ 296 impressions et 8 clics, surtout CRD6 FR, chiffres clés FR, accueil FR, racine, Löhne DE, about EN.
+- Sitemap : https://eric.swiss/sitemap.xml, 205 URL soumises, 0 erreur, 0 avertissement, téléchargé par Google le 13/12 (209 URL dans le sitemap construit). Audit du build : aucune page indexable hors sitemap, aucun lien interne cassé, un seul H1 partout, canonical/hreflang/x-default/OG présents.
+
+### Top requêtes (28 j)
+
+| Requête | Clics | Impr. | Position |
+|---|---|---|---|
+| eric fankhauser | 5 | 104 | 5,0 |
+| investir en géorgie / georgie | 3 | 32 | 11,5–14 |
+| ubs lohnumfrage 2027 | 0 | 23 | 9,1 |
+| teuerung schweiz 2027 (et variantes) | 0 | 23 | 11–12 |
+| eric / erik / erich (f)rankhauser | 0 | 25 | 4,4–7,5 |
+| externer berater kmu | 0 | 13 | 37,7 |
+| advisory board | 0 | 12 | 25,8 |
+| crd6 | 0 | 11 | 8,4 |
+| investieren in georgien | 0 | 10 | 17,5 |
+| is batumi a good place to invest | 0 | 10 | 10,1 |
+| imf georgia | 0 | 10 | 5,2 |
+| bank of georgia open account (et variantes) | 0 | 15 | 9–30 |
+
+### Recommandations
+
+33. [proposé] Cannibalisation : l'article « investisseurs du Golfe » (13/12) a un seoTitle qui commence par « Investir en Géorgie : » / « Invest in Georgia: » / « In Georgien investieren: » / « Investire in Georgia: », la requête réservée aux pages piliers immobilier (recommandation 15). Le recentrer sur « Investisseurs du Golfe en Géorgie : … » dans les 4 langues, et ajouter à la checklist de BLOG.md qu'aucun article ne commence son seoTitle par la requête des pages piliers. Effort faible.
+34. [proposé] « investieren in georgien » (10 impr., pos. 17,5) partagé entre la page pilier DE (pos. 11) et la page guide PDF DE (pos. 25) : title de la page pilier commençant par la requête (« Investieren in Georgien: Immobilien in Batumi und Tiflis »), lien avec cette ancre depuis la page guide PDF ; même traitement EN (« Invest in Georgia: real estate in Batumi and Tbilisi ») et IT (« Investire in Georgia: immobili a Batumi e Tbilisi »), comme fait en FR le 06/12. Effort faible.
+35. [proposé] Newsletter : le formulaire « La lettre du mardi » n'apparaît que dans le pied de page. Ajouter un encadré d'abonnement juste après le corps de chaque article et de chaque guide (4 langues), en priorité sur les pages qui reçoivent du trafic hors cible (Löhne DE 55 impr., budget/FMI EN). Effort moyen.
+36. [proposé] Batumi EN : seoTitle du guide « Is Batumi a Good Place to Invest? Batumi vs Tbilisi » (10 impr., pos. 10) ; article « off-plan or completed » : H2 et question FAQ « Is it safe to buy off-plan property in Batumi? » (pos. 9), réponse positive (garanties, vérifications du promoteur). Effort faible.
+37. [proposé] Italien : seoTitle du guide création de société « Aprire un'azienda in Georgia: tappe, tempi e costi » (« aprire un azienda in georgia », pos. 21) ; H2 « Investire a Batumi » sur la page pilier IT (« investire a batumi » pos. 9, « investimenti immobiliari tbilisi » pos. 14). Effort faible.
+38. [proposé] « externer berater kmu » bloquée en position 37,7 malgré la recommandation 9 : liens avec l'ancre « externer Berater für KMU » vers /de/advisory-board/ depuis les articles DE Advisory Board (l'article « Advisory Board oder Verwaltungsrat » est en position 10,7 sur « advisory board »). Effort faible.
+39. [proposé] Schéma Person (sameAs) et liens du site vers Instagram @eric_fankh : le compte est banni (MARKETING.md, 12/12). Retirer le lien Instagram tant qu'il n'est pas réactivé (lien mort pour Google et les moteurs IA). Effort faible.
+- Rappel : 24 (connecteurs Windsor.ai PageSpeed et Bing Webmaster) toujours en attente d'Eric.
+- Idées de contenus SEO ajoutées le 14/12 à la section « Idées SEO à proposer » de BLOG.md (compte-titres pour non-résident, externer Berater oder Advisory Board, Batumi ou Antalya).
