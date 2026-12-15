@@ -16,7 +16,7 @@ faq:
     a: "Yes. A foreigner can buy an apartment in Georgia in their own name, without residency. Rental income is taxed at 5% in Georgia, and capital gains are exempt after two years of ownership."
   - q: "How is a property in Georgia treated in my Swiss tax return?"
     a: "As a rule, Switzerland exempts income and wealth from real estate located abroad but takes them into account to set your tax rate. You therefore need to declare it. Your tax adviser will confirm your case."
-draft: true
+draft: false
 ---
 
 **Investing abroad from Switzerland is becoming a matter of method, not opportunism.** On 29 November, Swiss voters rejected the VAT increase that was meant to fund the 13th state pension payment and turned down the Centre party's initiative on taxing married couples. Add individual taxation, approved in March, and the end of imputed rental value on 1 January 2029, and the way Swiss households are taxed on their wealth is changing in depth. My advice: use these transition years to put part of your savings into an asset that produces income. Georgia ticks a lot of boxes.

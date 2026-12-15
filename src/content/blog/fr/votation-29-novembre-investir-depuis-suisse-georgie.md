@@ -16,7 +16,7 @@ faq:
     a: "Oui. Un étranger peut acheter un appartement en son nom en Géorgie, sans résidence. Les revenus locatifs sont imposés à 5 % en Géorgie, et la plus-value est exonérée après deux ans de détention."
   - q: "Comment un bien en Géorgie est-il traité dans ma déclaration suisse ?"
     a: "En règle générale, la Suisse exonère le revenu et la fortune d'un immeuble situé à l'étranger, mais les prend en compte pour déterminer votre taux d'imposition. Il faut donc le déclarer. Votre fiduciaire vérifiera votre cas."
-draft: true
+draft: false
 ---
 
 **Investir à l'étranger depuis la Suisse devient une question de méthode, pas d'opportunisme.** Le 29 novembre, la Suisse a refusé le relèvement de la TVA prévu pour financer la 13e rente AVS et rejeté l'initiative du Centre sur l'imposition des couples. Avec l'imposition individuelle votée en mars et la fin de la valeur locative au 1er janvier 2029, la fiscalité du patrimoine des ménages suisses change en profondeur. Mon conseil : profiter de ces années de transition pour placer une partie de son épargne dans un actif qui produit un revenu, et la Géorgie coche beaucoup de cases.

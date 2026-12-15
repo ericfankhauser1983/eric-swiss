@@ -16,7 +16,7 @@ faq:
     a: "Ja. Ausländer können in Georgien eine Wohnung auf ihren eigenen Namen kaufen, ohne Aufenthaltsbewilligung. Mieteinnahmen werden in Georgien mit 5 % besteuert, und der Gewinn ist nach zwei Jahren Haltedauer steuerfrei."
   - q: "Wie wird eine Wohnung in Georgien in der Schweizer Steuererklärung behandelt?"
     a: "In der Regel nimmt die Schweiz Einkommen und Vermögen aus Liegenschaften im Ausland von der Besteuerung aus, berücksichtigt sie aber für den Steuersatz. Sie müssen die Wohnung also deklarieren. Ihr Treuhänder prüft Ihren Fall."
-draft: true
+draft: false
 ---
 
 **Im Ausland investieren aus der Schweiz wird zu einer Frage der Methode, nicht der Gelegenheit.** Am 29. November hat die Schweiz die Mehrwertsteuererhöhung zur Finanzierung der 13. AHV-Rente abgelehnt und die Initiative der Mitte zur Besteuerung von Ehepaaren verworfen. Zusammen mit der im März angenommenen Individualbesteuerung und dem Wegfall des Eigenmietwerts per 1. Januar 2029 verändert sich die Besteuerung des Vermögens von Schweizer Haushalten grundlegend. Mein Rat: Nutzen Sie diese Übergangsjahre, um einen Teil Ihrer Ersparnisse in einen Wert zu investieren, der Ertrag bringt. Georgien erfüllt dafür viele Kriterien.

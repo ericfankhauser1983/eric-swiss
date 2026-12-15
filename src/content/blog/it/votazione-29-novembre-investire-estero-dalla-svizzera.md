@@ -16,7 +16,7 @@ faq:
     a: "Sì. Uno straniero può acquistare un appartamento in Georgia a proprio nome, senza residenza. I redditi da affitto sono tassati al 5% in Georgia e la plusvalenza è esente dopo due anni di possesso."
   - q: "Come viene trattato un immobile in Georgia nella dichiarazione svizzera?"
     a: "Di regola la Svizzera esenta il reddito e la sostanza di un immobile situato all'estero, ma li considera per determinare l'aliquota. L'immobile va quindi dichiarato. Il vostro fiduciario verificherà il vostro caso."
-draft: true
+draft: false
 ---
 
 **Investire all'estero dalla Svizzera diventa una questione di metodo, non di opportunismo.** Il 29 novembre la Svizzera ha respinto l'aumento dell'IVA previsto per finanziare la 13a rendita AVS e ha bocciato l'iniziativa del Centro sull'imposizione delle coppie. Insieme all'imposizione individuale approvata a marzo e alla fine del valore locativo dal 1° gennaio 2029, la tassazione del patrimonio delle famiglie svizzere cambia in profondità. Il mio consiglio: sfruttare questi anni di transizione per collocare una parte dei propri risparmi in un bene che produce reddito. La Georgia soddisfa molti criteri.
