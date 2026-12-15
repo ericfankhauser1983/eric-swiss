@@ -18,6 +18,7 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 
 2026-12-17 | — | — | — | — | non préparé (13/12) : compte banni, kits suspendus (MARKETING.md section 10) ; à préparer dès la réactivation | —
 2026-12-18 | — | — | — | — | non préparé (14/12) : compte toujours banni (aucune réactivation signalée par Eric), kits suspendus ; la Story du 14/12 (« 50 000 francs qui dorment ») reste en attente | —
+2026-12-19 | — | — | — | — | non préparé (15/12) : compte toujours banni (aucune réactivation signalée par Eric ; Windsor.ai ne peut plus lire le compte), kits suspendus ; la Story du 15/12 (« 12 % ou 24 % ? ») reste en attente | —
 
 ## À la une (Highlights)
 

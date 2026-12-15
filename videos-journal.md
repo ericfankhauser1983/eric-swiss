@@ -11,6 +11,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 
 2026-12-12 | React du jour (à filmer le 12/12, hors calendrier) | Taux BNS à 0 %, inflation 1,4 % : votre épargne paie | « 0 %. Encore. La BNS laisse son taux à zéro, et c'est votre épargne qui paie. » | proposé | — | —
 2026-12-14 | React du jour (à filmer le 14/12, remplace T1 et R1, qui restent en réserve) | Dette française : 91,2 milliards d'euros d'intérêts en 2027 (budget 2027 adopté au Sénat le 09/12, de retour à l'Assemblée) | « 91,2 milliards d'euros. Juste pour les intérêts. » | proposé | — | —
+2026-12-15 | React du jour (à filmer le 15/12, remplace R2, qui reste en réserve) | Dette : 52 000 € par habitant, deux 49.3 le 14/12 | « 52 000 euros. C'est votre part de la dette de la France. » | proposé (script dans videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | React | Salaires +1 %, primes +5 % (R1) | « +1 % de salaire. +5 % de primes. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | éducative | 50 000 francs qui dorment (E1) | « 50 000 francs = 55 francs par an » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | vente | Ces 50 000 francs à Tbilissi (V1) | « Les mêmes 50 000 francs, à Tbilissi » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
@@ -20,7 +21,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-16 | React | Succession PME : 76 % reposent sur le patron (R3) | « 76 % des patrons de PME qui veulent transmettre disent que tout repose sur eux » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-16 | éducative | Sur plan ou livré : 4 vérifications (E3) | « Sur plan ou livré ? Mauvaise question. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-16 | vente | Je refuse la majorité des projets (V3) | « Je dis non à la plupart des projets » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
-2026-12-17 | React | +7,4 % contre −0,1 % (R4) | « +7,4 % / −0,1 % » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-17 | React | +7,4 % contre −0,2 % (R4) | « +7,4 % / −0,2 % » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-17 | éducative | 72 % d'acheteurs étrangers à Batumi (E4) | « 72 % étrangers. Européens : 17 %. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-17 | vente | Compte bancaire : la vraie erreur (V4) | « Bank of Georgia ou TBC ? Mauvaise question. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-18 | React | Primes maladie 412 francs (R5) | « 412 CHF par mois. Par personne. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
@@ -72,6 +73,14 @@ Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
 - Instagram : compte banni depuis le 12/12, pas de données utiles.
 - Messages « GÉORGIE » et rendez-vous : non mesurés (à demander à Eric).
 - Conséquence : rien ne change dans le calendrier (les scripts du 14/12 suivent déjà les règles : 35 à 45 s, chiffre à la première seconde, React d'opinion) ; priorité au lien de l'agenda dans la bio TikTok (0 clic depuis 30 jours).
+
+### Relevé du 15/12/2026 (TikTok, Windsor.ai, lecture seule ; vidéos du 14/12 encore avant J+3)
+- Trois vidéos publiées le 14/12, hors scripts du calendrier d'après leurs légendes : « personne ne te dit à combien louer ton appartement » (47 s) : 651 vues, 5 partages, 5 favoris ; « Ta maison, tu l'as payée. Mais est-elle encore vraiment à toi ? » (React, 93 s) : 293 vues, **28 partages** (environ 96 pour 1 000 vues), 14,9 s regardées, 2,5 % jusqu'au bout ; « 3 000 euros par mois… » (33 s) : 247 vues.
+- Constat à confirmer à J+3 : la propriété et la liberté du propriétaire font partager (même sujet que les Shorts et Reels de novembre à environ 100 000 vues). Proposition : en refaire une version de 45 s au plus.
+- Compte : 13 052 vues le 13/12 (l'ancien catalogue ressort), 75 visites de profil, 0 clic sur le lien de la bio du 12 au 13/12.
+- Instagram : lecture impossible, jeton d'accès refusé (compte banni).
+- Chiffres corrigés dans les scripts : inflation 2,8 % et énergie +18,6 % (Insee définitif, 11/12), PIB français T3 −0,2 % (révisé le 27/11) ; E2 : prise de valeur de 4 % présentée comme un exemple, sans TBC Capital (règle du 13/12).
+- À suivre : BCE attendue le jeudi 17/12 ; dette publique du T3 publiée par l'Insee le vendredi 18/12 à 8 h 45 (React du vendredi, met à jour les 119 % et les 52 000 €).
 
 ### TikTok, analyse sur 30 jours (13/11 au 12/12/2026, lue le 12/12 à la demande d'Eric)
 - 18 510 abonnés (+490 en 30 jours) ; 2 000 à 8 000 vues par jour, avec des pics à 17 945 (15/11) et 20 948 (06/12) venus de l'ancien catalogue.

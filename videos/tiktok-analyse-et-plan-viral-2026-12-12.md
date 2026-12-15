@@ -88,11 +88,11 @@ On garde les 21 scripts de `videos/semaine-2026-12-14.md` avec ces règles : cou
 
 | Jour | React | Éducative | Vente |
 |---|---|---|---|
-| Lun 14 | **T1 : Livret A 1,7 %, inflation 2,9 %** (remplace R1) | **T3 : 10 000 € : Livret A, assurance vie ou une 4e voie** (remplace E1) | **T4 : V1 en euros** (remplace V1) |
+| Lun 14 | **T1 : Livret A 1,7 %, inflation 2,8 %** (remplace R1) | **T3 : 10 000 € : Livret A, assurance vie ou une 4e voie** (remplace E1) | **T4 : V1 en euros** (remplace V1) |
 | Mar 15 | R2 Fitch France / Géorgie | E2 12 % ou 24 % → **en série Partie 1/3** | V2 Le levier : 2 règles → **Partie 3/3** |
 | Mer 16 | **T5 : La France emprunte plus cher qu'en 2002** (remplace R3, sujet PME suisse) | E3 Sur plan ou livré | V3 Je refuse la plupart des projets |
-| Jeu 17 | R4 +7,4 % / −0,1 % | E4 72 % d'acheteurs étrangers | V4 Compte bancaire : la vraie erreur |
-| Ven 18 | **T6 : Énergie +19,2 % sur un an** (remplace R5, primes suisses) | E5 Brut, net, fonds propres | V5 Le loyer sur 12 mois |
+| Jeu 17 | R4 +7,4 % / −0,2 % | E4 72 % d'acheteurs étrangers | V4 Compte bancaire : la vraie erreur |
+| Ven 18 | **T6 : Énergie +18,6 % sur un an** (remplace R5, primes suisses) | E5 Brut, net, fonds propres | V5 Le loyer sur 12 mois |
 | Sam 19 | **T7 : Livret A à 2,5 % en février ? Partie 2** (remplace R6, valeur locative) | E6 Tourisme record | V6 Louer toute l'année |
 | Dim 20 | R7 Dette 119 % / 33 % | E7 Un étranger peut-il acheter ? | V7 Le métro fait les prix |
 
@@ -103,10 +103,12 @@ Avec en plus : **carrousel photo** « 6 chiffres sur la Géorgie que la France n
 
 ## 5. Scripts complets des nouveaux sujets
 
-### T1 — React : « Livret A : 1,7 %. Inflation : 2,9 %. »
-- Durée : 40 s. Séance A (bureau, fond vert). Captures : MoneyVox « Livret A : 1,7 % depuis le 1er août » (03/12/2026) ; Euronews / Insee « inflation 2,9 % en novembre » (27/11/2026).
+> **Chiffres corrigés le 15/12/2026** (Insee définitif du 11/12 : inflation 2,8 % et énergie +18,6 % en novembre ; PIB français du T3 révisé à −0,2 % le 27/11) dans T1, T3, T6, T7 et le carrousel photo.
+
+### T1 — React : « Livret A : 1,7 %. Inflation : 2,8 %. »
+- Durée : 40 s. Séance A (bureau, fond vert). Captures : MoneyVox « Livret A : 1,7 % depuis le 1er août » (03/12/2026) ; MoneyVox / Insee « inflation 2,8 % en novembre, chiffre définitif » (11/12/2026).
 - Mot-clé : « Livret A ».
-- **Accroche 1** — image : toi devant les deux chiffres ; texte : « Livret A 1,7 % — inflation 2,9 % » ; phrase : « Votre Livret A rapporte 1,7 %. L'inflation est à 2,9 %. Vous perdez de l'argent. »
+- **Accroche 1** — image : toi devant les deux chiffres ; texte : « Livret A 1,7 % — inflation 2,8 % » ; phrase : « Votre Livret A rapporte 1,7 %. L'inflation est à 2,8 %. Vous perdez de l'argent. »
   - Variante A : « Le placement préféré des Français vous appauvrit. Je vous montre de combien. »
   - Variante B : « 10 000 € sur un Livret A : 170 € d'intérêts. Et vous êtes perdant. »
   - Variante C : « "Sans risque", vraiment ? Livret A, le calcul. »
@@ -115,13 +117,13 @@ Avec en plus : **carrousel photo** « 6 chiffres sur la Géorgie que la France n
 | Temps | Image | Texte à l'écran | Phrase dite |
 |---|---|---|---|
 | 8–14 s | Capture MoneyVox | « Livret A : 1,7 % depuis le 1er août 2026 » | « Depuis le 1er août, le Livret A rapporte 1,7 %. » |
-| 14–20 s | Capture Euronews / Insee | « Inflation : 2,9 % en novembre (Insee) » | « En novembre, les prix ont augmenté de 2,9 % sur un an. » |
-| 20–28 s | Calcul affiché | « 10 000 € → +170 € d'intérêts, −290 € d'inflation = −120 € par an » | « Sur 10 000 euros : 170 euros d'intérêts, 290 euros d'inflation. Vous perdez environ 120 euros de pouvoir d'achat par an. » |
+| 14–20 s | Capture MoneyVox / Insee | « Inflation : 2,8 % en novembre (Insee) » | « En novembre, les prix ont augmenté de 2,8 % sur un an. » |
+| 20–28 s | Calcul affiché | « 10 000 € → +170 € d'intérêts, −280 € d'inflation = −110 € par an » | « Sur 10 000 euros : 170 euros d'intérêts, 280 euros d'inflation. Vous perdez environ 110 euros de pouvoir d'achat par an. » |
 | 28–35 s | Toi | « Février : 2,5 à 2,6 % (prévision) » | « Il devrait remonter autour de 2,5 % en février, selon les prévisions. Ça resterait sous l'inflation de novembre. » |
 | 35–40 s | Toi, retour au plan de départ | « Partie 2 samedi — abonnez-vous » | « Mon avis : le Livret A, c'est une réserve, pas un placement. Abonnez-vous, la suite samedi. » |
 
-- Légende : « Livret A : 1,7 % depuis août, inflation 2,9 % en novembre (Insee). Sur 10 000 €, vous perdez environ 120 € de pouvoir d'achat par an. #livretA #épargne #inflation »
-- Titre YouTube Shorts : « Livret A 1,7 %, inflation 2,9 % : vous perdez de l'argent »
+- Légende : « Livret A : 1,7 % depuis août, inflation 2,8 % en novembre (Insee). Sur 10 000 €, vous perdez environ 110 € de pouvoir d'achat par an. #livretA #épargne #inflation »
+- Titre YouTube Shorts : « Livret A 1,7 %, inflation 2,8 % : vous perdez de l'argent »
 
 ### T3 — Éducative (comparatif) : « 10 000 € : Livret A, assurance vie, ou une quatrième voie »
 - Durée : 42 s. Séance A. Plan : toi au bureau, 4 colonnes qui apparaissent une à une (reprend la structure de ta meilleure vidéo du 15/11, avec des chiffres à jour).
@@ -134,7 +136,7 @@ Avec en plus : **carrousel photo** « 6 chiffres sur la Géorgie que la France n
 
 | Temps | Image | Texte à l'écran | Phrase dite |
 |---|---|---|---|
-| 8–14 s | Colonne 1 | « Livret A : 1,7 % — sous l'inflation (2,9 %) » | « Le Livret A : 1,7 %. Sous l'inflation. » |
+| 8–14 s | Colonne 1 | « Livret A : 1,7 % — sous l'inflation (2,8 %) » | « Le Livret A : 1,7 %. Sous l'inflation. » |
 | 14–21 s | Colonne 2 | « Fonds euros 2025 : 2,63 % en moyenne (ACPR), avant prélèvements sociaux » | « L'assurance vie en fonds euros : 2,63 % en moyenne en 2025, avant prélèvements sociaux. » |
 | 21–27 s | Colonne 3 | « Compte courant : 0 % » | « Le compte courant : zéro. » |
 | 27–36 s | Colonne 4, vue de Tbilissi | « Immobilier à Tbilissi : ~8,6 % de rendement brut (Galt & Taggart) — loyers imposés à 5 % » | « La quatrième voie : l'immobilier en Géorgie. Autour de 8,6 % de rendement brut à Tbilissi, et des loyers imposés à 5 %. Avec des risques : l'emplacement, le loyer réel, le promoteur. » |
@@ -165,24 +167,24 @@ Reprendre V1 de `semaine-2026-12-14.md` en remplaçant « 50 000 francs qui dorm
 - Légende : « Taux crédit immobilier : la France emprunte à plus de 5,14 % sur dix ans, du jamais vu depuis 2002. Ce que ça change pour vous. #créditimmobilier #france #dette »
 - Titre YouTube Shorts : « La France emprunte à 5 % : votre crédit aussi »
 
-### T6 — React : « L'énergie : +19,2 % en un an »
-- Durée : 40 s. Séance A. Capture : Euronews / Insee 27/11/2026 « énergie +19,2 % sur un an en novembre ; inflation 2,9 % ».
+### T6 — React : « L'énergie : +18,6 % en un an »
+- Durée : 40 s. Séance A. Capture : MoneyVox / Insee 11/12/2026 « énergie +18,6 % sur un an en novembre ; inflation 2,8 % ».
 - Mot-clé : « inflation France ».
-- **Accroche 1** — texte : « Énergie +19,2 % » ; phrase : « On vous dit que l'inflation ralentit. Votre facture d'énergie, elle, a pris 19 % en un an. »
-  - Variante A : « 2,9 % d'inflation ? Pas pour votre chauffage. »
+- **Accroche 1** — texte : « Énergie +18,6 % » ; phrase : « On vous dit que l'inflation ralentit. Votre facture d'énergie, elle, a pris près de 19 % en un an. »
+  - Variante A : « 2,8 % d'inflation ? Pas pour votre chauffage. »
   - Variante B : « L'inflation qui ne se voit pas dans le chiffre officiel. »
-  - Variante C : « +19 % sur l'énergie, +1,7 % sur votre Livret A. Cherchez l'erreur. »
+  - Variante C : « +18,6 % sur l'énergie, +1,7 % sur votre Livret A. Cherchez l'erreur. »
 - **Accroche 2** : « Et ce chiffre-là, votre épargne ne le rattrape pas. Je vous montre. »
 
 | Temps | Image | Texte à l'écran | Phrase dite |
 |---|---|---|---|
-| 8–15 s | Capture | « Inflation : 2,9 % — énergie : +19,2 % (Insee, novembre) » | « En novembre, les prix augmentent de 2,9 % sur un an. L'énergie, de 19,2 %. » |
+| 8–15 s | Capture | « Inflation : 2,8 % — énergie : +18,6 % (Insee, novembre) » | « En novembre, les prix augmentent de 2,8 % sur un an. L'énergie, de 18,6 %. » |
 | 15–23 s | Toi | « Dépendance énergétique = facture pour les ménages » | « Mon avis : une Europe qui dépend de l'énergie importée subit chaque crise de plein fouet. Et ce sont les ménages qui paient. » |
-| 23–32 s | Calcul | « Livret A 1,7 % < inflation 2,9 % » | « Pendant ce temps, votre Livret A rapporte 1,7 %. Votre épargne ne suit pas. » |
+| 23–32 s | Calcul | « Livret A 1,7 % < inflation 2,8 % » | « Pendant ce temps, votre Livret A rapporte 1,7 %. Votre épargne ne suit pas. » |
 | 32–40 s | Toi | « Abonnez-vous » | « La seule chose qui dépend de vous, c'est ce que fait votre argent. Abonnez-vous. » |
 
-- Légende : « Inflation France : 2,9 % en novembre, mais +19,2 % sur l'énergie (Insee). Votre épargne ne suit pas. #inflation #énergie #épargne »
-- Titre YouTube Shorts : « Inflation 2,9 %, énergie +19 % »
+- Légende : « Inflation France : 2,8 % en novembre, mais +18,6 % sur l'énergie (Insee). Votre épargne ne suit pas. #inflation #énergie #épargne »
+- Titre YouTube Shorts : « Inflation 2,8 %, énergie +18,6 % »
 
 ### T7 — React, Partie 2 : « Livret A à 2,5 % en février : bonne nouvelle ? »
 - Durée : 40 s. Séance A. Capture : MoneyVox 03/12/2026 « au-dessus de 2,5 %, voire jusqu'à 2,6 % au 1er février 2027 » (prévision, rien n'est décidé).
@@ -196,7 +198,7 @@ Reprendre V1 de `semaine-2026-12-14.md` en remplaçant « 50 000 francs qui dorm
 | Temps | Image | Texte à l'écran | Phrase dite |
 |---|---|---|---|
 | 8–15 s | Capture | « Prévision au 1er février : 2,5 à 2,6 % (rien n'est décidé) » | « Les prévisions donnent entre 2,5 et 2,6 % au 1er février. Ce n'est pas encore décidé. » |
-| 15–23 s | Calcul | « 2,5 % − 2,9 % d'inflation = toujours négatif » | « Avec 2,9 % d'inflation en novembre, ça resterait négatif. » |
+| 15–23 s | Calcul | « 2,5 % − 2,8 % d'inflation = toujours négatif » | « Avec 2,8 % d'inflation en novembre, ça resterait négatif. » |
 | 23–33 s | Toi | « Le chiffre qui compte : taux − inflation » | « Le seul chiffre qui compte, c'est le taux moins l'inflation. Le rendement réel. » |
 | 33–40 s | Toi | « Écrivez-moi GÉORGIE » | « Si vous voulez voir ce qu'un capital qui travaille rapporte en réel, écrivez-moi GÉORGIE. » |
 
@@ -206,7 +208,7 @@ Reprendre V1 de `semaine-2026-12-14.md` en remplaçant « 50 000 francs qui dorm
 ### Carrousel photo TikTok : « 6 chiffres sur la Géorgie que la France ne regarde pas »
 Mode photo, format 1080 x 1920, texte en gros, une idée par image. Si tu valides, la routine produit les images aux couleurs d'eric.swiss.
 1. « 6 chiffres sur la Géorgie que la France ne regarde pas »
-2. « +7,4 % de croissance sur 9 mois (Geostat). France : −0,1 % au T3 (Reuters) »
+2. « +7,4 % de croissance sur 9 mois (Geostat). France : −0,2 % au T3 (Insee, chiffre révisé le 27/11) »
 3. « Dette publique : 31,6 % du PIB prévue en 2027. France : 119 % (Insee) »
 4. « Réserves de change record : 8,2 Md$ »
 5. « 2,13 millions de séjours touristiques au T3 2026, un record »
