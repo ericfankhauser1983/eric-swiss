@@ -16,7 +16,7 @@ faq:
     a: "Seguo tre indicatori da una sessione all'altra: le decisioni strategiche prese ed eseguite, l'andamento di due o tre cifre chiave fissate nella diagnosi e il tempo che l'imprenditore dedica all'azienda invece che all'operatività."
   - q: "Da quale dimensione una PMI può permettersi un Advisory Board?"
     a: "La nostra offerta si rivolge a PMI affermate in Svizzera con almeno CHF 500'000 di fatturato annuo, il cui titolare vuole affrontare una nuova fase: crescita, cambio di rotta o progetto personale."
-draft: true
+draft: false
 ---
 
 **Un Advisory Board per PMI costa, da noi, CHF 2'500 al mese per dodici mesi, cioè CHF 30'000 all'anno.** È meno dello stipendio di un dirigente, e spesso è paragonabile a quanto una PMI spende già in consulenze puntuali senza sapere bene cosa le rendano. La vera domanda, quindi, non è il prezzo ma il ritorno. Lo misuro con tre indicatori semplici, fissati fin dalla diagnosi.

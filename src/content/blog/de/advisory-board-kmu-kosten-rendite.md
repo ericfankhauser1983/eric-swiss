@@ -16,7 +16,7 @@ faq:
     a: "Ich verfolge von Sitzung zu Sitzung drei Indikatoren: getroffene und umgesetzte strategische Entscheide, die Entwicklung von zwei oder drei Kennzahlen aus der Diagnose und die Zeit, die der Unternehmer am statt im Unternehmen arbeitet."
   - q: "Ab welcher Grösse kann sich ein KMU ein Advisory Board leisten?"
     a: "Unser Angebot richtet sich an etablierte Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz, deren Inhaber eine neue Etappe angehen will: Wachstum, Neuausrichtung oder ein persönliches Projekt."
-draft: true
+draft: false
 ---
 
 **Ein Advisory Board für KMU kostet bei uns CHF 2'500 pro Monat über zwölf Monate, also CHF 30'000 pro Jahr.** Das ist weniger als der Lohn einer Führungskraft und oft vergleichbar mit dem, was ein KMU ohnehin für punktuelle Beratung ausgibt, ohne genau zu wissen, was sie bringt. Die eigentliche Frage ist deshalb nicht der Preis, sondern der Nutzen. Ich messe ihn mit drei einfachen Indikatoren, die wir schon in der Diagnose festlegen.

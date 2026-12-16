@@ -16,7 +16,7 @@ faq:
     a: "Je suis trois indicateurs d'une session à l'autre : les décisions stratégiques prises et exécutées, l'évolution de deux ou trois chiffres clés fixés lors du diagnostic, et le temps que le dirigeant passe sur l'entreprise plutôt que dans l'opérationnel."
   - q: "À partir de quelle taille une PME peut-elle s'offrir un Advisory Board ?"
     a: "Notre offre s'adresse aux PME établies en Suisse qui réalisent au moins CHF 500'000 de chiffre d'affaires par an et dont le dirigeant veut franchir une nouvelle étape : croissance, pivot ou projet personnel."
-draft: true
+draft: false
 ---
 
 **Un Advisory Board pour PME coûte, chez nous, CHF 2'500 par mois sur douze mois, soit CHF 30'000 par an.** C'est moins que le salaire d'un cadre supérieur, et c'est souvent comparable à ce qu'une PME dépense déjà en conseil ponctuel sans vraiment savoir ce que ça lui rapporte. La vraie question n'est donc pas le prix, mais le retour. Je le mesure avec trois indicateurs simples, fixés dès le diagnostic.

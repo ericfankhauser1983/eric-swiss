@@ -16,7 +16,7 @@ faq:
     a: "I track three indicators from one session to the next: strategic decisions taken and carried out, the trend of two or three key figures set at the diagnostic, and the time the owner spends working on the business rather than in day-to-day operations."
   - q: "How big does an SME need to be to afford an Advisory Board?"
     a: "Our offer is for established Swiss SMEs with annual revenue of at least CHF 500,000, run by an owner who wants to reach a new stage: growth, a pivot or a personal project."
-draft: true
+draft: false
 ---
 
 **An Advisory Board for SMEs costs CHF 2,500 a month with us, over twelve months: CHF 30,000 a year.** That is less than a senior executive's salary, and often similar to what an SME already spends on one-off consulting without really knowing what it gets back. So the real question is not the price but the return. I measure it with three simple indicators, set from the very first diagnostic session.
