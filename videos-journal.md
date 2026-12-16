@@ -12,6 +12,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-12 | React du jour (à filmer le 12/12, hors calendrier) | Taux BNS à 0 %, inflation 1,4 % : votre épargne paie | « 0 %. Encore. La BNS laisse son taux à zéro, et c'est votre épargne qui paie. » | proposé | — | —
 2026-12-14 | React du jour (à filmer le 14/12, remplace T1 et R1, qui restent en réserve) | Dette française : 91,2 milliards d'euros d'intérêts en 2027 (budget 2027 adopté au Sénat le 09/12, de retour à l'Assemblée) | « 91,2 milliards d'euros. Juste pour les intérêts. » | proposé | — | —
 2026-12-15 | React du jour (à filmer le 15/12, remplace R2, qui reste en réserve) | Dette : 52 000 € par habitant, deux 49.3 le 14/12 | « 52 000 euros. C'est votre part de la dette de la France. » | proposé (script dans videos/semaine-2026-12-14.md) | — | —
+2026-12-16 | React du jour (à filmer le 16/12, remplace R3 et T5, qui restent en réserve) | Comptes oubliés : prélèvement de 40 % prévu au budget 2027 (3,3 Md€), remboursé si on réclame | « Comptes oubliés : l'État veut prélever 40 %. » | proposé (script dans videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | React | Salaires +1 %, primes +5 % (R1) | « +1 % de salaire. +5 % de primes. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | éducative | 50 000 francs qui dorment (E1) | « 50 000 francs = 55 francs par an » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | vente | Ces 50 000 francs à Tbilissi (V1) | « Les mêmes 50 000 francs, à Tbilissi » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
@@ -81,6 +82,14 @@ Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
 - Instagram : lecture impossible, jeton d'accès refusé (compte banni).
 - Chiffres corrigés dans les scripts : inflation 2,8 % et énergie +18,6 % (Insee définitif, 11/12), PIB français T3 −0,2 % (révisé le 27/11) ; E2 : prise de valeur de 4 % présentée comme un exemple, sans TBC Capital (règle du 13/12).
 - À suivre : BCE attendue le jeudi 17/12 ; dette publique du T3 publiée par l'Insee le vendredi 18/12 à 8 h 45 (React du vendredi, met à jour les 119 % et les 52 000 €).
+
+### Relevé du 16/12/2026 (TikTok, Windsor.ai, lecture seule ; vidéos du 13 au 15/12 encore avant ou tout juste à J+3)
+- Vidéos du 14/12 : « à combien louer ton appartement » (47 s) 721 vues, 5 partages ; « Ta maison, tu l'as payée » (93 s) 304 vues, toujours 28 partages (92 pour 1 000 vues) ; « 3 000 euros » (33 s) 270 vues.
+- Vidéos du 15/12 : « Payer des impôts, ce n'est pas le problème » (React, 91 s) 275 vues, 18,5 s regardées, 5,5 % jusqu'au bout ; « 2 000 francs de loyer » (46 s) 288 vues, 6,4 s ; « Presque la moitié de mes clients sont chefs d'entreprise » (71 s) 259 vues, 9,8 s, 1 abonné.
+- D'après leurs légendes, aucune des 6 vidéos des 14 et 15/12 ne vient du calendrier : les scripts ne sont donc pas encore testés. À demander à Eric.
+- Nuance sur la durée : du 12 au 15/12, les 4 vidéos de 47 s au plus font 294 vues en médiane, les 8 plus longues 290. L'écart mesuré en novembre (666 contre 265 à 280) ne se retrouve pas sur ce petit échantillon ; à trancher samedi.
+- Compte : 18 599 abonnés (+87 depuis le 12/12), 7 780 vues et 59 visites de profil le 14/12, 0 clic sur le lien de la bio.
+- Instagram : accès toujours refusé.
 
 ### TikTok, analyse sur 30 jours (13/11 au 12/12/2026, lue le 12/12 à la demande d'Eric)
 - 18 510 abonnés (+490 en 30 jours) ; 2 000 à 8 000 vues par jour, avec des pics à 17 945 (15/11) et 20 948 (06/12) venus de l'ancien catalogue.
