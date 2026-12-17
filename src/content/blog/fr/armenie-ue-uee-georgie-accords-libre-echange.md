@@ -15,7 +15,7 @@ faq:
     a: "Oui. La Géorgie n'appartient à aucune union douanière. Elle applique à la fois l'accord de libre-échange approfondi avec l'UE et des accords de libre-échange avec les pays de la CEI, à condition de respecter les règles d'origine et les normes de chaque marché."
   - q: "La Suisse a-t-elle un accord de libre-échange avec la Géorgie ?"
     a: "Oui, via l'AELE. L'accord AELE–Géorgie, signé en 2016, est en vigueur pour la Suisse depuis le 1er mai 2018, selon le SECO."
-draft: true
+draft: false
 ---
 
 **Les accords de libre-échange de la Géorgie sont devenus, en décembre 2026, l'un de ses meilleurs arguments pour un investisseur.** Le 2 décembre, au Kremlin, Vladimir Poutine a dit à Nikol Pachinian qu'être à la fois dans l'Union européenne et dans l'Union économique eurasiatique était « incompatible ». L'Arménie doit choisir, et elle a dit qu'elle choisirait en 2027. La Géorgie, elle, n'a pas ce problème : elle commerce librement avec l'UE, la Suisse, la Chine, la Turquie, les Émirats et les pays de la CEI en même temps.

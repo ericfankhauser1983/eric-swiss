@@ -15,7 +15,7 @@ faq:
     a: "Yes. Georgia belongs to no customs union. It applies both the deep and comprehensive free trade agreement with the EU and free trade agreements with the CIS countries, as long as you meet the rules of origin and the standards of each market."
   - q: "Does Switzerland have a free trade agreement with Georgia?"
     a: "Yes, through EFTA. The EFTA–Georgia agreement, signed in 2016, has been in force for Switzerland since 1 May 2018, according to SECO."
-draft: true
+draft: false
 ---
 
 **Georgia free trade agreements have become, in December 2026, one of the country's best arguments for an investor.** On 2 December, at the Kremlin, Vladimir Putin told Nikol Pashinyan that being in both the European Union and the Eurasian Economic Union was "incompatible". Armenia has to choose, and it has said it will choose in 2027. Georgia does not have this problem. It trades freely with the EU, Switzerland, China, Turkey, the Emirates and the CIS countries, all at the same time.

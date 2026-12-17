@@ -15,7 +15,7 @@ faq:
     a: "Ja. Georgien gehört keiner Zollunion an. Es wendet gleichzeitig das vertiefte und umfassende Freihandelsabkommen mit der EU und Freihandelsabkommen mit den GUS-Staaten an, sofern die Ursprungsregeln und die Normen jedes Marktes eingehalten werden."
   - q: "Hat die Schweiz ein Freihandelsabkommen mit Georgien?"
     a: "Ja, über die EFTA. Das 2016 unterzeichnete Abkommen EFTA–Georgien ist für die Schweiz laut SECO seit dem 1. Mai 2018 in Kraft."
-draft: true
+draft: false
 ---
 
 **Freihandelsabkommen Georgien: Im Dezember 2026 ist dieses Netz von Abkommen zu einem der besten Argumente für Investoren geworden.** Am 2. Dezember sagte Wladimir Putin im Kreml zu Nikol Paschinjan, gleichzeitig Mitglied der Europäischen Union und der Eurasischen Wirtschaftsunion zu sein, sei «unvereinbar». Armenien muss wählen, und es hat angekündigt, 2027 zu entscheiden. Georgien hat dieses Problem nicht. Es handelt frei mit der EU, der Schweiz, China, der Türkei, den Emiraten und den GUS-Staaten, und zwar gleichzeitig.

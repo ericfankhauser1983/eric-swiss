@@ -15,7 +15,7 @@ faq:
     a: "Sì. La Georgia non appartiene ad alcuna unione doganale. Applica allo stesso tempo l'accordo di libero scambio approfondito con l'UE e accordi di libero scambio con i Paesi della CSI, a condizione di rispettare le regole d'origine e le norme di ogni mercato."
   - q: "La Svizzera ha un accordo di libero scambio con la Georgia?"
     a: "Sì, tramite l'AELS. L'accordo AELS–Georgia, firmato nel 2016, è in vigore per la Svizzera dal 1° maggio 2018, secondo la SECO."
-draft: true
+draft: false
 ---
 
 **Accordi di libero scambio Georgia: nel dicembre 2026 questa rete di accordi è diventata uno dei migliori argomenti del Paese per un investitore.** Il 2 dicembre, al Cremlino, Vladimir Putin ha detto a Nikol Pashinyan che stare insieme nell'Unione europea e nell'Unione economica eurasiatica è «incompatibile». L'Armenia deve scegliere, e ha detto che sceglierà nel 2027. La Georgia questo problema non ce l'ha. Commercia liberamente con l'UE, la Svizzera, la Cina, la Turchia, gli Emirati e i Paesi della CSI, tutti allo stesso tempo.
