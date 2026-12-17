@@ -13,6 +13,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-14 | React du jour (à filmer le 14/12, remplace T1 et R1, qui restent en réserve) | Dette française : 91,2 milliards d'euros d'intérêts en 2027 (budget 2027 adopté au Sénat le 09/12, de retour à l'Assemblée) | « 91,2 milliards d'euros. Juste pour les intérêts. » | proposé | — | —
 2026-12-15 | React du jour (à filmer le 15/12, remplace R2, qui reste en réserve) | Dette : 52 000 € par habitant, deux 49.3 le 14/12 | « 52 000 euros. C'est votre part de la dette de la France. » | proposé (script dans videos/semaine-2026-12-14.md) | — | —
 2026-12-16 | React du jour (à filmer le 16/12, remplace R3 et T5, qui restent en réserve) | Comptes oubliés : prélèvement de 40 % prévu au budget 2027 (3,3 Md€), remboursé si on réclame | « Comptes oubliés : l'État veut prélever 40 %. » | proposé (script dans videos/semaine-2026-12-14.md) | — | —
+2026-12-17 | React du jour (à filmer le 17/12, remplace R4, qui reste en réserve) | Crédit immobilier en France : 3,31 % → 3,80 % sur 20 ans, décision de la BCE à 14 h 15 | « 12 000 euros de plus. Pour le même crédit qu'en janvier. » | proposé (script dans videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | React | Salaires +1 %, primes +5 % (R1) | « +1 % de salaire. +5 % de primes. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | éducative | 50 000 francs qui dorment (E1) | « 50 000 francs = 55 francs par an » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-14 | vente | Ces 50 000 francs à Tbilissi (V1) | « Les mêmes 50 000 francs, à Tbilissi » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
@@ -90,6 +91,15 @@ Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
 - Nuance sur la durée : du 12 au 15/12, les 4 vidéos de 47 s au plus font 294 vues en médiane, les 8 plus longues 290. L'écart mesuré en novembre (666 contre 265 à 280) ne se retrouve pas sur ce petit échantillon ; à trancher samedi.
 - Compte : 18 599 abonnés (+87 depuis le 12/12), 7 780 vues et 59 visites de profil le 14/12, 0 clic sur le lien de la bio.
 - Instagram : accès toujours refusé.
+
+### Relevé du 17/12/2026 (TikTok, Windsor.ai, lecture seule ; vidéos du 14/12 à J+3, celles des 15 et 16/12 avant)
+- À J+3 : « à combien louer ton appartement » (47 s) 732 vues, 5 partages ; « Ta maison, tu l'as payée » (93 s) 311 vues, 28 partages (90 pour 1 000 vues) ; « 3 000 euros » (33 s) 274 vues. Le constat du 15/12 tient : la propriété est le sujet qu'on partage.
+- Vidéos du 16/12 : « Des années à construire un patrimoine, et plus de la moitié part à l'État » (React, 92 s) 534 vues en un jour, 16,9 s regardées, meilleur départ de la semaine ; « Dubaï ou Géorgie » (80 s) 275 vues, 12,6 s ; « Personne n'aime parler de succession » (61 s) 231 vues, 3,7 s, accroche sans chiffre.
+- D'après leurs légendes, aucune des 9 vidéos du 14 au 16/12 ne vient du calendrier ni des React du jour. Question posée à Eric avant d'écrire les 21 scripts de samedi.
+- Compte : 18 613 abonnés ; 3 807 vues et 33 visites de profil le 15/12. 0 clic signalé sur le lien de la bio. Windsor indique que le compte n'est pas un compte professionnel : ce zéro pourrait venir d'une donnée non transmise (hypothèse). À vérifier avec un lien de bio suivi (UTM).
+- Commentaire « Bilan » reçu sous « 2 000 francs de loyer » (15/12) : demande possible de bilan, signalée à Eric.
+- Instagram : reconnexion demandée par Windsor, compte toujours inaccessible.
+- À suivre : dette publique du T3 (Insee, vendredi 18/12 à 8 h 45) et motions de censure sur la lecture définitive du budget 2027, vendredi 18/12.
 
 ### TikTok, analyse sur 30 jours (13/11 au 12/12/2026, lue le 12/12 à la demande d'Eric)
 - 18 510 abonnés (+490 en 30 jours) ; 2 000 à 8 000 vues par jour, avec des pics à 17 945 (15/11) et 20 948 (06/12) venus de l'ancien catalogue.
