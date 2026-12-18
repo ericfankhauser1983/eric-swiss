@@ -21,6 +21,7 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 2026-12-19 | — | — | — | — | non préparé (15/12) : compte toujours banni (aucune réactivation signalée par Eric ; Windsor.ai ne peut plus lire le compte), kits suspendus ; la Story du 15/12 (« 12 % ou 24 % ? ») reste en attente | —
 2026-12-20 | — | — | — | — | non préparé (16/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric, Windsor.ai sans accès), kits suspendus ; la Story du 16/12 (« Avant d'acheter, je vérifie 4 choses ») et la séquence « Amis proches » du dimanche restent en attente | —
 2026-12-21 | — | — | — | — | non préparé (17/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric, Windsor.ai demande une reconnexion), kits suspendus ; aucune Story à publier le 17/12 | —
+2026-12-22 | — | — | — | — | non préparé (18/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 18/12 | —
 
 ## À la une (Highlights)
 
