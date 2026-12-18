@@ -16,7 +16,7 @@ faq:
     a: "Nein. Für eine in Frankreich steuerlich ansässige Person gehören alle Vermögenswerte in Frankreich und im Ausland zum französischen Nachlass. Der Vorteil einer Immobilie in Georgien liegt anderswo: Mieteinnahmen vor Ort zu 5 % besteuert, Wertzuwachs in Georgien nach zwei Jahren steuerfrei und Diversifikation ausserhalb der Eurozone."
   - q: "Soll ich aufhören, in meine französische Lebensversicherung einzuzahlen?"
     a: "Nein. Die Assurance-vie bleibt ein wirksames Instrument für die Vermögensübertragung, zumal der klassische Erbschaftsfreibetrag hinzukommt. Was sich ändert: Es wird riskant, alles in einer einzigen Hülle zu bündeln, deren Regeln sich mit jedem Budget ändern."
-draft: true
+draft: false
 ---
 
 **Der Freibetrag der Lebensversicherung in Frankreich könnte 2027 von 152 500 € auf 100 000 € pro begünstigter Person sinken.** Das hat der französische Senat am 25. November 2026 beschlossen, für Prämien, die vor dem 70. Altersjahr ab dem 1. Januar 2027 eingezahlt werden. Bereits angelegtes Geld behält die alte Regelung, und nichts ist definitiv, solange das Finanzgesetz nicht verkündet ist. Das Signal ist aber klar: Das wichtigste Instrument der Franzosen für die Vermögensübertragung steht jetzt im Visier. Meine Antwort ist nicht, aus der Lebensversicherung zu fliehen. Sondern nicht mehr alles hineinzustecken und einen Teil des Vermögens in einen Wert zu legen, der Einkommen bringt, etwa eine Wohnung in Georgien.

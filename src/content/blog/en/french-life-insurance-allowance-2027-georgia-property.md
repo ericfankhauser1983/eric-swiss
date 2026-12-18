@@ -16,7 +16,7 @@ faq:
     a: "No. For a French tax resident, all assets located in France and abroad are part of the French estate. The value of a property in Georgia lies elsewhere: rent taxed at 5% locally, capital gains exempt in Georgia after two years, and diversification outside the eurozone."
   - q: "Should I stop paying into my French life insurance?"
     a: "No. Assurance-vie remains an effective tool for passing on wealth, especially since the standard inheritance allowance comes on top of it. What changes is that it becomes risky to concentrate everything in a single wrapper whose rules change with every budget."
-draft: true
+draft: false
 ---
 
 **The French life insurance allowance in 2027 could drop from €152,500 to €100,000 per beneficiary.** That is what the French Senate voted on 25 November 2026, for premiums paid before age 70 from 1 January 2027. Money already invested keeps the old rules, and nothing is final until the finance law is enacted. But the signal is clear: the main wealth transfer tool of French households is now in the line of fire. My answer is not to run away from life insurance. It is to stop putting everything into it, and to place part of your wealth in an asset that produces income, such as an apartment in Georgia.

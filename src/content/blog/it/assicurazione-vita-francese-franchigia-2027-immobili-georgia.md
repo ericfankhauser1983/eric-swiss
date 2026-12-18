@@ -16,7 +16,7 @@ faq:
     a: "No. Per un residente fiscale francese, tutti i beni situati in Francia e all'estero rientrano nella successione francese. Il vantaggio di un immobile in Georgia è altrove: un affitto tassato al 5% sul posto, una plusvalenza esente in Georgia dopo due anni e una diversificazione fuori dalla zona euro."
   - q: "Bisogna smettere di alimentare la propria assicurazione vita francese?"
     a: "No. L'assurance-vie resta uno strumento di trasmissione efficace, soprattutto perché vi si aggiunge la franchigia successoria classica. Ciò che cambia è che diventa rischioso concentrare tutto in un unico contenitore le cui regole cambiano a ogni bilancio."
-draft: true
+draft: false
 ---
 
 **La franchigia dell'assicurazione vita in Francia nel 2027 potrebbe scendere da 152.500 € a 100.000 € per beneficiario.** È quanto ha votato il Senato francese il 25 novembre 2026, per i premi versati prima dei 70 anni a partire dal 1° gennaio 2027. Il denaro già investito mantiene il vecchio regime, e nulla è definitivo finché la legge di bilancio non viene promulgata. Ma il segnale è chiaro: il principale strumento di trasmissione del patrimonio dei francesi è ora nel mirino. La mia risposta non è fuggire dall'assicurazione vita. È smettere di metterci tutto e collocare una parte del patrimonio in un bene che produce reddito, come un appartamento in Georgia.

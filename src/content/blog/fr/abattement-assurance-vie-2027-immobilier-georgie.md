@@ -16,7 +16,7 @@ faq:
     a: "Non. Pour un résident fiscal français, tous les biens situés en France et à l'étranger entrent dans la succession française. L'intérêt d'un bien en Géorgie est ailleurs : un loyer imposé à 5 % sur place, une plus-value exonérée en Géorgie après deux ans et une diversification hors de la zone euro."
   - q: "Faut-il arrêter d'alimenter son assurance-vie ?"
     a: "Non. L'assurance-vie reste un outil de transmission efficace, surtout avec l'abattement successoral classique qui s'y ajoute. Ce qui change, c'est qu'il devient risqué de tout concentrer dans une seule enveloppe dont les règles changent à chaque budget."
-draft: true
+draft: false
 ---
 
 **L'abattement assurance-vie en 2027 pourrait passer de 152 500 € à 100 000 € par bénéficiaire.** C'est ce qu'a voté le Sénat le 25 novembre 2026, pour les primes versées avant 70 ans à partir du 1er janvier 2027. L'argent déjà placé garde l'ancien régime, et rien n'est définitif tant que la loi de finances n'est pas promulguée. Mais le signal est clair : la principale enveloppe de transmission des Français est désormais dans le viseur. Ma réponse n'est pas de fuir l'assurance-vie. C'est de ne plus tout y mettre, et de placer une partie de son patrimoine dans un actif qui produit un revenu, comme un appartement en Géorgie.
