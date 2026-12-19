@@ -16,6 +16,7 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 2026-12-18 | vendredi | 1 | texte + lien newsletter en 1er commentaire | « "Bank of Georgia ou TBC ?" On me pose souvent la question. C'est la mauvaise. » (CRD6, guide compte bancaire ; banque d'idées n° 24 ; post newsletter de la semaine) | programmé par Eric lui-même (information d'Eric du 14/12) | — | —
 
 2026-12-18 | note | — | — | Post du vendredi déjà programmé par Eric (« Bank of Georgia ou TBC ? ») ; rappel envoyé le 18/12 : premier commentaire avec le lien de la newsletter, réponses aux commentaires dans les premières heures. Statistiques des posts du 14 au 18/12 à relever lundi 21/12 (J+3). | — | — | —
+2026-12-19 | samedi | — | — | Pas de post (samedi). Statistiques des posts du 14 au 18/12 à relever lundi 21/12. | — | — | —
 
 ## Revues du lundi
 

@@ -36,6 +36,28 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-20 | React | Dette France 119 % / Géorgie 33 % (R7) | « 119 % / 33 % » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-20 | éducative | Un étranger peut-il acheter ? (E7) | « Étranger ? Oui. À distance ? Oui. » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
 2026-12-20 | vente | Tbilissi : le métro fait les prix (V7) | « Le métro vaut plus que la vue » | proposé (calendrier videos/semaine-2026-12-14.md) | — | —
+2026-12-19 | React du jour (à filmer le 19/12) | Budget 2027 adopté le 18/12 après sept 49.3 ; dette à 3 631,2 Md€ (119,6 % du PIB) au 30/09, +37,4 Md€ au 3e trimestre, soit environ 400 M€ par jour (Insee, 18/12) | « Sept 49.3. Et 400 millions d'euros de dette en plus, chaque jour. » | proposé | — | —
+2026-12-21 | React | Droits de succession : jusqu'à 45 % (R1) | « Jusqu'à 45 %. » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-21 | éducative | Donation : 100 000 € tous les 15 ans (E1) | « 100 000 € tous les 15 ans » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-21 | vente | Un appartement pour vos enfants, à Batumi (V1) | « Le premier appartement de vos enfants » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-22 | React | Livret A 1,7 %, inflation 2,8 %, sondage en commentaire (R2) | « 1,7 % / 2,8 % » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-22 | éducative | Registre foncier géorgien : 3 lignes (E2) | « Votre nom, en ligne, vérifiable » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-22 | vente | 5 % sur les loyers, 0 % sur la plus-value après 2 ans (V2) | « 5 % / 0 % » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-23 | React | L'Europe relance l'impôt sur la fortune (R3) | « 1 % par an. 36 %. » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-23 | éducative | 8,5 % brut à Tbilissi : brut, net, fonds propres (E3) | « 8,5 % brut » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-23 | vente | Acheter pour ses enfants : 3 questions (V3) | « 3 questions avant d'acheter pour vos enfants » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-24 | React | Ta maison, tu l'as payée, version de 45 s à tourner à nouveau (R4) | « Payée. Mais à vous ? » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-24 | éducative | La question à poser à vos parents à Noël (E4) | « Une question, ce soir » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-24 | vente | Record du tourisme, calcul sur 12 mois (V4) | « 2,13 millions de séjours » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-25 | React | 2026 en 3 chiffres (R5) | « 119,6 % / −0,2 % / 8,3 % » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-25 | éducative | Noël à Tbilissi, le 7 janvier (E5) | « Noël à Tbilissi : pas le 25 » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-25 | vente | Le cadeau : un calcul, pas un livret (V5) | « Pas un livret. Un calcul. » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-26 | React | Fitch : France ↓, Géorgie ↑ (R6) | « France ↓ Géorgie ↑ » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-26 | éducative | Batumi quartier par quartier, sur une carte (E6) | « Où acheter à Batumi » | proposé (calendrier videos/semaine-2026-12-21.md, zones à écrire par Eric) | — | —
+2026-12-26 | vente | Le loyer d'août n'est pas votre loyer (V6) | « Août ≠ l'année » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-27 | React | 2027 : ce qui change pour votre argent (R7) | « 1er janvier » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-27 | éducative | Un étranger peut-il acheter en Géorgie ? (E7, vidéo de recherche) | « Un étranger peut-il acheter un appartement en Géorgie ? » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-27 | vente | 2027 : mon plan en 3 étapes, lien de la bio (V7) | « 2027 : 3 étapes » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
 
 ## Analyses hebdomadaires
 
@@ -101,6 +123,30 @@ Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
 - Commentaire « Bilan » reçu sous « 2 000 francs de loyer » (15/12) : demande possible de bilan, signalée à Eric.
 - Instagram : reconnexion demandée par Windsor, compte toujours inaccessible.
 - À suivre : dette publique du T3 (Insee, vendredi 18/12 à 8 h 45) et motions de censure sur la lecture définitive du budget 2027, vendredi 18/12.
+
+### Semaine du 12 au 18/12/2026 (lue le 19/12/2026, Windsor.ai, lecture seule ; vidéos des 16 au 18/12 encore avant J+3)
+
+Contexte : 19 vidéos TikTok publiées (3 par jour à 8 h, 11 h 15 et 17 h 15, heure du serveur ; 2 le 18/12), les mêmes sur YouTube Shorts. D'après leurs légendes, **aucune ne vient des scripts du calendrier ni des React du jour** : les scripts de la routine ne sont toujours pas testés. Question posée à Eric (format souhaité). Instagram : compte toujours inactif chez Windsor (« sign in again »). Messages « GÉORGIE » et rendez-vous : non mesurés.
+
+- TikTok (compte) : 33 398 vues du 12 au 17/12 (13 052 le 13/12, venues de l'ancien catalogue, puis 2 700 à 7 800 par jour) ; 330 partages ; 253 visites de profil ; abonnés 18 512 → 18 637 (+125 du 12 au 19/12). Les chiffres du 18/12 ne sont pas encore transmis. Pas de donnée de clic sur le lien de la bio.
+- TikTok (vidéos) : 218 à 742 vues, médiane 312. Durée moyenne regardée de 4 à 20 s ; 0 à 9 % des spectateurs vont jusqu'au bout. 6 abonnés attribués à des vidéos.
+- Durée : les 5 vidéos de 48 s au plus font 340 vues en médiane (taux de visionnage complet de 2,3 à 9,3 %), les 14 plus longues 303 (0 à 6,3 %). L'écart est faible mais va dans le sens de la règle des 35 à 45 s.
+- YouTube Shorts (vues du 12 au 18/12, toutes vidéos de la chaîne) : environ 10 160 vues. « Les influenceurs qui paniquent à Dubaï » 1 395 (45 %) ; « Abolir l'héritage ? » 1 265 (43 %, 2 abonnés) ; « Ta maison est-elle encore à toi ? » 1 131 (50 %, 3 abonnés) ; « 3000 euros et on te traite de riche » 1 052 ; « Je paie plus d'impôts que je ne gagne » 1 041 ; « 3 ans de loyer en Suisse = un appart à Batumi » 1 016 ; « Pas besoin de quitter la France pour sortir ton argent » 992 (1 abonné) ; « En Géorgie, personne ne te dit à combien louer » 748, **110 % regardés** (revue en boucle). Les données YouTube arrivent avec 2 à 3 jours de retard.
+
+Les 3 meilleures :
+1. « Ta maison, tu l'as payée. Mais est-elle encore vraiment à toi ? » (React, 14/12, 93 s) : TikTok 318 vues, **28 partages (88 pour 1 000 vues)**, 14,7 s regardées ; YouTube 1 131 vues, 50 %, 3 abonnés. Pourquoi : la propriété et la liberté du propriétaire, un sujet qu'on transmet.
+2. « En Géorgie, personne ne te dit à combien louer ton appartement » (14/12, 47 s) : TikTok 742 vues (meilleur score de la semaine), 61 « j'aime » ; YouTube 748 vues à 110 %. Pourquoi : une affirmation surprenante dès la première phrase, une durée courte, une fin qui relance la vidéo.
+3. « Des années à construire un patrimoine, et plus de la moitié part à l'État » (React, 16/12, 92 s) : TikTok 552 vues, 17 s regardées ; et « Supprimer l'héritage » (12/12, 108 s) : 433 vues, 20,4 s, puis 1 265 vues sur YouTube. Pourquoi : l'héritage et l'impôt sur le patrimoine, avec l'avis d'Eric.
+
+Les 3 moins bonnes :
+1. « Chef d'entreprise en France, tu te demandes si tu restes ? Parlons-en. » (18/12, 65 s) : 218 vues, 4,2 s, 0 % jusqu'au bout. Une question d'ouverture sans chiffre ni enjeu.
+2. « Personne n'aime parler de succession… » (16/12, 61 s) : 251 vues, 4,1 s. Une phrase d'ambiance au lieu d'un chiffre.
+3. « Bourse, crypto, or ou immobilier : pas besoin de les opposer » (12/12, 57 s) : 229 vues, 6,6 s. Pas de prise de position.
+
+3 changements pour la semaine du 21/12 (appliqués dans videos/semaine-2026-12-21.md) :
+1. La propriété, l'héritage et la transmission deviennent le thème de la semaine (9 vidéos sur 21) : c'est ce qui fait partager.
+2. Le React passe à 45 s au maximum, avec la formule « Voilà ce que j'en pense » dans les 10 premières secondes. Les React de 91 à 108 s ne sont regardés que 14 à 20 s.
+3. Plus d'ouverture par une question sans chiffre. La dernière phrase reprend la première, pour la boucle (110 % sur YouTube).
 
 ### TikTok, analyse sur 30 jours (13/11 au 12/12/2026, lue le 12/12 à la demande d'Eric)
 - 18 510 abonnés (+490 en 30 jours) ; 2 000 à 8 000 vues par jour, avec des pics à 17 945 (15/11) et 20 948 (06/12) venus de l'ancien catalogue.
