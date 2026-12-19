@@ -15,7 +15,7 @@ faq:
     a: "Under the agreement between Switzerland and Georgia, the rental income and the property are taxable in Georgia. Switzerland exempts them but takes them into account to set the tax rate on your other income and wealth. You therefore need to declare them in your Swiss tax return."
   - q: "Does the 1% small business status apply to rental income?"
     a: "According to Georgian practitioners, no: rental income does not benefit from the 1% rate, even if the activity is registered under that status. It remains taxed under the rules that apply to rent."
-draft: true
+draft: false
 ---
 
 **Rental income tax in Georgia comes down to one number: 5%.** An individual who rents out a home for residential use pays 5% on the gross rent, and that's it. Through a Georgian company, profit is only taxed at 15% when it is distributed, plus a 5% withholding tax on the dividend. For the vast majority of my Swiss clients, who buy one to three apartments, **owning in your own name wins**. A company becomes worthwhile in specific cases, which I set out below, with figures.

@@ -15,7 +15,7 @@ faq:
     a: "Selon la convention entre la Suisse et la Géorgie, les loyers et le bien sont imposables en Géorgie. La Suisse les exonère, mais les prend en compte pour fixer le taux d'imposition de vos autres revenus et de votre fortune. Il faut donc les déclarer dans votre déclaration suisse."
   - q: "Le statut de petite entreprise à 1 % s'applique-t-il aux loyers ?"
     a: "Selon les praticiens géorgiens, non : les revenus locatifs ne bénéficient pas du taux de 1 %, même si l'activité est enregistrée sous ce statut. Ils restent imposés selon les règles applicables aux loyers."
-draft: true
+draft: false
 ---
 
 **La fiscalité des loyers en Géorgie se résume à un chiffre : 5 %.** Un particulier qui loue un logement à usage d'habitation paie 5 % sur le loyer brut, et c'est tout. Via une société géorgienne, le bénéfice n'est imposé à 15 % qu'au moment où il est distribué, plus 5 % de retenue sur le dividende. Pour la grande majorité de mes clients suisses, qui achètent un à trois appartements, **le nom propre gagne**. La société devient intéressante dans des cas précis, que je détaille ci-dessous, chiffres à l'appui.

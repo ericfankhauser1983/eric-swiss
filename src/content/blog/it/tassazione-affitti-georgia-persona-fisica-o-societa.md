@@ -15,7 +15,7 @@ faq:
     a: "Secondo la convenzione tra la Svizzera e la Georgia, gli affitti e l'immobile sono imponibili in Georgia. La Svizzera li esenta, ma li considera per determinare l'aliquota sugli altri redditi e sulla sostanza. Vanno quindi indicati nella dichiarazione svizzera."
   - q: "Lo statuto di piccola impresa all'1% si applica agli affitti?"
     a: "Secondo i professionisti georgiani, no: i redditi da locazione non beneficiano dell'aliquota dell'1%, anche se l'attività è registrata con questo statuto. Restano tassati secondo le regole previste per gli affitti."
-draft: true
+draft: false
 ---
 
 **La tassazione degli affitti in Georgia si riassume in un numero: 5%.** Un privato che affitta un'abitazione a uso abitativo paga il 5% sull'affitto lordo, e basta. Tramite una società georgiana, l'utile è tassato al 15% solo al momento della distribuzione, più il 5% di ritenuta sul dividendo. Per la grande maggioranza dei miei clienti svizzeri, che acquistano da uno a tre appartamenti, **vince l'acquisto a proprio nome**. La società diventa interessante in casi precisi, che spiego qui sotto, numeri alla mano.

@@ -15,7 +15,7 @@ faq:
     a: "Gemäss dem Abkommen zwischen der Schweiz und Georgien sind die Mieteinnahmen und die Liegenschaft in Georgien steuerbar. Die Schweiz nimmt sie von der Besteuerung aus, berücksichtigt sie aber für den Steuersatz auf Ihrem übrigen Einkommen und Vermögen. Sie müssen sie also in Ihrer Schweizer Steuererklärung angeben."
   - q: "Gilt der 1-%-Status für Kleinunternehmen auch für Mieteinnahmen?"
     a: "Laut georgischen Praktikern nicht: Mieteinnahmen profitieren nicht vom Satz von 1 %, auch wenn die Tätigkeit unter diesem Status registriert ist. Sie werden weiterhin nach den Regeln für Mieten besteuert."
-draft: true
+draft: false
 ---
 
 **Die Steuern auf Mieteinnahmen in Georgien lassen sich auf eine Zahl reduzieren: 5 %.** Eine Privatperson, die eine Wohnung zu Wohnzwecken vermietet, zahlt 5 % auf die Bruttomiete, und das ist alles. Über eine georgische Gesellschaft wird der Gewinn erst bei der Ausschüttung mit 15 % besteuert, dazu kommen 5 % Quellensteuer auf die Dividende. Für die grosse Mehrheit meiner Schweizer Kunden, die eine bis drei Wohnungen kaufen, **gewinnt der Kauf auf eigenen Namen**. Die Gesellschaft wird in bestimmten Fällen interessant, die ich unten mit Zahlen erkläre.
