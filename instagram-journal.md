@@ -23,6 +23,7 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 2026-12-21 | — | — | — | — | non préparé (17/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric, Windsor.ai demande une reconnexion), kits suspendus ; aucune Story à publier le 17/12 | —
 2026-12-22 | — | — | — | — | non préparé (18/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 18/12 | —
 2026-12-23 | — | — | — | — | non préparé (19/12) : compte toujours inactif (Windsor.ai : « sign in again », aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 19/12 | —
+2026-12-24 | — | — | — | — | non préparé (20/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story ni séquence « Amis proches » à publier le 20/12. Piste : Stories et « Amis proches » annoncés sur TikTok le 17/12 (à vérifier par Eric dans l'application) | —
 
 ## À la une (Highlights)
 
