@@ -15,7 +15,7 @@ faq:
     a: "Parce que c'est par la Géorgie que les marchandises venues d'Asie centrale et de Chine atteignent la mer Noire. Ses ports ont traité 9,7 millions de tonnes au premier semestre 2026, un record sur dix ans, et le chemin de fer géorgien a transporté 6,9 millions de tonnes sur la même période."
   - q: "Que change le corridor médian pour un investisseur en Géorgie ?"
     a: "Plus de fret, c'est plus d'activité logistique, plus d'entreprises étrangères et plus de cadres à loger. Cette dynamique soutient la demande de bureaux, d'entrepôts et de logements, surtout à Tbilissi et sur la côte autour de Batoumi et Poti."
-draft: true
+draft: false
 ---
 
 **Le corridor médian passe par la Géorgie, et l'Asie centrale vient de le confirmer à Nankin.** Au 13e forum de coopération Chine–Asie centrale, début décembre, le Kazakhstan a proposé à Pékin une stratégie commune pour tous les corridors de transport, y compris la route transcaspienne qui mène à la mer Noire. Sur cette route, le fret a augmenté de 33 % et le transit de 62 % sur les dix premiers mois de 2026. Pour qui investit ou s'implante en Géorgie, c'est l'une des nouvelles les plus concrètes de la fin d'année.

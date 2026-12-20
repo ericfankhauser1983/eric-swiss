@@ -62,6 +62,7 @@ Trois points à suivre :
 - [30 millions de tonnes d'ici 2029 : les objectifs de transit](/fr/blog/corridor-median-30-millions-tonnes-2029-georgie/)
 - [Tachkent, Astana et Pékin misent sur la Géorgie et le port d'Anaklia](/fr/blog/corridor-median-asie-centrale-georgie-anaklia/)
 - [Charte Washington–Bakou : ce qu'elle change pour la Géorgie](/fr/blog/corridor-median-georgie-charte-washington-bakou/)
+- [Forum de Nankin : l'Asie centrale et la Chine regardent vers la mer Noire](/fr/blog/corridor-median-nankin-asie-centrale-chine-georgie/)
 
 
 Vous envisagez de vous implanter sur cette route, ou d'y investir ? Je vous aide à structurer le projet sur place : [conseil d'entreprise en Géorgie](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/).

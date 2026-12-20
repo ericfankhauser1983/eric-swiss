@@ -15,7 +15,7 @@ faq:
     a: "Weil Waren aus Zentralasien und China über Georgien das Schwarze Meer erreichen. Die georgischen Häfen haben im ersten Halbjahr 2026 9,7 Millionen Tonnen umgeschlagen, ein Zehnjahresrekord, und die georgische Bahn beförderte im gleichen Zeitraum 6,9 Millionen Tonnen."
   - q: "Was ändert der Mittlere Korridor für einen Investor in Georgien?"
     a: "Mehr Fracht bedeutet mehr Logistik, mehr ausländische Unternehmen und mehr Fachkräfte, die eine Wohnung brauchen. Diese Dynamik stützt die Nachfrage nach Büros, Lagerhallen und Wohnungen, vor allem in Tiflis und an der Küste rund um Batumi und Poti."
-draft: true
+draft: false
 ---
 
 **Der Mittlere Korridor führt durch Georgien, und Zentralasien hat das gerade in Nanjing bestätigt.** Am 13. Kooperationsforum China–Zentralasien Anfang Dezember schlug Kasachstan Peking eine gemeinsame Strategie für alle Verkehrskorridore vor, einschliesslich der Transkaspischen Route, die zum Schwarzen Meer führt. Auf dieser Route stieg die Fracht in den ersten zehn Monaten 2026 um 33 % und der Transit um 62 %. Für alle, die in Georgien investieren oder sich hier niederlassen, ist das eine der konkretesten Nachrichten zum Jahresende.

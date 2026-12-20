@@ -71,6 +71,7 @@ Drei Punkte, die es zu verfolgen gilt:
 - [30 Millionen Tonnen bis 2029: die Transitziele](/de/blog/mittlerer-korridor-30-millionen-tonnen-2029-georgien/)
 - [Taschkent, Astana und Peking setzen auf Georgien und den Hafen Anaklia](/de/blog/mittlerer-korridor-zentralasien-georgien-anaklia/)
 - [Die Charta Washington–Baku: was sie für Georgien ändert](/de/blog/mittlerer-korridor-georgien-charta-washington-baku/)
+- [Das Forum von Nanjing: Zentralasien und China blicken zum Schwarzen Meer](/de/blog/mittlerer-korridor-nanjing-zentralasien-china-georgien/)
 
 
 Sie denken darüber nach, sich an dieser Route niederzulassen oder dort zu investieren? Ich helfe Ihnen, das Projekt vor Ort zu strukturieren: [Unternehmensberatung in Georgien](/de/unternehmensberatung-georgien/), oder [vereinbaren wir einen Termin](/de/termin/).

@@ -15,7 +15,7 @@ faq:
     a: "Perché è attraverso la Georgia che le merci provenienti dall'Asia centrale e dalla Cina raggiungono il Mar Nero. I suoi porti hanno movimentato 9,7 milioni di tonnellate nel primo semestre 2026, un record decennale, e la ferrovia georgiana ha trasportato 6,9 milioni di tonnellate nello stesso periodo."
   - q: "Che cosa cambia il Corridoio di Mezzo per chi investe in Georgia?"
     a: "Più merci significano più attività logistica, più aziende straniere e più quadri da alloggiare. Questa dinamica sostiene la domanda di uffici, magazzini e abitazioni, soprattutto a Tbilisi e sulla costa intorno a Batumi e Poti."
-draft: true
+draft: false
 ---
 
 **Il Corridoio di Mezzo passa dalla Georgia, e l'Asia centrale lo ha appena confermato a Nanchino.** Al 13° forum di cooperazione Cina–Asia centrale, all'inizio di dicembre, il Kazakistan ha proposto a Pechino una strategia comune per tutti i corridoi di trasporto, compresa la rotta transcaspica che porta al Mar Nero. Su questa rotta, nei primi dieci mesi del 2026 le merci sono aumentate del 33% e il transito del 62%. Per chi investe o si insedia in Georgia, è una delle notizie più concrete di fine anno.

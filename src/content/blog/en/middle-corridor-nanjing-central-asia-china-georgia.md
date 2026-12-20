@@ -15,7 +15,7 @@ faq:
     a: "Because Georgia is where goods from Central Asia and China reach the Black Sea. Its ports handled 9.7 million tonnes in the first half of 2026, a ten-year record, and Georgian Railway carried 6.9 million tonnes over the same period."
   - q: "What does the Middle Corridor change for an investor in Georgia?"
     a: "More freight means more logistics activity, more foreign companies and more managers who need housing. This momentum supports demand for offices, warehouses and homes, especially in Tbilisi and on the coast around Batumi and Poti."
-draft: true
+draft: false
 ---
 
 **The Middle Corridor runs through Georgia, and Central Asia has just confirmed it in Nanjing.** At the 13th China–Central Asia Cooperation Forum in early December, Kazakhstan proposed to Beijing a joint strategy for all transport corridors, including the Trans-Caspian route that leads to the Black Sea. On that route, freight rose by 33% and transit by 62% over the first ten months of 2026. For anyone investing or setting up in Georgia, this is one of the most concrete pieces of news of the year's end.

@@ -62,6 +62,7 @@ Three points to watch:
 - [30 million tonnes by 2029: the transit targets](/en/blog/middle-corridor-30-million-tonnes-2029-georgia/)
 - [Tashkent, Astana and Beijing bet on Georgia and the port of Anaklia](/en/blog/middle-corridor-central-asia-georgia-anaklia/)
 - [The Washington–Baku charter: what it changes for Georgia](/en/blog/middle-corridor-georgia-washington-baku-charter/)
+- [The Nanjing forum: Central Asia and China look to the Black Sea](/en/blog/middle-corridor-nanjing-central-asia-china-georgia/)
 
 
 Are you considering setting up along this route, or investing in it? I can help you structure the project on the ground: [business consulting in Georgia](/en/business-consulting-georgia/), or [let's book a meeting](/en/book-a-meeting/).
