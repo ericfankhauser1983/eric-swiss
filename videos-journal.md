@@ -59,6 +59,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-27 | React | 2027 : ce qui change pour votre argent (R7) | « 1er janvier » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
 2026-12-27 | éducative | Un étranger peut-il acheter en Géorgie ? (E7, vidéo de recherche) | « Un étranger peut-il acheter un appartement en Géorgie ? » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
 2026-12-27 | vente | 2027 : mon plan en 3 étapes, lien de la bio (V7) | « 2027 : 3 étapes » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
+2026-12-21 | React du jour (à filmer le 21/12, remplace R1, qui reste en réserve) | Budget 2027 adopté le 18/12 par 49.3 : indemnités de licenciement et de rupture versées en 2026 imposées au-delà de 48 060 € (rétroactif), 222 000 contrats solaires 2006–2010 arrêtés en 2027 ; le gouvernement lui-même a annoncé saisir le Conseil constitutionnel (AFP 18/12, NosParlementaires 20/12) | « 48 060 €. Vos indemnités 2026, taxées avec une règle votée en décembre. » | proposé | — | —
 
 ## Analyses hebdomadaires
 
@@ -124,6 +125,11 @@ Les 3 moins bonnes (Instagram, durée moyenne regardée la plus faible) :
 - Commentaire « Bilan » reçu sous « 2 000 francs de loyer » (15/12) : demande possible de bilan, signalée à Eric.
 - Instagram : reconnexion demandée par Windsor, compte toujours inaccessible.
 - À suivre : dette publique du T3 (Insee, vendredi 18/12 à 8 h 45) et motions de censure sur la lecture définitive du budget 2027, vendredi 18/12.
+
+### Revue du lundi 21/12/2026 (TikTok, Windsor.ai, lecture seule ; vidéos du 17 au 19/12 avant J+3)
+- 6 vidéos publiées les 17, 18 et 19/12 (11 h 15 et 17 h 15, heure du serveur), toutes de 48 à 67 s (aucune dans la fourchette de 35 à 45 s) : portée de 205 à 367, 5,7 à 9 s regardées en moyenne, 0,4 à 3,6 % jusqu'au bout. Meilleure : « Voilà à quoi ressemble ton nom au registre foncier géorgien » (17/12, 48 s) : 367 personnes touchées, 9 s, 4 favoris, 1 abonné (sujet proche de E2 du calendrier). La moins bonne : « Chef d'entreprise en France, tu te demandes si tu restes ? » (18/12, 65 s) : 236, 5,7 s, 1,5 % jusqu'au bout (question d'ouverture sans chiffre, déjà signalée le 19/12).
+- Aucune vidéo du 20/12 dans les données à cette heure (retard possible de Windsor). Compte : aucune donnée de clic sur le lien de la bio ; les vues quotidiennes du compte renvoyées ce jour (502 à 1 358 du 14 au 19/12) ne correspondent pas aux relevés précédents (7 780 le 14/12) : définition différente côté Windsor, chiffres non retenus.
+- Instagram : toujours inactif chez Windsor (« sign_in_again »). Messages « GÉORGIE » et rendez-vous : non mesurés, demandés à Eric.
 
 ### Semaine du 12 au 18/12/2026 (lue le 19/12/2026, Windsor.ai, lecture seule ; vidéos des 16 au 18/12 encore avant J+3)
 

@@ -18,9 +18,11 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 2026-12-18 | note | — | — | Post du vendredi déjà programmé par Eric (« Bank of Georgia ou TBC ? ») ; rappel envoyé le 18/12 : premier commentaire avec le lien de la newsletter, réponses aux commentaires dans les premières heures. Statistiques des posts du 14 au 18/12 à relever lundi 21/12 (J+3). | — | — | —
 2026-12-19 | samedi | — | — | Pas de post (samedi). Statistiques des posts du 14 au 18/12 à relever lundi 21/12. | — | — | —
 2026-12-20 | dimanche | — | — | Pas de post (dimanche). Post du lundi 21/12 proposé demain matin ; statistiques des posts du 14 au 18/12 à relever lundi 21/12 (J+3). | — | — | —
+2026-12-21 | lundi | 1 | texte + image | « Une maison sur trois qui change de propriétaire en Suisse ne s'achète pas. Elle s'hérite. » (OFS, nouvelle statistique des transactions immobilières, 2025, via watson 15/12/2026 ; conviction 2 ; banque d'idées n° 6 ; thème « Ce que vous transmettrez » ; phrase de vécu à valider par Eric) | proposé | — | —
 
 ## Revues du lundi
 
+- 21/12/2026 : statistiques des 5 posts du 14 au 18/12 **non relevées** : l'exécution tourne dans le cloud, sans navigateur ni accès au profil d'Eric ; capture du tableau des statistiques (impressions, commentaires, nouveaux abonnés, visites du profil, par post) demandée à Eric. Thème de la semaine : « Ce que vous transmettrez ».
 - 14/12/2026 : aucun post publié avant le lancement (premier post ce jour) : pas de statistiques LinkedIn. Lecture du profil impossible (exécution dans le cloud, sans navigateur). Premiers chiffres à J+3 (jeudi 17/12) et dans la revue du 21/12.
 
 ## Banque d'idées
