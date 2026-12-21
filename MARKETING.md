@@ -80,7 +80,7 @@ Règles LinkedIn de départ (à ajuster avec la veille et les statistiques) :
 - Une fois par semaine au moins, un post renvoie vers la newsletter (abonnement depuis eric.swiss).
 
 Plan de relance LinkedIn (21/12/2026, après une première semaine à faible portée signalée par Eric ; à juger le lundi 04/01/2027 sur les impressions par post à J+3) :
-1. **Ouvrir sur la Suisse, finir sur la Géorgie** : au moins 3 posts sur 5 partent d'un sujet d'argent suisse qui touche le réseau d'Eric (salaire, 3e pilier, immobilier suisse, impôts, héritage) ; la Géorgie arrive comme réponse dans le dernier tiers, jamais dans l'accroche (semaine du 14/12 : 3 accroches sur 5 parlaient de Batumi, de banques géorgiennes ou d'Advisory Board).
+1. **Ouvrir sur la Suisse, finir sur la Géorgie** : au moins 3 posts sur 5 partent d'un sujet d'argent suisse qui touche le réseau d'Eric (salaire, 3e pilier, immobilier suisse, impôts, héritage) ; la Géorgie arrive comme réponse dans le dernier tiers, jamais dans l'accroche (semaine du 14/12 : 4 accroches sur 5 parlaient de Tbilissi, de Batumi, de banques géorgiennes ou d'Advisory Board ; seule celle du lundi partait de la Suisse).
 2. **Un moment vécu par post**, fourni ou confirmé par Eric (règle du 11/12 : les posts sans vécu perdent environ 23 % d'impressions) : la routine demande chaque jeudi à Eric 3 anecdotes pour la semaine suivante ; elle n'en invente aucune.
 3. **Routine autour de la publication** : 15 minutes de commentaires chez 3 à 5 comptes de la liste juste avant la publication, puis réponse à chaque commentaire dans la première heure avec une question ou un chiffre.
 4. **Profil** : appliquer le titre et la section « Infos » proposés le 08/12 (la diffusion hors du réseau s'appuie dessus, veille du 21/12).
