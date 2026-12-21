@@ -256,3 +256,58 @@ Données Search Console disponibles jusqu'au 12/12/2026. Semaine analysée : 06�
 - 37 : guide IT création de société : seoTitle « Aprire un'azienda in Georgia: tappe, tempi e costi » ; page pilier IT : H2 « Investire a Batumi e Tbilisi: i numeri di un mercato da seguire ».
 - 38 : lien avec l'ancre « externer Berater für KMU » vers /de/advisory-board/ dans les 4 articles DE Advisory Board publiés.
 - 39 : lien Instagram retiré (icônes du site et sameAs du schéma Person) via `SOCIAL.instagram` vide dans src/config/site.ts ; à remettre quand Eric confirme la réactivation du compte.
+
+---
+
+## Analyse du 21/12/2026
+
+Données Search Console disponibles jusqu'au 19/12/2026. Semaine analysée : 13–19/12 (comparée au 06–12/12). Période « 28 j » : 22/11–19/12. Vérification du site en ligne et PageSpeed impossibles cette semaine encore (accès web non autorisé pendant la tâche planifiée) : audit fait sur le build local (255 pages construites, 238 indexables, build sans erreur, seo-check conforme).
+
+### Chiffres clés
+
+| Période | Clics | Impressions | CTR | Position moy. |
+|---|---|---|---|---|
+| 7 j (13–19/12) | 25 | 664 | 3,8 % | 10,0 |
+| 7 j précédents (06–12/12) | 7 | 584 | 1,2 % | 12,0 |
+| 28 j (22/11–19/12) | 54 | 2 359 | 2,3 % | 12,0 |
+
+- Clics x3,6 sur la semaine (meilleure semaine depuis le début du suivi), impressions +14 %, position moyenne 12,0 → 10,0. Le 14/12 (123 impr., 5 clics) et le 15/12 (6 clics) coïncident avec le lancement LinkedIn.
+- Pages qui cliquent (7 j) : /en/ 6 clics (pos. 4,0), /fr/ 5 (2,9), Oman EN 2, Batumi oder Tiflis DE 2, /en/about/ 2, puis 1 clic chacune : guide FR créer une société (25 impr., pos. 8,9), Advisory Board FR et DE, pilier immobilier EN et IT, CRD6 FR, Golfe FR et DE, Advisory Board coût FR.
+- Pays (7 j) : Suisse 8 clics / 126 impr. ; France 6 / 114 ; Géorgie 4 / 30 ; Allemagne 2 / 87 ; Italie 1 / 34 ; États-Unis 0 / 94 ; Canada 0 / 22 ; Royaume-Uni 0 / 21 ; Autriche 0 / 12 ; Belgique 0 / 5.
+- Appareils (7 j) : mobile 15 clics / 370 impr. (pos. 8,5) ; desktop 9 / 289 (11,8) ; tablette 1 / 5.
+- Langues (7 j, somme par page) : EN 11 clics / 291 impr. ; FR 10 / 178 ; DE 4 / 208 ; IT 1 / 41 ; racine 0 / 17.
+- Marque : requêtes avec le nom (Fankhauser, Frankhauser, Erik) 18 impressions (30 la semaine précédente), 3 clics ; « eric fankhauser » position 4,4 → 2,6. Seules environ 25 % des impressions ont une requête visible (requêtes anonymisées).
+- Moteurs IA (AI Overviews / AI Mode, 7 j) : environ 125 impressions et 4 clics (CRD6 FR, accueil EN, pilier immobilier EN, Advisory Board DE) ; pages les plus vues : crédit immobilier FR (12), Oman EN (9), Batumi oder Tiflis DE (8).
+- Sitemap : https://eric.swiss/sitemap.xml, 233 URL soumises, 0 erreur, 0 avertissement, téléchargé par Google le 20/12 (237 URL dans le sitemap construit). Audit du build : toutes les pages indexables dans le sitemap, aucun lien interne cassé, un seul H1, titles ≤ 60 et meta 110–160 partout, canonical/hreflang/x-default/OG/JSON-LD présents, aucun title ni meta en double, aucune image sans alt.
+
+### Top requêtes (28 j)
+
+| Requête | Clics | Impr. | Position |
+|---|---|---|---|
+| eric fankhauser | 7 | 78 | 5,0 (2,6 sur 7 j) |
+| investir en géorgie / georgie | 4 | 36 | 11,9–14,7 |
+| mittlerer korridor / mittelkorridor | 0 | 30 | 16,8–44,6 |
+| teuerung schweiz 2027 | 0 | 17 | 13,5 |
+| ubs lohnumfrage 2027 | 0 | 17 | 9,5 |
+| externer berater kmu | 0 | 13 | 37,7 |
+| eric / erik frankhauser | 0 | 12 | 4,2 |
+| advisory board | 0 | 12 | 25,8 |
+| investieren in georgien | 0 | 11 | 18,5 |
+| investimenti immobiliari tbilisi | 0 | 11 | 15,4 |
+| crd6 | 0 | 11 | 8,4 |
+| is batumi a good place to invest | 0 | 10 | 10,1 |
+| accompagnement dirigeant pme | 0 | 9 | 39,2 |
+| swiss tax on us real estate | 0 | 9 | 15,9 |
+| bank of georgia open account (et variantes, compte à distance / non-résident) | 0 | environ 40 | 11–56 |
+
+### Recommandations
+
+40. [proposé] Règle « jamais d'impôt foncier » : (a) Critique : les articles « Gérer une société en Géorgie : calendrier fiscal » FR/EN/DE citent un « impôt foncier des entreprises jusqu'à 1 % » (FR et EN jusque dans la meta description) ; retirer la ligne et réécrire la meta. (b) Important : ancres « Georgia property tax guide » / « guide to property tax in Georgia » (EN, articles Golfe et holding) et « Ratgeber zu den Immobiliensteuern » (DE, une dizaine d'articles), tags « Property tax Georgia » / « Immobiliensteuer Georgien », H2 « Property tax in Georgia » / « Die Immobiliensteuer in Georgien » (impôt sur la fortune EN/DE), intertitres « Property taxation » du guide EN → « real estate taxation » / « Besteuerung von Immobilien ». (c) À trancher par Eric : les formules « aucun impôt foncier » / « no property tax » (pages piliers immobilier des 4 langues, chiffres clés FR/EN, impôt sur la fortune FR/EN). (d) Avertissement ajouté à seo-check pour ces termes. Effort moyen.
+41. [proposé] Cannibalisation « investir en Géorgie » : cette semaine la requête affiche l'article Golfe (pos. 15, 1 clic) avant la page pilier (pos. 20–48), car sa meta description commence par « Investir en Géorgie : » (et équivalents EN/DE/IT). Réécrire les 4 meta en commençant par « Investisseurs du Golfe », et étendre la règle de la checklist BLOG.md à la meta description. Effort faible.
+42. [proposé] Guide EN compte bancaire (70 impr., pos. 9,9, 0 clic) : title « Open a Bank Account in Georgia Remotely (Non-Resident) », meta avec « step by step » et « TBC non-resident registration », nouveau H2 « TBC Bank non-resident registration: step by step » et liste des documents KYC (« bog kyc » pos. 57, « tbc bank non resident registration » pos. 17–31). Les concurrents (Gegidze, PB Services, Wise) titrent tous « as a non-resident » / « remotely, step by step ». Effort faible.
+43. [proposé] Page FR Advisory Board (pos. 30,7 ; « accompagnement dirigeant pme » pos. 38,5, 8 impr.) : H2 et question FAQ « Accompagnement des dirigeants de PME : … », meta commençant par « Accompagnement des dirigeants de PME suisses ». Effort faible.
+44. [proposé] Page pilier IT (« investimenti immobiliari tbilisi » pos. 16, « consulenza immobiliare italiani georgia » pos. 16) : H2 « Investimenti immobiliari a Tbilisi », question FAQ « Consulenza immobiliare per italiani in Georgia », lien vers la guida Batumi o Tbilisi. Effort faible.
+45. [proposé] Crédit immobilier : FR (18 impr., pos. 3,8, 0 clic, 12 impressions IA) et DE Hypothek (22 impr., pos. 11,3) : seoTitle avec l'année et le taux (« Crédit immobilier en Géorgie pour un étranger : taux 2027 »), question FAQ DE « Bonitätsauskunft und Zinsen in Georgien ». Effort faible.
+46. [proposé] Page pivot DE « Mittlerer Korridor » (25 impr., pos. 18 ; était 10,8 fin novembre) : synonymes « Mittelkorridor », « Transkaspischer Korridor », « Strassenverbindung Europa–Zentralasien » dans un H2 et la FAQ. Aucun nouvel article (pause corridor). Effort faible.
+- Rappel : 24 (connecteurs Windsor.ai PageSpeed et Bing Webmaster) toujours en attente d'Eric.
+- Idées de contenus SEO ajoutées le 21/12 à la section « Idées SEO à proposer » de BLOG.md (immobilier à l'étranger et impôts suisses ; accompagnement du dirigeant de PME : coach, consultant ou Advisory Board).
