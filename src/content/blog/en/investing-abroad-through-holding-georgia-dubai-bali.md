@@ -16,7 +16,7 @@ faq:
     a: "Georgia applies the \"Estonian model\": the company pays 15% tax only on distributed profits. As long as it reinvests its profits, it pays no corporate income tax. A Georgian company can be 100% owned by a foreigner."
   - q: "What is article 209 B of the French tax code (CGI)?"
     a: "It is a French anti-abuse rule aimed at subsidiaries established in countries with preferential tax regimes. The tax authorities can tax in France the profits of a subsidiary that has no real activity on the ground. Hence the importance of real management and resources in the country."
-draft: true
+draft: false
 ---
 
 **Yes, you can invest abroad through a holding, and it is often relevant for a French business owner, as long as you choose the right structure for the right country.** The 2027 French budget has put personal holding companies back under pressure: a 2% tax on their cash was voted and then dropped, and the tax deferral on contribution-sale (apport-cession) is being reformed. In Georgia, the question is simpler than people think: for a few apartments, owning in your own name is often enough; for a real portfolio, a Georgian company owned by the holding can be very effective.

@@ -16,7 +16,7 @@ faq:
     a: "La Géorgie applique le « modèle estonien » : la société paie 15 % d'impôt seulement sur les bénéfices distribués. Tant qu'elle réinvestit ses bénéfices, elle ne paie pas d'impôt sur les sociétés. Une société géorgienne peut être détenue à 100 % par un étranger."
   - q: "Qu'est-ce que l'article 209 B du CGI ?"
     a: "C'est une règle anti-abus française qui vise les filiales établies dans des pays à fiscalité privilégiée. L'administration peut imposer en France les bénéfices d'une filiale qui n'a pas de vraie activité sur place. D'où l'importance d'une gestion et de moyens réels dans le pays."
-draft: true
+draft: false
 ---
 
 **Oui, on peut investir à l'étranger via une holding, et c'est souvent pertinent pour un chef d'entreprise français, à condition de choisir la bonne structure pour le bon pays.** Le budget 2027 a remis les holdings patrimoniales sous pression : une taxe de 2 % sur leur trésorerie a été votée puis écartée, et le report d'imposition de l'apport-cession est en cours de réforme. En Géorgie, la question est plus simple qu'on ne le croit : pour quelques appartements, le nom propre suffit souvent ; pour un vrai patrimoine, une société géorgienne détenue par la holding peut être très efficace.

@@ -16,7 +16,7 @@ faq:
     a: "Georgien wendet das «estnische Modell» an: Die Gesellschaft zahlt 15 % Steuer nur auf ausgeschüttete Gewinne. Solange sie ihre Gewinne reinvestiert, zahlt sie keine Gewinnsteuer. Eine georgische Gesellschaft kann zu 100 % einem Ausländer gehören."
   - q: "Was ist Artikel 209 B des französischen Steuergesetzbuchs (CGI)?"
     a: "Es ist eine französische Missbrauchsregel, die auf Tochtergesellschaften in Ländern mit privilegierter Besteuerung zielt. Die Steuerverwaltung kann die Gewinne einer Tochter, die vor Ort keine echte Tätigkeit hat, in Frankreich besteuern. Daher sind eine echte Geschäftsführung und echte Mittel im Land so wichtig."
-draft: true
+draft: false
 ---
 
 **Ja, man kann über eine Holding im Ausland investieren, und für einen französischen Unternehmer ist das oft sinnvoll, sofern er die richtige Struktur für das richtige Land wählt.** Das französische Budget 2027 hat die vermögensverwaltenden Holdings erneut unter Druck gesetzt: Eine Steuer von 2 % auf ihre liquiden Mittel wurde beschlossen und dann wieder gestrichen, und der Steueraufschub bei der Einbringung mit anschliessendem Verkauf (apport-cession) wird reformiert. In Georgien ist die Frage einfacher, als man denkt: Für ein paar Wohnungen genügt oft der Besitz auf eigenen Namen; für ein echtes Vermögen kann eine georgische Gesellschaft im Besitz der Holding sehr effizient sein.

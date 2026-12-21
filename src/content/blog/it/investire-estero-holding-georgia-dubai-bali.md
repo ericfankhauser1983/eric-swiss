@@ -16,7 +16,7 @@ faq:
     a: "La Georgia applica il «modello estone»: la società paga il 15% di imposta solo sugli utili distribuiti. Finché reinveste gli utili, non paga l'imposta sulle società. Una società georgiana può essere detenuta al 100% da uno straniero."
   - q: "Che cos'è l'articolo 209 B del codice tributario francese (CGI)?"
     a: "È una norma antiabuso francese che riguarda le controllate stabilite in paesi a fiscalità privilegiata. L'amministrazione può tassare in Francia gli utili di una controllata che non ha una vera attività sul posto. Da qui l'importanza di una gestione e di mezzi reali nel paese."
-draft: true
+draft: false
 ---
 
 **Sì, si può investire all'estero con una holding, e per un imprenditore francese è spesso una scelta sensata, a patto di scegliere la struttura giusta per il paese giusto.** Il bilancio francese 2027 ha rimesso sotto pressione le holding patrimoniali: una tassa del 2% sulla loro liquidità è stata votata e poi accantonata, e il differimento d'imposta del conferimento-cessione (apport-cession) è in corso di riforma. In Georgia la questione è più semplice di quanto si creda: per qualche appartamento basta spesso il nome proprio; per un vero patrimonio, una società georgiana detenuta dalla holding può essere molto efficace.
