@@ -18,7 +18,7 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 2026-12-18 | note | — | — | Post du vendredi déjà programmé par Eric (« Bank of Georgia ou TBC ? ») ; rappel envoyé le 18/12 : premier commentaire avec le lien de la newsletter, réponses aux commentaires dans les premières heures. Statistiques des posts du 14 au 18/12 à relever lundi 21/12 (J+3). | — | — | —
 2026-12-19 | samedi | — | — | Pas de post (samedi). Statistiques des posts du 14 au 18/12 à relever lundi 21/12. | — | — | —
 2026-12-20 | dimanche | — | — | Pas de post (dimanche). Post du lundi 21/12 proposé demain matin ; statistiques des posts du 14 au 18/12 à relever lundi 21/12 (J+3). | — | — | —
-2026-12-21 | lundi | 1 | texte + image | « Une maison sur trois qui change de propriétaire en Suisse ne s'achète pas. Elle s'hérite. » (OFS, nouvelle statistique des transactions immobilières, 2025, via watson 15/12/2026 ; conviction 2 ; banque d'idées n° 6 ; thème « Ce que vous transmettrez » ; phrase de vécu à valider par Eric) | proposé | — | —
+2026-12-21 | lundi | 1 | texte + image | « Une maison sur trois qui change de propriétaire en Suisse ne s'achète pas. Elle s'hérite. » (OFS, nouvelle statistique des transactions immobilières, 2025, via watson 15/12/2026 ; conviction 2 ; banque d'idées n° 6 ; thème « Ce que vous transmettrez » ; visuel « 32 % ») | validé par Eric le 21/12 à 9 h 50 (heure de Tbilissi), tel quel, phrase de vécu comprise ; à publier par Eric à 11 h 15 (heure de Tbilissi) : pas de navigateur dans cette exécution, texte et visuel envoyés prêts à copier | — | —
 
 ## Revues du lundi
 
