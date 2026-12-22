@@ -15,7 +15,7 @@ faq:
     a: "Il prima possibile, idealmente diversi anni prima della data prevista. Serve tempo per formare una squadra dirigente, documentare i processi, diversificare i clienti e presentare conti solidi e regolari."
   - q: "Un Advisory Board può aiutare a preparare una successione?"
     a: "Sì. Un Advisory Board porta uno sguardo esterno sulle dipendenze dell'azienda, aiuta il titolare a stabilire le priorità e lo obbliga a seguire un piano d'azione sessione dopo sessione. Non sostituisce gli specialisti della transazione, ma prepara l'azienda a monte."
-draft: true
+draft: false
 ---
 
 **La successione delle PMI in Svizzera è un cantiere enorme: circa 168'000 aziende devono essere trasmesse entro il 2030.** Ma l'ostacolo principale non è il prezzo né la mancanza di acquirenti. È la dipendenza dal titolare: il 76% dei proprietari che preparano una trasmissione dice che il successo della propria azienda dipende da loro stessi o da un quadro chiave. Un'azienda trasmissibile è prima di tutto un'azienda che funziona senza il suo fondatore. È la lezione più importante che ho tratto dalla vendita delle mie quote di Swiss Auto Glass.

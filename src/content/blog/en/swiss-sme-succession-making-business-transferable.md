@@ -15,7 +15,7 @@ faq:
     a: "As early as possible, ideally several years before the target date. It takes time to build a management team, document processes, diversify clients and present solid, consistent accounts."
   - q: "Can an advisory board help prepare a succession?"
     a: "Yes. An advisory board brings an outside view of the company's dependencies, helps the owner prioritise the work and makes them follow an action plan session after session. It does not replace transaction specialists, but it prepares the company upstream."
-draft: true
+draft: false
 ---
 
 **SME succession in Switzerland is a huge undertaking: around 168,000 companies need to be handed over by 2030.** But the main obstacle is neither the price nor a lack of buyers. It is dependence on the owner: 76% of owners preparing a handover say their company's success relies on themselves or on a key manager. A transferable company is, first and foremost, a company that runs without its founder. That is the most important lesson I took from selling my shares in Swiss Auto Glass.

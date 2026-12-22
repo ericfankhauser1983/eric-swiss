@@ -15,7 +15,7 @@ faq:
     a: "So früh wie möglich, idealerweise mehrere Jahre vor dem angestrebten Termin. Es braucht Zeit, um ein Führungsteam aufzubauen, Prozesse zu dokumentieren, die Kundschaft breiter abzustützen und solide, regelmässige Abschlüsse vorzulegen."
   - q: "Kann ein Advisory Board bei der Vorbereitung einer Nachfolge helfen?"
     a: "Ja. Ein Advisory Board bringt einen externen Blick auf die Abhängigkeiten des Unternehmens, hilft dem Unternehmer, die Baustellen zu priorisieren, und verpflichtet ihn, Sitzung für Sitzung einen Aktionsplan umzusetzen. Es ersetzt die Transaktionsspezialisten nicht, bereitet das Unternehmen aber im Vorfeld vor."
-draft: true
+draft: false
 ---
 
 **Die Nachfolge im KMU ist in der Schweiz eine riesige Baustelle: Rund 168'000 Unternehmen müssen bis 2030 übergeben werden.** Doch das grösste Hindernis ist weder der Preis noch der Mangel an Käufern. Es ist die Abhängigkeit vom Chef: 76 % der Inhaber, die eine Übergabe vorbereiten, sagen, dass der Erfolg ihres Unternehmens an ihnen selbst oder an einer Schlüsselperson im Kader hängt. Ein übergabefähiges Unternehmen ist zuerst ein Unternehmen, das ohne seinen Gründer funktioniert. Das ist die wichtigste Lehre, die ich aus dem Verkauf meiner Anteile an Swiss Auto Glass ziehe.

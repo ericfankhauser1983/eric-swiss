@@ -15,7 +15,7 @@ faq:
     a: "Le plus tôt possible, et idéalement plusieurs années avant la date visée. Il faut du temps pour former une équipe de direction, documenter les processus, diversifier les clients et présenter des comptes solides et réguliers."
   - q: "Un Advisory Board peut-il aider à préparer une succession ?"
     a: "Oui. Un Advisory Board apporte un regard externe sur les dépendances de l'entreprise, aide le dirigeant à prioriser les chantiers et l'oblige à suivre un plan d'action session après session. Il ne remplace pas les spécialistes de la transaction, mais il prépare l'entreprise en amont."
-draft: true
+draft: false
 ---
 
 **La succession des PME en Suisse est un chantier énorme : environ 168 000 entreprises doivent être transmises d'ici 2030.** Mais le principal obstacle n'est pas le prix ni le manque de repreneurs. C'est la dépendance au patron : 76 % des propriétaires qui préparent une transmission disent que le succès de leur entreprise repose sur eux-mêmes ou sur un cadre clé. Une entreprise transmissible, c'est d'abord une entreprise qui fonctionne sans son fondateur. C'est la leçon la plus importante que je retiens de la revente de mes parts de Swiss Auto Glass.
