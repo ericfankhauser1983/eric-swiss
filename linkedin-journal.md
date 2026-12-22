@@ -19,6 +19,7 @@ Format : `AAAA-MM-JJ | jour | pilier | format | accroche (première ligne) | sta
 2026-12-19 | samedi | — | — | Pas de post (samedi). Statistiques des posts du 14 au 18/12 à relever lundi 21/12. | — | — | —
 2026-12-20 | dimanche | — | — | Pas de post (dimanche). Post du lundi 21/12 proposé demain matin ; statistiques des posts du 14 au 18/12 à relever lundi 21/12 (J+3). | — | — | —
 2026-12-21 | lundi | 1 | texte + image | « Une maison sur trois qui change de propriétaire en Suisse ne s'achète pas. Elle s'hérite. » (OFS, nouvelle statistique des transactions immobilières, 2025, via watson 15/12/2026 ; conviction 2 ; banque d'idées n° 6 ; thème « Ce que vous transmettrez » ; visuel « 32 % ») | validé par Eric le 21/12 à 9 h 50 (heure de Tbilissi), tel quel, phrase de vécu comprise ; à publier par Eric à 11 h 15 (heure de Tbilissi) : pas de navigateur dans cette exécution, texte et visuel envoyés prêts à copier | — | —
+2026-12-22 | mardi | 1 | texte + image (carrousel suspendu, section 7) | « 176 667 francs de revenu brut par an. C'est ce qu'il faut pour acheter un bien à 1 million en Suisse. » (UBS, guide des fonds propres du 25/02/2026 : 20 % de fonds propres, taux théorique de 5 %, 1 % d'entretien, un tiers du revenu ; OFS, salaire médian 7 024 francs en 2024 ; OFS via watson 15/12/2026 : 47 000 biens hérités, 11 000 donnés en 2025 ; conviction 2 ; thème « Ce que vous transmettrez » ; visuel « 176 667 ») | proposé (phrase de vécu « On attend l'héritage pour acheter » à confirmer par Eric) | — | —
 
 ## Revues du lundi
 

@@ -60,6 +60,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-27 | éducative | Un étranger peut-il acheter en Géorgie ? (E7, vidéo de recherche) | « Un étranger peut-il acheter un appartement en Géorgie ? » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
 2026-12-27 | vente | 2027 : mon plan en 3 étapes, lien de la bio (V7) | « 2027 : 3 étapes » | proposé (calendrier videos/semaine-2026-12-21.md) | — | —
 2026-12-21 | React du jour (à filmer le 21/12, remplace R1, qui reste en réserve) | Budget 2027 adopté le 18/12 par 49.3 : indemnités de licenciement et de rupture versées en 2026 imposées au-delà de 48 060 € (rétroactif), 222 000 contrats solaires 2006–2010 arrêtés en 2027 ; le gouvernement lui-même a annoncé saisir le Conseil constitutionnel (AFP 18/12, NosParlementaires 20/12) | « 48 060 €. Vos indemnités 2026, taxées avec une règle votée en décembre. » | proposé | — | —
+2026-12-22 | React du jour (à filmer le 22/12, remplace R2, qui reste en réserve) | Budget 2027 : plafond d'amortissement LMNP à 10 000 € par an et par foyer (meublé classique), sans clause pour les baux signés avant le 1er octobre ; recours au Conseil constitutionnel déposés du 18 au 21/12 contre des mesures jugées rétroactives (AFP via MoneyVox, 21/12 ; LMNP Facile, 19/12) | « 10 000 euros par an. Le nouveau plafond de votre LMNP. » | proposé | — | —
 
 ## Analyses hebdomadaires
 
