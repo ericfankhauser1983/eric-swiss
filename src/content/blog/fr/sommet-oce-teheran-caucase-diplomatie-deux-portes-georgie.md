@@ -15,7 +15,7 @@ faq:
     a: "Avec le blocus naval de l'Iran et les tensions dans le détroit d'Ormuz, les échanges entre l'Asie, le Caucase et l'Europe cherchent des routes sûres. La Géorgie, avec ses ports de la mer Noire et son réseau ferroviaire, en est une. En 2026, son fret ferroviaire a progressé de 13 % sur dix mois et le trafic de ses ports de 24 % sur huit mois."
   - q: "Est-ce le bon moment pour investir dans le Caucase ?"
     a: "La Géorgie affiche une croissance de 7,5 % sur les dix premiers mois de 2026, des exportations en hausse de près de 18 % et des records de trafic dans ses ports et sur ses rails. Pour un investisseur ou un entrepreneur, c'est un pays stable et ouvert, au carrefour des routes qui se développent dans la région."
-draft: true
+draft: false
 ---
 
 **Investir dans le Caucase, c'est d'abord comprendre comment la région se comporte face aux crises qui l'entourent.** Le sommet de l'Organisation de coopération économique (OCE), réuni à Téhéran les 3 et 4 décembre 2026, en donne une démonstration parfaite. La Turquie, l'Azerbaïdjan et l'Asie centrale sont venus, mais en envoyant des ministres plutôt que leurs présidents. Ils maintiennent le dialogue avec l'Iran tout en appliquant les sanctions américaines. Cette diplomatie à deux portes est la règle du voisinage. Et pendant que la route du Sud reste bloquée, celle qui passe par la Géorgie et la mer Noire bat des records.

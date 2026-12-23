@@ -15,7 +15,7 @@ faq:
     a: "With the naval blockade of Iran and the tensions in the Strait of Hormuz, trade between Asia, the Caucasus and Europe is looking for safe routes. Georgia, with its Black Sea ports and its rail network, is one of them. In 2026, its rail freight rose by 13% over ten months and traffic through its ports by 24% over eight months."
   - q: "Is now the right time to invest in the Caucasus?"
     a: "Georgia posted 7.5% growth over the first ten months of 2026, exports up by almost 18% and record traffic in its ports and on its railways. For an investor or a business owner, it is a stable, open country at the crossroads of the routes developing in the region."
-draft: true
+draft: false
 ---
 
 **Investing in the Caucasus starts with understanding how the region behaves in the face of the crises around it.** The summit of the Economic Cooperation Organization (ECO), held in Tehran on 3 and 4 December 2026, is a perfect demonstration. Turkey, Azerbaijan and Central Asia all came, but they sent ministers rather than their presidents. They keep talking to Iran while applying US sanctions. This two-door diplomacy is the rule of the neighbourhood. And while the southern route stays blocked, the one running through Georgia and the Black Sea is breaking records.

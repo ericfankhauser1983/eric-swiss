@@ -15,7 +15,7 @@ faq:
     a: "Mit der Seeblockade gegen den Iran und den Spannungen in der Strasse von Hormus sucht der Handel zwischen Asien, dem Kaukasus und Europa sichere Routen. Georgien mit seinen Schwarzmeerhäfen und seinem Schienennetz ist eine davon. 2026 stieg der Schienengüterverkehr in zehn Monaten um 13 % und der Hafenumschlag in acht Monaten um 24 %."
   - q: "Ist jetzt der richtige Moment, um im Kaukasus zu investieren?"
     a: "Georgien weist für die ersten zehn Monate 2026 ein Wachstum von 7,5 % aus, Exporte mit einem Plus von fast 18 % und Rekordvolumen in Häfen und auf der Schiene. Für Investoren und Unternehmer ist es ein stabiles, offenes Land an der Kreuzung der Routen, die sich in der Region entwickeln."
-draft: true
+draft: false
 ---
 
 **Wer im Kaukasus investieren will, muss zuerst verstehen, wie sich die Region gegenüber den Krisen in ihrer Umgebung verhält.** Der Gipfel der Organisation für wirtschaftliche Zusammenarbeit (ECO), der am 3. und 4. Dezember 2026 in Teheran stattfand, liefert dafür ein perfektes Beispiel. Die Türkei, Aserbaidschan und Zentralasien kamen, schickten aber Minister statt ihrer Präsidenten. Sie halten den Dialog mit dem Iran aufrecht und setzen gleichzeitig die amerikanischen Sanktionen um. Diese Diplomatie der zwei Türen ist die Regel in der Nachbarschaft. Und während die Südroute blockiert bleibt, bricht die Route über Georgien und das Schwarze Meer Rekorde.

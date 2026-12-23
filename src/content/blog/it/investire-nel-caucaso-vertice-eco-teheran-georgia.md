@@ -15,7 +15,7 @@ faq:
     a: "Con il blocco navale dell'Iran e le tensioni nello stretto di Hormuz, gli scambi tra l'Asia, il Caucaso e l'Europa cercano rotte sicure. La Georgia, con i suoi porti sul Mar Nero e la sua rete ferroviaria, è una di queste. Nel 2026 il suo trasporto merci su rotaia è cresciuto del 13% in dieci mesi e il traffico dei suoi porti del 24% in otto mesi."
   - q: "È il momento giusto per investire nel Caucaso?"
     a: "La Georgia registra una crescita del 7,5% nei primi dieci mesi del 2026, esportazioni in aumento di quasi il 18% e volumi record nei porti e sulle ferrovie. Per un investitore o un imprenditore è un paese stabile e aperto, all'incrocio delle rotte che si sviluppano nella regione."
-draft: true
+draft: false
 ---
 
 **Investire nel Caucaso significa prima di tutto capire come la regione si comporta di fronte alle crisi che la circondano.** Il vertice dell'Organizzazione per la cooperazione economica (ECO), riunito a Teheran il 3 e 4 dicembre 2026, ne offre una dimostrazione perfetta. La Turchia, l'Azerbaigian e l'Asia centrale sono venuti, ma inviando ministri anziché i loro presidenti. Mantengono il dialogo con l'Iran pur applicando le sanzioni americane. Questa diplomazia a due porte è la regola del vicinato. E mentre la rotta del Sud resta bloccata, quella che passa dalla Georgia e dal Mar Nero batte tutti i record.
