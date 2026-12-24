@@ -1,6 +1,6 @@
 # Marketing eric.swiss — stratégie commune (direction marketing)
 
-Document de référence lu par **toutes** les routines : directeur marketing (quotidienne, LinkedIn et Instagram), blog (quotidienne), SEO (lundi), newsletter (lundi). Créé le 07/12/2026 à la demande d'Eric.
+Document de référence lu par **toutes** les routines : directeur marketing (quotidienne, LinkedIn, Instagram, vidéos courtes et GEO), blog (quotidienne), SEO (lundi, y compris la technique GEO du site, section 13), newsletter (lundi). Créé le 07/12/2026 à la demande d'Eric.
 
 ## 1. Objectif
 
@@ -60,6 +60,7 @@ LinkedIn teste les idées → les posts qui marchent deviennent des articles de 
 | Newsletter (Brevo) | Newsletter | Mardi | Audience possédée, confiance |
 | SEO | Analyse SEO | Lundi | Données Search Console, idées de contenus |
 | Vidéos courtes (TikTok, Instagram Reels, YouTube Shorts, FR) | Directeur marketing (calendrier le samedi, sujet « React » du jour), Eric filme et publie | 3 vidéos par jour : 1 « React » + 2 éducatives et de vente, dès le 14/12/2026 | Portée (nouveaux publics), puis rendez-vous pour investir en Géorgie |
+| Moteurs IA (GEO) | Directeur marketing (audit mensuel, entité, mentions), SEO (technique du site) | Audit le premier lundi du mois, suivi chaque lundi | Être cité et recommandé par ChatGPT, Perplexity, Gemini, Google IA et Copilot (section 13) |
 | Instagram Stories (@eric_fankh, FR) | Directeur marketing (kit du jour), Eric publie depuis son téléphone | Chaque jour, 3 à 6 images | Fidéliser l'audience existante et la convertir (messages privés, rendez-vous, newsletter) |
 
 ## 7. Calendrier LinkedIn type (à adapter selon la veille)
@@ -173,6 +174,29 @@ Demande d'Eric du 11/12/2026 : produire chaque jour des vidéos courtes qui cré
 **Calendrier du samedi** : chaque samedi matin, la routine envoie le calendrier de la semaine suivante (lundi au dimanche) : 21 scripts complets (7 React de secours, 7 éducatives, 7 éducatives et vente), alignés sur le thème de la semaine (section 8), les posts LinkedIn et les Stories, pour qu'Eric enregistre en une ou deux séances. Fichier `videos/semaine-AAAA-MM-JJ.md` dans le dépôt, envoyé à Eric.
 
 **Analyse hebdomadaire** (samedi, avant le calendrier) : ce qui a été publié, les chiffres par vidéo et par plateforme (connecteur « Windsor.ai for Social Media » s'il est connecté, sinon captures envoyées par Eric), les 3 meilleures et les 3 moins bonnes vidéos avec la raison (accroche, longueur, sujet), et 3 changements pour la semaine suivante. Journal : `videos-journal.md`.
+
+## 13. Référencement dans les moteurs IA (GEO) (ajouté le 24/12/2026 à la demande d'Eric)
+
+**Objectif.** Quand quelqu'un demande à ChatGPT, Perplexity, Gemini, Google (AI Overviews, AI Mode), Copilot ou Claude comment investir en Géorgie, s'y implanter ou se faire accompagner comme patron de PME, la réponse cite **Eric Fankhauser, eric.swiss ou FFI**, avec une description juste. Le GEO complète le SEO : les moteurs IA récupèrent leurs sources dans les index de recherche (Google, Bing), et citent surtout des sources tierces (YouTube, LinkedIn, presse, forums, comparatifs) plus que le site lui-même.
+
+**Partage des rôles.** La routine directeur marketing pilote le GEO : audit mensuel, entité, mentions gagnées, réseaux sociaux. La technique du site (données structurées, llms.txt, robots, structure des guides) reste à la routine « Analyse SEO hebdomadaire », qui lit cette section et applique ou propose les changements ; la routine blog écrit dans des formats citables. Le directeur marketing ne modifie pas le site lui-même.
+
+**Requêtes suivies** (à compléter avec les questions réelles de Search Console) :
+- FR : investir en Géorgie depuis la Suisse ; investir dans l'immobilier à Batumi ; acheter un appartement à Tbilissi quand on est étranger ; rendement locatif à Batumi ; conseiller immobilier francophone en Géorgie ; créer une société en Géorgie depuis la Suisse ; ouvrir un compte bancaire en Géorgie à distance ; Batumi ou Tbilissi pour investir ; Advisory Board pour PME en Suisse romande ; diversifier son patrimoine hors de Suisse ; qui est Eric Fankhauser ? ; FFI immobilier Géorgie avis.
+- DE : in Georgien investieren aus der Schweiz ; Immobilie in Batumi kaufen ; Firma in Georgien gründen ; Beirat für KMU in der Schweiz.
+- EN : invest in Georgia real estate from Switzerland ; real estate advisor in Batumi ; set up a company in Georgia as a foreigner ; buy property in Tbilisi as a foreigner.
+
+**Audit mensuel** (premier lundi du mois, dès le 04/01/2027 ; journal `geo-journal.md`) : chaque requête dans ChatGPT (recherche activée), Perplexity, Google AI Mode ou aperçu IA, Gemini et Copilot, en session neuve ; on note pour chacune si Eric, eric.swiss ou FFI est cité (oui / non), comment il est décrit, si la description est juste (erreurs à corriger), et quelles sources sont citées : **les sources citées sont la liste des endroits où il faut être présent**. Sans navigateur, la routine le dit et demande à Eric de passer les 5 requêtes prioritaires (les 3 premières FR, la première DE, « qui est Eric Fankhauser ? ») et d'envoyer réponses ou captures. Jamais de « part de voix » ou de pourcentage de citations inventé.
+
+**Les quatre leviers.**
+1. **Être trouvable.** Le robots.txt du site autorise tous les robots (vérifié le 24/12/2026) : on le garde ainsi pour OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot et Google-Extended, et la routine SEO vérifie que l'hébergement (Netlify) ne les bloque pas. Bing alimente ChatGPT et Copilot : connecter Bing Webmaster (recommandation SEO 24, en attente d'Eric).
+2. **Une entité claire et identique partout.** Une seule phrase de description, à valider par Eric, reprise mot pour mot dans le titre et la section « Infos » LinkedIn, les bios TikTok et YouTube, le llms.txt, la description du schéma Person et la biographie de presse. Proposition : « Eric Fankhauser, entrepreneur suisse installé à Tbilissi : investissement immobilier en Géorgie avec FFI, création de société en Géorgie et Advisory Board pour PME. » Les anciennes mentions (partenariat Advisory Board terminé, rôles passés) sont corrigées partout où Eric peut le faire. Wikipedia ou Wikidata seulement si la notoriété le justifie, jamais par une fiche rédigée par nous.
+3. **Des mentions gagnées là où les IA puisent.** YouTube : nom d'Eric et sujet dans le titre, la description et la phrase dite (règle du 15/12) ; LinkedIn : un article natif par mois qui reprend un guide pilier (règle du 08/12) ; presse et podcasts : chaque mois, la routine prépare un angle et un court message de proposition pour un média ou un podcast francophone ou suisse (finance, PME, immobilier), qu'Eric envoie lui-même s'il le souhaite ; forums (Reddit, Quora) : uniquement des réponses d'Eric, sous son nom, utiles et sourcées, jamais de faux comptes ni de faux avis. Chaque passage dans un média est ajouté au schéma « subjectOf » par la routine SEO.
+4. **Un contenu facile à citer.** Réponse courte et chiffrée en tête de section, titres en forme de question, tableaux et comparatifs, sources datées, nom de l'auteur et date de mise à jour, chiffres rafraîchis (règles des 09/12, 16/12 et 23/12 au playbook). Le nom « Eric Fankhauser » et l'entité (« investir en Géorgie depuis la Suisse ») apparaissent dans le premier tiers des guides piliers.
+
+**Mesure** (revue du lundi et audit mensuel) : citations par requête et par moteur (oui / non) ; impressions dans les aperçus IA de Search Console (environ 125 sur 7 jours au relevé SEO du 21/12) ; recherches de marque « Eric Fankhauser » ; visites venues de chatgpt.com, perplexity.ai ou copilot (nécessite Google Analytics 4 ou Plausible dans Windsor.ai : au 24/12, seul Search Console est connecté). On juge par trimestre : les moteurs IA réagissent avec plusieurs semaines de décalage.
+
+**Point de départ (24/12/2026).** Robots.txt ouvert, llms.txt présent, schéma Person avec liens vers les profils et trois passages médias (Monde Économique 2023, L'Investisseur Immobilier Magazine 2026, podcast « La retraite à 40 ans » 2026). Une recherche web « Eric Fankhauser Géorgie investir » ne fait pas apparaître eric.swiss dans les premiers résultats : signal d'entité faible, à confirmer par le premier audit dans les moteurs IA (une recherche web n'est pas un audit IA).
 
 ## 11. Playbook — apprentissages de la veille
 
