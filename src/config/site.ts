@@ -20,12 +20,15 @@ export const SITE = {
 
 /**
  * LOGOS PARTENAIRES — affichés dans l'en-tête, à côté du logo EF, sur la page correspondante
- * (FFI → page Immobilier). Déposer le fichier (SVG ou PNG
+ * (FFI → page Immobilier, Advisory Services → page Conseil, Advisory Board → page Advisory Board).
+ * Sans href, le logo s'affiche sans lien. Déposer le fichier (SVG ou PNG
  * transparent, version claire pour fond bleu marine) dans public/images/partners/ puis indiquer
  * son chemin. Tant que le chemin est vide, rien ne s'affiche.
  */
 export const PARTNER_LOGOS = {
   invest: { src: '/images/partners/ffi-light.png', alt: 'FFI', href: SITE.partners.ffi },
+  consulting: { src: '/images/partners/advisory-services-light.png', alt: 'Eric Fankhauser Advisory Services', href: '' },
+  board: { src: '/images/partners/advisory-board-light.png', alt: 'Eric Fankhauser Advisory Board', href: '' },
 } as const;
 
 /**

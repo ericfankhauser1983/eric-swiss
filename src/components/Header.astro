@@ -38,11 +38,15 @@ const nav = [
       <a class="hdr__logo" href={path('home', lang)} aria-label="Eric Fankhauser">
         <img src="/images/ef-foil.webp" srcset="/images/ef-foil.webp 1x, /images/ef-foil@2x.webp 2x" alt="Eric Fankhauser" width="70" height="48" />
       </a>
-      {partner && (
+      {partner && (partner.href ? (
         <a class="hdr__partner" href={partner.href} target="_blank" rel="noopener">
           <img src={partner.src} alt={partner.alt} />
         </a>
-      )}
+      ) : (
+        <span class="hdr__partner">
+          <img src={partner.src} alt={partner.alt} />
+        </span>
+      ))}
     </div>
     <nav class="hdr__nav" aria-label="Navigation" data-nav>
       <ul>
