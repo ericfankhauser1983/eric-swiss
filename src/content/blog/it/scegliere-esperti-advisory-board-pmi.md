@@ -14,11 +14,11 @@ faq:
   - q: "Perché evitare le persone vicine in un consiglio di PMI?"
     a: "Perché una persona vicina contraddice raramente il titolare. Il portale PMI della Confederazione raccomanda esso stesso di puntare sull'indipendenza e di cercare al di là della propria rete."
   - q: "Quanto costa un Advisory Board per una PMI?"
-    a: "The Advisory Board, che guido con Patrick Grobéty, costa CHF 2'500 al mese, con una diagnosi annuale e quattro sessioni strategiche all'anno, per un massimo di sette aziende, una per settore."
+    a: "Il mio Advisory Board costa CHF 2'000 al mese, con una diagnosi annuale e quattro sessioni strategiche all'anno, per un massimo di sette aziende, una per settore."
 draft: true
 ---
 
-**Un Advisory Board per una PMI svizzera ha valore solo se osa contraddire il titolare.** Eppure, in molte PMI, il consiglio di amministrazione è composto dal titolare stesso, da familiari e da amici di lunga data. Sono leali, a volte competenti, ma non dicono quasi mai di no. Ecco come, insieme a Patrick Grobéty, scelgo gli esperti di un Advisory Board perché serva davvero a qualcosa.
+**Un Advisory Board per una PMI svizzera ha valore solo se osa contraddire il titolare.** Eppure, in molte PMI, il consiglio di amministrazione è composto dal titolare stesso, da familiari e da amici di lunga data. Sono leali, a volte competenti, ma non dicono quasi mai di no. Ecco come scelgo gli esperti di un Advisory Board perché serva davvero a qualcosa.
 
 È una convinzione che difendo da tempo: **un titolare di PMI senza nessuno che lo contraddica prende da solo le sue decisioni peggiori. Un consiglio di amministrazione di comodo non serve a nulla.**
 
@@ -72,9 +72,9 @@ Privilegio le persone che hanno diretto, fondato, ristrutturato o venduto un'azi
 
 È ciò che porto io stesso: la fondazione e la vendita di Swiss Auto Glass, le riorganizzazioni, poi l'insediamento in Georgia. Non è un titolo, è un catalogo di errori già commessi, che un imprenditore non ha bisogno di ripetere.
 
-## Il terzo esperto, scelto in base alle sei aree
+## Esperti scelti in base alle sei aree
 
-In [The Advisory Board](/it/advisory-board/), il programma è guidato da Patrick Grobéty e da me. Un **terzo esperto** si unisce a noi, scelto in base alle esigenze specifiche dell'azienda.
+Nel mio [Advisory Board](/it/advisory-board/) guido il programma, affiancato da **esperti** scelti in base alle esigenze specifiche dell'azienda.
 
 Questa scelta avviene dopo la diagnosi annuale, in una delle sei aree che copriamo:
 
@@ -87,7 +87,7 @@ Questa scelta avviene dopo la diagnosi annuale, in una delle sei aree che copria
 | Efficienza operativa | Dove perdiamo tempo e margine tra l'ordine e la fattura? |
 | Evoluzione tecnologica | Quali strumenti cambierebbero davvero la nostra produttività, e quali sono solo una moda? |
 
-La diagnosi è il momento chiave. Ne descrivevo lo svolgimento nel [mio articolo su ciò che succede davvero in una sessione di Advisory Board](/it/blog/sessione-advisory-board-diagnosi-piano-azione/). È lì che si individua la sfida prioritaria, e quindi il profilo del terzo esperto.
+La diagnosi è il momento chiave. Ne descrivevo lo svolgimento nel [mio articolo su ciò che succede davvero in una sessione di Advisory Board](/it/blog/sessione-advisory-board-diagnosi-piano-azione/). È lì che si individua la sfida prioritaria, e quindi il profilo degli esperti da coinvolgere.
 
 Limitiamo volutamente l'offerta a **sette aziende, una sola per settore**. È una regola di indipendenza: un esperto non consiglia mai due concorrenti diretti allo stesso tavolo.
 
@@ -100,7 +100,7 @@ Un Advisory Board non sostituisce il consiglio di amministrazione. Lo completa.
 
 Questa flessibilità è un vantaggio. Il portale PMI ricorda che il diritto svizzero consente al titolare-dirigente di sedere da solo nel consiglio all'inizio, e poi di aggiungere membri uno alla volta. Un Advisory Board permette di avere contraddittori di alto livello senza riorganizzare la governance, e senza nominare nuovi amministratori. La differenza è spiegata nel dettaglio nel [mio articolo Advisory Board o consiglio di amministrazione](/it/blog/advisory-board-o-consiglio-di-amministrazione-pmi-svizzera/).
 
-Quanto al budget, l'offerta costa CHF 2'500 al mese, con un impegno di 12 mesi: una diagnosi annuale e quattro sessioni strategiche. A titolo di confronto, lo studio BDO e HSG colloca la remunerazione media di un amministratore di PMI intorno a CHF 21'000 all'anno. Ho fatto il calcolo del ritorno sull'investimento nel [mio articolo sul costo reale di un Advisory Board](/it/blog/advisory-board-pmi-costo-ritorno-investimento/).
+Quanto al budget, l'offerta costa CHF 2'000 al mese, con un impegno di 12 mesi: una diagnosi annuale e quattro sessioni strategiche. A titolo di confronto, lo studio BDO e HSG colloca la remunerazione media di un amministratore di PMI intorno a CHF 21'000 all'anno. Ho fatto il calcolo del ritorno sull'investimento nel [mio articolo sul costo reale di un Advisory Board](/it/blog/advisory-board-pmi-costo-ritorno-investimento/).
 
 ## I segnali che il vostro consiglio non vi contraddice più
 
@@ -118,6 +118,6 @@ Se le risposte vi mettono a disagio, il problema non è il vostro consiglio. È 
 
 Tenete la vostra famiglia e i vostri amici vicini a voi. Ma non chiedete loro di essere i vostri contraddittori. Per decidere meglio, un imprenditore ha bisogno di persone indipendenti, che hanno vissuto il problema che sta affrontando e che non hanno nulla da perdere nel dirgli di no.
 
-Dirigete una PMI svizzera e volete sapere se c'è un posto disponibile nel vostro settore? Scoprite [The Advisory Board](/it/advisory-board/), guardate anche [la mia consulenza strategica](/it/consulenza-aziendale-georgia/), oppure [fissiamo un colloquio](/it/appuntamento/) per parlarne.
+Dirigete una PMI svizzera e volete sapere se c'è un posto disponibile nel vostro settore? Scoprite [il mio Advisory Board](/it/advisory-board/), guardate anche [la mia consulenza strategica](/it/consulenza-aziendale-georgia/), oppure [fissiamo un colloquio](/it/appuntamento/) per parlarne.
 
 E per ricevere ogni martedì le mie riflessioni di imprenditore e le mie analisi, iscrivetevi alla mia newsletter in fondo a questa pagina.

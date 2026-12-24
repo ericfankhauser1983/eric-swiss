@@ -101,7 +101,7 @@ Quel que soit le chemin, l'exigence reste la même. Un enfant qui reprend a beso
 
 Le paradoxe de la succession, c'est que le patron est souvent le moins bien placé pour voir à quel point l'entreprise dépend de lui. Il est dans l'action. Ses collaborateurs n'osent pas le lui dire. Son fiduciaire regarde surtout les comptes du passé.
 
-C'est exactement là qu'un **Advisory Board** apporte de la valeur. Avec Patrick Grobéty, nous accompagnons des PME suisses avec un diagnostic annuel et quatre sessions stratégiques par an. Pour un dirigeant qui prépare sa succession, ce cadre sert à trois choses :
+C'est exactement là qu'un **Advisory Board** apporte de la valeur. J'accompagne des PME suisses avec un diagnostic annuel et quatre sessions stratégiques par an. Pour un dirigeant qui prépare sa succession, ce cadre sert à trois choses :
 
 - **identifier les dépendances**, avec un regard extérieur qui n'a pas peur de les nommer ;
 - **prioriser les chantiers**, parce qu'on ne peut pas tout faire en même temps ;
@@ -113,4 +113,4 @@ L'Advisory Board ne remplace pas les spécialistes de la transaction, de l'éval
 
 Ne vous demandez pas d'abord « à qui vendre ? », mais « mon entreprise peut-elle vivre sans moi ? ». Si la réponse est non, vous avez votre feuille de route pour les prochaines années. Et chaque étape franchie a une double valeur : elle prépare la succession, et elle rend votre entreprise plus solide dès aujourd'hui.
 
-Vous pensez à votre succession, même à long terme ? Découvrez [The Advisory Board](/fr/advisory-board/), mon [conseil stratégique aux dirigeants](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.
+Vous pensez à votre succession, même à long terme ? Découvrez [mon Advisory Board](/fr/advisory-board/), mon [conseil stratégique aux dirigeants](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.

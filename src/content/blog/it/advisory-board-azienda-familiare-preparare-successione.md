@@ -20,7 +20,7 @@ draft: true
 
 **In una PMI familiare, la successione si prepara almeno cinque anni prima della data prevista, e un Advisory Board è uno dei migliori strumenti per riuscirci.** Il problema non è quasi mai la mancanza di amore per l'azienda. È l'assenza di uno sguardo neutrale. Il fondatore fatica a lasciare, il successore fatica a imporsi, e i temi delicati si risolvono a tavola, la domenica, tra un'emozione e l'altra. Un Advisory Board porta ciò che manca: persone esterne alla famiglia, che mettono in discussione la strategia, preparano il successore e aiutano il fondatore a passare il testimone.
 
-Lavoro con titolari di PMI da anni, prima come imprenditore, da Carglass e poi alla guida di Swiss Auto Glass, oggi come consulente, con il mio socio Patrick Grobéty in [The Advisory Board](/it/advisory-board/). Le successioni familiari sono tra le situazioni più delicate che conosca. E sono spesso quelle che si preparano meno.
+Lavoro con titolari di PMI da anni, prima come imprenditore, da Carglass e poi alla guida di Swiss Auto Glass, oggi come consulente, in particolare con il mio [Advisory Board](/it/advisory-board/). Le successioni familiari sono tra le situazioni più delicate che conosca. E sono spesso quelle che si preparano meno.
 
 ## Perché la successione familiare si prepara cinque anni prima
 
@@ -116,6 +116,6 @@ Ho anche imparato che è meglio iniziare troppo presto che troppo tardi. Un'azie
 
 Se dirigete una PMI familiare e pensate di trasmetterla entro cinque-dieci anni, non chiedetevi prima di tutto «chi la rileverà?». Chiedetevi piuttosto: «la mia azienda e la mia famiglia sono pronte per questo passaggio?». E iniziate con una diagnosi onesta, con persone che non fanno parte della famiglia.
 
-Con Patrick Grobéty accompagniamo PMI svizzere in The Advisory Board: una diagnosi annuale, quattro sessioni strategiche all'anno, un panel di specialisti adattato alla vostra azienda, per CHF 2'500 al mese, con un massimo di sette aziende, una per settore di attività. Se vi chiedete se sia il momento giusto, leggete [i cinque segnali che una PMI ha bisogno di un Advisory Board](/it/blog/cinque-segnali-pmi-ha-bisogno-advisory-board/) e [quanto costa davvero un Advisory Board](/it/blog/advisory-board-pmi-costo-ritorno-investimento/).
+Con il mio Advisory Board accompagno PMI svizzere: una diagnosi annuale, quattro sessioni strategiche all'anno, un panel di specialisti adattato alla vostra azienda, per CHF 2'000 al mese, con un massimo di sette aziende, una per settore di attività. Se vi chiedete se sia il momento giusto, leggete [i cinque segnali che una PMI ha bisogno di un Advisory Board](/it/blog/cinque-segnali-pmi-ha-bisogno-advisory-board/) e [quanto costa davvero un Advisory Board](/it/blog/advisory-board-pmi-costo-ritorno-investimento/).
 
-State preparando una successione familiare, anche a lungo termine? Scoprite [The Advisory Board](/it/advisory-board/), la mia [consulenza strategica per imprenditori](/it/consulenza-aziendale-georgia/), oppure [fissiamo un appuntamento](/it/appuntamento/) per parlarne.
+State preparando una successione familiare, anche a lungo termine? Scoprite [il mio Advisory Board](/it/advisory-board/), la mia [consulenza strategica per imprenditori](/it/consulenza-aziendale-georgia/), oppure [fissiamo un appuntamento](/it/appuntamento/) per parlarne.

@@ -63,12 +63,12 @@ Ho visto titolari trasformare il loro modo di guidare l'azienda con questo duo. 
 
 ## Come l'abbiamo costruito
 
-Con Patrick Grobéty abbiamo creato The Advisory Board per le PMI svizzere con una cifra d'affari di almeno CHF 500'000. L'accompagnamento comprende una diagnosi annuale e quattro sessioni strategiche all'anno, in videoconferenza. A Patrick e a me si aggiunge un terzo esperto scelto in base alle esigenze dell'azienda. Per garantire la fiducia, lavoriamo solo con sette aziende, una sola per settore di attività. Il nostro panel ha già accompagnato più di 120 imprenditori.
+Ho creato il mio Advisory Board per le PMI svizzere con una cifra d'affari di almeno CHF 500'000. L'accompagnamento comprende una diagnosi annuale e quattro sessioni strategiche all'anno, in videoconferenza. Guido le sessioni, affiancato da specialisti scelti in base alle esigenze dell'azienda. Per garantire la fiducia, lavoro solo con sette aziende, una sola per settore di attività.
 
 ## Il mio consiglio
 
 Tenete il vostro consiglio di amministrazione: la legge ne ha bisogno, e anche la vostra azienda. Ma non chiedetegli di essere ciò che non è. Per decidere meglio, circondatevi di persone libere di contraddirvi.
 
-La vostra PMI è pronta per questo passo? Scoprite [The Advisory Board](/it/advisory-board/) oppure [fissiamo un colloquio](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore.
+La vostra PMI è pronta per questo passo? Scoprite [il mio Advisory Board](/it/advisory-board/) oppure [fissiamo un colloquio](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore.
 
 *Questo articolo fornisce un'informazione generale e non sostituisce una consulenza legale.*

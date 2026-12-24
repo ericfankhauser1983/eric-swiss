@@ -1,12 +1,12 @@
 # Advisory Board — FR
 seo:
-  title: "Advisory Board pour PME suisses : CHF 2’500 par mois"
-  description: "Conseil externe pour PME suisses : The Advisory Board, un panel de spécialistes, un diagnostic annuel et 4 sessions stratégiques par an, CHF 2’500 par mois."
+  title: "Advisory Board pour PME suisses : CHF 2’000 par mois"
+  description: "Conseil externe pour PME suisses : un Advisory Board avec un panel de spécialistes, un diagnostic annuel et 4 sessions stratégiques par an, CHF 2’000 par mois."
 
 hero:
   eyebrow: "Advisory Board"
   title: "Advisory Board pour PME suisses : des spécialistes à vos côtés, sans le coût d’une direction élargie"
-  lead: "The Advisory Board permet aux PME suisses d’accéder à un panel d’experts pour prendre de la hauteur, décider avec clarté et franchir une nouvelle étape : croissance, pivot ou projet personnel."
+  lead: "Mon Advisory Board permet aux PME suisses d’accéder à un panel d’experts pour prendre de la hauteur, décider avec clarté et franchir une nouvelle étape : croissance, pivot ou projet personnel."
 
 problem:
   eyebrow: "Pour qui"
@@ -19,7 +19,7 @@ problem:
 
 offer:
   eyebrow: "L’offre"
-  price: "CHF 2’500"
+  price: "CHF 2’000"
   period: "par mois"
   note: "Engagement de 12 mois"
   includes:
@@ -48,8 +48,8 @@ domains:
 panel:
   eyebrow: "Le panel"
   title: "Des spécialistes qui ont déjà résolu vos problèmes ailleurs"
-  text: "L’accompagnement est mené par Patrick Grobéty et Eric Fankhauser, rejoints par un troisième expert choisi selon les besoins spécifiques de votre entreprise. Plus de 120 entrepreneurs ont déjà été accompagnés."
-  cta: "Découvrir advisoryboard.ch"
+  text: "L’accompagnement est mené par Eric Fankhauser, entouré de spécialistes choisis selon les besoins spécifiques de votre entreprise."
+  cta: "Réserver un échange"
 
 booking:
   title: "Votre entreprise est-elle prête ? Parlons-en"
@@ -61,8 +61,8 @@ faq:
   items:
     - q: "Qu’est-ce qu’un Advisory Board pour une PME ?"
       a: "C’est un panel de spécialistes externes qui accompagne le dirigeant sur ses décisions stratégiques, sans le formalisme ni le coût d’un conseil d’administration élargi. Il apporte un regard extérieur sur six domaines : stratégie, marché, RH et état d’esprit, finances, efficacité opérationnelle et technologie."
-    - q: "Combien coûte The Advisory Board ?"
-      a: "CHF 2’500 par mois, avec un engagement de 12 mois. Ce montant comprend un diagnostic annuel pour évaluer les besoins et ajuster la stratégie, et 4 sessions d’Advisory Board par an."
+    - q: "Combien coûte l’Advisory Board ?"
+      a: "CHF 2’000 par mois, avec un engagement de 12 mois. Ce montant comprend un diagnostic annuel pour évaluer les besoins et ajuster la stratégie, et 4 sessions d’Advisory Board par an."
     - q: "Comment se déroulent les sessions ?"
       a: "Les sessions ont lieu en visioconférence, avec un panel d’experts choisi en fonction de votre entreprise et de ses enjeux."
     - q: "Combien d’entreprises sont accompagnées ?"

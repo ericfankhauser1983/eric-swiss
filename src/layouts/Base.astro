@@ -44,7 +44,7 @@ const person = {
   name: 'Eric Fankhauser',
   alternateName: 'Éric Fankhauser',
   url: SITE.url,
-  description: 'Swiss entrepreneur based in Tbilisi: co-owner and director of FFI (real estate investment in Georgia), adviser for company formation and business set-up in Georgia, and co-founder of The Advisory Board (advisoryboard.ch) for Swiss SMEs.',
+  description: 'Swiss entrepreneur based in Tbilisi: co-owner and director of FFI (real estate investment in Georgia), adviser for company formation and business set-up in Georgia, and adviser to Swiss SMEs through his own Advisory Board.',
   image: absolute('/images/og-default.png'),
   jobTitle: 'Real Estate Asset Manager & Strategic Advisor',
   nationality: { '@type': 'Country', name: 'Switzerland' },
@@ -56,7 +56,6 @@ const person = {
   knowsAbout: ['Real estate investment in Georgia', 'Batumi real estate', 'Tbilisi real estate', 'Company formation in Georgia', 'Business set-up in Georgia', 'Advisory boards for SMEs', 'Swiss SMEs'],
   worksFor: [
     { '@type': 'Organization', name: 'FFI', url: SITE.partners.ffi },
-    { '@type': 'Organization', name: 'The Advisory Board', url: SITE.partners.advisoryBoard },
   ],
   sameAs: Object.values(SOCIAL).filter(Boolean),
   subjectOf: [{ '@type': 'Article', headline: 'L’Invité : Eric Fankhauser, CEO de Swiss Auto Glass', inLanguage: 'fr', datePublished: '2023', publisher: { '@type': 'Organization', name: 'Monde Économique', url: 'https://www.monde-economique.ch' }, url: absolute('/presse/monde-economique-53-interview-eric-fankhauser.pdf') }, { '@type': 'Article', headline: '« Nous ne sommes pas une agence » — Portrait d’Éric Fankhauser', inLanguage: 'fr', datePublished: '2026-09', publisher: { '@type': 'Organization', name: 'L’Investisseur Immobilier Magazine' }, url: 'https://www.calameo.com/read/00816981990a05c059208' }, { '@type': 'PodcastEpisode', name: 'La Géorgie : le nouvel eldorado de l’immobilier', inLanguage: 'fr', datePublished: '2026-02-19', partOfSeries: { '@type': 'PodcastSeries', name: 'La retraite à 40 ans' }, url: 'https://www.youtube.com/watch?v=dxDc62EMQaM' }],

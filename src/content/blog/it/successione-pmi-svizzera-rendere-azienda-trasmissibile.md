@@ -101,7 +101,7 @@ Qualunque sia la strada, l'esigenza resta la stessa. Un figlio che subentra ha b
 
 Il paradosso della successione è che il titolare è spesso il meno adatto a vedere quanto l'azienda dipenda da lui. È immerso nell'operatività. I suoi collaboratori non osano dirglielo. Il suo fiduciario guarda soprattutto i conti del passato.
 
-È proprio qui che un **Advisory Board** porta valore. Con Patrick Grobéty accompagniamo PMI svizzere con una diagnosi annuale e quattro sessioni strategiche all'anno. Per un titolare che prepara la successione, questo quadro serve a tre cose:
+È proprio qui che un **Advisory Board** porta valore. Accompagno PMI svizzere con una diagnosi annuale e quattro sessioni strategiche all'anno. Per un titolare che prepara la successione, questo quadro serve a tre cose:
 
 - **individuare le dipendenze**, con uno sguardo esterno che non ha paura di nominarle;
 - **stabilire le priorità**, perché non si può fare tutto nello stesso momento;
@@ -113,4 +113,4 @@ L'Advisory Board non sostituisce gli specialisti della transazione, della valuta
 
 Non chiedetevi prima di tutto «a chi vendere?», ma «la mia azienda può vivere senza di me?». Se la risposta è no, avete la vostra tabella di marcia per i prossimi anni. E ogni tappa superata ha un doppio valore: prepara la successione e rende la vostra azienda più solida già da oggi.
 
-Pensate alla vostra successione, anche a lungo termine? Scoprite [The Advisory Board](/it/advisory-board/), la mia [consulenza strategica per imprenditori](/it/consulenza-aziendale-georgia/), oppure [fissiamo un appuntamento](/it/appuntamento/) per parlarne.
+Pensate alla vostra successione, anche a lungo termine? Scoprite [il mio Advisory Board](/it/advisory-board/), la mia [consulenza strategica per imprenditori](/it/consulenza-aziendale-georgia/), oppure [fissiamo un appuntamento](/it/appuntamento/) per parlarne.

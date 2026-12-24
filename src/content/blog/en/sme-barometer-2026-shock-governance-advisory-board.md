@@ -13,8 +13,8 @@ faq:
     a: "Because all SMEs face the same economic conditions, but they do not all come through them the same way. Those that have prepared scenarios, tracked their figures and accepted being challenged react faster."
   - q: "What does an Advisory Board bring an SME facing a shock?"
     a: "A regular outside view that forces the owner to prepare scenarios before the crisis, track a few key indicators and decide faster. It does not replace the board of directors, it complements it."
-  - q: "How much does Eric Fankhauser and Patrick Grobéty's Advisory Board cost?"
-    a: "CHF 2,500 a month, with a 12-month commitment, for an annual diagnostic and four strategy sessions by video call. The offer is limited to seven companies, one per industry."
+  - q: "How much does Eric Fankhauser's Advisory Board cost?"
+    a: "CHF 2,000 a month, with a 12-month commitment, for an annual diagnostic and four strategy sessions by video call. The offer is limited to seven companies, one per industry."
 draft: true
 ---
 
@@ -65,7 +65,7 @@ Every owner knows the first three habits. The fourth is the one that makes it po
 
 ## Three questions an advisory board for SMEs asks from the diagnostic
 
-At The Advisory Board, which I run with Patrick Grobéty, everything starts with a diagnostic session. I described how it works in detail in [my article on what really happens in an Advisory Board session](/en/blog/advisory-board-session-diagnosis-action-plan/). Given the barometer figures, three questions come up almost every time.
+In my Advisory Board, everything starts with a diagnostic session. I described how it works in detail in [my article on what really happens in an Advisory Board session](/en/blog/advisory-board-session-diagnosis-action-plan/). Given the barometer figures, three questions come up almost every time.
 
 ### "What happens if your largest customer leaves tomorrow?"
 
@@ -91,8 +91,8 @@ Our formula is simple:
 
 - **an annual diagnostic** to assess needs and set priorities;
 - **four strategy sessions a year**, by video call, to follow up on decisions;
-- **a panel of three specialists**: Patrick Grobéty, myself, and a third expert chosen according to the company's needs;
-- **CHF 2,500 a month**, with a twelve-month commitment, for SMEs with revenue of at least CHF 500,000;
+- **a panel of specialists**: myself, together with experts chosen according to the company's needs;
+- **CHF 2,000 a month**, with a twelve-month commitment, for SMEs with revenue of at least CHF 500,000;
 - **a maximum of seven companies**, only one per industry.
 
 The question of cost and return on investment deserves an article of its own. I covered it in [my article on the real cost of an Advisory Board](/en/blog/advisory-board-sme-cost-return-on-investment/).
@@ -108,6 +108,6 @@ It is a subject I know well: I support Swiss SMEs setting up in Georgia, a count
 
 Do not wait for the next drop in revenue to ask yourself how you would react. Write your scenarios this year, with someone who is not afraid to challenge you.
 
-If you want to know whether your company is ready, discover [The Advisory Board](/en/advisory-board/) and [let's book a meeting](/en/book-a-meeting/) to check whether a place is available in your industry.
+If you want to know whether your company is ready, discover [my Advisory Board](/en/advisory-board/) and [let's book a meeting](/en/book-a-meeting/) to check whether a place is available in your industry.
 
 And to receive my thoughts as a business owner and my analysis every Tuesday, sign up for my newsletter at the bottom of this page.

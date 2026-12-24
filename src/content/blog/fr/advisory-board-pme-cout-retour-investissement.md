@@ -1,7 +1,7 @@
 ---
 title: "Advisory Board pour PME : combien ça coûte vraiment, et comment j'en mesure le retour sur investissement"
 seoTitle: "Advisory Board PME : prix réel et retour sur investissement"
-description: "Advisory Board PME : CHF 2'500 par mois. Ce que couvre ce prix, la comparaison avec un administrateur ou un cadre, et comment j'en mesure le retour."
+description: "Advisory Board PME : CHF 2'000 par mois. Ce que couvre ce prix, la comparaison avec un administrateur ou un cadre, et comment j'en mesure le retour."
 date: 2026-12-16
 translationKey: advisory-board-pme-cout-retour
 category: entrepreneuriat
@@ -9,7 +9,7 @@ tags: ["Advisory Board", "PME", "Gouvernance", "Stratégie", "Suisse", "Budget"]
 source: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
 faq:
   - q: "Combien coûte un Advisory Board pour une PME ?"
-    a: "The Advisory Board coûte CHF 2'500 par mois, avec un engagement de 12 mois, soit CHF 30'000 par an. Ce prix comprend une session de diagnostic et quatre sessions stratégiques par an, en visioconférence, avec un panel de trois spécialistes."
+    a: "Mon Advisory Board coûte CHF 2'000 par mois, avec un engagement de 12 mois, soit CHF 24'000 par an. Ce prix comprend une session de diagnostic et quatre sessions stratégiques par an, en visioconférence, avec un panel de spécialistes."
   - q: "Un Advisory Board est-il moins cher qu'un nouveau cadre ?"
     a: "Oui. Il coûte une fraction du salaire annuel d'un cadre supérieur en Suisse, sans charges sociales ni engagement à durée indéterminée. Mais il ne remplace pas un cadre : il ne fait pas le travail opérationnel, il aide le dirigeant à mieux décider."
   - q: "Comment mesurer le retour sur investissement d'un Advisory Board ?"
@@ -19,33 +19,33 @@ faq:
 draft: false
 ---
 
-**Un Advisory Board pour PME coûte, chez nous, CHF 2'500 par mois sur douze mois, soit CHF 30'000 par an.** C'est moins que le salaire d'un cadre supérieur, et c'est souvent comparable à ce qu'une PME dépense déjà en conseil ponctuel sans vraiment savoir ce que ça lui rapporte. La vraie question n'est donc pas le prix, mais le retour. Je le mesure avec trois indicateurs simples, fixés dès le diagnostic.
+**Un Advisory Board pour PME coûte, chez nous, CHF 2'000 par mois sur douze mois, soit CHF 24'000 par an.** C'est moins que le salaire d'un cadre supérieur, et c'est souvent comparable à ce qu'une PME dépense déjà en conseil ponctuel sans vraiment savoir ce que ça lui rapporte. La vraie question n'est donc pas le prix, mais le retour. Je le mesure avec trois indicateurs simples, fixés dès le diagnostic.
 
-Quand je présente The Advisory Board à un dirigeant, la conversation finit toujours par arriver là : « Combien ça coûte, et qu'est-ce que j'en retire ? » C'est la bonne question. J'ai dirigé Swiss Auto Glass pendant des années, et je n'ai jamais signé une dépense sans savoir comment j'allais la juger. Voici donc les chiffres, sans détour.
+Quand je présente mon Advisory Board à un dirigeant, la conversation finit toujours par arriver là : « Combien ça coûte, et qu'est-ce que j'en retire ? » C'est la bonne question. J'ai dirigé Swiss Auto Glass pendant des années, et je n'ai jamais signé une dépense sans savoir comment j'allais la juger. Voici donc les chiffres, sans détour.
 
-## Le prix d'un Advisory Board PME : ce que couvrent CHF 2'500 par mois
+## Le prix d'un Advisory Board PME : ce que couvrent CHF 2'000 par mois
 
 Notre offre est volontairement simple. Pas de forfait caché, pas d'heures supplémentaires facturées après coup.
 
 | Élément | Ce qui est compris |
 |---|---|
-| Prix | CHF 2'500 par mois |
-| Engagement | 12 mois, soit CHF 30'000 par an |
+| Prix | CHF 2'000 par mois |
+| Engagement | 12 mois, soit CHF 24'000 par an |
 | Diagnostic | 1 session par an pour évaluer les besoins et ajuster la stratégie |
 | Sessions stratégiques | 4 sessions d'Advisory Board par an |
 | Format | Visioconférence |
-| Panel | Patrick Grobéty, moi-même, et un troisième expert choisi selon vos besoins |
+| Panel | Moi-même, entouré de spécialistes choisis selon vos besoins |
 | Exclusivité | 7 entreprises au maximum, une seule par domaine d'activité |
 
-Les six domaines couverts par le panel sont la planification stratégique, la compréhension du marché, les RH et le mindset, la planification financière, l'efficacité opérationnelle et l'évolution technologique. Le troisième expert est choisi en fonction de ce que le diagnostic fait ressortir. Une PME qui doit revoir ses marges n'a pas besoin du même profil qu'une PME qui prépare un changement de système informatique.
+Les six domaines couverts par le panel sont la planification stratégique, la compréhension du marché, les RH et le mindset, la planification financière, l'efficacité opérationnelle et l'évolution technologique. Les spécialistes sont choisis en fonction de ce que le diagnostic fait ressortir. Une PME qui doit revoir ses marges n'a pas besoin du même profil qu'une PME qui prépare un changement de système informatique.
 
 L'exclusivité n'est pas un argument commercial. Elle existe parce qu'on ne peut pas conseiller sérieusement deux concurrents directs. Si votre domaine est pris, nous vous le disons.
 
 Le déroulé concret d'une session, de la préparation au plan d'action, je l'ai décrit en détail dans [ce qui se passe vraiment dans une session d'Advisory Board](/fr/blog/session-advisory-board-diagnostic-plan-action/). Je ne le répète pas ici.
 
-## Ce que CHF 30'000 par an représentent pour une PME
+## Ce que CHF 24'000 par an représentent pour une PME
 
-Un chiffre ne veut rien dire sans point de comparaison. Notre offre s'adresse à des PME qui réalisent au moins CHF 500'000 de chiffre d'affaires par an. Pour une entreprise de cette taille, CHF 30'000 représentent 6 % du chiffre d'affaires. Pour une PME à CHF 3 millions, c'est 1 %. Pour une PME à CHF 10 millions, c'est 0,3 %.
+Un chiffre ne veut rien dire sans point de comparaison. Notre offre s'adresse à des PME qui réalisent au moins CHF 500'000 de chiffre d'affaires par an. Pour une entreprise de cette taille, CHF 24'000 représentent 4,8 % du chiffre d'affaires. Pour une PME à CHF 3 millions, c'est 0,8 %. Pour une PME à CHF 10 millions, c'est 0,24 %.
 
 Je le dis franchement : pour une petite entreprise à CHF 500'000, c'est un vrai effort. Je ne le recommande que si le dirigeant est à un tournant, et qu'une mauvaise décision lui coûterait bien plus. Pour une PME de quelques millions, la question se pose autrement : combien coûte une seule décision prise trop tard, un recrutement raté, un client perdu, un investissement mal dimensionné ? Chez Swiss Auto Glass, une seule erreur d'arbitrage sur un grand compte pouvait coûter plus qu'une année entière d'Advisory Board.
 
@@ -55,7 +55,7 @@ Un dirigeant qui veut un regard extérieur a quatre options. Elles ne font pas l
 
 | Option | Coût indicatif | Ce qu'elle apporte | Sa limite |
 |---|---|---|---|
-| Advisory Board | CHF 30'000 par an | Trois regards complémentaires, un rythme fixe, aucune responsabilité légale | Ne décide pas et n'exécute pas |
+| Advisory Board | CHF 24'000 par an | Des regards complémentaires, un rythme fixe, aucune responsabilité légale | Ne décide pas et n'exécute pas |
 | Administrateur externe | Des honoraires annuels, variables selon la taille de l'entreprise, plus une responsabilité légale | Un regard indépendant au sein de l'organe légal | Une seule personne, et une responsabilité qui l'incite à la prudence |
 | Consultant au mandat | Variable, selon le mandat | Une expertise pointue sur un projet précis | S'arrête à la fin du mandat, pas de suivi dans la durée |
 | Nouveau cadre | Un salaire de cadre supérieur, charges sociales en plus | Une capacité d'exécution à plein temps | Un engagement lourd, une seule compétence, et il dépend de vous |
@@ -116,7 +116,7 @@ C'est souvent là que le changement est le plus fort. Un patron qui passe de deu
 
 ## Quand un Advisory Board ne vaut pas son prix
 
-Je préfère le dire avant qu'un client ne le découvre. Un Advisory Board ne vaut pas CHF 30'000 dans trois situations :
+Je préfère le dire avant qu'un client ne le découvre. Un Advisory Board ne vaut pas CHF 24'000 dans trois situations :
 
 1. **Le dirigeant ne veut pas être contredit.** S'il cherche une validation plutôt qu'un regard critique, il paiera pour entendre ce qu'il sait déjà.
 2. **Les sessions ne sont pas préparées.** Sans chiffres à jour et sans questions claires, une session devient une discussion sympathique. Utile, mais pas rentable.
@@ -130,4 +130,4 @@ Décembre est le moment où les dirigeants arrêtent leur budget de l'année sui
 
 Si la réponse est « seul », un Advisory Board mérite au moins une ligne dans votre réflexion. Pas parce que c'est une mode, mais parce qu'un regard extérieur régulier coûte moins cher qu'une grande décision mal prise.
 
-Les places sont limitées à sept entreprises, une par domaine. Découvrez [The Advisory Board](/fr/advisory-board/) et vérifiez si votre domaine est encore disponible, regardez mon [conseil stratégique aux PME](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.
+Les places sont limitées à sept entreprises, une par domaine. Découvrez [mon Advisory Board](/fr/advisory-board/) et vérifiez si votre domaine est encore disponible, regardez mon [conseil stratégique aux PME](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.

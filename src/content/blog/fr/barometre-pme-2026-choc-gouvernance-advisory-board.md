@@ -13,8 +13,8 @@ faq:
     a: "Parce que toutes les PME subissent la même conjoncture, mais toutes ne la traversent pas de la même façon. Celles qui ont préparé des scénarios, suivi leurs chiffres et accepté d'être contredites réagissent plus vite."
   - q: "Qu'apporte un Advisory Board à une PME face à un choc ?"
     a: "Un regard externe et régulier qui oblige le dirigeant à préparer ses scénarios avant la crise, à suivre quelques indicateurs clés et à décider plus vite. Il ne remplace pas le conseil d'administration, il le complète."
-  - q: "Combien coûte l'Advisory Board d'Eric Fankhauser et Patrick Grobéty ?"
-    a: "CHF 2'500 par mois, avec un engagement de 12 mois, pour un diagnostic annuel et quatre sessions stratégiques en visioconférence. L'offre est limitée à sept entreprises, une par domaine d'activité."
+  - q: "Combien coûte l'Advisory Board d'Eric Fankhauser ?"
+    a: "CHF 2'000 par mois, avec un engagement de 12 mois, pour un diagnostic annuel et quatre sessions stratégiques en visioconférence. L'offre est limitée à sept entreprises, une par domaine d'activité."
 draft: true
 ---
 
@@ -65,7 +65,7 @@ Les trois premières habitudes sont connues de tous les patrons. La quatrième e
 
 ## Trois questions qu'un Advisory Board pose dès le diagnostic
 
-Dans The Advisory Board, que je mène avec Patrick Grobéty, tout commence par une session de diagnostic. J'ai décrit son déroulement en détail dans [mon article sur ce qui se passe vraiment dans une session d'Advisory Board](/fr/blog/session-advisory-board-diagnostic-plan-action/). Face aux chiffres des baromètres, trois questions reviennent presque toujours.
+Dans mon Advisory Board, tout commence par une session de diagnostic. J'ai décrit son déroulement en détail dans [mon article sur ce qui se passe vraiment dans une session d'Advisory Board](/fr/blog/session-advisory-board-diagnostic-plan-action/). Face aux chiffres des baromètres, trois questions reviennent presque toujours.
 
 ### « Que se passe-t-il si votre premier client part demain ? »
 
@@ -91,8 +91,8 @@ Notre formule est simple :
 
 - **un diagnostic annuel** pour évaluer les besoins et fixer les priorités ;
 - **quatre sessions stratégiques par an**, en visioconférence, pour suivre les décisions ;
-- **un panel de trois spécialistes** : Patrick Grobéty, moi-même, et un troisième expert choisi selon les besoins de l'entreprise ;
-- **CHF 2'500 par mois**, avec un engagement de douze mois, pour des PME qui réalisent au moins CHF 500'000 de chiffre d'affaires ;
+- **un panel de spécialistes** : moi-même, entouré d'experts choisis selon les besoins de l'entreprise ;
+- **CHF 2'000 par mois**, avec un engagement de douze mois, pour des PME qui réalisent au moins CHF 500'000 de chiffre d'affaires ;
 - **sept entreprises au maximum**, une seule par domaine d'activité.
 
 La question du coût et du retour sur investissement mérite un article à elle seule. Je l'ai traitée dans [mon article sur le coût réel d'un Advisory Board](/fr/blog/advisory-board-pme-cout-retour-investissement/).
@@ -108,6 +108,6 @@ C'est un sujet que je connais bien : j'accompagne des PME suisses qui s'implante
 
 N'attendez pas la prochaine baisse du chiffre d'affaires pour vous demander comment vous y réagiriez. Écrivez vos scénarios cette année, avec quelqu'un qui n'a pas peur de vous contredire.
 
-Si vous voulez savoir si votre entreprise est prête, découvrez [The Advisory Board](/fr/advisory-board/) et [prenons rendez-vous](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine d'activité.
+Si vous voulez savoir si votre entreprise est prête, découvrez [mon Advisory Board](/fr/advisory-board/) et [prenons rendez-vous](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine d'activité.
 
 Et pour recevoir chaque mardi mes réflexions de chef d'entreprise et mes analyses, inscrivez-vous à ma newsletter, en bas de cette page.

@@ -13,8 +13,8 @@ faq:
     a: "Nein. Der Verwaltungsrat sorgt dafür, dass das Unternehmen gut geführt wird, das Advisory Board hilft dem Unternehmer, besser zu entscheiden. Ein gut geführtes KMU braucht beides."
   - q: "Welche Aufgaben hat der Verwaltungsrat einer Schweizer AG?"
     a: "Dazu gehören laut Art. 716a OR unter anderem die Oberleitung der Gesellschaft, die Festlegung der Organisation, die Finanzplanung, die Oberaufsicht über die Geschäftsführung und die Benachrichtigung des Gerichts bei Überschuldung. Verletzt er seine Pflichten, kann er für den Schaden haften."
-  - q: "Wie funktioniert The Advisory Board für Schweizer KMU?"
-    a: "Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr per Videokonferenz, mit Eric Fankhauser, Patrick Grobéty und einem dritten Experten. Um Vertrauen zu garantieren, arbeitet das Panel nur mit sieben Unternehmen, eines pro Branche."
+  - q: "Wie funktioniert das Advisory Board für Schweizer KMU?"
+    a: "Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr per Videokonferenz, mit Eric Fankhauser und Fachleuten, die nach dem Bedarf des Unternehmens ausgewählt werden. Um Vertrauen zu garantieren, arbeitet das Panel nur mit sieben Unternehmen, eines pro Branche."
 draft: false
 ---
 
@@ -63,7 +63,7 @@ Ich habe erlebt, wie Unternehmer mit diesem Duo ihre Führung verändert haben. 
 
 ## Wie wir es aufgebaut haben
 
-Mit Patrick Grobéty haben wir The Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz entwickelt. Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr, per Videokonferenz. Patrick und ich werden von einem dritten Experten ergänzt, der nach den Bedürfnissen des Unternehmens ausgewählt wird. Um Vertrauen zu garantieren, arbeiten wir nur mit sieben Unternehmen, eines pro Branche. Über 120 Unternehmer wurden bereits von unserem Panel begleitet.
+Ich habe mein Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz entwickelt. Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr, per Videokonferenz. Ich leite die Sitzungen, gemeinsam mit Fachleuten, die nach den Bedürfnissen des Unternehmens ausgewählt werden. Um Vertrauen zu garantieren, arbeite ich nur mit sieben Unternehmen, eines pro Branche.
 
 Wenn Sie sehen möchten, was ein Blick von aussen in Zahlen bewirkt, lesen Sie [meinen Artikel zur BDC-Studie](/de/blog/advisory-board-kmu-aussensicht-zahlen/).
 
@@ -71,6 +71,6 @@ Wenn Sie sehen möchten, was ein Blick von aussen in Zahlen bewirkt, lesen Sie [
 
 Behalten Sie Ihren Verwaltungsrat: Das Gesetz braucht ihn, und Ihr Unternehmen auch. Aber verlangen Sie nicht von ihm, was er nicht ist. Um besser zu entscheiden, umgeben Sie sich mit Menschen, die frei sind, Ihnen zu widersprechen.
 
-Ist Ihr KMU bereit für diesen Schritt? Entdecken Sie The Advisory Board, unser Gremium [externer Berater für KMU](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.
+Ist Ihr KMU bereit für diesen Schritt? Entdecken Sie mein Advisory Board, ein Gremium [externer Berater für KMU](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.
 
 *Dieser Artikel bietet allgemeine Informationen und ersetzt keine Rechtsberatung.*

@@ -14,11 +14,11 @@ faq:
   - q: "Why avoid close friends and family on an SME board?"
     a: "Because someone close to you rarely contradicts the boss. The SME portal of the Swiss Confederation itself recommends aiming for independence and looking beyond your own network."
   - q: "How much does an Advisory Board cost for an SME?"
-    a: "The Advisory Board, which I run with Patrick Grobéty, costs CHF 2'500 per month, with an annual diagnostic and four strategic sessions a year, for a maximum of seven companies, one per industry."
+    a: "My Advisory Board costs CHF 2'000 per month, with an annual diagnostic and four strategic sessions a year, for a maximum of seven companies, one per industry."
 draft: true
 ---
 
-**An SME advisory board in Switzerland is only worth something if it dares to contradict the boss.** Yet in many SMEs, the board of directors is made up of the owner, family members and long-standing friends. They are loyal, sometimes competent, but they almost never say no. Here is how Patrick Grobéty and I choose the experts for an Advisory Board so that it actually makes a difference.
+**An SME advisory board in Switzerland is only worth something if it dares to contradict the boss.** Yet in many SMEs, the board of directors is made up of the owner, family members and long-standing friends. They are loyal, sometimes competent, but they almost never say no. Here is how I choose the experts for an Advisory Board so that it actually makes a difference.
 
 It is a conviction I have defended for a long time: **an SME owner with no one to challenge him makes his worst decisions alone. A rubber-stamp board of directors is useless.**
 
@@ -72,9 +72,9 @@ I favour people who have run, founded, restructured or sold a company. Someone w
 
 That is what I bring myself: founding and selling Swiss Auto Glass, reorganisations, then setting up in Georgia. It is not a title, it is a catalogue of mistakes already made, which a business owner doesn't need to make again.
 
-## The third expert, chosen across six areas
+## Experts chosen across six areas
 
-At [The Advisory Board](/en/advisory-board/), the programme is led by Patrick Grobéty and me. A **third expert** joins us, chosen according to the company's specific needs.
+In my [Advisory Board](/en/advisory-board/), I lead the programme, together with **experts** chosen according to the company's specific needs.
 
 This choice is made after the annual diagnostic, in one of the six areas we cover:
 
@@ -87,7 +87,7 @@ This choice is made after the annual diagnostic, in one of the six areas we cove
 | Operational efficiency | Where are we losing time and margin between the order and the invoice? |
 | Technology evolution | Which tools would really change our productivity, and which are just a fad? |
 
-The diagnostic is the key moment. I described how it works in [my article on what really happens in an Advisory Board session](/en/blog/advisory-board-session-diagnosis-action-plan/). That is where we identify the priority challenge, and therefore the profile of the third expert.
+The diagnostic is the key moment. I described how it works in [my article on what really happens in an Advisory Board session](/en/blog/advisory-board-session-diagnosis-action-plan/). That is where we identify the priority challenge, and therefore the profile of the experts to bring in.
 
 We deliberately limit the offer to **seven companies, only one per industry**. It is a rule of independence: an expert never advises two direct competitors at the same table.
 
@@ -100,7 +100,7 @@ An Advisory Board does not replace the board of directors. It complements it.
 
 This flexibility is an advantage. The SME portal points out that Swiss law allows the owner-manager to sit alone on the board at first, and then to add members one at a time. An Advisory Board gives you high-level challengers without reorganising your governance, and without appointing new board members. The difference is explained in detail in [my article Advisory Board vs board of directors](/en/blog/advisory-board-vs-board-of-directors-swiss-sme/).
 
-As for budget, the offer costs CHF 2'500 per month, with a 12-month commitment: one annual diagnostic and four strategic sessions. By comparison, the BDO and HSG study puts the average pay of an SME board member at around CHF 21'000 a year. I worked through the return on investment in [my article on the real cost of an Advisory Board](/en/blog/advisory-board-sme-cost-return-on-investment/).
+As for budget, the offer costs CHF 2'000 per month, with a 12-month commitment: one annual diagnostic and four strategic sessions. By comparison, the BDO and HSG study puts the average pay of an SME board member at around CHF 21'000 a year. I worked through the return on investment in [my article on the real cost of an Advisory Board](/en/blog/advisory-board-sme-cost-return-on-investment/).
 
 ## Signs that your board no longer challenges you
 
@@ -118,6 +118,6 @@ If the answers make you uncomfortable, it is not your board that is at fault. It
 
 Keep your family and friends close. But don't ask them to be your challengers. To decide better, a business owner needs independent people who have lived through the problem he faces and who have nothing to lose by telling him no.
 
-Do you run a Swiss SME and want to know whether a seat is available in your industry? Discover [The Advisory Board](/en/advisory-board/), see also [my strategic consulting support](/en/business-consulting-georgia/), or [let's book a conversation](/en/book-a-meeting/) to talk about it.
+Do you run a Swiss SME and want to know whether a seat is available in your industry? Discover [my Advisory Board](/en/advisory-board/), see also [my strategic consulting support](/en/business-consulting-georgia/), or [let's book a conversation](/en/book-a-meeting/) to talk about it.
 
 And to receive my thoughts as a business owner and my analysis every Tuesday, sign up for my newsletter at the bottom of this page.

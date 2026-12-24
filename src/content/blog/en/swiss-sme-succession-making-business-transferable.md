@@ -101,7 +101,7 @@ Whatever the path, the requirement is the same. A child taking over needs a soli
 
 The paradox of succession is that the owner is often the least well placed to see how much the company depends on them. They are caught up in the day-to-day. Their employees don't dare tell them. Their trustee looks mainly at past accounts.
 
-This is exactly where an **advisory board** adds value. Patrick Grobéty and I support Swiss SMEs with an annual diagnostic and four strategy sessions a year. For an owner preparing their succession, this framework serves three purposes:
+This is exactly where an **advisory board** adds value. I support Swiss SMEs with an annual diagnostic and four strategy sessions a year. For an owner preparing their succession, this framework serves three purposes:
 
 - **identifying dependencies**, with an outside view that is not afraid to name them;
 - **prioritising the work**, because you can't do everything at once;
@@ -113,4 +113,4 @@ The advisory board does not replace specialists in transactions, valuation or la
 
 Don't start by asking "who should I sell to?", but "can my company live without me?". If the answer is no, you have your roadmap for the years ahead. And every step you take has double value: it prepares the succession, and it makes your company stronger starting today.
 
-Are you thinking about your succession, even in the long term? Discover [The Advisory Board](/en/advisory-board/), my [strategic advice for business owners](/en/business-consulting-georgia/), or [let's book a meeting](/en/book-a-meeting/) to talk it through.
+Are you thinking about your succession, even in the long term? Discover [my Advisory Board](/en/advisory-board/), my [strategic advice for business owners](/en/business-consulting-georgia/), or [let's book a meeting](/en/book-a-meeting/) to talk it through.

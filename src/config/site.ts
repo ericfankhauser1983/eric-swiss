@@ -15,18 +15,16 @@ export const SITE = {
   whatsapp: '971585362157', // sans + ni espaces, pour le lien wa.me
   partners: {
     ffi: 'https://francefinance.ae',
-    advisoryBoard: 'https://www.advisoryboard.ch',
   },
 };
 
 /**
  * LOGOS PARTENAIRES — affichés dans l'en-tête, à côté du logo EF, sur la page correspondante
- * (Advisory Board → page Advisory Board, FFI → page Immobilier). Déposer le fichier (SVG ou PNG
+ * (FFI → page Immobilier). Déposer le fichier (SVG ou PNG
  * transparent, version claire pour fond bleu marine) dans public/images/partners/ puis indiquer
  * son chemin. Tant que le chemin est vide, rien ne s'affiche.
  */
 export const PARTNER_LOGOS = {
-  board: { src: '/images/partners/advisory-board.png', alt: 'The Advisory Board', href: SITE.partners.advisoryBoard },
   invest: { src: '/images/partners/ffi-light.png', alt: 'FFI', href: SITE.partners.ffi },
 } as const;
 

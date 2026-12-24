@@ -101,7 +101,7 @@ Welcher Weg es auch ist, die Anforderung bleibt dieselbe. Ein Kind, das übernim
 
 Das Paradox der Nachfolge ist, dass der Chef oft am schlechtesten sieht, wie stark das Unternehmen von ihm abhängt. Er steckt mitten im Tagesgeschäft. Seine Mitarbeitenden wagen es nicht, es ihm zu sagen. Sein Treuhänder schaut vor allem auf die Abschlüsse der Vergangenheit.
 
-Genau hier bringt ein **Advisory Board** Mehrwert. Mit Patrick Grobéty begleiten wir Schweizer KMU mit einer jährlichen Diagnose und vier Strategiesitzungen pro Jahr. Für einen Unternehmer, der seine Nachfolge vorbereitet, dient dieser Rahmen drei Zwecken:
+Genau hier bringt ein **Advisory Board** Mehrwert. Ich begleite Schweizer KMU mit einer jährlichen Diagnose und vier Strategiesitzungen pro Jahr. Für einen Unternehmer, der seine Nachfolge vorbereitet, dient dieser Rahmen drei Zwecken:
 
 - **Abhängigkeiten erkennen**, mit einem externen Blick, der sich nicht scheut, sie zu benennen;
 - **Baustellen priorisieren**, weil man nicht alles gleichzeitig machen kann;
@@ -113,4 +113,4 @@ Das Advisory Board ersetzt die Spezialisten für Transaktion, Bewertung oder Rec
 
 Fragen Sie sich nicht zuerst «An wen verkaufen?», sondern «Kann mein Unternehmen ohne mich leben?». Wenn die Antwort Nein lautet, haben Sie Ihren Fahrplan für die nächsten Jahre. Und jeder geschaffte Schritt hat doppelten Wert: Er bereitet die Nachfolge vor, und er macht Ihr Unternehmen schon heute stärker.
 
-Denken Sie an Ihre Nachfolge, auch langfristig? Entdecken Sie [The Advisory Board](/de/advisory-board/), meine [strategische Beratung für Unternehmer](/de/unternehmensberatung-georgien/), oder [vereinbaren wir einen Termin](/de/termin/), um darüber zu sprechen.
+Denken Sie an Ihre Nachfolge, auch langfristig? Entdecken Sie [mein Advisory Board](/de/advisory-board/), meine [strategische Beratung für Unternehmer](/de/unternehmensberatung-georgien/), oder [vereinbaren wir einen Termin](/de/termin/), um darüber zu sprechen.

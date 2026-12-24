@@ -20,7 +20,7 @@ draft: false
 
 «Und wie läuft das konkret ab?» Diese Frage stellen mir fast alle Unternehmer, die sich für ein **Advisory Board für KMU** interessieren. Die Idee haben sie verstanden: ein Blick von aussen, Experten, Abstand. Aber sie wollen wissen, was im Raum passiert, oder besser gesagt am Bildschirm, denn unsere Sitzungen finden per Videokonferenz statt.
 
-Hier ist der Ablauf Schritt für Schritt, so wie wir ihn mit Patrick Grobéty bei The Advisory Board aufgebaut haben.
+Hier ist der Ablauf Schritt für Schritt, so wie ich ihn in meinem Advisory Board aufgebaut habe.
 
 ## Schritt 1: die Diagnose, um zu wissen, wo man steht
 
@@ -30,7 +30,7 @@ Wir betrachten das Unternehmen in sechs Bereichen: strategische Planung, Marktve
 
 Der Unternehmer geht mit einem klaren Bild seiner Prioritäten für das Jahr nach Hause. Ich empfehle, sich auf drei zu beschränken. Nicht zehn. Ein KMU, das zehn Baustellen gleichzeitig verfolgt, schliesst keine ab.
 
-Die Diagnose dient auch dazu, den dritten Experten des Panels zu wählen. Patrick und ich sind jedes Mal dabei. Das dritte Mitglied wird nach den Bedürfnissen des Unternehmens ausgewählt: zum Beispiel ein Finanzspezialist für eine Firma, die eine Finanzierung vorbereitet, oder ein Digitalexperte für eine, die ihre Werkzeuge modernisieren will.
+Die Diagnose dient auch dazu, das Panel zusammenzustellen. Ich bin jedes Mal dabei, und die Fachleute werden nach den Bedürfnissen des Unternehmens ausgewählt: zum Beispiel ein Finanzspezialist für eine Firma, die eine Finanzierung vorbereitet, oder ein Digitalexperte für eine, die ihre Werkzeuge modernisieren will.
 
 ## Schritt 2: die Vorbereitung, wo alles entschieden wird
 
@@ -70,6 +70,6 @@ Diese Wirkungen decken sich mit den Ergebnissen der BDC-Studie, die ich in [dies
 
 ## In der Praxis
 
-The Advisory Board richtet sich an KMU mit Sitz in der Schweiz und mindestens CHF 500'000 Jahresumsatz. Die Begleitung umfasst eine jährliche Diagnose und vier Sitzungen pro Jahr, für CHF 2'500 pro Monat bei einer Verpflichtung von zwölf Monaten. Wir arbeiten mit höchstens sieben Unternehmen, eines pro Branche, um Vertrauen und Exklusivität zu garantieren.
+Mein Advisory Board richtet sich an KMU mit Sitz in der Schweiz und mindestens CHF 500'000 Jahresumsatz. Die Begleitung umfasst eine jährliche Diagnose und vier Sitzungen pro Jahr, für CHF 2'000 pro Monat bei einer Verpflichtung von zwölf Monaten. Ich arbeite mit höchstens sieben Unternehmen, eines pro Branche, um Vertrauen und Exklusivität zu garantieren.
 
-Möchten Sie eine Sitzung von innen erleben? Entdecken Sie The Advisory Board, unser Gremium [externer Berater für KMU](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.
+Möchten Sie eine Sitzung von innen erleben? Entdecken Sie mein Advisory Board, ein Gremium [externer Berater für KMU](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/), um zu prüfen, ob in Ihrer Branche ein Platz frei ist.

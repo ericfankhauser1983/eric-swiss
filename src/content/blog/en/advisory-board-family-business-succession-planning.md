@@ -20,7 +20,7 @@ draft: true
 
 **In a family SME, succession needs to be prepared at least five years before the target date, and an advisory board is one of the best tools to get it right.** The problem is almost never a lack of love for the company. It is the lack of a neutral view. The founder struggles to let go, the successor struggles to assert themselves, and the delicate issues get settled at the Sunday dinner table, between two bursts of emotion. An advisory board brings what is missing: people from outside the family who challenge the strategy, prepare the successor and help the founder hand over the reins.
 
-I have worked with SME owners for years, first as an entrepreneur, at Carglass and then at the head of Swiss Auto Glass, and today as an advisor, with my partner Patrick Grobéty in [The Advisory Board](/en/advisory-board/). Family successions are among the most delicate situations I know. And they are often the ones that get the least preparation.
+I have worked with SME owners for years, first as an entrepreneur, at Carglass and then at the head of Swiss Auto Glass, and today as an advisor, notably through my [Advisory Board](/en/advisory-board/). Family successions are among the most delicate situations I know. And they are often the ones that get the least preparation.
 
 ## Why family succession starts five years ahead
 
@@ -116,6 +116,6 @@ I also learned that it is better to start too early than too late. A company tha
 
 If you run a family SME and are thinking of handing over within five to ten years, don't start by asking "who will take over?". Ask yourself instead: "are my business and my family ready for this transition?". And start with an honest diagnosis, with people who are not part of the family.
 
-With Patrick Grobéty, we support Swiss SMEs through The Advisory Board: an annual diagnosis, four strategy sessions a year and a panel of specialists tailored to your business, for CHF 2,500 a month, with a maximum of seven companies, one per sector. If you are wondering whether now is the right time, read [the five signs an SME needs an advisory board](/en/blog/five-signs-sme-needs-advisory-board/) and [what an advisory board really costs](/en/blog/advisory-board-sme-cost-return-on-investment/).
+Through my Advisory Board, I support Swiss SMEs: an annual diagnosis, four strategy sessions a year and a panel of specialists tailored to your business, for CHF 2,000 a month, with a maximum of seven companies, one per sector. If you are wondering whether now is the right time, read [the five signs an SME needs an advisory board](/en/blog/five-signs-sme-needs-advisory-board/) and [what an advisory board really costs](/en/blog/advisory-board-sme-cost-return-on-investment/).
 
-Are you preparing a family succession, even a long way off? Discover [The Advisory Board](/en/advisory-board/), my [strategic advice for business owners](/en/business-consulting-georgia/), or [let's book a meeting](/en/book-a-meeting/) to talk about it.
+Are you preparing a family succession, even a long way off? Discover [my Advisory Board](/en/advisory-board/), my [strategic advice for business owners](/en/business-consulting-georgia/), or [let's book a meeting](/en/book-a-meeting/) to talk about it.

@@ -20,7 +20,7 @@ draft: true
 
 **In einem Familien-KMU muss die Nachfolge mindestens fünf Jahre vor dem angestrebten Termin vorbereitet werden, und ein Advisory Board ist eines der besten Werkzeuge, damit sie gelingt.** Das Problem ist fast nie fehlende Liebe zum Unternehmen. Es ist das Fehlen eines neutralen Blicks. Der Gründer kann schwer loslassen, der Nachfolger kann sich schwer durchsetzen, und die heiklen Themen werden am Sonntag am Familientisch geregelt, zwischen zwei Gefühlsausbrüchen. Ein Advisory Board bringt, was fehlt: Personen ausserhalb der Familie, die die Strategie hinterfragen, den Nachfolger vorbereiten und dem Gründer helfen, den Stab weiterzugeben.
 
-Ich arbeite seit Jahren mit KMU-Unternehmern, zuerst als Unternehmer, bei Carglass und dann an der Spitze von Swiss Auto Glass, heute als Berater, mit meinem Partner Patrick Grobéty in [The Advisory Board](/de/advisory-board/). Familiennachfolgen gehören zu den heikelsten Situationen, die ich kenne. Und es sind oft diejenigen, die am wenigsten vorbereitet werden.
+Ich arbeite seit Jahren mit KMU-Unternehmern, zuerst als Unternehmer, bei Carglass und dann an der Spitze von Swiss Auto Glass, heute als Berater, insbesondere mit meinem [Advisory Board](/de/advisory-board/). Familiennachfolgen gehören zu den heikelsten Situationen, die ich kenne. Und es sind oft diejenigen, die am wenigsten vorbereitet werden.
 
 ## Warum die Familiennachfolge fünf Jahre im Voraus beginnt
 
@@ -116,6 +116,6 @@ Ich habe auch gelernt, dass es besser ist, zu früh als zu spät zu beginnen. Ei
 
 Wenn Sie ein Familien-KMU führen und daran denken, es in fünf bis zehn Jahren zu übergeben, fragen Sie sich nicht zuerst «Wer wird übernehmen?». Fragen Sie sich vielmehr: «Sind mein Unternehmen und meine Familie bereit für diesen Übergang?». Und beginnen Sie mit einer ehrlichen Diagnose, mit Personen, die nicht zur Familie gehören.
 
-Mit Patrick Grobéty begleiten wir Schweizer KMU in The Advisory Board: eine jährliche Diagnose, vier Strategiesitzungen pro Jahr, ein auf Ihr Unternehmen abgestimmtes Panel von Spezialisten, für CHF 2'500 pro Monat, mit höchstens sieben Unternehmen, eines pro Branche. Wenn Sie sich fragen, ob jetzt der richtige Zeitpunkt ist, lesen Sie [die fünf Zeichen, dass ein KMU ein Advisory Board braucht](/de/blog/fuenf-zeichen-kmu-braucht-advisory-board/), und [was ein Advisory Board wirklich kostet](/de/blog/advisory-board-kmu-kosten-rendite/).
+Mit meinem Advisory Board begleite ich Schweizer KMU: eine jährliche Diagnose, vier Strategiesitzungen pro Jahr, ein auf Ihr Unternehmen abgestimmtes Panel von Spezialisten, für CHF 2'000 pro Monat, mit höchstens sieben Unternehmen, eines pro Branche. Wenn Sie sich fragen, ob jetzt der richtige Zeitpunkt ist, lesen Sie [die fünf Zeichen, dass ein KMU ein Advisory Board braucht](/de/blog/fuenf-zeichen-kmu-braucht-advisory-board/), und [was ein Advisory Board wirklich kostet](/de/blog/advisory-board-kmu-kosten-rendite/).
 
-Sie bereiten eine Familiennachfolge vor, auch langfristig? Entdecken Sie [The Advisory Board](/de/advisory-board/), meine [strategische Beratung für Unternehmer](/de/unternehmensberatung-georgien/), oder [vereinbaren wir einen Termin](/de/termin/), um darüber zu sprechen.
+Sie bereiten eine Familiennachfolge vor, auch langfristig? Entdecken Sie [mein Advisory Board](/de/advisory-board/), meine [strategische Beratung für Unternehmer](/de/unternehmensberatung-georgien/), oder [vereinbaren wir einen Termin](/de/termin/), um darüber zu sprechen.

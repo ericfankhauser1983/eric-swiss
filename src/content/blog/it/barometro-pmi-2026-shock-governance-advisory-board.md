@@ -13,8 +13,8 @@ faq:
     a: "Perché tutte le PMI subiscono la stessa congiuntura, ma non tutte la attraversano allo stesso modo. Quelle che hanno preparato scenari, seguito i propri numeri e accettato di essere contraddette reagiscono più in fretta."
   - q: "Cosa porta un Advisory Board a una PMI di fronte a uno shock?"
     a: "Uno sguardo esterno e regolare che obbliga il titolare a preparare i suoi scenari prima della crisi, a seguire pochi indicatori chiave e a decidere più in fretta. Non sostituisce il consiglio di amministrazione, lo completa."
-  - q: "Quanto costa l'Advisory Board di Eric Fankhauser e Patrick Grobéty?"
-    a: "CHF 2'500 al mese, con un impegno di 12 mesi, per una diagnosi annuale e quattro sessioni strategiche in videoconferenza. L'offerta è limitata a sette aziende, una per settore di attività."
+  - q: "Quanto costa l'Advisory Board di Eric Fankhauser?"
+    a: "CHF 2'000 al mese, con un impegno di 12 mesi, per una diagnosi annuale e quattro sessioni strategiche in videoconferenza. L'offerta è limitata a sette aziende, una per settore di attività."
 draft: true
 ---
 
@@ -65,7 +65,7 @@ Le prime tre abitudini le conoscono tutti i titolari. La quarta è quella che pe
 
 ## Tre domande che un Advisory Board pone già nella diagnosi
 
-In The Advisory Board, che conduco con Patrick Grobéty, tutto inizia con una sessione di diagnosi. Ne ho descritto lo svolgimento nel dettaglio nel [mio articolo su cosa succede davvero in una sessione di Advisory Board](/it/blog/sessione-advisory-board-diagnosi-piano-azione/). Davanti ai numeri dei barometri, tre domande tornano quasi sempre.
+Nel mio Advisory Board tutto inizia con una sessione di diagnosi. Ne ho descritto lo svolgimento nel dettaglio nel [mio articolo su cosa succede davvero in una sessione di Advisory Board](/it/blog/sessione-advisory-board-diagnosi-piano-azione/). Davanti ai numeri dei barometri, tre domande tornano quasi sempre.
 
 ### «Cosa succede se il vostro primo cliente se ne va domani?»
 
@@ -91,8 +91,8 @@ La nostra formula è semplice:
 
 - **una diagnosi annuale** per valutare i bisogni e fissare le priorità;
 - **quattro sessioni strategiche all'anno**, in videoconferenza, per seguire le decisioni;
-- **un panel di tre specialisti**: Patrick Grobéty, io stesso e un terzo esperto scelto in base alle esigenze dell'azienda;
-- **CHF 2'500 al mese**, con un impegno di dodici mesi, per PMI che realizzano almeno CHF 500'000 di fatturato;
+- **un panel di specialisti**: io stesso, affiancato da esperti scelti in base alle esigenze dell'azienda;
+- **CHF 2'000 al mese**, con un impegno di dodici mesi, per PMI che realizzano almeno CHF 500'000 di fatturato;
 - **al massimo sette aziende**, una sola per settore di attività.
 
 La questione del costo e del ritorno sull'investimento merita un articolo a sé. L'ho trattata nel [mio articolo sul costo reale di un Advisory Board](/it/blog/advisory-board-pmi-costo-ritorno-investimento/).
@@ -107,6 +107,6 @@ Lo Studio sulle PMI 2025 mostra che il 44% dei dirigenti auspica nuovi accordi d
 
 Non aspettate il prossimo calo del fatturato per chiedervi come reagireste. Scrivete i vostri scenari quest'anno, con qualcuno che non ha paura di contraddirvi. Il momento migliore per prepararsi a uno shock è quando tutto va ancora bene.
 
-Se volete sapere se la vostra azienda è pronta, scoprite [The Advisory Board](/it/advisory-board/) e [fissiamo un appuntamento](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore di attività.
+Se volete sapere se la vostra azienda è pronta, scoprite [il mio Advisory Board](/it/advisory-board/) e [fissiamo un appuntamento](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore di attività.
 
 E per ricevere ogni martedì le mie riflessioni di imprenditore e le mie analisi, iscrivetevi alla mia newsletter in fondo a questa pagina.

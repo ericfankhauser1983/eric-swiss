@@ -53,10 +53,10 @@ The 57% who fear the burden are partly right: a poorly organised board wastes ti
 - **Short, concrete sessions**, with decisions and follow-up.
 - **A boss who remains the boss.** The board sheds light, the leader decides.
 
-This is the model we have built with Patrick Grobéty at The Advisory Board since January 2025: one diagnostic session and four strategic sessions a year, a panel of specialists tailored to each company, and only one company per business sector. More than 120 entrepreneurs have already been supported by our panel.
+This is the model of my Advisory Board: one diagnostic session and four strategic sessions a year, a panel of specialists tailored to each company, and only one company per business sector.
 
 ## What I take from it
 
 You do not win a rugby match alone, and you do not grow an SME alone either. A business leader does not need more opinions. They need a few competent, regular and honest perspectives. The figures show that it pays off. The hardest part is getting started.
 
-Is your company ready for an advisory board? Discover [The Advisory Board](/en/advisory-board/), my [strategic consulting for SMEs](/en/business-consulting-georgia/), or [let's talk](/en/book-a-meeting/).
+Is your company ready for an advisory board? Discover [my Advisory Board](/en/advisory-board/), my [strategic consulting for SMEs](/en/business-consulting-georgia/), or [let's talk](/en/book-a-meeting/).

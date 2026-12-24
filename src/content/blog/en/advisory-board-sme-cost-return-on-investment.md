@@ -1,7 +1,7 @@
 ---
 title: "Advisory Board for SMEs: what it really costs, and how I measure the return on investment"
 seoTitle: "Advisory Board for SMEs: real cost and return on investment"
-description: "An Advisory Board for SMEs: CHF 2,500 a month. What the price covers, how it compares with a board member or a new executive, and how I measure the return."
+description: "An Advisory Board for SMEs: CHF 2,000 a month. What the price covers, how it compares with a board member or a new executive, and how I measure the return."
 date: 2026-12-16
 translationKey: advisory-board-pme-cout-retour
 category: entrepreneuriat
@@ -9,7 +9,7 @@ tags: ["Advisory Board", "SME", "Governance", "Strategy", "Switzerland", "Budget
 source: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
 faq:
   - q: "How much does an Advisory Board cost for an SME?"
-    a: "The Advisory Board costs CHF 2,500 a month with a 12-month commitment, or CHF 30,000 a year. The price includes one diagnostic session and four strategy sessions a year, by video call, with a panel of three specialists."
+    a: "My Advisory Board costs CHF 2,000 a month with a 12-month commitment, or CHF 24,000 a year. The price includes one diagnostic session and four strategy sessions a year, by video call, with a panel of specialists."
   - q: "Is an Advisory Board cheaper than hiring a new executive?"
     a: "Yes. It costs a fraction of a senior executive's annual salary in Switzerland, with no social charges and no open-ended contract. But it does not replace an executive: it does not do the operational work, it helps the owner make better decisions."
   - q: "How do you measure the return on an Advisory Board?"
@@ -19,33 +19,33 @@ faq:
 draft: false
 ---
 
-**An Advisory Board for SMEs costs CHF 2,500 a month with us, over twelve months: CHF 30,000 a year.** That is less than a senior executive's salary, and often similar to what an SME already spends on one-off consulting without really knowing what it gets back. So the real question is not the price but the return. I measure it with three simple indicators, set from the very first diagnostic session.
+**An Advisory Board for SMEs costs CHF 2,000 a month with us, over twelve months: CHF 24,000 a year.** That is less than a senior executive's salary, and often similar to what an SME already spends on one-off consulting without really knowing what it gets back. So the real question is not the price but the return. I measure it with three simple indicators, set from the very first diagnostic session.
 
-When I present The Advisory Board to a business owner, the conversation always ends up in the same place: "How much does it cost, and what do I get out of it?" It is the right question. I ran Swiss Auto Glass for years, and I never signed off on a cost without knowing how I would judge it. So here are the figures, straight.
+When I present my Advisory Board to a business owner, the conversation always ends up in the same place: "How much does it cost, and what do I get out of it?" It is the right question. I ran Swiss Auto Glass for years, and I never signed off on a cost without knowing how I would judge it. So here are the figures, straight.
 
-## The price of an Advisory Board for SMEs: what CHF 2,500 a month covers
+## The price of an Advisory Board for SMEs: what CHF 2,000 a month covers
 
 Our offer is deliberately simple. No hidden package, no extra hours billed afterwards.
 
 | Item | What is included |
 |---|---|
-| Price | CHF 2,500 a month |
-| Commitment | 12 months, i.e. CHF 30,000 a year |
+| Price | CHF 2,000 a month |
+| Commitment | 12 months, i.e. CHF 24,000 a year |
 | Diagnostic | 1 session a year to assess needs and adjust the strategy |
 | Strategy sessions | 4 Advisory Board sessions a year |
 | Format | Video call |
-| Panel | Patrick Grobéty, myself, and a third expert chosen for your needs |
+| Panel | Myself, together with specialists chosen for your needs |
 | Exclusivity | 7 companies at most, only one per sector |
 
-The panel covers six areas: strategic planning, market understanding, HR and mindset, financial planning, operational efficiency and technology. The third expert is chosen according to what the diagnostic brings to light. An SME that needs to rework its margins does not need the same profile as one preparing to replace its IT system.
+The panel covers six areas: strategic planning, market understanding, HR and mindset, financial planning, operational efficiency and technology. The specialists are chosen according to what the diagnostic brings to light. An SME that needs to rework its margins does not need the same profile as one preparing to replace its IT system.
 
 Exclusivity is not a sales pitch. It exists because you cannot seriously advise two direct competitors. If your sector is taken, we will tell you.
 
 I described how a session actually runs, from preparation to action plan, in [what really happens in an Advisory Board session](/en/blog/advisory-board-session-diagnosis-action-plan/). I will not repeat it here.
 
-## What CHF 30,000 a year means for an SME
+## What CHF 24,000 a year means for an SME
 
-A number means nothing without a point of comparison. Our offer is for SMEs with at least CHF 500,000 in annual revenue. For a company of that size, CHF 30,000 is 6% of revenue. For an SME at CHF 3 million, it is 1%. At CHF 10 million, it is 0.3%.
+A number means nothing without a point of comparison. Our offer is for SMEs with at least CHF 500,000 in annual revenue. For a company of that size, CHF 24,000 is 4.8% of revenue. For an SME at CHF 3 million, it is 0.8%. At CHF 10 million, it is 0.24%.
 
 I will be frank: for a small company at CHF 500,000, it is a real effort. I only recommend it if the owner is at a turning point, where a wrong decision would cost far more. For an SME with a few million in revenue, the question is different: what does a single decision taken too late cost? A failed hire, a lost client, an investment of the wrong size? At Swiss Auto Glass, one wrong call on a key account could cost more than a full year of Advisory Board.
 
@@ -55,7 +55,7 @@ An owner who wants an outside view has four options. They do not do the same thi
 
 | Option | Indicative cost | What it brings | Its limit |
 |---|---|---|---|
-| Advisory Board | CHF 30,000 a year | Three complementary views, a fixed rhythm, no legal liability | Does not decide or execute |
+| Advisory Board | CHF 24,000 a year | Complementary views, a fixed rhythm, no legal liability | Does not decide or execute |
 | Non-executive director | Annual fees that vary with company size, plus legal liability | An independent view inside the legal body | A single person, and a liability that encourages caution |
 | Consultant on assignment | Varies with the assignment | Sharp expertise on a specific project | Stops when the assignment ends, no follow-up over time |
 | New executive | A senior executive's salary, plus social charges | Full-time execution capacity | A heavy commitment, a single skill, and they report to you |
@@ -116,7 +116,7 @@ At the end of the year, we review these three indicators together. The owner the
 
 ## When an Advisory Board is not worth the price
 
-I would rather say it before a client finds out. An Advisory Board is not worth CHF 30,000 in three situations:
+I would rather say it before a client finds out. An Advisory Board is not worth CHF 24,000 in three situations:
 
 1. **The owner does not want to be challenged.** If they want approval rather than a critical view, they will pay to hear what they already know.
 2. **Sessions are not prepared.** Without up-to-date figures and clear questions, a session becomes a pleasant chat. Useful, but not profitable.
@@ -130,4 +130,4 @@ December is when owners set next year's budget. It is also the right time to ask
 
 If the answer is "on my own", an Advisory Board deserves at least a line in your thinking. Not because it is fashionable, but because a regular outside view costs less than one big decision taken badly.
 
-Places are limited to seven companies, one per sector. Discover [The Advisory Board](/en/advisory-board/) and check whether your sector is still open, look at my [strategic consulting for SMEs](/en/business-consulting-georgia/), or [book a meeting](/en/book-a-meeting/) to talk it through.
+Places are limited to seven companies, one per sector. Discover [my Advisory Board](/en/advisory-board/) and check whether your sector is still open, look at my [strategic consulting for SMEs](/en/business-consulting-georgia/), or [book a meeting](/en/book-a-meeting/) to talk it through.

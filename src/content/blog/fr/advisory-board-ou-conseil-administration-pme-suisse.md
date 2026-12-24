@@ -63,7 +63,7 @@ J'ai vu des patrons transformer leur façon de piloter avec ce duo. Le conseil v
 
 ## Comment nous l'avons construit
 
-Avec Patrick Grobéty, nous avons conçu The Advisory Board pour les PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions stratégiques par an, en visioconférence. Patrick et moi sommes rejoints par un troisième expert choisi selon les besoins de l'entreprise. Pour garantir la confiance, nous ne travaillons qu'avec sept entreprises, une seule par domaine d'activité. Plus de 120 entrepreneurs ont déjà été accompagnés par notre panel.
+J'ai conçu mon Advisory Board pour les PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions stratégiques par an, en visioconférence. Je mène les sessions, entouré de spécialistes choisis selon les besoins de l'entreprise. Pour garantir la confiance, je ne travaille qu'avec sept entreprises, une seule par domaine d'activité.
 
 Si vous voulez voir ce qu'un regard externe change en chiffres, relisez [mon article sur l'étude de la BDC](/fr/blog/advisory-board-pme-eclairage-externe-chiffres/).
 
@@ -71,6 +71,6 @@ Si vous voulez voir ce qu'un regard externe change en chiffres, relisez [mon art
 
 Gardez votre conseil d'administration : la loi en a besoin, et votre entreprise aussi. Mais ne lui demandez pas d'être ce qu'il n'est pas. Pour décider mieux, entourez-vous de personnes libres de vous contredire.
 
-Votre PME est-elle prête pour cette étape ? Découvrez [The Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine.
+Votre PME est-elle prête pour cette étape ? Découvrez [mon Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine.
 
 *Cet article donne une information générale et ne remplace pas un conseil juridique.*

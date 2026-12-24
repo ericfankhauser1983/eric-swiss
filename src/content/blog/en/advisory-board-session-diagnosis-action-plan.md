@@ -13,14 +13,14 @@ faq:
     a: "A few days before, the owner sends their key figures (revenue, margin, cash and business-specific indicators compared with targets) and the two or three questions on which they want the panel's view."
   - q: "What does the diagnosis at the start of an advisory board programme cover?"
     a: "It reviews the company across six areas: strategic planning, market understanding, human resources and mindset, financial planning, operational efficiency and technological change. The owner leaves with clear priorities for the year, ideally three."
-  - q: "How often does The Advisory Board meet, and how much does it cost?"
-    a: "The programme includes an annual diagnosis and four sessions a year by video conference, for CHF 2,500 a month with a twelve-month commitment. It works with a maximum of seven companies, one per industry."
+  - q: "How often does the Advisory Board meet, and how much does it cost?"
+    a: "The programme includes an annual diagnosis and four sessions a year by video conference, for CHF 2,000 a month with a twelve-month commitment. It works with a maximum of seven companies, one per industry."
 draft: false
 ---
 
 "So how does it actually work?" Almost every owner interested in an **SME advisory board** asks me this question. They understand the idea: an outside view, experts, perspective. But they want to know what happens in the room, or rather on screen, since our sessions take place by video conference.
 
-Here is how it unfolds, step by step, as Patrick Grobéty and I built it at The Advisory Board.
+Here is how it unfolds, step by step, as I built it in my Advisory Board.
 
 ## Step 1: the diagnosis, to know where you stand
 
@@ -30,7 +30,7 @@ We review the company across six areas: strategic planning, market understanding
 
 The owner leaves with a clear view of their priorities for the year. I recommend sticking to three. Not ten. An SME that pursues ten projects at once finishes none of them.
 
-The diagnosis is also used to choose the third expert on the panel. Patrick and I are there every time. The third member is chosen according to the company's needs: for example a finance specialist for a company preparing a financing round, or a digital expert for one that wants to modernise its tools.
+The diagnosis is also used to put the panel together. I am there every time, and the specialists are chosen according to the company's needs: for example a finance specialist for a company preparing a financing round, or a digital expert for one that wants to modernise its tools.
 
 ## Step 2: preparation, where everything is decided
 
@@ -70,6 +70,6 @@ These effects match the results of the BDC study, which I presented in [this art
 
 ## In practice
 
-The Advisory Board is aimed at SMEs established in Switzerland with annual revenue of at least CHF 500,000. The programme includes an annual diagnosis and four sessions a year, for CHF 2,500 a month with a twelve-month commitment. We work with a maximum of seven companies, one per industry, to guarantee trust and exclusivity.
+My Advisory Board is aimed at SMEs established in Switzerland with annual revenue of at least CHF 500,000. The programme includes an annual diagnosis and four sessions a year, for CHF 2,000 a month with a twelve-month commitment. I work with a maximum of seven companies, one per industry, to guarantee trust and exclusivity.
 
-Would you like to experience a session from the inside? Discover [The Advisory Board](/en/advisory-board/) or [let's book a conversation](/en/book-a-meeting/) to check whether a seat is available in your industry.
+Would you like to experience a session from the inside? Discover [my Advisory Board](/en/advisory-board/) or [let's book a conversation](/en/book-a-meeting/) to check whether a seat is available in your industry.

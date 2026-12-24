@@ -111,7 +111,7 @@ Ses collaborateurs, s'il les y invite vraiment. C'est déjà beaucoup. Mais ils 
 
 Le patron a lui aussi besoin d'un feed-back régulier, franc, venant de personnes compétentes qui ne dépendent pas de lui. C'est exactement ce que fait un [Advisory Board](/fr/advisory-board/). J'en ai détaillé les [signes qui montrent qu'une PME en a besoin](/fr/blog/cinq-signes-pme-besoin-advisory-board/) et la façon dont se déroule [une session, du diagnostic au plan d'action](/fr/blog/session-advisory-board-diagnostic-plan-action/). J'ai aussi rassemblé [les chiffres sur l'apport d'un regard externe](/fr/blog/advisory-board-pme-eclairage-externe-chiffres/) pour les PME.
 
-Avec Patrick Grobéty, nous proposons The Advisory Board aux PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires : un diagnostic annuel, puis quatre sessions par an avec un panel de spécialistes adapté à votre entreprise, pour CHF 2'500 par mois. Les ressources humaines et l'état d'esprit font partie des six domaines couverts. Nous travaillons avec sept entreprises au maximum, une seule par domaine d'activité.
+Je propose mon Advisory Board aux PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires : un diagnostic annuel, puis quatre sessions par an avec un panel de spécialistes adapté à votre entreprise, pour CHF 2'000 par mois. Les ressources humaines et l'état d'esprit font partie des six domaines couverts. Je travaille avec sept entreprises au maximum, une seule par domaine d'activité.
 
 C'est le même principe que le feed-back continu, appliqué au dirigeant : on n'attend pas la fin de l'année pour découvrir ce qui ne va pas.
 
@@ -126,4 +126,4 @@ Vous n'avez pas besoin de tout changer lundi. Commencez petit :
 
 Au bout de trois mois, vous verrez la différence. Moins de non-dits, moins de surprises, et une équipe qui ose vous parler.
 
-Vous voulez structurer le management et l'organisation de votre PME ? Je vous accompagne dans le cadre de mon activité de [conseil stratégique](/fr/conseil-entreprise-georgie/). Et si vous cherchez, pour vous-même, un regard externe régulier, découvrez [The Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/).
+Vous voulez structurer le management et l'organisation de votre PME ? Je vous accompagne dans le cadre de mon activité de [conseil stratégique](/fr/conseil-entreprise-georgie/). Et si vous cherchez, pour vous-même, un regard externe régulier, découvrez [mon Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/).

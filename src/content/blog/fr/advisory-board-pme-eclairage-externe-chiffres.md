@@ -53,10 +53,10 @@ Les 57 % qui craignent la lourdeur ont en partie raison : un board mal organisé
 - **Des sessions courtes et concrètes**, avec des décisions et un suivi.
 - **Un patron qui reste le patron.** Le board éclaire, le dirigeant tranche.
 
-C'est le modèle que nous avons construit avec Patrick Grobéty dans The Advisory Board, depuis janvier 2025 : une session de diagnostic et quatre sessions stratégiques par an, un panel de spécialistes adapté à chaque entreprise, et une seule entreprise par domaine d'activité. Plus de 120 entrepreneurs ont déjà été accompagnés par notre panel.
+C'est le modèle de mon Advisory Board : une session de diagnostic et quatre sessions stratégiques par an, un panel de spécialistes adapté à chaque entreprise, et une seule entreprise par domaine d'activité.
 
 ## Ce que j'en retiens
 
 On ne gagne pas un match de rugby seul, et on ne fait pas grandir une PME seul non plus. Un dirigeant n'a pas besoin de plus d'opinions. Il a besoin de quelques regards compétents, réguliers et honnêtes. Les chiffres montrent que ça paie. Le plus dur, c'est de commencer.
 
-Votre entreprise est-elle prête pour un Advisory Board ? Découvrez [The Advisory Board](/fr/advisory-board/), mon [conseil stratégique aux PME](/fr/conseil-entreprise-georgie/), ou [échangeons ensemble](/fr/rendez-vous/).
+Votre entreprise est-elle prête pour un Advisory Board ? Découvrez [mon Advisory Board](/fr/advisory-board/), mon [conseil stratégique aux PME](/fr/conseil-entreprise-georgie/), ou [échangeons ensemble](/fr/rendez-vous/).

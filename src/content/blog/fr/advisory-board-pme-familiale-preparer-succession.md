@@ -20,7 +20,7 @@ draft: true
 
 **Dans une PME familiale, la succession se prépare au moins cinq ans avant la date visée, et un Advisory Board est l'un des meilleurs outils pour la réussir.** Le problème n'est presque jamais le manque d'amour pour l'entreprise. C'est l'absence de regard neutre. Le fondateur a du mal à lâcher, le successeur a du mal à s'imposer, et les sujets délicats se règlent à table, le dimanche, entre deux émotions. Un Advisory Board apporte ce qu'il manque : des personnes extérieures à la famille, qui challengent la stratégie, préparent le successeur et aident le fondateur à passer le relais.
 
-Je travaille avec des dirigeants de PME depuis des années, d'abord comme entrepreneur, chez Carglass puis à la tête de Swiss Auto Glass, aujourd'hui comme conseiller, avec mon associé Patrick Grobéty dans [The Advisory Board](/fr/advisory-board/). Les successions familiales sont parmi les situations les plus délicates que je connaisse. Et ce sont souvent celles qu'on prépare le moins.
+Je travaille avec des dirigeants de PME depuis des années, d'abord comme entrepreneur, chez Carglass puis à la tête de Swiss Auto Glass, aujourd'hui comme conseiller, notamment avec mon [Advisory Board](/fr/advisory-board/). Les successions familiales sont parmi les situations les plus délicates que je connaisse. Et ce sont souvent celles qu'on prépare le moins.
 
 ## Pourquoi la succession familiale se prépare cinq ans avant
 
@@ -116,6 +116,6 @@ J'ai aussi appris qu'il vaut mieux commencer trop tôt que trop tard. Une entrep
 
 Si vous dirigez une PME familiale et que vous pensez transmettre dans les cinq à dix ans, ne vous demandez pas d'abord « qui va reprendre ? ». Demandez-vous plutôt : « mon entreprise et ma famille sont-elles prêtes pour ce passage ? ». Et commencez par un diagnostic honnête, avec des personnes qui ne sont pas de la famille.
 
-Avec Patrick Grobéty, nous accompagnons des PME suisses dans The Advisory Board : un diagnostic annuel, quatre sessions stratégiques par an, un panel de spécialistes adapté à votre entreprise, pour CHF 2'500 par mois, avec sept entreprises au maximum, une par domaine d'activité. Si vous vous demandez si c'est le bon moment, lisez [les cinq signes qu'une PME a besoin d'un Advisory Board](/fr/blog/cinq-signes-pme-besoin-advisory-board/) et [ce que coûte vraiment un Advisory Board](/fr/blog/advisory-board-pme-cout-retour-investissement/).
+Avec mon Advisory Board, j'accompagne des PME suisses : un diagnostic annuel, quatre sessions stratégiques par an, un panel de spécialistes adapté à votre entreprise, pour CHF 2'000 par mois, avec sept entreprises au maximum, une par domaine d'activité. Si vous vous demandez si c'est le bon moment, lisez [les cinq signes qu'une PME a besoin d'un Advisory Board](/fr/blog/cinq-signes-pme-besoin-advisory-board/) et [ce que coûte vraiment un Advisory Board](/fr/blog/advisory-board-pme-cout-retour-investissement/).
 
-Vous préparez une succession familiale, même à long terme ? Découvrez [The Advisory Board](/fr/advisory-board/), mon [conseil stratégique aux dirigeants](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.
+Vous préparez une succession familiale, même à long terme ? Découvrez [mon Advisory Board](/fr/advisory-board/), mon [conseil stratégique aux dirigeants](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.

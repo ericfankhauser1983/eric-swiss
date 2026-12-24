@@ -53,10 +53,10 @@ Die 57 %, die den Aufwand fürchten, haben teilweise recht: Ein schlecht organis
 - **Kurze und konkrete Sitzungen**, mit Entscheiden und Nachverfolgung.
 - **Ein Chef, der Chef bleibt.** Das Board beleuchtet, der Unternehmer entscheidet.
 
-Das ist das Modell, das wir mit Patrick Grobéty seit Januar 2025 bei The Advisory Board aufgebaut haben: eine Diagnosesitzung und vier Strategiesitzungen pro Jahr, ein auf jedes Unternehmen zugeschnittenes Panel von Fachleuten und nur ein Unternehmen pro Branche. Über 120 Unternehmer wurden bereits von unserem Panel begleitet.
+Das ist das Modell meines Advisory Boards: eine Diagnosesitzung und vier Strategiesitzungen pro Jahr, ein auf jedes Unternehmen zugeschnittenes Panel von Fachleuten und nur ein Unternehmen pro Branche.
 
 ## Was ich daraus mitnehme
 
 Ein Rugbyspiel gewinnt man nicht allein, und ein KMU lässt man auch nicht allein wachsen. Ein Unternehmer braucht nicht mehr Meinungen. Er braucht einige kompetente, regelmässige und ehrliche Blicke von aussen. Die Zahlen zeigen, dass es sich auszahlt. Das Schwierigste ist, anzufangen.
 
-Ist Ihr Unternehmen bereit für ein Advisory Board? Entdecken Sie The Advisory Board, unser Gremium [externer Berater für KMU](/de/advisory-board/), meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/), oder [tauschen wir uns aus](/de/termin/).
+Ist Ihr Unternehmen bereit für ein Advisory Board? Entdecken Sie mein Advisory Board, ein Gremium [externer Berater für KMU](/de/advisory-board/), meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/), oder [tauschen wir uns aus](/de/termin/).

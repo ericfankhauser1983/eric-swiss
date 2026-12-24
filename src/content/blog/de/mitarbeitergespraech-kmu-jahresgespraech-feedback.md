@@ -111,7 +111,7 @@ Sein Team, wenn er es ernsthaft dazu einlädt. Das ist schon viel. Aber es bleib
 
 Auch der Chef braucht regelmässiges, offenes Feedback von kompetenten Leuten, die nicht von ihm abhängen. Genau das leistet ein [Advisory Board](/de/advisory-board/). Ich habe die [Zeichen beschrieben, an denen man erkennt, dass ein KMU eines braucht](/de/blog/fuenf-zeichen-kmu-braucht-advisory-board/), und wie [eine Sitzung von der Diagnose bis zum Aktionsplan](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/) abläuft. Ausserdem habe ich [die Zahlen zum Nutzen eines Blicks von aussen](/de/blog/advisory-board-kmu-aussensicht-zahlen/) für KMU zusammengetragen.
 
-Mit Patrick Grobéty führe ich The Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz: eine jährliche Diagnose, dann vier Sitzungen pro Jahr mit einem Panel von Fachleuten, das auf Ihr Unternehmen zugeschnitten ist, für CHF 2'500 pro Monat. Personal und Mindset gehören zu den sechs abgedeckten Bereichen. Wir arbeiten mit höchstens sieben Unternehmen, eines pro Branche.
+Ich führe mein Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz: eine jährliche Diagnose, dann vier Sitzungen pro Jahr mit einem Panel von Fachleuten, das auf Ihr Unternehmen zugeschnitten ist, für CHF 2'000 pro Monat. Personal und Mindset gehören zu den sechs abgedeckten Bereichen. Ich arbeite mit höchstens sieben Unternehmen, eines pro Branche.
 
 Es ist dasselbe Prinzip wie beim laufenden Feedback, angewendet auf den Unternehmer: Man wartet nicht bis zum Jahresende, um zu erfahren, was nicht stimmt.
 
@@ -126,4 +126,4 @@ Sie müssen nicht am Montag alles ändern. Fangen Sie klein an:
 
 Nach drei Monaten sehen Sie den Unterschied. Weniger Unausgesprochenes, weniger Überraschungen und ein Team, das sich traut, mit Ihnen zu reden.
 
-Sie möchten Führung und Organisation Ihres KMU strukturieren? Ich begleite Sie im Rahmen meiner [strategischen Beratung](/de/unternehmensberatung-georgien/). Und wenn Sie für sich selbst einen regelmässigen Blick von aussen suchen, entdecken Sie [The Advisory Board](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/).
+Sie möchten Führung und Organisation Ihres KMU strukturieren? Ich begleite Sie im Rahmen meiner [strategischen Beratung](/de/unternehmensberatung-georgien/). Und wenn Sie für sich selbst einen regelmässigen Blick von aussen suchen, entdecken Sie [mein Advisory Board](/de/advisory-board/) oder [vereinbaren wir ein Gespräch](/de/termin/).

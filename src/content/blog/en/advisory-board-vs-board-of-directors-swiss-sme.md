@@ -63,7 +63,7 @@ I have seen owners transform the way they lead with this pairing. The board vali
 
 ## How we built it
 
-With Patrick Grobéty, we designed The Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000. The programme includes an annual diagnostic session and four strategy sessions a year, by video conference. Patrick and I are joined by a third expert chosen according to the company's needs. To guarantee trust, we work with only seven companies, one per industry. More than 120 entrepreneurs have already been supported by our panel.
+I designed my Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000. The programme includes an annual diagnostic session and four strategy sessions a year, by video conference. I lead the sessions, together with specialists chosen according to the company's needs. To guarantee trust, I work with only seven companies, one per industry.
 
 If you want to see what an outside view changes in figures, reread [my article on the BDC study](/en/blog/advisory-board-smes-outside-perspective-figures/).
 
@@ -71,6 +71,6 @@ If you want to see what an outside view changes in figures, reread [my article o
 
 Keep your board of directors: the law needs it, and so does your company. But don't ask it to be what it is not. To decide better, surround yourself with people who are free to challenge you.
 
-Is your SME ready for this step? Discover [The Advisory Board](/en/advisory-board/) or [let's book a conversation](/en/book-a-meeting/) to check whether a seat is available in your industry.
+Is your SME ready for this step? Discover [my Advisory Board](/en/advisory-board/) or [let's book a conversation](/en/book-a-meeting/) to check whether a seat is available in your industry.
 
 *This article provides general information and does not replace legal advice.*

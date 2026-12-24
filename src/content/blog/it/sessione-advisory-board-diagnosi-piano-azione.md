@@ -14,13 +14,13 @@ faq:
   - q: "Come prepararsi a una sessione di Advisory Board?"
     a: "Qualche giorno prima l'imprenditore trasmette i suoi dati chiave, confrontati con gli obiettivi, e i due o tre temi su cui vuole il parere del panel."
   - q: "Quante sessioni di Advisory Board si fanno all'anno?"
-    a: "The Advisory Board prevede una diagnosi annuale e quattro sessioni all'anno, in videoconferenza, ognuna conclusa da un piano d'azione: che cosa, chi, entro quando."
+    a: "L'Advisory Board prevede una diagnosi annuale e quattro sessioni all'anno, in videoconferenza, ognuna conclusa da un piano d'azione: che cosa, chi, entro quando."
 draft: false
 ---
 
 «In concreto, come funziona?» È la domanda che mi fanno quasi tutti gli imprenditori interessati a un **Advisory Board per PMI**. L'idea l'hanno capita: uno sguardo esterno, degli esperti, una certa distanza. Ma vogliono sapere che cosa succede nella stanza, o meglio sullo schermo, visto che le nostre sessioni si svolgono in videoconferenza.
 
-Ecco lo svolgimento, tappa per tappa, così come l'abbiamo costruito con Patrick Grobéty in The Advisory Board.
+Ecco lo svolgimento, tappa per tappa, così come l'ho costruito nel mio Advisory Board.
 
 ## Tappa 1: la diagnosi, per sapere a che punto si è
 
@@ -30,7 +30,7 @@ Passiamo in rassegna l'azienda in sei ambiti: la pianificazione strategica, la c
 
 L'imprenditore riparte con una visione chiara delle sue priorità per l'anno. Consiglio di limitarsi a tre. Non dieci. Una PMI che porta avanti dieci cantieri alla volta non ne finisce nessuno.
 
-La diagnosi serve anche a scegliere il terzo esperto del panel. Patrick e io ci siamo ogni volta. Il terzo membro viene scelto in base alle esigenze dell'azienda: per esempio uno specialista di finanza per una società che prepara un finanziamento, o un esperto del digitale per quella che vuole modernizzare i propri strumenti.
+La diagnosi serve anche a comporre il panel. Io ci sono ogni volta, e gli specialisti vengono scelti in base alle esigenze dell'azienda: per esempio uno specialista di finanza per una società che prepara un finanziamento, o un esperto del digitale per quella che vuole modernizzare i propri strumenti.
 
 ## Tappa 2: la preparazione, dove si gioca tutto
 
@@ -70,6 +70,6 @@ Questi effetti corrispondono ai risultati dello studio della BDC, la banca canad
 
 ## In pratica
 
-The Advisory Board si rivolge alle PMI con sede in Svizzera che realizzano almeno CHF 500'000 di fatturato. L'accompagnamento comprende una diagnosi annuale e quattro sessioni all'anno, per CHF 2'500 al mese con un impegno di dodici mesi. Lavoriamo con sette aziende al massimo, una sola per settore di attività, per garantire fiducia ed esclusività.
+Il mio Advisory Board si rivolge alle PMI con sede in Svizzera che realizzano almeno CHF 500'000 di fatturato. L'accompagnamento comprende una diagnosi annuale e quattro sessioni all'anno, per CHF 2'000 al mese con un impegno di dodici mesi. Lavoro con sette aziende al massimo, una sola per settore di attività, per garantire fiducia ed esclusività.
 
-Volete vivere una sessione dall'interno? Scoprite [The Advisory Board](/it/advisory-board/) oppure [fissiamo un colloquio](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore.
+Volete vivere una sessione dall'interno? Scoprite [il mio Advisory Board](/it/advisory-board/) oppure [fissiamo un colloquio](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore.

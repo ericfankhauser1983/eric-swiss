@@ -13,7 +13,6 @@ const d = await page(lang, 'board');
 ---
 <PageHero eyebrow={d.hero.eyebrow} title={d.hero.title} lead={d.hero.lead} photo={PHOTOS.board} photoAlt={({"fr": "Échange entre dirigeants lors d'une rencontre Advisory Board pour PME suisses", "en": "Business leaders talking at an Advisory Board meeting for Swiss SMEs", "de": "Unternehmer im Gespräch bei einem Advisory-Board-Treffen für Schweizer KMU", "it": "Imprenditori a colloquio durante un incontro di Advisory Board per PMI svizzere"} as Record<string, string>)[lang]} video={HERO_VIDEOS.board}>
   <a class="btn" href="#rendez-vous">{ui.cta.bookAdvisory} <span class="arrow">↓</span></a>
-  <a class="btn btn--ghost" href={SITE.partners.advisoryBoard} target="_blank" rel="noopener">advisoryboard.ch ↗</a>
 </PageHero>
 
 <section class="section">
@@ -59,13 +58,11 @@ const d = await page(lang, 'board');
     <p class="eyebrow">{d.panel.eyebrow}</p>
     <h2>{d.panel.title}</h2>
     <p class="lead">{d.panel.text}</p>
-    <a class="btn btn--navy" href={SITE.partners.advisoryBoard} target="_blank" rel="noopener">{d.panel.cta} <span class="arrow">↗</span></a>
+    <a class="btn btn--navy" href="#rendez-vous">{d.panel.cta} <span class="arrow">↓</span></a>
   </div></div>
 </section>
 
 {d.faq && <Faq eyebrow={d.faq.eyebrow} title={d.faq.title} items={d.faq.items} />}
-
-<Team lang={lang} filter={['Eric Fankhauser', 'Patrick Grobéty']} showNetwork={false} title={d.teamTitle} />
 
 <Booking lang={lang} url={CALENDLY.advisory} title={d.booking.title} text={d.booking.text} />
 

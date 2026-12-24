@@ -1,17 +1,17 @@
 # Advisory Board — EN
 seo:
-  title: "Advisory Board for Swiss SMEs: CHF 2,500 per month"
-  description: "The Advisory Board gives Swiss SME leaders access to a panel of specialists: an annual diagnostic and 4 strategic sessions a year, for CHF 2,500 per month."
+  title: "Advisory Board for Swiss SMEs: CHF 2,000 per month"
+  description: "An Advisory Board giving Swiss SME leaders access to a panel of specialists: an annual diagnostic and 4 strategic sessions a year, for CHF 2,000 per month."
 
 hero:
   eyebrow: "Advisory Board"
   title: "Advisory Board for Swiss SMEs: specialists at your side, without the cost of an extended management team"
-  lead: "The Advisory Board gives Swiss SMEs access to a panel of experts to step back, decide with clarity and reach a new stage: growth, a pivot or a personal project."
+  lead: "My Advisory Board gives Swiss SMEs access to a panel of experts to step back, decide with clarity and reach a new stage: growth, a pivot or a personal project."
 
 problem:
   eyebrow: "Who it is for"
   title: "Leading alone means deciding with no one to challenge you"
-  text: "Absorbed by operations, many business owners lack perspective and trusted counterparts to challenge their choices. The Advisory Board brings them an outside, structured and committed view."
+  text: "Absorbed by operations, many business owners lack perspective and trusted counterparts to challenge their choices. An Advisory Board brings them an outside, structured and committed view."
   criteria:
     - "SME established in Switzerland"
     - "Annual revenue of at least CHF 500,000"
@@ -19,7 +19,7 @@ problem:
 
 offer:
   eyebrow: "The offer"
-  price: "CHF 2,500"
+  price: "CHF 2,000"
   period: "per month"
   note: "12-month commitment"
   includes:
@@ -48,8 +48,8 @@ domains:
 panel:
   eyebrow: "The panel"
   title: "Specialists who have already solved your problems elsewhere"
-  text: "The programme is led by Patrick Grobéty and Eric Fankhauser, joined by a third expert chosen according to your company’s specific needs. More than 120 entrepreneurs have already been supported."
-  cta: "Visit advisoryboard.ch"
+  text: "The programme is led by Eric Fankhauser, together with specialists chosen according to your company’s specific needs."
+  cta: "Book a conversation"
 
 booking:
   title: "Is your company ready? Let’s talk"
@@ -61,8 +61,8 @@ faq:
   items:
     - q: "What is an advisory board for an SME?"
       a: "It is a panel of external specialists who support the business owner on strategic decisions, without the formality or cost of an expanded board of directors. It brings an outside view on six areas: strategy, market, HR and mindset, finance, operational efficiency and technology."
-    - q: "How much does The Advisory Board cost?"
-      a: "CHF 2,500 per month, with a 12-month commitment. This includes an annual diagnostic to assess needs and adjust the strategy, and 4 Advisory Board sessions a year."
+    - q: "How much does the Advisory Board cost?"
+      a: "CHF 2,000 per month, with a 12-month commitment. This includes an annual diagnostic to assess needs and adjust the strategy, and 4 Advisory Board sessions a year."
     - q: "How do the sessions work?"
       a: "Sessions take place by video conference, with a panel of experts chosen for your company and its challenges."
     - q: "How many companies do you work with?"

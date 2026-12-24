@@ -14,11 +14,11 @@ faq:
   - q: "Pourquoi éviter les proches dans un conseil de PME ?"
     a: "Parce qu'un proche contredit rarement le patron. Le portail PME de la Confédération recommande lui-même de viser l'indépendance et de chercher au-delà de son propre réseau."
   - q: "Combien coûte un Advisory Board pour une PME ?"
-    a: "The Advisory Board, que j'anime avec Patrick Grobéty, coûte CHF 2'500 par mois, avec un diagnostic annuel et quatre sessions stratégiques par an, pour sept entreprises au maximum, une par domaine d'activité."
+    a: "Mon Advisory Board coûte CHF 2'000 par mois, avec un diagnostic annuel et quatre sessions stratégiques par an, pour sept entreprises au maximum, une par domaine d'activité."
 draft: true
 ---
 
-**Un conseil consultatif de PME suisse n'a de valeur que s'il ose contredire le patron.** Or, dans beaucoup de PME, le conseil d'administration est composé du dirigeant lui-même, de membres de la famille et d'amis de longue date. Ils sont loyaux, compétents parfois, mais ils ne disent presque jamais non. Voici comment, avec Patrick Grobéty, je choisis les experts d'un Advisory Board pour qu'il serve vraiment à quelque chose.
+**Un conseil consultatif de PME suisse n'a de valeur que s'il ose contredire le patron.** Or, dans beaucoup de PME, le conseil d'administration est composé du dirigeant lui-même, de membres de la famille et d'amis de longue date. Ils sont loyaux, compétents parfois, mais ils ne disent presque jamais non. Voici comment je choisis les experts d'un Advisory Board pour qu'il serve vraiment à quelque chose.
 
 C'est une conviction que je défends depuis longtemps : **un patron de PME sans contradicteur prend ses pires décisions seul. Un conseil d'administration de complaisance ne sert à rien.**
 
@@ -72,9 +72,9 @@ Je privilégie les personnes qui ont dirigé, créé, restructuré ou vendu une 
 
 C'est ce que j'apporte moi-même : la création et la revente de Swiss Auto Glass, les réorganisations, puis l'implantation en Géorgie. Ce n'est pas un titre, c'est un catalogue d'erreurs déjà faites, qu'un dirigeant n'a pas besoin de refaire.
 
-## Le troisième expert, choisi selon les six domaines
+## Des experts choisis selon les six domaines
 
-Chez [The Advisory Board](/fr/advisory-board/), l'accompagnement est mené par Patrick Grobéty et moi. Un **troisième expert** nous rejoint, choisi selon les besoins précis de l'entreprise.
+Dans mon [Advisory Board](/fr/advisory-board/), je mène l'accompagnement, entouré d'**experts** choisis selon les besoins précis de l'entreprise.
 
 Ce choix se fait après le diagnostic annuel, dans l'un des six domaines que nous couvrons :
 
@@ -87,7 +87,7 @@ Ce choix se fait après le diagnostic annuel, dans l'un des six domaines que nou
 | Efficacité opérationnelle | Où perdons-nous du temps et de la marge entre la commande et la facture ? |
 | Évolution technologique | Quels outils changeraient vraiment notre productivité, et lesquels ne sont qu'une mode ? |
 
-Le diagnostic est le moment clé. J'en décrivais le déroulement dans [mon article sur ce qui se passe vraiment dans une session d'Advisory Board](/fr/blog/session-advisory-board-diagnostic-plan-action/). C'est là que l'on identifie le défi prioritaire, et donc le profil du troisième expert.
+Le diagnostic est le moment clé. J'en décrivais le déroulement dans [mon article sur ce qui se passe vraiment dans une session d'Advisory Board](/fr/blog/session-advisory-board-diagnostic-plan-action/). C'est là que l'on identifie le défi prioritaire, et donc le profil des experts à réunir.
 
 Nous limitons volontairement l'offre à **sept entreprises, une seule par domaine d'activité**. C'est une règle d'indépendance : un expert ne conseille jamais deux concurrents directs à la même table.
 
@@ -100,7 +100,7 @@ Un Advisory Board ne remplace pas le conseil d'administration. Il le complète.
 
 Cette souplesse est un avantage. Le portail PME rappelle que le droit suisse permet au propriétaire-dirigeant de siéger seul au conseil au départ, puis d'ajouter des membres un par un. Un Advisory Board permet d'avoir des contradicteurs de haut niveau sans réorganiser la gouvernance, et sans engager de nouveaux administrateurs. La différence est détaillée dans [mon article Advisory Board ou conseil d'administration](/fr/blog/advisory-board-ou-conseil-administration-pme-suisse/).
 
-Côté budget, l'offre coûte CHF 2'500 par mois, avec un engagement de 12 mois : un diagnostic annuel et quatre sessions stratégiques. À titre de comparaison, l'étude BDO et HSG situe la rémunération moyenne d'un administrateur de PME autour de CHF 21'000 par an. J'ai détaillé le calcul du retour sur investissement dans [mon article sur le coût réel d'un Advisory Board](/fr/blog/advisory-board-pme-cout-retour-investissement/).
+Côté budget, l'offre coûte CHF 2'000 par mois, avec un engagement de 12 mois : un diagnostic annuel et quatre sessions stratégiques. À titre de comparaison, l'étude BDO et HSG situe la rémunération moyenne d'un administrateur de PME autour de CHF 21'000 par an. J'ai détaillé le calcul du retour sur investissement dans [mon article sur le coût réel d'un Advisory Board](/fr/blog/advisory-board-pme-cout-retour-investissement/).
 
 ## Les signaux qui montrent que votre conseil ne vous contredit plus
 
@@ -118,6 +118,6 @@ Si les réponses vous mettent mal à l'aise, ce n'est pas votre conseil qui est 
 
 Gardez votre famille et vos amis proches de vous. Mais ne leur demandez pas d'être vos contradicteurs. Pour décider mieux, un dirigeant a besoin de personnes indépendantes, qui ont vécu le problème qu'il affronte et qui n'ont rien à perdre en lui disant non.
 
-Vous dirigez une PME suisse et vous voulez savoir si une place est disponible dans votre domaine d'activité ? Découvrez [The Advisory Board](/fr/advisory-board/), voyez aussi [mon accompagnement en conseil stratégique](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.
+Vous dirigez une PME suisse et vous voulez savoir si une place est disponible dans votre domaine d'activité ? Découvrez [mon Advisory Board](/fr/advisory-board/), voyez aussi [mon accompagnement en conseil stratégique](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.
 
 Et pour recevoir chaque mardi mes réflexions de chef d'entreprise et mes analyses, inscrivez-vous à ma newsletter, en bas de cette page.

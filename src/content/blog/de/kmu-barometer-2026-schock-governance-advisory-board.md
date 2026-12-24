@@ -13,8 +13,8 @@ faq:
     a: "Weil alle KMU dieselbe Konjunktur erleben, aber nicht alle sie gleich durchstehen. Wer Szenarien vorbereitet, seine Zahlen verfolgt und Widerspruch akzeptiert hat, reagiert schneller."
   - q: "Was bringt ein Advisory Board einem KMU bei einem Schock?"
     a: "Eine regelmässige Aussensicht, die den Unternehmer zwingt, seine Szenarien vor der Krise vorzubereiten, einige Schlüsselzahlen zu verfolgen und schneller zu entscheiden. Es ersetzt den Verwaltungsrat nicht, es ergänzt ihn."
-  - q: "Was kostet das Advisory Board von Eric Fankhauser und Patrick Grobéty?"
-    a: "CHF 2'500 pro Monat bei einer Laufzeit von 12 Monaten, für eine jährliche Diagnose und vier Strategiesitzungen per Videokonferenz. Das Angebot ist auf sieben Unternehmen begrenzt, eines pro Branche."
+  - q: "Was kostet das Advisory Board von Eric Fankhauser?"
+    a: "CHF 2'000 pro Monat bei einer Laufzeit von 12 Monaten, für eine jährliche Diagnose und vier Strategiesitzungen per Videokonferenz. Das Angebot ist auf sieben Unternehmen begrenzt, eines pro Branche."
 draft: true
 ---
 
@@ -65,7 +65,7 @@ Die ersten drei Gewohnheiten kennt jeder Unternehmer. Die vierte sorgt dafür, d
 
 ## Advisory Board für KMU: drei Fragen schon in der Diagnose
 
-Bei The Advisory Board, das ich mit Patrick Grobéty führe, beginnt alles mit einer Diagnosesitzung. Ihren Ablauf habe ich ausführlich in [meinem Artikel darüber, was in einer Advisory-Board-Sitzung wirklich passiert](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/), beschrieben. Angesichts der Zahlen aus den Barometern kommen fast immer drei Fragen.
+In meinem Advisory Board beginnt alles mit einer Diagnosesitzung. Ihren Ablauf habe ich ausführlich in [meinem Artikel darüber, was in einer Advisory-Board-Sitzung wirklich passiert](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/), beschrieben. Angesichts der Zahlen aus den Barometern kommen fast immer drei Fragen.
 
 ### «Was passiert, wenn Ihr grösster Kunde morgen geht?»
 
@@ -91,8 +91,8 @@ Unser Modell ist einfach:
 
 - **eine jährliche Diagnose**, um den Bedarf zu klären und die Prioritäten festzulegen;
 - **vier Strategiesitzungen pro Jahr** per Videokonferenz, um die Entscheide zu verfolgen;
-- **ein Panel aus drei Fachleuten**: Patrick Grobéty, ich selbst und eine dritte Fachperson, ausgewählt nach dem Bedarf des Unternehmens;
-- **CHF 2'500 pro Monat** bei einer Laufzeit von zwölf Monaten, für KMU mit mindestens CHF 500'000 Umsatz;
+- **ein Panel von Fachleuten**: ich selbst, gemeinsam mit Experten, ausgewählt nach dem Bedarf des Unternehmens;
+- **CHF 2'000 pro Monat** bei einer Laufzeit von zwölf Monaten, für KMU mit mindestens CHF 500'000 Umsatz;
 - **höchstens sieben Unternehmen**, nur eines pro Branche.
 
 Die Frage nach Kosten und Return on Investment verdient einen eigenen Artikel. Ich habe sie in [meinem Artikel über die tatsächlichen Kosten eines Advisory Boards](/de/blog/advisory-board-kmu-kosten-rendite/) behandelt.
@@ -108,6 +108,6 @@ Das ist ein Thema, das ich gut kenne: Ich begleite Schweizer KMU, die sich in Ge
 
 Warten Sie nicht auf den nächsten Umsatzrückgang, um sich zu fragen, wie Sie darauf reagieren würden. Schreiben Sie Ihre Szenarien dieses Jahr auf, mit jemandem, der keine Angst hat, Ihnen zu widersprechen. Die Konjunktur können Sie nicht steuern. Wie gut Ihr Unternehmen auf sie vorbereitet ist, schon.
 
-Wenn Sie wissen möchten, ob Ihr Unternehmen bereit ist, entdecken Sie [The Advisory Board](/de/advisory-board/) und [vereinbaren wir einen Termin](/de/termin/), um zu prüfen, ob in Ihrer Branche noch ein Platz frei ist.
+Wenn Sie wissen möchten, ob Ihr Unternehmen bereit ist, entdecken Sie [mein Advisory Board](/de/advisory-board/) und [vereinbaren wir einen Termin](/de/termin/), um zu prüfen, ob in Ihrer Branche noch ein Platz frei ist.
 
 Und wenn Sie jeden Dienstag meine Gedanken als Unternehmer und meine Analysen erhalten möchten, abonnieren Sie meinen Newsletter unten auf dieser Seite.

@@ -14,11 +14,11 @@ faq:
   - q: "Warum sollte man Vertraute in einem KMU-Gremium vermeiden?"
     a: "Weil Vertraute dem Chef selten widersprechen. Das KMU-Portal des Bundes empfiehlt selbst, auf Unabhängigkeit zu achten und über das eigene Netzwerk hinaus zu suchen."
   - q: "Was kostet ein Advisory Board für ein KMU?"
-    a: "The Advisory Board, das ich mit Patrick Grobéty leite, kostet CHF 2'500 pro Monat, mit einer jährlichen Standortbestimmung und vier Strategiesitzungen pro Jahr, für höchstens sieben Unternehmen, eines pro Branche."
+    a: "Mein Advisory Board kostet CHF 2'000 pro Monat, mit einer jährlichen Standortbestimmung und vier Strategiesitzungen pro Jahr, für höchstens sieben Unternehmen, eines pro Branche."
 draft: true
 ---
 
-**Ein Advisory Board für ein KMU in der Schweiz ist nur dann etwas wert, wenn es dem Chef zu widersprechen wagt.** Doch in vielen KMU besteht der Verwaltungsrat aus dem Unternehmer selbst, Familienmitgliedern und langjährigen Freunden. Sie sind loyal, manchmal kompetent, aber sie sagen fast nie Nein. So wählen Patrick Grobéty und ich die Experten eines Advisory Boards aus, damit es wirklich etwas bringt.
+**Ein Advisory Board für ein KMU in der Schweiz ist nur dann etwas wert, wenn es dem Chef zu widersprechen wagt.** Doch in vielen KMU besteht der Verwaltungsrat aus dem Unternehmer selbst, Familienmitgliedern und langjährigen Freunden. Sie sind loyal, manchmal kompetent, aber sie sagen fast nie Nein. So wähle ich die Experten eines Advisory Boards aus, damit es wirklich etwas bringt.
 
 Diese Überzeugung vertrete ich seit Langem: **Ein KMU-Chef ohne Widerspruch trifft seine schlechtesten Entscheide allein. Ein Gefälligkeits-Verwaltungsrat nützt nichts.**
 
@@ -72,9 +72,9 @@ Ich bevorzuge Menschen, die ein Unternehmen geführt, gegründet, restrukturiert
 
 Genau das bringe ich selbst mit: die Gründung und den Verkauf von Swiss Auto Glass, Reorganisationen, dann den Aufbau in Georgien. Das ist kein Titel, sondern ein Katalog bereits gemachter Fehler, die ein Unternehmer nicht wiederholen muss.
 
-## Der dritte Experte, gewählt nach sechs Bereichen
+## Experten, gewählt nach sechs Bereichen
 
-Bei [The Advisory Board](/de/advisory-board/) wird die Begleitung von Patrick Grobéty und mir geleitet. Ein **dritter Experte** kommt hinzu, ausgewählt nach den spezifischen Bedürfnissen des Unternehmens.
+In meinem [Advisory Board](/de/advisory-board/) leite ich die Begleitung, gemeinsam mit **Experten**, die nach den spezifischen Bedürfnissen des Unternehmens ausgewählt werden.
 
 Diese Wahl erfolgt nach der jährlichen Standortbestimmung, in einem der sechs Bereiche, die wir abdecken:
 
@@ -87,7 +87,7 @@ Diese Wahl erfolgt nach der jährlichen Standortbestimmung, in einem der sechs B
 | Operative Effizienz | Wo verlieren wir zwischen Bestellung und Rechnung Zeit und Marge? |
 | Technologische Entwicklung | Welche Tools würden unsere Produktivität wirklich verändern, und welche sind nur eine Mode? |
 
-Die Standortbestimmung ist der entscheidende Moment. Ihren Ablauf habe ich in [meinem Artikel darüber, was in einer Advisory-Board-Sitzung wirklich passiert](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/), beschrieben. Dort wird die vordringliche Herausforderung ermittelt und damit das Profil des dritten Experten.
+Die Standortbestimmung ist der entscheidende Moment. Ihren Ablauf habe ich in [meinem Artikel darüber, was in einer Advisory-Board-Sitzung wirklich passiert](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/), beschrieben. Dort wird die vordringliche Herausforderung ermittelt und damit das Profil der hinzuzuziehenden Experten.
 
 Wir beschränken das Angebot bewusst auf **sieben Unternehmen, nur eines pro Branche**. Das ist eine Regel der Unabhängigkeit: Ein Experte berät nie zwei direkte Konkurrenten am selben Tisch.
 
@@ -100,7 +100,7 @@ Ein Advisory Board ersetzt den Verwaltungsrat nicht. Es ergänzt ihn.
 
 Diese Flexibilität ist ein Vorteil. Das KMU-Portal erinnert daran, dass das Schweizer Recht dem Eigentümer-Unternehmer erlaubt, zu Beginn allein im Verwaltungsrat zu sitzen und dann Mitglied um Mitglied hinzuzufügen. Ein Advisory Board verschafft Ihnen hochkarätige Widersprecher, ohne die Governance umzubauen und ohne neue Verwaltungsräte zu bestellen. Den Unterschied erkläre ich ausführlich in [meinem Artikel Advisory Board oder Verwaltungsrat](/de/blog/advisory-board-oder-verwaltungsrat-schweizer-kmu/).
 
-Zum Budget: Das Angebot kostet CHF 2'500 pro Monat, bei einer Laufzeit von 12 Monaten: eine jährliche Standortbestimmung und vier Strategiesitzungen. Zum Vergleich: Die BDO- und HSG-Studie beziffert die durchschnittliche Vergütung eines KMU-Verwaltungsrats auf rund CHF 21'000 pro Jahr. Die Rendite habe ich in [meinem Artikel über die wirklichen Kosten eines Advisory Boards](/de/blog/advisory-board-kmu-kosten-rendite/) durchgerechnet.
+Zum Budget: Das Angebot kostet CHF 2'000 pro Monat, bei einer Laufzeit von 12 Monaten: eine jährliche Standortbestimmung und vier Strategiesitzungen. Zum Vergleich: Die BDO- und HSG-Studie beziffert die durchschnittliche Vergütung eines KMU-Verwaltungsrats auf rund CHF 21'000 pro Jahr. Die Rendite habe ich in [meinem Artikel über die wirklichen Kosten eines Advisory Boards](/de/blog/advisory-board-kmu-kosten-rendite/) durchgerechnet.
 
 ## Die Signale, dass Ihr Verwaltungsrat Ihnen nicht mehr widerspricht
 
@@ -118,6 +118,6 @@ Wenn Ihnen die Antworten unangenehm sind, liegt das nicht an Ihrem Verwaltungsra
 
 Behalten Sie Ihre Familie und Ihre Freunde nahe bei sich. Aber verlangen Sie nicht von ihnen, Ihre Widersprecher zu sein. Um besser zu entscheiden, braucht ein Unternehmer unabhängige Menschen, die das Problem, vor dem er steht, selbst erlebt haben und nichts zu verlieren haben, wenn sie ihm Nein sagen.
 
-Sie führen ein Schweizer KMU und möchten wissen, ob in Ihrer Branche ein Platz frei ist? Entdecken Sie [The Advisory Board](/de/advisory-board/), sehen Sie sich auch [meine strategische Beratung](/de/unternehmensberatung-georgien/) an, oder [vereinbaren wir ein Gespräch](/de/termin/), um darüber zu sprechen.
+Sie führen ein Schweizer KMU und möchten wissen, ob in Ihrer Branche ein Platz frei ist? Entdecken Sie [mein Advisory Board](/de/advisory-board/), sehen Sie sich auch [meine strategische Beratung](/de/unternehmensberatung-georgien/) an, oder [vereinbaren wir ein Gespräch](/de/termin/), um darüber zu sprechen.
 
 Und wenn Sie jeden Dienstag meine Gedanken als Unternehmer und meine Analysen erhalten möchten, abonnieren Sie meinen Newsletter unten auf dieser Seite.

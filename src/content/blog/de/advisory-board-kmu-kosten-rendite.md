@@ -1,7 +1,7 @@
 ---
 title: "Advisory Board für KMU: Was es wirklich kostet und wie ich den Return on Investment messe"
 seoTitle: "Advisory Board KMU: Kosten und Return on Investment"
-description: "Advisory Board für KMU: CHF 2'500 pro Monat. Was der Preis umfasst, der Vergleich mit Verwaltungsrat oder neuer Kaderstelle, und wie ich den Nutzen messe."
+description: "Advisory Board für KMU: CHF 2'000 pro Monat. Was der Preis umfasst, der Vergleich mit Verwaltungsrat oder neuer Kaderstelle, und wie ich den Nutzen messe."
 date: 2026-12-16
 translationKey: advisory-board-pme-cout-retour
 category: entrepreneuriat
@@ -9,7 +9,7 @@ tags: ["Advisory Board", "KMU", "Governance", "Strategie", "Schweiz", "Budget"]
 source: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
 faq:
   - q: "Was kostet ein Advisory Board für ein KMU?"
-    a: "The Advisory Board kostet CHF 2'500 pro Monat bei einer Laufzeit von 12 Monaten, also CHF 30'000 pro Jahr. Inbegriffen sind eine Diagnosesitzung und vier Strategiesitzungen pro Jahr, per Videokonferenz, mit einem Panel aus drei Fachleuten."
+    a: "Mein Advisory Board kostet CHF 2'000 pro Monat bei einer Laufzeit von 12 Monaten, also CHF 24'000 pro Jahr. Inbegriffen sind eine Diagnosesitzung und vier Strategiesitzungen pro Jahr, per Videokonferenz, mit einem Panel von Fachleuten."
   - q: "Ist ein Advisory Board günstiger als eine neue Kaderstelle?"
     a: "Ja. Es kostet einen Bruchteil des Jahreslohns einer Führungskraft in der Schweiz, ohne Sozialabgaben und ohne unbefristeten Vertrag. Es ersetzt aber keine Kaderstelle: Es erledigt keine operative Arbeit, sondern hilft dem Unternehmer, besser zu entscheiden."
   - q: "Wie misst man den Nutzen eines Advisory Boards?"
@@ -19,33 +19,33 @@ faq:
 draft: false
 ---
 
-**Ein Advisory Board für KMU kostet bei uns CHF 2'500 pro Monat über zwölf Monate, also CHF 30'000 pro Jahr.** Das ist weniger als der Lohn einer Führungskraft und oft vergleichbar mit dem, was ein KMU ohnehin für punktuelle Beratung ausgibt, ohne genau zu wissen, was sie bringt. Die eigentliche Frage ist deshalb nicht der Preis, sondern der Nutzen. Ich messe ihn mit drei einfachen Indikatoren, die wir schon in der Diagnose festlegen.
+**Ein Advisory Board für KMU kostet bei uns CHF 2'000 pro Monat über zwölf Monate, also CHF 24'000 pro Jahr.** Das ist weniger als der Lohn einer Führungskraft und oft vergleichbar mit dem, was ein KMU ohnehin für punktuelle Beratung ausgibt, ohne genau zu wissen, was sie bringt. Die eigentliche Frage ist deshalb nicht der Preis, sondern der Nutzen. Ich messe ihn mit drei einfachen Indikatoren, die wir schon in der Diagnose festlegen.
 
-Wenn ich The Advisory Board einem Unternehmer vorstelle, landet das Gespräch immer an derselben Stelle: «Was kostet das, und was bringt es mir?» Das ist die richtige Frage. Ich habe Swiss Auto Glass jahrelang geführt und nie eine Ausgabe freigegeben, ohne zu wissen, wie ich sie beurteilen würde. Hier also die Zahlen, ohne Umwege.
+Wenn ich mein Advisory Board einem Unternehmer vorstelle, landet das Gespräch immer an derselben Stelle: «Was kostet das, und was bringt es mir?» Das ist die richtige Frage. Ich habe Swiss Auto Glass jahrelang geführt und nie eine Ausgabe freigegeben, ohne zu wissen, wie ich sie beurteilen würde. Hier also die Zahlen, ohne Umwege.
 
-## Was ein Advisory Board für KMU kostet: Was CHF 2'500 pro Monat abdecken
+## Was ein Advisory Board für KMU kostet: Was CHF 2'000 pro Monat abdecken
 
 Unser Angebot ist bewusst einfach. Keine versteckte Pauschale, keine nachträglich verrechneten Zusatzstunden.
 
 | Element | Was inbegriffen ist |
 |---|---|
-| Preis | CHF 2'500 pro Monat |
-| Laufzeit | 12 Monate, also CHF 30'000 pro Jahr |
+| Preis | CHF 2'000 pro Monat |
+| Laufzeit | 12 Monate, also CHF 24'000 pro Jahr |
 | Diagnose | 1 Sitzung pro Jahr, um den Bedarf zu klären und die Strategie anzupassen |
 | Strategiesitzungen | 4 Advisory-Board-Sitzungen pro Jahr |
 | Format | Videokonferenz |
-| Panel | Patrick Grobéty, ich selbst und eine dritte Fachperson, passend zu Ihrem Bedarf |
+| Panel | Ich selbst, gemeinsam mit Fachleuten, passend zu Ihrem Bedarf |
 | Exklusivität | Höchstens 7 Unternehmen, nur eines pro Branche |
 
-Das Panel deckt sechs Bereiche ab: strategische Planung, Marktverständnis, HR und Mindset, Finanzplanung, operative Effizienz und Technologie. Die dritte Fachperson wählen wir danach aus, was die Diagnose zeigt. Ein KMU, das seine Margen überarbeiten muss, braucht ein anderes Profil als eines, das sein Informatiksystem wechselt.
+Das Panel deckt sechs Bereiche ab: strategische Planung, Marktverständnis, HR und Mindset, Finanzplanung, operative Effizienz und Technologie. Die Fachleute wählen wir danach aus, was die Diagnose zeigt. Ein KMU, das seine Margen überarbeiten muss, braucht ein anderes Profil als eines, das sein Informatiksystem wechselt.
 
 Die Exklusivität ist kein Verkaufsargument. Es gibt sie, weil man zwei direkte Konkurrenten nicht seriös beraten kann. Ist Ihre Branche schon besetzt, sagen wir es Ihnen.
 
 Wie eine Sitzung konkret abläuft, von der Vorbereitung bis zum Aktionsplan, habe ich in [Was in einer Advisory-Board-Sitzung wirklich passiert](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/) beschrieben. Das wiederhole ich hier nicht.
 
-## Was CHF 30'000 pro Jahr für ein KMU bedeuten
+## Was CHF 24'000 pro Jahr für ein KMU bedeuten
 
-Eine Zahl sagt nichts ohne Vergleich. Unser Angebot richtet sich an KMU mit mindestens CHF 500'000 Jahresumsatz. Für ein Unternehmen dieser Grösse sind CHF 30'000 sechs Prozent des Umsatzes. Bei CHF 3 Millionen Umsatz ist es ein Prozent, bei CHF 10 Millionen 0,3 Prozent.
+Eine Zahl sagt nichts ohne Vergleich. Unser Angebot richtet sich an KMU mit mindestens CHF 500'000 Jahresumsatz. Für ein Unternehmen dieser Grösse sind CHF 24'000 4,8 Prozent des Umsatzes. Bei CHF 3 Millionen Umsatz sind es 0,8 Prozent, bei CHF 10 Millionen 0,24 Prozent.
 
 Ich sage es offen: Für ein kleines Unternehmen mit CHF 500'000 Umsatz ist das ein echter Aufwand. Ich empfehle es nur, wenn der Inhaber an einem Wendepunkt steht, an dem ein Fehlentscheid weit mehr kosten würde. Bei einem KMU mit einigen Millionen Umsatz stellt sich die Frage anders: Was kostet ein einziger Entscheid, der zu spät fällt? Eine missglückte Anstellung, ein verlorener Kunde, eine falsch dimensionierte Investition? Bei Swiss Auto Glass konnte eine einzige Fehleinschätzung bei einem Grosskunden mehr kosten als ein ganzes Jahr Advisory Board.
 
@@ -55,7 +55,7 @@ Ein Unternehmer, der eine Aussensicht will, hat vier Möglichkeiten. Sie leisten
 
 | Option | Ungefähre Kosten | Was sie bringt | Ihre Grenze |
 |---|---|---|---|
-| Advisory Board | CHF 30'000 pro Jahr | Drei sich ergänzende Sichtweisen, ein fester Rhythmus, keine Organhaftung | Entscheidet nicht und setzt nicht um |
+| Advisory Board | CHF 24'000 pro Jahr | Sich ergänzende Sichtweisen, ein fester Rhythmus, keine Organhaftung | Entscheidet nicht und setzt nicht um |
 | Externer Verwaltungsrat | Ein jährliches Honorar je nach Unternehmensgrösse, dazu die gesetzliche Haftung | Eine unabhängige Sicht im gesetzlichen Organ | Eine einzige Person, und eine Haftung, die zur Vorsicht verleitet |
 | Berater mit Mandat | Je nach Mandat | Spezialwissen für ein klar umrissenes Projekt | Endet mit dem Mandat, keine Begleitung über die Zeit |
 | Neue Kaderstelle | Der Lohn einer Führungskraft, plus Sozialabgaben | Volle Umsetzungskapazität | Eine schwere Verpflichtung, eine einzige Kompetenz, und sie ist Ihnen unterstellt |
@@ -116,7 +116,7 @@ Am Ende des Jahres ziehen wir anhand dieser drei Indikatoren Bilanz. Der Unterne
 
 ## Wann ein Advisory Board seinen Preis nicht wert ist
 
-Ich sage es lieber, bevor ein Kunde es selbst merkt. Ein Advisory Board ist CHF 30'000 in drei Situationen nicht wert:
+Ich sage es lieber, bevor ein Kunde es selbst merkt. Ein Advisory Board ist CHF 24'000 in drei Situationen nicht wert:
 
 1. **Der Unternehmer will keinen Widerspruch.** Sucht er Bestätigung statt eines kritischen Blicks, bezahlt er dafür, zu hören, was er schon weiss.
 2. **Die Sitzungen werden nicht vorbereitet.** Ohne aktuelle Zahlen und klare Fragen wird eine Sitzung zu einem angenehmen Gespräch. Nützlich, aber nicht rentabel.
@@ -130,4 +130,4 @@ Im Dezember legen Unternehmer ihr Budget für das nächste Jahr fest. Es ist auc
 
 Lautet die Antwort «allein», verdient ein Advisory Board zumindest eine Zeile in Ihren Überlegungen. Nicht weil es Mode ist, sondern weil eine regelmässige Aussensicht weniger kostet als ein einziger grosser Fehlentscheid.
 
-Die Plätze sind auf sieben Unternehmen begrenzt, eines pro Branche. Entdecken Sie [The Advisory Board](/de/advisory-board/) und prüfen Sie, ob Ihre Branche noch frei ist, sehen Sie sich meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/) an, oder [vereinbaren Sie einen Termin](/de/termin/).
+Die Plätze sind auf sieben Unternehmen begrenzt, eines pro Branche. Entdecken Sie [mein Advisory Board](/de/advisory-board/) und prüfen Sie, ob Ihre Branche noch frei ist, sehen Sie sich meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/) an, oder [vereinbaren Sie einen Termin](/de/termin/).

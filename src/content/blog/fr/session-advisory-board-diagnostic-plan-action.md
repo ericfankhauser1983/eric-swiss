@@ -13,14 +13,14 @@ faq:
     a: "Il passe en revue six domaines : planification stratégique, compréhension du marché, ressources humaines et mindset, planification financière, efficacité opérationnelle et évolution technologique. Le dirigeant repart avec ses priorités pour l'année."
   - q: "Comment préparer une session d'Advisory Board ?"
     a: "Quelques jours avant, le dirigeant transmet ses chiffres clés comparés aux objectifs, et les deux ou trois sujets sur lesquels il veut l'avis du panel."
-  - q: "Qui participe aux sessions de The Advisory Board ?"
-    a: "Eric Fankhauser et Patrick Grobéty sont présents à chaque session, rejoints par un troisième expert choisi selon les besoins de l'entreprise. Les sessions ont lieu en visioconférence, quatre fois par an."
+  - q: "Qui participe aux sessions de l'Advisory Board ?"
+    a: "Eric Fankhauser est présent à chaque session, entouré de spécialistes choisis selon les besoins de l'entreprise. Les sessions ont lieu en visioconférence, quatre fois par an."
 draft: false
 ---
 
 « Concrètement, ça se passe comment ? » C'est la question que me posent presque tous les dirigeants intéressés par un **Advisory Board pour PME**. Ils ont compris l'idée : un regard externe, des experts, du recul. Mais ils veulent savoir ce qui se passe dans la pièce, ou plutôt à l'écran, puisque nos sessions ont lieu en visioconférence.
 
-Voici le déroulement, étape par étape, tel que nous l'avons construit avec Patrick Grobéty dans The Advisory Board.
+Voici le déroulement, étape par étape, tel que je l'ai construit dans mon Advisory Board.
 
 ## Étape 1 : le diagnostic, pour savoir où l'on en est
 
@@ -30,7 +30,7 @@ Nous passons en revue l'entreprise dans six domaines : la planification stratég
 
 Le dirigeant repart avec une vision claire de ses priorités pour l'année. Je recommande de s'en tenir à trois. Pas dix. Une PME qui poursuit dix chantiers à la fois n'en termine aucun.
 
-Le diagnostic sert aussi à choisir le troisième expert du panel. Patrick et moi sommes présents à chaque fois. Le troisième membre est choisi selon les besoins de l'entreprise : par exemple un spécialiste de la finance pour une société qui prépare un financement, ou un expert du digital pour celle qui veut moderniser ses outils.
+Le diagnostic sert aussi à composer le panel. Je suis présent à chaque fois, et les spécialistes sont choisis selon les besoins de l'entreprise : par exemple un spécialiste de la finance pour une société qui prépare un financement, ou un expert du digital pour celle qui veut moderniser ses outils.
 
 ## Étape 2 : la préparation, là où tout se joue
 
@@ -70,6 +70,6 @@ Ces effets rejoignent les résultats de l'étude de la BDC, que j'ai présentés
 
 ## En pratique
 
-The Advisory Board s'adresse aux PME établies en Suisse qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions par an, pour CHF 2'500 par mois avec un engagement de douze mois. Nous travaillons avec sept entreprises au maximum, une seule par domaine d'activité, pour garantir la confiance et l'exclusivité.
+Mon Advisory Board s'adresse aux PME établies en Suisse qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions par an, pour CHF 2'000 par mois avec un engagement de douze mois. Je travaille avec sept entreprises au maximum, une seule par domaine d'activité, pour garantir la confiance et l'exclusivité.
 
-Vous voulez vivre une session de l'intérieur ? Découvrez [The Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine.
+Vous voulez vivre une session de l'intérieur ? Découvrez [mon Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine.
