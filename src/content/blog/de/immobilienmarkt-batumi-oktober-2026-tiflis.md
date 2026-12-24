@@ -16,7 +16,7 @@ faq:
     a: "Im Oktober 2026 lag der gewichtete Durchschnittspreis der in Tiflis verkauften Wohnungen bei 1332 Dollar pro m², gegenüber rund 1200 Dollar ein Jahr zuvor, so Colliers Georgia. Verkauft wurden 4562 Wohnungen für 405 Millionen Dollar."
   - q: "Batumi oder Tiflis: Wo soll ich investieren?"
     a: "Batumi eignet sich vor allem für die Kurzzeitvermietung und zieht eine starke ausländische Nachfrage an. Tiflis bietet einen breiteren Markt, getragen von der lokalen Nachfrage und der Langzeitvermietung. Die Wahl hängt von Ihrem Renditeziel, Ihrem Anlagehorizont und Ihrer Verwaltung ab."
-draft: true
+draft: false
 ---
 
 **Der Immobilienmarkt in Batumi wächst nicht nur: Er wird hochwertiger.** Im Oktober 2026 stieg die Zahl der verkauften Wohnungen gegenüber dem Vorjahr nur um 1,9 %, ihr Wert aber um 18,9 %. Die Käufer nehmen grösser, neuer und besser gelegen. Fast jeder zweite kommt aus dem Ausland, und der Durchschnittspreis im Neubau legt in einem Jahr um 9 % zu. In Tiflis zeigt sich derselbe Trend, und die Bauträger bereiten bereits Tausende Wohnungen vor. So lese ich diese Zahlen, und das ändern sie für einen Investor.

@@ -16,7 +16,7 @@ faq:
     a: "En octobre 2026, le prix moyen pondéré des appartements vendus à Tbilissi était de 1 332 dollars le m², contre environ 1 200 dollars un an plus tôt, selon Colliers Georgia. 4 562 appartements y ont été vendus, pour 405 millions de dollars."
   - q: "Batumi ou Tbilissi : où investir ?"
     a: "Batumi convient surtout à la location courte durée et attire une forte demande étrangère. Tbilissi offre un marché plus large, porté par la demande locale et la location à l'année. Le choix dépend de votre objectif de rendement, de votre horizon et de votre gestion."
-draft: true
+draft: false
 ---
 
 **Le marché immobilier à Batumi ne grandit pas seulement : il monte en gamme.** En octobre 2026, le nombre de ventes d'appartements n'a progressé que de 1,9 % sur un an, mais leur valeur a bondi de 18,9 %. Les acheteurs prennent plus grand, plus neuf et mieux situé. Près d'un sur deux vient de l'étranger, et le prix moyen du neuf gagne 9 % en un an. À Tbilissi, la tendance est la même, et les promoteurs préparent déjà des milliers de logements. Voici comment je lis ces chiffres, et ce qu'ils changent pour un investisseur.

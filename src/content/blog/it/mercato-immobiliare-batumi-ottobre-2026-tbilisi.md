@@ -16,7 +16,7 @@ faq:
     a: "A ottobre 2026 il prezzo medio ponderato degli appartamenti venduti a Tbilisi era di 1.332 dollari al m², contro circa 1.200 dollari un anno prima, secondo Colliers Georgia. Vi sono stati venduti 4.562 appartamenti, per 405 milioni di dollari."
   - q: "Batumi o Tbilisi: dove investire?"
     a: "Batumi si presta soprattutto all'affitto breve e attira una forte domanda straniera. Tbilisi offre un mercato più ampio, sostenuto dalla domanda locale e dall'affitto annuale. La scelta dipende dal vostro obiettivo di rendimento, dal vostro orizzonte e dalla vostra gestione."
-draft: true
+draft: false
 ---
 
 **Il mercato immobiliare di Batumi non cresce soltanto: sale di livello.** A ottobre 2026 il numero di appartamenti venduti è aumentato solo dell'1,9% su base annua, ma il loro valore è balzato del 18,9%. Gli acquirenti scelgono immobili più grandi, più nuovi e meglio situati. Quasi uno su due arriva dall'estero, e il prezzo medio del nuovo guadagna il 9% in un anno. A Tbilisi la tendenza è la stessa, e i costruttori preparano già migliaia di alloggi. Ecco come leggo questi numeri, e cosa cambiano per un investitore.
