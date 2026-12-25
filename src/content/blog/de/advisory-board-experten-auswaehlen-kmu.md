@@ -14,7 +14,7 @@ faq:
   - q: "Warum sollte man Vertraute in einem KMU-Gremium vermeiden?"
     a: "Weil Vertraute dem Chef selten widersprechen. Das KMU-Portal des Bundes empfiehlt selbst, auf Unabhängigkeit zu achten und über das eigene Netzwerk hinaus zu suchen."
   - q: "Was kostet ein Advisory Board für ein KMU?"
-    a: "Mein Advisory Board kostet CHF 2'000 pro Monat, mit einer jährlichen Standortbestimmung und vier Strategiesitzungen pro Jahr, für höchstens sieben Unternehmen, eines pro Branche."
+    a: "Mein Advisory Board kostet CHF 2'000 pro Monat, mit einer jährlichen Standortbestimmung und vier Strategiesitzungen pro Jahr, mit nur einem Unternehmen pro Branche."
 draft: true
 ---
 
@@ -89,7 +89,7 @@ Diese Wahl erfolgt nach der jährlichen Standortbestimmung, in einem der sechs B
 
 Die Standortbestimmung ist der entscheidende Moment. Ihren Ablauf habe ich in [meinem Artikel darüber, was in einer Advisory-Board-Sitzung wirklich passiert](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/), beschrieben. Dort wird die vordringliche Herausforderung ermittelt und damit das Profil der hinzuzuziehenden Experten.
 
-Wir beschränken das Angebot bewusst auf **sieben Unternehmen, nur eines pro Branche**. Das ist eine Regel der Unabhängigkeit: Ein Experte berät nie zwei direkte Konkurrenten am selben Tisch.
+Wir beschränken das Angebot bewusst auf **ein einziges Unternehmen pro Branche**. Das ist eine Regel der Unabhängigkeit: Ein Experte berät nie zwei direkte Konkurrenten am selben Tisch.
 
 ## Verwaltungsrat oder Beirat: Wer macht was
 

@@ -70,6 +70,6 @@ Questi effetti corrispondono ai risultati dello studio della BDC, la banca canad
 
 ## In pratica
 
-Il mio Advisory Board si rivolge alle PMI con sede in Svizzera che realizzano almeno CHF 500'000 di fatturato. L'accompagnamento comprende una diagnosi annuale e quattro sessioni all'anno, per CHF 2'000 al mese con un impegno di dodici mesi. Lavoro con sette aziende al massimo, una sola per settore di attività, per garantire fiducia ed esclusività.
+Il mio Advisory Board si rivolge alle PMI con sede in Svizzera che realizzano almeno CHF 500'000 di fatturato. L'accompagnamento comprende una diagnosi annuale e quattro sessioni all'anno, per CHF 2'000 al mese con un impegno di dodici mesi. Lavoro con una sola azienda per settore di attività, per garantire fiducia ed esclusività.
 
 Volete vivere una sessione dall'interno? Scoprite [il mio Advisory Board](/it/advisory-board/) oppure [fissiamo un colloquio](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore.

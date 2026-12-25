@@ -35,7 +35,7 @@ La nostra offerta è volutamente semplice. Nessun forfait nascosto, nessuna ora 
 | Sessioni strategiche | 4 sessioni di Advisory Board all'anno |
 | Formato | Videoconferenza |
 | Panel | Io stesso, affiancato da specialisti scelti in base alle vostre esigenze |
-| Esclusività | Al massimo 7 aziende, una sola per settore |
+| Esclusività | Una sola azienda per settore |
 
 Il panel copre sei ambiti: pianificazione strategica, comprensione del mercato, risorse umane e mindset, pianificazione finanziaria, efficienza operativa e tecnologia. Gli specialisti vengono scelti in base a ciò che emerge dalla diagnosi. Una PMI che deve rivedere i suoi margini non ha bisogno dello stesso profilo di una che sta cambiando sistema informatico.
 
@@ -130,4 +130,4 @@ Dicembre è il mese in cui gli imprenditori fissano il budget dell'anno successi
 
 Se la risposta è «da solo», un Advisory Board merita almeno una riga nella vostra riflessione. Non perché sia di moda, ma perché uno sguardo esterno regolare costa meno di una grande decisione presa male.
 
-I posti sono limitati a sette aziende, una per settore. Scoprite [il mio Advisory Board](/it/advisory-board/) e verificate se il vostro settore è ancora libero, guardate la mia [consulenza strategica per PMI](/it/consulenza-aziendale-georgia/), oppure [fissiamo un appuntamento](/it/appuntamento/) per parlarne.
+Accompagniamo una sola azienda per settore. Scoprite [il mio Advisory Board](/it/advisory-board/) e verificate se il vostro settore è ancora libero, guardate la mia [consulenza strategica per PMI](/it/consulenza-aziendale-georgia/), oppure [fissiamo un appuntamento](/it/appuntamento/) per parlarne.

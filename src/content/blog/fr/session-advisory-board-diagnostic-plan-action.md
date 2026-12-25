@@ -70,6 +70,6 @@ Ces effets rejoignent les résultats de l'étude de la BDC, que j'ai présentés
 
 ## En pratique
 
-Mon Advisory Board s'adresse aux PME établies en Suisse qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions par an, pour CHF 2'000 par mois avec un engagement de douze mois. Je travaille avec sept entreprises au maximum, une seule par domaine d'activité, pour garantir la confiance et l'exclusivité.
+Mon Advisory Board s'adresse aux PME établies en Suisse qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions par an, pour CHF 2'000 par mois avec un engagement de douze mois. Je travaille avec une seule entreprise par domaine d'activité, pour garantir la confiance et l'exclusivité.
 
 Vous voulez vivre une session de l'intérieur ? Découvrez [mon Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine.

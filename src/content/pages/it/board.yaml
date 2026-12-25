@@ -1,21 +1,80 @@
 # Advisory Board — IT
 seo:
   title: "Advisory Board per PMI svizzere: CHF 2'000 al mese"
-  description: "L’Advisory Board offre alle PMI svizzere un panel di specialisti: una diagnosi annuale e 4 sessioni strategiche all’anno, per CHF 2'000 al mese."
+  description: "Non decida più da solo: un Advisory Board per PMI svizzere, con un panel di specialisti, una diagnosi annuale e 4 sessioni strategiche all’anno. CHF 2'000 al mese, una sola azienda per settore."
 
 hero:
   eyebrow: "Advisory Board"
-  title: "Advisory Board per PMI svizzere: specialisti al suo fianco, senza il costo di una direzione allargata"
-  lead: "Il mio Advisory Board permette alle PMI svizzere di avvalersi di un panel di esperti per prendere le distanze, decidere con lucidità e raggiungere una nuova tappa: crescita, svolta o progetto personale."
+  title: "Advisory Board per PMI svizzere: non prenda più da solo le grandi decisioni"
+  lead: "Un panel di specialisti che mette alla prova le sue scelte quattro volte all’anno, senza il costo di una direzione allargata. Lei resta il capo. Decide semplicemente con più distacco, più opzioni e più fiducia."
 
 problem:
   eyebrow: "Per chi"
-  title: "Dirigere da soli significa decidere senza nessuno che la metta in discussione"
-  text: "Assorbiti dall’operatività, molti dirigenti mancano di distacco e di interlocutori di fiducia per mettere alla prova le loro scelte. L’Advisory Board porta loro uno sguardo esterno, strutturato e impegnato."
+  title: "Guidare da soli significa decidere senza nessuno che la contraddica"
+  text: "I suoi collaboratori dipendono da lei, i suoi cari non conoscono il mestiere e il suo fiduciario guarda soprattutto al passato. Quando arriva una vera decisione, lei è solo. L’Advisory Board le offre uno sguardo esterno, competente e senza legami gerarchici, che osa dirle «no» prima che sia troppo tardi."
   criteria:
     - "PMI con sede in Svizzera"
     - "Fatturato annuo di almeno CHF 500'000"
-    - "Un dirigente pronto a fare un salto di qualità"
+    - "Un imprenditore pronto per una nuova tappa: crescita, svolta, successione o progetto personale"
+
+proof:
+  eyebrow: "I numeri"
+  title: "Le PMI che si circondano di esperti crescono più in fretta"
+  text: "La banca di sviluppo del Canada ha seguito oltre 1'000 PMI per dieci anni, incrociando le loro risposte con i dati fiscali. La differenza prima e dopo la creazione di un Advisory Board è netta."
+  stats:
+    - value: "+67 %"
+      label: "di crescita delle vendite nei tre anni successivi, contro +23 % prima"
+    - value: "×2"
+      label: "aumento della produttività: +6 % in tre anni, contro +3 % prima"
+    - value: "86 %"
+      label: "degli imprenditori ritiene che il board abbia avuto un forte impatto sul proprio successo"
+    - value: "6 %"
+      label: "delle PMI soltanto dispone di un tale organo: un vantaggio ancora raro"
+  source: "Fonte: studio BDC (Business Development Bank of Canada), dati di Statistics Canada 2001-2011."
+  sourceLink: "Leggi lo studio"
+  sourceUrl: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
+
+benefits:
+  eyebrow: "Cosa le offre"
+  title: "Quattro vantaggi concreti, fin dal primo anno"
+  items:
+    - title: "Prendere le distanze"
+      text: "Uscire dall’operatività quattro volte all’anno per guardare alla strategia. Cambia il modo di guidare l’azienda per il resto dell’anno."
+    - title: "Essere contraddetto"
+      text: "Un capo sente raramente un «no» nella propria azienda. Uno sguardo esterno, senza interessi gerarchici, lo dice."
+    - title: "Competenze che non può assumere"
+      text: "Finanza, risorse umane, tecnologia, mercato: una PMI non può permettersi un direttore per ogni ambito. Un panel sì."
+    - title: "Una disciplina da imprenditore"
+      text: "Ogni sessione si prepara con i suoi numeri chiave e si conclude con delle decisioni. Lei rende conto di ciò che è stato fatto."
+
+signs:
+  eyebrow: "È il momento giusto?"
+  title: "Cinque segnali che la sua PMI ha bisogno di un Advisory Board"
+  text: "Se si riconosce in due di queste situazioni, è il momento di circondarsi di esperti. Non è un segno di debolezza: tutti i grandi sportivi hanno un allenatore."
+  cta: "Fare il punto gratuitamente"
+  items:
+    - title: "È l’unico a decidere"
+      text: "Nessuno la contraddice, e le sue intuizioni finiscono per sembrare certezze."
+    - title: "La crescita si è fermata"
+      text: "Ciò che funzionava con dieci persone non funziona più con trenta. L’organizzazione deve evolvere."
+    - title: "Lavora nell’azienda, non più sull’azienda"
+      text: "Le urgenze riempiono le sue giornate e la strategia aspetta la domenica sera."
+    - title: "Si avvicina una grande decisione"
+      text: "Acquisizione, nuovo mercato, assunzione chiave, successione: decisioni che si prendono una volta ogni dieci anni."
+    - title: "I suoi numeri arrivano troppo tardi"
+      text: "Scopre il margine alla chiusura e guida a sensazione. Le serve un cruscotto semplice."
+
+how:
+  eyebrow: "Come funziona"
+  title: "Un quadro semplice, che non le fa perdere tempo"
+  text: "Pochi membri, un ritmo fisso, sessioni brevi e concrete. Il board fa luce, lei decide."
+  steps:
+    - title: "La diagnosi"
+      text: "Una prima sessione per fare il punto sull’azienda, individuare le priorità e comporre il panel di specialisti adatto."
+    - title: "Quattro sessioni all’anno"
+      text: "In videoconferenza, preparate con i suoi numeri chiave. Ogni sessione porta a decisioni chiare e a un piano d’azione."
+    - title: "Il seguito"
+      text: "Da una sessione all’altra misuriamo ciò che è stato fatto e adattiamo la strategia. Ogni anno la diagnosi viene rinnovata."
 
 offer:
   eyebrow: "L’offerta"
@@ -23,11 +82,11 @@ offer:
   period: "al mese"
   note: "Impegno di 12 mesi"
   includes:
-    - "1 sessione di diagnosi all’anno per valutare le esigenze e adeguare la strategia"
-    - "4 sessioni di Advisory Board all’anno per il monitoraggio strategico"
+    - "1 sessione di diagnosi all’anno per valutare le esigenze e adattare la strategia"
+    - "4 sessioni di Advisory Board all’anno per il seguito strategico"
     - "Sessioni in videoconferenza"
     - "Un panel di specialisti adattato alla sua azienda"
-  exclusivity: "Limitato a 7 aziende, una sola per settore."
+  exclusivity: "Una sola azienda per settore: mai un suo concorrente al tavolo."
 
 domains:
   eyebrow: "Sei aree di competenza"
@@ -48,12 +107,12 @@ domains:
 panel:
   eyebrow: "Il panel"
   title: "Specialisti che hanno già risolto altrove i suoi problemi"
-  text: "Il programma è guidato da Eric Fankhauser, affiancato da specialisti scelti in base alle esigenze specifiche della sua azienda."
+  text: "Ho guidato e sviluppato la mia azienda per oltre dieci anni, fino al terzo posto nazionale. Guido il programma, affiancato da specialisti scelti in base alle esigenze della sua azienda, per le loro competenze e non per la loro rubrica."
   cta: "Prenoti un colloquio"
 
 booking:
   title: "La sua azienda è pronta? Parliamone"
-  text: "Prenoti un colloquio per parlarne e verificare se c’è un posto disponibile nel suo settore."
+  text: "Prenoti un colloquio gratuito e senza impegno per fare il punto sulla sua situazione e verificare che il suo settore sia ancora disponibile."
 
 faq:
   eyebrow: "Domande frequenti"
@@ -61,11 +120,15 @@ faq:
   items:
     - q: "Che cos’è un Advisory Board per una PMI?"
       a: "È un panel di specialisti esterni che accompagna l’imprenditore nelle decisioni strategiche, senza il formalismo né il costo di un consiglio di amministrazione allargato. Offre uno sguardo esterno su sei ambiti: strategia, mercato, risorse umane e mentalità, finanza, efficienza operativa e tecnologia."
+    - q: "Che differenza c’è con un consiglio di amministrazione?"
+      a: "Un Advisory Board non decide nulla e non si assume responsabilità. È proprio la sua forza: i membri sono liberi di dire ciò che pensano e l’imprenditore resta l’unico padrone delle sue decisioni."
     - q: "Quanto costa l’Advisory Board?"
       a: "CHF 2'000 al mese, con un impegno di 12 mesi. L’importo comprende una diagnosi annuale per valutare le esigenze e adattare la strategia, e 4 sessioni di Advisory Board all’anno."
+    - q: "Che cosa rende?"
+      a: "Secondo lo studio della BDC su oltre 1'000 PMI, le vendite crescono in media del 67 % nei tre anni successivi alla creazione di un Advisory Board, contro il 23 % prima. Fin dalla diagnosi fissiamo con lei gli indicatori per misurarne il ritorno."
     - q: "Come si svolgono le sessioni?"
-      a: "Le sessioni si svolgono in videoconferenza, con un panel di esperti scelto in base alla sua azienda e alle sue sfide."
-    - q: "Quante aziende accompagnate?"
-      a: "I posti sono limitati a 7 aziende, una sola per settore."
+      a: "Le sessioni si svolgono in videoconferenza, con un panel di esperti scelto in base alla sua azienda e alle sue sfide. Sono preparate con i suoi numeri chiave e portano a decisioni e a un piano d’azione."
+    - q: "Anche un mio concorrente può farne parte?"
+      a: "No. Accompagniamo una sola azienda per settore di attività. Può quindi parlare apertamente della sua strategia."
 
 teamTitle: "Il comitato che la sua PMI non ha ancora"

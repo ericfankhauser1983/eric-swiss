@@ -1,21 +1,80 @@
 # Advisory Board — EN
 seo:
   title: "Advisory Board for Swiss SMEs: CHF 2,000 per month"
-  description: "An Advisory Board giving Swiss SME leaders access to a panel of specialists: an annual diagnostic and 4 strategic sessions a year, for CHF 2,000 per month."
+  description: "Stop deciding alone: an Advisory Board for Swiss SMEs, with a panel of specialists, an annual diagnostic and 4 strategy sessions a year. CHF 2,000 per month, one company per industry."
 
 hero:
   eyebrow: "Advisory Board"
-  title: "Advisory Board for Swiss SMEs: specialists at your side, without the cost of an extended management team"
-  lead: "My Advisory Board gives Swiss SMEs access to a panel of experts to step back, decide with clarity and reach a new stage: growth, a pivot or a personal project."
+  title: "Advisory Board for Swiss SMEs: stop making your big decisions alone"
+  lead: "A panel of specialists who challenge your choices four times a year, without the cost of an extended management team. You stay the boss. You simply decide with more perspective, more options and more confidence."
 
 problem:
   eyebrow: "Who it is for"
   title: "Leading alone means deciding with no one to challenge you"
-  text: "Absorbed by operations, many business owners lack perspective and trusted counterparts to challenge their choices. An Advisory Board brings them an outside, structured and committed view."
+  text: "Your team depends on you, your family doesn’t know the business and your accountant mostly looks at the past. When a real decision comes up, you are on your own. The Advisory Board gives you a competent outside view, with no reporting line, that dares to say “no” before it is too late."
   criteria:
     - "SME established in Switzerland"
     - "Annual revenue of at least CHF 500,000"
-    - "A leader ready to reach a new stage"
+    - "A business owner ready for a new stage: growth, a pivot, succession or a personal project"
+
+proof:
+  eyebrow: "The figures"
+  title: "SMEs that surround themselves grow faster"
+  text: "The Business Development Bank of Canada followed more than 1,000 SMEs over ten years, matching their answers with their tax data. The gap before and after setting up an Advisory Board is clear."
+  stats:
+    - value: "+67%"
+      label: "sales growth in the three years after, against +23% before"
+    - value: "×2"
+      label: "productivity gains: +6% over three years, against +3% before"
+    - value: "86%"
+      label: "of business owners say their board had a major impact on their success"
+    - value: "6%"
+      label: "of SMEs only have such a board: an advantage that is still rare"
+  source: "Source: BDC study (Business Development Bank of Canada), Statistics Canada data 2001-2011."
+  sourceLink: "Read the study"
+  sourceUrl: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
+
+benefits:
+  eyebrow: "What it gives you"
+  title: "Four concrete benefits, from the first year"
+  items:
+    - title: "Step back"
+      text: "Leave day-to-day operations four times a year to look at strategy. It changes how you run the business for the rest of the year."
+    - title: "Be challenged"
+      text: "A boss rarely hears “no” in their own company. An outside view, with no hierarchy at stake, says it."
+    - title: "Skills you cannot hire"
+      text: "Finance, HR, technology, markets: an SME cannot afford a director for each area. A panel can cover them."
+    - title: "Leadership discipline"
+      text: "Each session is prepared with your key figures and ends with decisions. You report on what has been done."
+
+signs:
+  eyebrow: "Is this the right time?"
+  title: "Five signs your SME needs an Advisory Board"
+  text: "If you recognise yourself in two of these situations, it is time to surround yourself. It is not a sign of weakness: every top athlete has a coach."
+  cta: "Take stock for free"
+  items:
+    - title: "You are the only one deciding"
+      text: "No one challenges you, and your intuitions end up passing for certainties."
+    - title: "Your growth has plateaued"
+      text: "What worked with ten people no longer works with thirty. The organisation has to change."
+    - title: "You work in the business, not on it"
+      text: "Urgent matters fill your days, and strategy waits until Sunday evening."
+    - title: "A big decision is coming"
+      text: "An acquisition, a new market, a key hire, succession: decisions you make once every ten years."
+    - title: "Your figures arrive too late"
+      text: "You discover your margin at year-end and steer by feel. You need a simple dashboard."
+
+how:
+  eyebrow: "How it works"
+  title: "A simple framework that does not waste your time"
+  text: "Few members, a fixed rhythm, short and concrete sessions. The board sheds light, you decide."
+  steps:
+    - title: "The diagnostic"
+      text: "A first session to take stock of your company, identify your priorities and put together the right panel of specialists."
+    - title: "Four sessions a year"
+      text: "By video call, prepared with your key figures. Each session leads to clear decisions and an action plan."
+    - title: "Follow-up"
+      text: "From one session to the next, we measure what has been done and adjust the strategy. The diagnostic is renewed every year."
 
 offer:
   eyebrow: "The offer"
@@ -23,11 +82,11 @@ offer:
   period: "per month"
   note: "12-month commitment"
   includes:
-    - "1 diagnostic session per year to assess needs and adjust the strategy"
-    - "4 Advisory Board sessions per year for strategic follow-up"
-    - "Sessions by video conference"
+    - "1 diagnostic session a year to assess needs and adjust the strategy"
+    - "4 Advisory Board sessions a year for strategic follow-up"
+    - "Sessions by video call"
     - "A panel of specialists tailored to your company"
-  exclusivity: "Limited to 7 companies — only one per industry."
+  exclusivity: "Only one company per industry: never your competitor at the table."
 
 domains:
   eyebrow: "Six areas of expertise"
@@ -48,24 +107,28 @@ domains:
 panel:
   eyebrow: "The panel"
   title: "Specialists who have already solved your problems elsewhere"
-  text: "The programme is led by Eric Fankhauser, together with specialists chosen according to your company’s specific needs."
+  text: "I ran and grew my own company for more than ten years, up to third place nationally. I lead the programme, together with specialists chosen for your company’s needs, for their skills rather than their address book."
   cta: "Book a conversation"
 
 booking:
   title: "Is your company ready? Let’s talk"
-  text: "Book a conversation to discuss it and check whether a seat is available in your industry."
+  text: "Book a free, no-obligation conversation to take stock of your situation and check that your industry is still available."
 
 faq:
   eyebrow: "Frequently asked questions"
-  title: "External advisors for Swiss SMEs: your questions about the Advisory Board"
+  title: "External advice for Swiss SMEs: your questions about the Advisory Board"
   items:
-    - q: "What is an advisory board for an SME?"
-      a: "It is a panel of external specialists who support the business owner on strategic decisions, without the formality or cost of an expanded board of directors. It brings an outside view on six areas: strategy, market, HR and mindset, finance, operational efficiency and technology."
+    - q: "What is an Advisory Board for an SME?"
+      a: "It is a panel of external specialists who support the business owner on strategic decisions, without the formality or cost of an extended board of directors. It brings an outside view on six areas: strategy, market, HR and mindset, finance, operational efficiency and technology."
+    - q: "How is it different from a board of directors?"
+      a: "An Advisory Board decides nothing and carries no liability. That is precisely its strength: its members are free to say what they think, and the business owner remains in sole charge of decisions."
     - q: "How much does the Advisory Board cost?"
       a: "CHF 2,000 per month, with a 12-month commitment. This includes an annual diagnostic to assess needs and adjust the strategy, and 4 Advisory Board sessions a year."
+    - q: "What return can I expect?"
+      a: "According to the BDC study of more than 1,000 SMEs, sales grow on average by 67% in the three years after an Advisory Board is set up, against 23% before. From the diagnostic, we set with you the indicators that will measure the return."
     - q: "How do the sessions work?"
-      a: "Sessions take place by video conference, with a panel of experts chosen for your company and its challenges."
-    - q: "How many companies do you work with?"
-      a: "Places are limited to 7 companies, with only one company per industry."
+      a: "Sessions take place by video call, with a panel of experts chosen for your company and its challenges. They are prepared with your key figures and lead to decisions and an action plan."
+    - q: "Can my competitor join too?"
+      a: "No. We work with only one company per industry, so you can speak openly about your strategy."
 
 teamTitle: "The board your SME doesn’t have yet"

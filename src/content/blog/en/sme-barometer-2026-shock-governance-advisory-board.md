@@ -14,7 +14,7 @@ faq:
   - q: "What does an Advisory Board bring an SME facing a shock?"
     a: "A regular outside view that forces the owner to prepare scenarios before the crisis, track a few key indicators and decide faster. It does not replace the board of directors, it complements it."
   - q: "How much does Eric Fankhauser's Advisory Board cost?"
-    a: "CHF 2,000 a month, with a 12-month commitment, for an annual diagnostic and four strategy sessions by video call. The offer is limited to seven companies, one per industry."
+    a: "CHF 2,000 a month, with a 12-month commitment, for an annual diagnostic and four strategy sessions by video call. The offer is limited to one company per industry."
 draft: true
 ---
 
@@ -93,7 +93,7 @@ Our formula is simple:
 - **four strategy sessions a year**, by video call, to follow up on decisions;
 - **a panel of specialists**: myself, together with experts chosen according to the company's needs;
 - **CHF 2,000 a month**, with a twelve-month commitment, for SMEs with revenue of at least CHF 500,000;
-- **a maximum of seven companies**, only one per industry.
+- **only one company per industry**.
 
 The question of cost and return on investment deserves an article of its own. I covered it in [my article on the real cost of an Advisory Board](/en/blog/advisory-board-sme-cost-return-on-investment/).
 

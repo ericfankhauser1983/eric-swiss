@@ -14,7 +14,7 @@ faq:
   - q: "Qu'apporte un Advisory Board à une PME face à un choc ?"
     a: "Un regard externe et régulier qui oblige le dirigeant à préparer ses scénarios avant la crise, à suivre quelques indicateurs clés et à décider plus vite. Il ne remplace pas le conseil d'administration, il le complète."
   - q: "Combien coûte l'Advisory Board d'Eric Fankhauser ?"
-    a: "CHF 2'000 par mois, avec un engagement de 12 mois, pour un diagnostic annuel et quatre sessions stratégiques en visioconférence. L'offre est limitée à sept entreprises, une par domaine d'activité."
+    a: "CHF 2'000 par mois, avec un engagement de 12 mois, pour un diagnostic annuel et quatre sessions stratégiques en visioconférence. L'offre est limitée à une seule entreprise par domaine d'activité."
 draft: true
 ---
 
@@ -93,7 +93,7 @@ Notre formule est simple :
 - **quatre sessions stratégiques par an**, en visioconférence, pour suivre les décisions ;
 - **un panel de spécialistes** : moi-même, entouré d'experts choisis selon les besoins de l'entreprise ;
 - **CHF 2'000 par mois**, avec un engagement de douze mois, pour des PME qui réalisent au moins CHF 500'000 de chiffre d'affaires ;
-- **sept entreprises au maximum**, une seule par domaine d'activité.
+- **une seule entreprise par domaine d'activité**.
 
 La question du coût et du retour sur investissement mérite un article à elle seule. Je l'ai traitée dans [mon article sur le coût réel d'un Advisory Board](/fr/blog/advisory-board-pme-cout-retour-investissement/).
 

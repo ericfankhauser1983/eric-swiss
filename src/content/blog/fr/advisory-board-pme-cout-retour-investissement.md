@@ -35,7 +35,7 @@ Notre offre est volontairement simple. Pas de forfait caché, pas d'heures suppl
 | Sessions stratégiques | 4 sessions d'Advisory Board par an |
 | Format | Visioconférence |
 | Panel | Moi-même, entouré de spécialistes choisis selon vos besoins |
-| Exclusivité | 7 entreprises au maximum, une seule par domaine d'activité |
+| Exclusivité | Une seule entreprise par domaine d'activité |
 
 Les six domaines couverts par le panel sont la planification stratégique, la compréhension du marché, les RH et le mindset, la planification financière, l'efficacité opérationnelle et l'évolution technologique. Les spécialistes sont choisis en fonction de ce que le diagnostic fait ressortir. Une PME qui doit revoir ses marges n'a pas besoin du même profil qu'une PME qui prépare un changement de système informatique.
 
@@ -130,4 +130,4 @@ Décembre est le moment où les dirigeants arrêtent leur budget de l'année sui
 
 Si la réponse est « seul », un Advisory Board mérite au moins une ligne dans votre réflexion. Pas parce que c'est une mode, mais parce qu'un regard extérieur régulier coûte moins cher qu'une grande décision mal prise.
 
-Les places sont limitées à sept entreprises, une par domaine. Découvrez [mon Advisory Board](/fr/advisory-board/) et vérifiez si votre domaine est encore disponible, regardez mon [conseil stratégique aux PME](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.
+Une seule entreprise est accompagnée par domaine d'activité. Découvrez [mon Advisory Board](/fr/advisory-board/) et vérifiez si votre domaine est encore disponible, regardez mon [conseil stratégique aux PME](/fr/conseil-entreprise-georgie/), ou [prenons rendez-vous](/fr/rendez-vous/) pour en parler.

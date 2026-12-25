@@ -63,7 +63,7 @@ Ho visto titolari trasformare il loro modo di guidare l'azienda con questo duo. 
 
 ## Come l'abbiamo costruito
 
-Ho creato il mio Advisory Board per le PMI svizzere con una cifra d'affari di almeno CHF 500'000. L'accompagnamento comprende una diagnosi annuale e quattro sessioni strategiche all'anno, in videoconferenza. Guido le sessioni, affiancato da specialisti scelti in base alle esigenze dell'azienda. Per garantire la fiducia, lavoro solo con sette aziende, una sola per settore di attività.
+Ho creato il mio Advisory Board per le PMI svizzere con una cifra d'affari di almeno CHF 500'000. L'accompagnamento comprende una diagnosi annuale e quattro sessioni strategiche all'anno, in videoconferenza. Guido le sessioni, affiancato da specialisti scelti in base alle esigenze dell'azienda. Per garantire la fiducia, lavoro con una sola azienda per settore di attività.
 
 ## Il mio consiglio
 

@@ -111,7 +111,7 @@ His team, if he genuinely invites it. That already counts for a lot. But they re
 
 The boss also needs regular, frank feedback from competent people who do not depend on him. That is exactly what an [Advisory Board](/en/advisory-board/) does. I have described the [signs that an SME needs one](/en/blog/five-signs-sme-needs-advisory-board/) and how [a session runs, from diagnosis to action plan](/en/blog/advisory-board-session-diagnosis-action-plan/). I have also gathered [the figures on what an outside perspective brings](/en/blog/advisory-board-smes-outside-perspective-figures/) to SMEs.
 
-I run my Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000: an annual diagnostic, then four sessions a year with a panel of specialists tailored to your company, for CHF 2,000 a month. Human resources and mindset are among the six areas covered. I work with a maximum of seven companies, one per industry.
+I run my Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000: an annual diagnostic, then four sessions a year with a panel of specialists tailored to your company, for CHF 2,000 a month. Human resources and mindset are among the six areas covered. I work with only one company per industry.
 
 It is the same principle as continuous feedback, applied to the owner: you don't wait until year-end to find out what is wrong.
 

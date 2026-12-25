@@ -14,7 +14,7 @@ faq:
   - q: "Pourquoi éviter les proches dans un conseil de PME ?"
     a: "Parce qu'un proche contredit rarement le patron. Le portail PME de la Confédération recommande lui-même de viser l'indépendance et de chercher au-delà de son propre réseau."
   - q: "Combien coûte un Advisory Board pour une PME ?"
-    a: "Mon Advisory Board coûte CHF 2'000 par mois, avec un diagnostic annuel et quatre sessions stratégiques par an, pour sept entreprises au maximum, une par domaine d'activité."
+    a: "Mon Advisory Board coûte CHF 2'000 par mois, avec un diagnostic annuel et quatre sessions stratégiques par an, avec une seule entreprise par domaine d'activité."
 draft: true
 ---
 
@@ -89,7 +89,7 @@ Ce choix se fait après le diagnostic annuel, dans l'un des six domaines que nou
 
 Le diagnostic est le moment clé. J'en décrivais le déroulement dans [mon article sur ce qui se passe vraiment dans une session d'Advisory Board](/fr/blog/session-advisory-board-diagnostic-plan-action/). C'est là que l'on identifie le défi prioritaire, et donc le profil des experts à réunir.
 
-Nous limitons volontairement l'offre à **sept entreprises, une seule par domaine d'activité**. C'est une règle d'indépendance : un expert ne conseille jamais deux concurrents directs à la même table.
+Nous limitons volontairement l'offre à **une seule entreprise par domaine d'activité**. C'est une règle d'indépendance : un expert ne conseille jamais deux concurrents directs à la même table.
 
 ## Conseil d'administration ou conseil consultatif : qui fait quoi
 

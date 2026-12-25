@@ -111,7 +111,7 @@ I suoi collaboratori, se li invita davvero. È già molto. Ma restano suoi dipen
 
 Anche il titolare ha bisogno di un feedback regolare e franco da persone competenti che non dipendono da lui. È esattamente ciò che fa un [Advisory Board](/it/advisory-board/). Ho descritto i [segnali che indicano che una PMI ne ha bisogno](/it/blog/cinque-segnali-pmi-ha-bisogno-advisory-board/) e come si svolge [una sessione, dalla diagnosi al piano d'azione](/it/blog/sessione-advisory-board-diagnosi-piano-azione/). Ho anche fatto i conti di [quanto costa e cosa rende un Advisory Board](/it/blog/advisory-board-pmi-costo-ritorno-investimento/) per una PMI.
 
-Propongo il mio Advisory Board alle PMI svizzere con una cifra d'affari di almeno CHF 500'000: una diagnosi annuale, poi quattro sessioni all'anno con un panel di specialisti adatto alla vostra azienda, per CHF 2'000 al mese. Risorse umane e mentalità fanno parte dei sei ambiti coperti. Lavoro con sette aziende al massimo, una sola per settore di attività.
+Propongo il mio Advisory Board alle PMI svizzere con una cifra d'affari di almeno CHF 500'000: una diagnosi annuale, poi quattro sessioni all'anno con un panel di specialisti adatto alla vostra azienda, per CHF 2'000 al mese. Risorse umane e mentalità fanno parte dei sei ambiti coperti. Lavoro con una sola azienda per settore di attività.
 
 È lo stesso principio del feedback continuo, applicato al titolare: non si aspetta la fine dell'anno per scoprire cosa non va.
 

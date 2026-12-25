@@ -14,7 +14,7 @@ faq:
   - q: "Perché evitare le persone vicine in un consiglio di PMI?"
     a: "Perché una persona vicina contraddice raramente il titolare. Il portale PMI della Confederazione raccomanda esso stesso di puntare sull'indipendenza e di cercare al di là della propria rete."
   - q: "Quanto costa un Advisory Board per una PMI?"
-    a: "Il mio Advisory Board costa CHF 2'000 al mese, con una diagnosi annuale e quattro sessioni strategiche all'anno, per un massimo di sette aziende, una per settore."
+    a: "Il mio Advisory Board costa CHF 2'000 al mese, con una diagnosi annuale e quattro sessioni strategiche all'anno, con una sola azienda per settore."
 draft: true
 ---
 
@@ -89,7 +89,7 @@ Questa scelta avviene dopo la diagnosi annuale, in una delle sei aree che copria
 
 La diagnosi è il momento chiave. Ne descrivevo lo svolgimento nel [mio articolo su ciò che succede davvero in una sessione di Advisory Board](/it/blog/sessione-advisory-board-diagnosi-piano-azione/). È lì che si individua la sfida prioritaria, e quindi il profilo degli esperti da coinvolgere.
 
-Limitiamo volutamente l'offerta a **sette aziende, una sola per settore**. È una regola di indipendenza: un esperto non consiglia mai due concorrenti diretti allo stesso tavolo.
+Limitiamo volutamente l'offerta a **una sola azienda per settore**. È una regola di indipendenza: un esperto non consiglia mai due concorrenti diretti allo stesso tavolo.
 
 ## Consiglio di amministrazione o consiglio consultivo: chi fa che cosa
 

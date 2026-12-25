@@ -14,7 +14,7 @@ faq:
   - q: "Was bringt ein Advisory Board einem KMU bei einem Schock?"
     a: "Eine regelmässige Aussensicht, die den Unternehmer zwingt, seine Szenarien vor der Krise vorzubereiten, einige Schlüsselzahlen zu verfolgen und schneller zu entscheiden. Es ersetzt den Verwaltungsrat nicht, es ergänzt ihn."
   - q: "Was kostet das Advisory Board von Eric Fankhauser?"
-    a: "CHF 2'000 pro Monat bei einer Laufzeit von 12 Monaten, für eine jährliche Diagnose und vier Strategiesitzungen per Videokonferenz. Das Angebot ist auf sieben Unternehmen begrenzt, eines pro Branche."
+    a: "CHF 2'000 pro Monat bei einer Laufzeit von 12 Monaten, für eine jährliche Diagnose und vier Strategiesitzungen per Videokonferenz. Das Angebot ist auf ein Unternehmen pro Branche begrenzt."
 draft: true
 ---
 
@@ -93,7 +93,7 @@ Unser Modell ist einfach:
 - **vier Strategiesitzungen pro Jahr** per Videokonferenz, um die Entscheide zu verfolgen;
 - **ein Panel von Fachleuten**: ich selbst, gemeinsam mit Experten, ausgewählt nach dem Bedarf des Unternehmens;
 - **CHF 2'000 pro Monat** bei einer Laufzeit von zwölf Monaten, für KMU mit mindestens CHF 500'000 Umsatz;
-- **höchstens sieben Unternehmen**, nur eines pro Branche.
+- **nur ein Unternehmen pro Branche**.
 
 Die Frage nach Kosten und Return on Investment verdient einen eigenen Artikel. Ich habe sie in [meinem Artikel über die tatsächlichen Kosten eines Advisory Boards](/de/blog/advisory-board-kmu-kosten-rendite/) behandelt.
 

@@ -116,6 +116,6 @@ I also learned that it is better to start too early than too late. A company tha
 
 If you run a family SME and are thinking of handing over within five to ten years, don't start by asking "who will take over?". Ask yourself instead: "are my business and my family ready for this transition?". And start with an honest diagnosis, with people who are not part of the family.
 
-Through my Advisory Board, I support Swiss SMEs: an annual diagnosis, four strategy sessions a year and a panel of specialists tailored to your business, for CHF 2,000 a month, with a maximum of seven companies, one per sector. If you are wondering whether now is the right time, read [the five signs an SME needs an advisory board](/en/blog/five-signs-sme-needs-advisory-board/) and [what an advisory board really costs](/en/blog/advisory-board-sme-cost-return-on-investment/).
+Through my Advisory Board, I support Swiss SMEs: an annual diagnosis, four strategy sessions a year and a panel of specialists tailored to your business, for CHF 2,000 a month, with only one company per sector. If you are wondering whether now is the right time, read [the five signs an SME needs an advisory board](/en/blog/five-signs-sme-needs-advisory-board/) and [what an advisory board really costs](/en/blog/advisory-board-sme-cost-return-on-investment/).
 
 Are you preparing a family succession, even a long way off? Discover [my Advisory Board](/en/advisory-board/), my [strategic advice for business owners](/en/business-consulting-georgia/), or [let's book a meeting](/en/book-a-meeting/) to talk about it.

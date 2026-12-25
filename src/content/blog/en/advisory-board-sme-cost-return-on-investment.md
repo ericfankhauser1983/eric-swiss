@@ -35,7 +35,7 @@ Our offer is deliberately simple. No hidden package, no extra hours billed after
 | Strategy sessions | 4 Advisory Board sessions a year |
 | Format | Video call |
 | Panel | Myself, together with specialists chosen for your needs |
-| Exclusivity | 7 companies at most, only one per sector |
+| Exclusivity | Only one company per sector |
 
 The panel covers six areas: strategic planning, market understanding, HR and mindset, financial planning, operational efficiency and technology. The specialists are chosen according to what the diagnostic brings to light. An SME that needs to rework its margins does not need the same profile as one preparing to replace its IT system.
 
@@ -130,4 +130,4 @@ December is when owners set next year's budget. It is also the right time to ask
 
 If the answer is "on my own", an Advisory Board deserves at least a line in your thinking. Not because it is fashionable, but because a regular outside view costs less than one big decision taken badly.
 
-Places are limited to seven companies, one per sector. Discover [my Advisory Board](/en/advisory-board/) and check whether your sector is still open, look at my [strategic consulting for SMEs](/en/business-consulting-georgia/), or [book a meeting](/en/book-a-meeting/) to talk it through.
+Only one company per sector is supported. Discover [my Advisory Board](/en/advisory-board/) and check whether your sector is still open, look at my [strategic consulting for SMEs](/en/business-consulting-georgia/), or [book a meeting](/en/book-a-meeting/) to talk it through.

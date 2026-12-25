@@ -14,7 +14,7 @@ faq:
   - q: "Welche Aufgaben hat der Verwaltungsrat einer Schweizer AG?"
     a: "Dazu gehören laut Art. 716a OR unter anderem die Oberleitung der Gesellschaft, die Festlegung der Organisation, die Finanzplanung, die Oberaufsicht über die Geschäftsführung und die Benachrichtigung des Gerichts bei Überschuldung. Verletzt er seine Pflichten, kann er für den Schaden haften."
   - q: "Wie funktioniert das Advisory Board für Schweizer KMU?"
-    a: "Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr per Videokonferenz, mit Eric Fankhauser und Fachleuten, die nach dem Bedarf des Unternehmens ausgewählt werden. Um Vertrauen zu garantieren, arbeitet das Panel nur mit sieben Unternehmen, eines pro Branche."
+    a: "Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr per Videokonferenz, mit Eric Fankhauser und Fachleuten, die nach dem Bedarf des Unternehmens ausgewählt werden. Um Vertrauen zu garantieren, arbeitet das Panel nur mit einem Unternehmen pro Branche."
 draft: false
 ---
 
@@ -63,7 +63,7 @@ Ich habe erlebt, wie Unternehmer mit diesem Duo ihre Führung verändert haben. 
 
 ## Wie wir es aufgebaut haben
 
-Ich habe mein Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz entwickelt. Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr, per Videokonferenz. Ich leite die Sitzungen, gemeinsam mit Fachleuten, die nach den Bedürfnissen des Unternehmens ausgewählt werden. Um Vertrauen zu garantieren, arbeite ich nur mit sieben Unternehmen, eines pro Branche.
+Ich habe mein Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz entwickelt. Die Begleitung umfasst eine jährliche Diagnosesitzung und vier Strategiesitzungen pro Jahr, per Videokonferenz. Ich leite die Sitzungen, gemeinsam mit Fachleuten, die nach den Bedürfnissen des Unternehmens ausgewählt werden. Um Vertrauen zu garantieren, arbeite ich nur mit einem Unternehmen pro Branche.
 
 Wenn Sie sehen möchten, was ein Blick von aussen in Zahlen bewirkt, lesen Sie [meinen Artikel zur BDC-Studie](/de/blog/advisory-board-kmu-aussensicht-zahlen/).
 

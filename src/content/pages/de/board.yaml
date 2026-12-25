@@ -1,21 +1,80 @@
 # Advisory Board — DE
 seo:
   title: "Advisory Board: externe Berater für Schweizer KMU"
-  description: "Externe Berater für Ihr KMU: ein Advisory Board mit Expertengremium, jährlicher Standortbestimmung und 4 Strategiesitzungen für CHF 2’000/Monat."
+  description: "Nicht mehr allein entscheiden: ein Advisory Board für Schweizer KMU mit Expertengremium, jährlicher Standortbestimmung und 4 Strategiesitzungen. CHF 2’000/Monat, ein Unternehmen pro Branche."
 
 hero:
   eyebrow: "Advisory Board"
-  title: "Advisory Board für Schweizer KMU: externe Berater an Ihrer Seite – ohne die Kosten einer erweiterten Geschäftsleitung"
-  lead: "Mein Advisory Board gibt Schweizer KMU Zugang zu einem Expertenpanel, um Abstand zu gewinnen, klar zu entscheiden und eine neue Etappe zu erreichen: Wachstum, Neuausrichtung oder ein persönliches Projekt."
+  title: "Advisory Board für Schweizer KMU: Treffen Sie Ihre grossen Entscheidungen nicht mehr allein"
+  lead: "Ein Panel von Spezialisten, das Ihre Entscheidungen viermal im Jahr hinterfragt – ohne die Kosten einer erweiterten Geschäftsleitung. Sie bleiben der Chef. Sie entscheiden nur mit mehr Abstand, mehr Optionen und mehr Sicherheit."
 
 problem:
   eyebrow: "Für wen"
   title: "Allein führen heisst entscheiden, ohne dass Ihnen jemand widerspricht"
-  text: "Vom operativen Geschäft vereinnahmt, fehlt vielen Unternehmern der Abstand und ein vertrauenswürdiges Gegenüber, das ihre Entscheide hinterfragt. Das Advisory Board bringt eine externe, strukturierte und engagierte Sicht."
+  text: "Ihre Mitarbeitenden hängen von Ihnen ab, Ihr Umfeld kennt die Branche nicht und Ihr Treuhänder schaut vor allem zurück. Wenn eine echte Entscheidung ansteht, sind Sie allein. Das Advisory Board bringt Ihnen einen kompetenten Blick von aussen, ohne hierarchische Abhängigkeit, der rechtzeitig auch einmal «nein» sagt."
   criteria:
-    - "In der Schweiz ansässiges KMU"
+    - "In der Schweiz etabliertes KMU"
     - "Jahresumsatz von mindestens CHF 500’000"
-    - "Ein Unternehmer, der bereit ist für den nächsten Schritt"
+    - "Ein Unternehmer, der bereit ist für eine neue Etappe: Wachstum, Neuausrichtung, Nachfolge oder ein persönliches Projekt"
+
+proof:
+  eyebrow: "Die Zahlen"
+  title: "KMU, die sich beraten lassen, wachsen schneller"
+  text: "Die kanadische Entwicklungsbank BDC hat über 1’000 KMU während zehn Jahren begleitet und ihre Antworten mit ihren Steuerdaten abgeglichen. Der Unterschied vor und nach der Einführung eines Advisory Boards ist deutlich."
+  stats:
+    - value: "+67 %"
+      label: "Umsatzwachstum in den drei Jahren danach, gegenüber +23 % davor"
+    - value: "×2"
+      label: "Produktivitätszuwachs: +6 % in drei Jahren, gegenüber +3 % davor"
+    - value: "86 %"
+      label: "der Unternehmer sagen, ihr Board habe einen grossen Einfluss auf ihren Erfolg gehabt"
+    - value: "6 %"
+      label: "der KMU haben überhaupt ein solches Gremium: ein noch seltener Vorsprung"
+  source: "Quelle: Studie der BDC (Business Development Bank of Canada), Daten von Statistics Canada 2001–2011."
+  sourceLink: "Zur Studie"
+  sourceUrl: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
+
+benefits:
+  eyebrow: "Was es Ihnen bringt"
+  title: "Vier konkrete Vorteile, schon im ersten Jahr"
+  items:
+    - title: "Abstand gewinnen"
+      text: "Viermal im Jahr das Tagesgeschäft verlassen und auf die Strategie schauen. Das verändert, wie Sie den Rest des Jahres führen."
+    - title: "Widerspruch erhalten"
+      text: "Ein Chef hört im eigenen Unternehmen selten ein «Nein». Ein Blick von aussen, ohne hierarchische Interessen, spricht es aus."
+    - title: "Kompetenzen, die Sie nicht einstellen können"
+      text: "Finanzen, HR, Technologie, Markt: Ein KMU kann sich nicht für jeden Bereich einen Direktor leisten. Ein Panel schon."
+    - title: "Disziplin in der Führung"
+      text: "Jede Sitzung wird mit Ihren Kennzahlen vorbereitet und endet mit Entscheidungen. Sie legen Rechenschaft über das Erreichte ab."
+
+signs:
+  eyebrow: "Ist jetzt der richtige Zeitpunkt?"
+  title: "Fünf Zeichen, dass Ihr KMU ein Advisory Board braucht"
+  text: "Wenn Sie sich in zwei dieser Situationen wiedererkennen, ist es Zeit, sich zu umgeben. Das ist kein Zeichen von Schwäche: Alle Spitzensportler haben einen Trainer."
+  cta: "Kostenlos Bilanz ziehen"
+  items:
+    - title: "Sie entscheiden allein"
+      text: "Niemand widerspricht Ihnen, und Ihre Intuitionen werden zu vermeintlichen Gewissheiten."
+    - title: "Ihr Wachstum stagniert"
+      text: "Was mit zehn Personen funktionierte, funktioniert mit dreissig nicht mehr. Die Organisation muss sich weiterentwickeln."
+    - title: "Sie arbeiten im Unternehmen, nicht mehr am Unternehmen"
+      text: "Dringendes füllt Ihre Tage, und die Strategie wartet auf den Sonntagabend."
+    - title: "Eine grosse Entscheidung steht an"
+      text: "Übernahme, neuer Markt, Schlüsselrekrutierung, Nachfolge: Entscheidungen, die man nur alle zehn Jahre trifft."
+    - title: "Ihre Zahlen kommen zu spät"
+      text: "Sie erfahren die Marge erst beim Abschluss und führen nach Gefühl. Sie brauchen ein einfaches Cockpit."
+
+how:
+  eyebrow: "So läuft es ab"
+  title: "Ein einfacher Rahmen, der Ihnen keine Zeit raubt"
+  text: "Wenige Mitglieder, ein fester Rhythmus, kurze und konkrete Sitzungen. Das Board bringt Klarheit, Sie entscheiden."
+  steps:
+    - title: "Die Standortbestimmung"
+      text: "Eine erste Sitzung, um Bilanz zu ziehen, Ihre Prioritäten festzulegen und das passende Panel von Spezialisten zusammenzustellen."
+    - title: "Vier Sitzungen pro Jahr"
+      text: "Per Videokonferenz, vorbereitet mit Ihren Kennzahlen. Jede Sitzung führt zu klaren Entscheidungen und einem Aktionsplan."
+    - title: "Die Nachverfolgung"
+      text: "Von Sitzung zu Sitzung messen wir, was umgesetzt wurde, und passen die Strategie an. Die Standortbestimmung wird jedes Jahr erneuert."
 
 offer:
   eyebrow: "Das Angebot"
@@ -23,11 +82,11 @@ offer:
   period: "pro Monat"
   note: "Laufzeit 12 Monate"
   includes:
-    - "1 Standortbestimmung pro Jahr, um den Bedarf zu beurteilen und die Strategie anzupassen"
+    - "1 Standortbestimmung pro Jahr, um den Bedarf zu klären und die Strategie anzupassen"
     - "4 Advisory-Board-Sitzungen pro Jahr für die strategische Begleitung"
     - "Sitzungen per Videokonferenz"
     - "Ein auf Ihr Unternehmen abgestimmtes Expertenpanel"
-  exclusivity: "Auf 7 Unternehmen begrenzt – nur eines pro Branche."
+  exclusivity: "Nur ein Unternehmen pro Branche: nie Ihr Konkurrent am Tisch."
 
 domains:
   eyebrow: "Sechs Kompetenzbereiche"
@@ -47,25 +106,29 @@ domains:
 
 panel:
   eyebrow: "Das Panel"
-  title: "Spezialisten, die Ihre Probleme anderswo schon gelöst haben"
-  text: "Die Begleitung wird von Eric Fankhauser geleitet, gemeinsam mit Spezialisten, die nach den spezifischen Bedürfnissen Ihres Unternehmens ausgewählt werden."
+  title: "Spezialisten, die Ihre Probleme schon anderswo gelöst haben"
+  text: "Ich habe mein eigenes Unternehmen über zehn Jahre geführt und bis auf den dritten Platz national entwickelt. Ich leite die Begleitung, gemeinsam mit Spezialisten, die nach den Bedürfnissen Ihres Unternehmens ausgewählt werden – für ihre Kompetenz, nicht für ihr Adressbuch."
   cta: "Gespräch buchen"
 
 booking:
   title: "Ist Ihr Unternehmen bereit? Sprechen wir darüber"
-  text: "Buchen Sie ein Gespräch, um es zu besprechen und zu prüfen, ob in Ihrer Branche noch ein Platz frei ist."
+  text: "Buchen Sie ein kostenloses und unverbindliches Gespräch, um Ihre Situation zu besprechen und zu prüfen, ob Ihre Branche noch frei ist."
 
 faq:
   eyebrow: "Häufige Fragen"
-  title: "Externe Berater für KMU: Ihre Fragen zum Advisory Board"
+  title: "Externe Berater für Schweizer KMU: Ihre Fragen zum Advisory Board"
   items:
     - q: "Was ist ein Advisory Board für ein KMU?"
-      a: "Ein Gremium externer Berater, das den Unternehmer bei strategischen Entscheidungen begleitet, ohne den Formalismus und die Kosten eines erweiterten Verwaltungsrats. Es bringt eine Aussensicht in sechs Bereichen: Strategie, Markt, HR und Mindset, Finanzen, operative Effizienz und Technologie."
-    - q: "Was kostet ein externer Berater für mein KMU mit dem Advisory Board?"
-      a: "CHF 2’000 pro Monat bei einer Laufzeit von 12 Monaten. Darin enthalten sind eine jährliche Standortbestimmung, um den Bedarf zu beurteilen und die Strategie anzupassen, sowie 4 Advisory-Board-Sitzungen pro Jahr."
+      a: "Ein Gremium externer Spezialisten, das den Unternehmer bei strategischen Entscheidungen begleitet – ohne den Formalismus und die Kosten eines erweiterten Verwaltungsrats. Es bringt einen Blick von aussen in sechs Bereichen: Strategie, Markt, HR und Mindset, Finanzen, operative Effizienz und Technologie."
+    - q: "Was ist der Unterschied zu einem Verwaltungsrat?"
+      a: "Ein Advisory Board entscheidet nichts und trägt keine Haftung. Genau das ist seine Stärke: Seine Mitglieder können frei sagen, was sie denken, und der Unternehmer bleibt allein Herr seiner Entscheidungen."
+    - q: "Was kostet das Advisory Board?"
+      a: "CHF 2’000 pro Monat bei einer Laufzeit von 12 Monaten. Darin enthalten sind eine jährliche Standortbestimmung, um den Bedarf zu klären und die Strategie anzupassen, sowie 4 Advisory-Board-Sitzungen pro Jahr."
+    - q: "Was bringt es?"
+      a: "Laut der BDC-Studie mit über 1’000 KMU steigt der Umsatz in den drei Jahren nach der Einführung eines Advisory Boards im Schnitt um 67 %, gegenüber 23 % davor. Schon bei der Standortbestimmung legen wir mit Ihnen die Kennzahlen fest, an denen wir den Nutzen messen."
     - q: "Wie laufen die Sitzungen ab?"
-      a: "Die Sitzungen finden per Videokonferenz statt, mit einem Expertenpanel, das auf Ihr Unternehmen und seine Herausforderungen abgestimmt ist."
-    - q: "Wie viele Unternehmen begleiten Sie?"
-      a: "Die Plätze sind auf 7 Unternehmen begrenzt, mit nur einem Unternehmen pro Branche."
+      a: "Die Sitzungen finden per Videokonferenz statt, mit einem Expertenpanel, das auf Ihr Unternehmen und seine Herausforderungen abgestimmt ist. Sie werden mit Ihren Kennzahlen vorbereitet und führen zu Entscheidungen und einem Aktionsplan."
+    - q: "Kann auch mein Konkurrent dabei sein?"
+      a: "Nein. Wir begleiten nur ein Unternehmen pro Branche. Sie können also offen über Ihre Strategie sprechen."
 
 teamTitle: "Der Verwaltungsrat, den Ihr KMU noch nicht hat"

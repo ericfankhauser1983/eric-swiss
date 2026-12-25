@@ -66,6 +66,6 @@ Si vous vous reconnaissez dans deux de ces signes ou plus, voici ce que je vous 
 2. **Identifiez les compétences** qui vous manquent pour les prendre sereinement.
 3. **Faites un diagnostic** de départ avec un regard externe, pour savoir par où commencer.
 
-C'est la démarche de mon Advisory Board pour les PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires : un diagnostic annuel, puis quatre sessions stratégiques par an avec un panel adapté à votre entreprise. Je travaille avec sept entreprises au maximum, une seule par domaine d'activité.
+C'est la démarche de mon Advisory Board pour les PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires : un diagnostic annuel, puis quatre sessions stratégiques par an avec un panel adapté à votre entreprise. Je travaille avec une seule entreprise par domaine d'activité.
 
 Vous vous êtes reconnu dans ces signes ? Découvrez [mon Advisory Board](/fr/advisory-board/) ou [réservons un échange](/fr/rendez-vous/) pour vérifier si une place est disponible dans votre domaine.

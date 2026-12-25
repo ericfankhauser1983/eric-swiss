@@ -66,6 +66,6 @@ If you recognise yourself in two or more of these signs, here is what I suggest:
 2. **Identify the skills** you lack to take them with confidence.
 3. **Carry out an initial diagnostic** with an outside view, to know where to start.
 
-This is the approach of my Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000: an annual diagnostic, then four strategy sessions a year with a panel tailored to your company. I work with a maximum of seven companies, one per industry.
+This is the approach of my Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000: an annual diagnostic, then four strategy sessions a year with a panel tailored to your company. I work with only one company per industry.
 
 Did you recognise yourself in these signs? Discover [my Advisory Board](/en/advisory-board/) or [let's book a conversation](/en/book-a-meeting/) to check whether a seat is available in your industry.

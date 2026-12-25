@@ -26,6 +26,69 @@ const d = await page(lang, 'board');
   </div>
 </section>
 
+{d.proof && (
+<section class="section section--navy">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">{d.proof.eyebrow}</p><h2>{d.proof.title}</h2></div>
+      <p class="lead">{d.proof.text}</p>
+    </div>
+    <div class="stats reveal">
+      {d.proof.stats.map((x: any) => <div class="stat"><div class="stat__v">{x.value}</div><p class="stat__l">{x.label}</p></div>)}
+    </div>
+    <p class="proof__src reveal">{d.proof.source} <a href={d.proof.sourceUrl} target="_blank" rel="noopener">{d.proof.sourceLink} ↗</a></p>
+  </div>
+</section>
+)}
+
+{d.benefits && (
+<section class="section">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">{d.benefits.eyebrow}</p><h2>{d.benefits.title}</h2></div>
+      {d.benefits.text && <p class="lead">{d.benefits.text}</p>}
+    </div>
+    <div class="benefits">
+      {d.benefits.items.map((c: any, i: number) => (
+        <div class="card reveal"><span class="num">{String(i + 1).padStart(2, '0')}</span><h3>{c.title}</h3><p>{c.text}</p></div>
+      ))}
+    </div>
+  </div>
+</section>
+)}
+
+{d.signs && (
+<section class="section section--sand">
+  <div class="wrap signs">
+    <div class="reveal">
+      <p class="eyebrow">{d.signs.eyebrow}</p>
+      <h2>{d.signs.title}</h2>
+      <p class="lead">{d.signs.text}</p>
+      <a class="btn btn--navy" href="#rendez-vous">{d.signs.cta} <span class="arrow">↓</span></a>
+    </div>
+    <ol class="signs__list reveal">
+      {d.signs.items.map((c: any) => <li><h3>{c.title}</h3><p>{c.text}</p></li>)}
+    </ol>
+  </div>
+</section>
+)}
+
+{d.how && (
+<section class="section">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">{d.how.eyebrow}</p><h2>{d.how.title}</h2></div>
+      {d.how.text && <p class="lead">{d.how.text}</p>}
+    </div>
+    <div class="how">
+      {d.how.steps.map((c: any, i: number) => (
+        <div class="how__step reveal"><span class="num">{String(i + 1).padStart(2, '0')}</span><h3>{c.title}</h3><p>{c.text}</p></div>
+      ))}
+    </div>
+  </div>
+</section>
+)}
+
 <section class="section section--sand">
   <div class="wrap offer">
     <div class="offer__price reveal">
@@ -87,4 +150,21 @@ const d = await page(lang, 'board');
   @media (max-width: 560px) { .domains { grid-template-columns: 1fr; } }
   .panel { max-width: 860px; }
   .panel .lead { margin-bottom: 32px; }
+  .proof__src { margin: 28px 0 0; font-size: 0.85rem; color: var(--muted-light); }
+  .proof__src a { color: var(--gold-light); }
+  .benefits { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  @media (max-width: 1100px) { .benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .benefits { grid-template-columns: 1fr; } }
+  .signs { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .signs .lead { margin-bottom: 32px; }
+  @media (max-width: 860px) { .signs { grid-template-columns: 1fr; } }
+  .signs__list { list-style: none; margin: 0; padding: 0; counter-reset: sign; border-top: 1px solid var(--line); }
+  .signs__list li { counter-increment: sign; position: relative; padding: 22px 0 22px 56px; border-bottom: 1px solid var(--line); }
+  .signs__list li::before { content: counter(sign, decimal-leading-zero); position: absolute; left: 0; top: 24px; font-family: var(--f-title); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; color: var(--gold); }
+  .signs__list h3 { font-size: 1.1rem; margin: 0 0 6px; }
+  .signs__list p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); border-top: 1px solid var(--line); }
+  .how__step { padding-top: 28px; }
+  .how__step p { color: var(--muted); margin: 0; }
+  @media (max-width: 860px) { .how { grid-template-columns: 1fr; } }
 </style>

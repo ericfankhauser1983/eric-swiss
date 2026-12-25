@@ -111,7 +111,7 @@ Sein Team, wenn er es ernsthaft dazu einlädt. Das ist schon viel. Aber es bleib
 
 Auch der Chef braucht regelmässiges, offenes Feedback von kompetenten Leuten, die nicht von ihm abhängen. Genau das leistet ein [Advisory Board](/de/advisory-board/). Ich habe die [Zeichen beschrieben, an denen man erkennt, dass ein KMU eines braucht](/de/blog/fuenf-zeichen-kmu-braucht-advisory-board/), und wie [eine Sitzung von der Diagnose bis zum Aktionsplan](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/) abläuft. Ausserdem habe ich [die Zahlen zum Nutzen eines Blicks von aussen](/de/blog/advisory-board-kmu-aussensicht-zahlen/) für KMU zusammengetragen.
 
-Ich führe mein Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz: eine jährliche Diagnose, dann vier Sitzungen pro Jahr mit einem Panel von Fachleuten, das auf Ihr Unternehmen zugeschnitten ist, für CHF 2'000 pro Monat. Personal und Mindset gehören zu den sechs abgedeckten Bereichen. Ich arbeite mit höchstens sieben Unternehmen, eines pro Branche.
+Ich führe mein Advisory Board für Schweizer KMU mit mindestens CHF 500'000 Jahresumsatz: eine jährliche Diagnose, dann vier Sitzungen pro Jahr mit einem Panel von Fachleuten, das auf Ihr Unternehmen zugeschnitten ist, für CHF 2'000 pro Monat. Personal und Mindset gehören zu den sechs abgedeckten Bereichen. Ich arbeite mit nur einem Unternehmen pro Branche.
 
 Es ist dasselbe Prinzip wie beim laufenden Feedback, angewendet auf den Unternehmer: Man wartet nicht bis zum Jahresende, um zu erfahren, was nicht stimmt.
 

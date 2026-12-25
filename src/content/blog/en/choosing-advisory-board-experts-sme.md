@@ -14,7 +14,7 @@ faq:
   - q: "Why avoid close friends and family on an SME board?"
     a: "Because someone close to you rarely contradicts the boss. The SME portal of the Swiss Confederation itself recommends aiming for independence and looking beyond your own network."
   - q: "How much does an Advisory Board cost for an SME?"
-    a: "My Advisory Board costs CHF 2'000 per month, with an annual diagnostic and four strategic sessions a year, for a maximum of seven companies, one per industry."
+    a: "My Advisory Board costs CHF 2'000 per month, with an annual diagnostic and four strategic sessions a year, with only one company per industry."
 draft: true
 ---
 
@@ -89,7 +89,7 @@ This choice is made after the annual diagnostic, in one of the six areas we cove
 
 The diagnostic is the key moment. I described how it works in [my article on what really happens in an Advisory Board session](/en/blog/advisory-board-session-diagnosis-action-plan/). That is where we identify the priority challenge, and therefore the profile of the experts to bring in.
 
-We deliberately limit the offer to **seven companies, only one per industry**. It is a rule of independence: an expert never advises two direct competitors at the same table.
+We deliberately limit the offer to **only one company per industry**. It is a rule of independence: an expert never advises two direct competitors at the same table.
 
 ## Board of directors or advisory board: who does what
 

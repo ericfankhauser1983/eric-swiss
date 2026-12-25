@@ -63,7 +63,7 @@ J'ai vu des patrons transformer leur façon de piloter avec ce duo. Le conseil v
 
 ## Comment nous l'avons construit
 
-J'ai conçu mon Advisory Board pour les PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions stratégiques par an, en visioconférence. Je mène les sessions, entouré de spécialistes choisis selon les besoins de l'entreprise. Pour garantir la confiance, je ne travaille qu'avec sept entreprises, une seule par domaine d'activité.
+J'ai conçu mon Advisory Board pour les PME suisses qui réalisent au moins CHF 500'000 de chiffre d'affaires. L'accompagnement comprend un diagnostic annuel et quatre sessions stratégiques par an, en visioconférence. Je mène les sessions, entouré de spécialistes choisis selon les besoins de l'entreprise. Pour garantir la confiance, je ne travaille qu'avec une seule entreprise par domaine d'activité.
 
 Si vous voulez voir ce qu'un regard externe change en chiffres, relisez [mon article sur l'étude de la BDC](/fr/blog/advisory-board-pme-eclairage-externe-chiffres/).
 

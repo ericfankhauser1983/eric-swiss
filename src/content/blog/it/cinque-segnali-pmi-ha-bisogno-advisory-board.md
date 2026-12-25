@@ -66,6 +66,6 @@ Se vi riconoscete in due o più di questi segnali, ecco cosa vi propongo:
 2. **Individuate le competenze** che vi mancano per prenderle con serenità.
 3. **Fate una diagnosi** di partenza con uno sguardo esterno, per sapere da dove cominciare.
 
-È l'approccio del mio Advisory Board per le PMI svizzere con una cifra d'affari di almeno CHF 500'000: una diagnosi annuale, poi quattro sessioni strategiche all'anno con un panel adatto alla vostra azienda. Lavoro con sette aziende al massimo, una sola per settore di attività.
+È l'approccio del mio Advisory Board per le PMI svizzere con una cifra d'affari di almeno CHF 500'000: una diagnosi annuale, poi quattro sessioni strategiche all'anno con un panel adatto alla vostra azienda. Lavoro con una sola azienda per settore di attività.
 
 Vi siete riconosciuti in questi segnali? Scoprite [il mio Advisory Board](/it/advisory-board/) oppure [fissiamo un colloquio](/it/appuntamento/) per verificare se c'è un posto disponibile nel vostro settore.

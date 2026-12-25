@@ -35,7 +35,7 @@ Unser Angebot ist bewusst einfach. Keine versteckte Pauschale, keine nachträgli
 | Strategiesitzungen | 4 Advisory-Board-Sitzungen pro Jahr |
 | Format | Videokonferenz |
 | Panel | Ich selbst, gemeinsam mit Fachleuten, passend zu Ihrem Bedarf |
-| Exklusivität | Höchstens 7 Unternehmen, nur eines pro Branche |
+| Exklusivität | Nur ein Unternehmen pro Branche |
 
 Das Panel deckt sechs Bereiche ab: strategische Planung, Marktverständnis, HR und Mindset, Finanzplanung, operative Effizienz und Technologie. Die Fachleute wählen wir danach aus, was die Diagnose zeigt. Ein KMU, das seine Margen überarbeiten muss, braucht ein anderes Profil als eines, das sein Informatiksystem wechselt.
 
@@ -130,4 +130,4 @@ Im Dezember legen Unternehmer ihr Budget für das nächste Jahr fest. Es ist auc
 
 Lautet die Antwort «allein», verdient ein Advisory Board zumindest eine Zeile in Ihren Überlegungen. Nicht weil es Mode ist, sondern weil eine regelmässige Aussensicht weniger kostet als ein einziger grosser Fehlentscheid.
 
-Die Plätze sind auf sieben Unternehmen begrenzt, eines pro Branche. Entdecken Sie [mein Advisory Board](/de/advisory-board/) und prüfen Sie, ob Ihre Branche noch frei ist, sehen Sie sich meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/) an, oder [vereinbaren Sie einen Termin](/de/termin/).
+Pro Branche wird nur ein Unternehmen begleitet. Entdecken Sie [mein Advisory Board](/de/advisory-board/) und prüfen Sie, ob Ihre Branche noch frei ist, sehen Sie sich meine [strategische Beratung für KMU](/de/unternehmensberatung-georgien/) an, oder [vereinbaren Sie einen Termin](/de/termin/).

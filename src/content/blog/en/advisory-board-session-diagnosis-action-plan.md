@@ -14,7 +14,7 @@ faq:
   - q: "What does the diagnosis at the start of an advisory board programme cover?"
     a: "It reviews the company across six areas: strategic planning, market understanding, human resources and mindset, financial planning, operational efficiency and technological change. The owner leaves with clear priorities for the year, ideally three."
   - q: "How often does the Advisory Board meet, and how much does it cost?"
-    a: "The programme includes an annual diagnosis and four sessions a year by video conference, for CHF 2,000 a month with a twelve-month commitment. It works with a maximum of seven companies, one per industry."
+    a: "The programme includes an annual diagnosis and four sessions a year by video conference, for CHF 2,000 a month with a twelve-month commitment. It works with only one company per industry."
 draft: false
 ---
 
@@ -70,6 +70,6 @@ These effects match the results of the BDC study, which I presented in [this art
 
 ## In practice
 
-My Advisory Board is aimed at SMEs established in Switzerland with annual revenue of at least CHF 500,000. The programme includes an annual diagnosis and four sessions a year, for CHF 2,000 a month with a twelve-month commitment. I work with a maximum of seven companies, one per industry, to guarantee trust and exclusivity.
+My Advisory Board is aimed at SMEs established in Switzerland with annual revenue of at least CHF 500,000. The programme includes an annual diagnosis and four sessions a year, for CHF 2,000 a month with a twelve-month commitment. I work with only one company per industry, to guarantee trust and exclusivity.
 
 Would you like to experience a session from the inside? Discover [my Advisory Board](/en/advisory-board/) or [let's book a conversation](/en/book-a-meeting/) to check whether a seat is available in your industry.

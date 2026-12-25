@@ -63,7 +63,7 @@ I have seen owners transform the way they lead with this pairing. The board vali
 
 ## How we built it
 
-I designed my Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000. The programme includes an annual diagnostic session and four strategy sessions a year, by video conference. I lead the sessions, together with specialists chosen according to the company's needs. To guarantee trust, I work with only seven companies, one per industry.
+I designed my Advisory Board for Swiss SMEs with annual revenue of at least CHF 500,000. The programme includes an annual diagnostic session and four strategy sessions a year, by video conference. I lead the sessions, together with specialists chosen according to the company's needs. To guarantee trust, I work with only one company per industry.
 
 If you want to see what an outside view changes in figures, reread [my article on the BDC study](/en/blog/advisory-board-smes-outside-perspective-figures/).
 

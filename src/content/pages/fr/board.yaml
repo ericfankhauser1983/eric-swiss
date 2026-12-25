@@ -1,21 +1,80 @@
 # Advisory Board — FR
 seo:
   title: "Advisory Board pour PME suisses : CHF 2’000 par mois"
-  description: "Conseil externe pour PME suisses : un Advisory Board avec un panel de spécialistes, un diagnostic annuel et 4 sessions stratégiques par an, CHF 2’000 par mois."
+  description: "Ne décidez plus seul : un Advisory Board pour PME suisses, avec un panel de spécialistes, un diagnostic annuel et 4 sessions stratégiques par an. CHF 2’000 par mois, une seule entreprise par secteur."
 
 hero:
   eyebrow: "Advisory Board"
-  title: "Advisory Board pour PME suisses : des spécialistes à vos côtés, sans le coût d’une direction élargie"
-  lead: "Mon Advisory Board permet aux PME suisses d’accéder à un panel d’experts pour prendre de la hauteur, décider avec clarté et franchir une nouvelle étape : croissance, pivot ou projet personnel."
+  title: "Advisory Board pour PME suisses : ne prenez plus vos grandes décisions seul"
+  lead: "Un panel de spécialistes qui challenge vos choix, quatre fois par an, sans le coût d’une direction élargie. Vous restez le patron. Vous décidez simplement avec plus de recul, plus d’options et plus de confiance."
 
 problem:
   eyebrow: "Pour qui"
   title: "Diriger seul, c’est décider sans personne pour vous contredire"
-  text: "Absorbés par l’opérationnel, de nombreux chefs d’entreprise manquent de recul et d’interlocuteurs de confiance pour challenger leurs choix. L’Advisory Board leur apporte un regard extérieur, structuré et engagé."
+  text: "Vos collaborateurs dépendent de vous, vos proches ne connaissent pas le métier et votre fiduciaire regarde surtout le passé. Quand une vraie décision se présente, vous êtes seul. L’Advisory Board vous apporte un regard extérieur, compétent et sans lien hiérarchique, qui ose vous dire « non » avant qu’il ne soit trop tard."
   criteria:
     - "PME établie en Suisse"
     - "Chiffre d’affaires d’au moins CHF 500’000 par an"
-    - "Un dirigeant prêt à franchir une nouvelle étape"
+    - "Un dirigeant prêt à franchir une nouvelle étape : croissance, pivot, succession ou projet personnel"
+
+proof:
+  eyebrow: "Chiffres à l’appui"
+  title: "Les PME qui s’entourent grandissent plus vite"
+  text: "La banque de développement du Canada a suivi plus de 1 000 PME pendant dix ans, en croisant leurs réponses avec leurs données fiscales. L’écart avant et après la création d’un Advisory Board est net."
+  stats:
+    - value: "+67 %"
+      label: "de croissance des ventes dans les trois ans qui suivent, contre +23 % avant"
+    - value: "×2"
+      label: "progression de la productivité : +6 % sur trois ans, contre +3 % avant"
+    - value: "86 %"
+      label: "des dirigeants estiment que leur board a eu un impact important sur leur réussite"
+    - value: "6 %"
+      label: "des PME seulement disposent d’un tel conseil : un avantage encore rare"
+  source: "Source : étude BDC (Banque de développement du Canada), données de Statistique Canada 2001-2011."
+  sourceLink: "Lire l’étude"
+  sourceUrl: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
+
+benefits:
+  eyebrow: "Ce qu’il vous apporte"
+  title: "Quatre bénéfices concrets, dès la première année"
+  items:
+    - title: "Prendre de la hauteur"
+      text: "Sortir de l’opérationnel quatre fois par an pour regarder la stratégie. Ça change la façon de piloter le reste de l’année."
+    - title: "Être contredit"
+      text: "Un patron entend rarement « non » dans sa propre entreprise. Un regard externe, sans enjeu hiérarchique, le dit."
+    - title: "Des compétences que vous ne pouvez pas embaucher"
+      text: "Finance, RH, technologie, marché : une PME ne peut pas s’offrir un directeur pour chaque domaine. Un panel, si."
+    - title: "Une discipline de dirigeant"
+      text: "Chaque session se prépare avec vos chiffres clés et se conclut par des décisions. Vous rendez compte de ce qui a été fait."
+
+signs:
+  eyebrow: "Est-ce le bon moment ?"
+  title: "Cinq signes que votre PME a besoin d’un Advisory Board"
+  text: "Si vous vous reconnaissez dans deux de ces situations, il est temps de vous entourer. Ce n’est pas un aveu de faiblesse : les grands sportifs ont tous un entraîneur."
+  cta: "Faire le point gratuitement"
+  items:
+    - title: "Vous êtes le seul à décider"
+      text: "Personne ne vous contredit, et vos intuitions finissent par passer pour des certitudes."
+    - title: "Votre croissance plafonne"
+      text: "Ce qui marchait à dix personnes ne marche plus à trente. L’organisation doit évoluer."
+    - title: "Vous travaillez dans l’entreprise, plus sur l’entreprise"
+      text: "Les urgences remplissent vos journées, et la stratégie attend le dimanche soir."
+    - title: "Une grande décision approche"
+      text: "Acquisition, nouveau marché, recrutement clé, succession : des décisions qu’on ne prend qu’une fois tous les dix ans."
+    - title: "Vos chiffres arrivent trop tard"
+      text: "Vous découvrez la marge à la clôture et pilotez au ressenti. Il vous faut un tableau de bord simple."
+
+how:
+  eyebrow: "Comment ça se passe"
+  title: "Un cadre simple, qui ne vous fait pas perdre de temps"
+  text: "Peu de membres, un rythme fixe, des sessions courtes et concrètes. Le board éclaire, vous tranchez."
+  steps:
+    - title: "Le diagnostic"
+      text: "Une première session pour faire le point sur votre entreprise, identifier vos priorités et composer le panel de spécialistes adapté."
+    - title: "Quatre sessions par an"
+      text: "En visioconférence, préparées avec vos chiffres clés. Chaque session débouche sur des décisions claires et un plan d’action."
+    - title: "Le suivi"
+      text: "D’une session à l’autre, on mesure ce qui a été fait et on ajuste la stratégie. Chaque année, le diagnostic est renouvelé."
 
 offer:
   eyebrow: "L’offre"
@@ -27,7 +86,7 @@ offer:
     - "4 sessions d’Advisory Board par an pour le suivi stratégique"
     - "Sessions en visioconférence"
     - "Un panel de spécialistes adapté à votre entreprise"
-  exclusivity: "Limité à 7 entreprises — une seule par domaine d’activité."
+  exclusivity: "Une seule entreprise par secteur d’activité : jamais votre concurrent autour de la table."
 
 domains:
   eyebrow: "Six domaines d’expertise"
@@ -48,12 +107,12 @@ domains:
 panel:
   eyebrow: "Le panel"
   title: "Des spécialistes qui ont déjà résolu vos problèmes ailleurs"
-  text: "L’accompagnement est mené par Eric Fankhauser, entouré de spécialistes choisis selon les besoins spécifiques de votre entreprise."
+  text: "J’ai dirigé et développé ma propre entreprise pendant plus de dix ans, jusqu’à la troisième place nationale. Je mène l’accompagnement, entouré de spécialistes choisis selon les besoins de votre entreprise, pour leurs compétences et non pour leur carnet d’adresses."
   cta: "Réserver un échange"
 
 booking:
   title: "Votre entreprise est-elle prête ? Parlons-en"
-  text: "Réservez un échange pour en discuter et vérifier si une place est disponible dans votre domaine d’activité."
+  text: "Réservez un échange gratuit et sans engagement pour faire le point sur votre situation et vérifier que votre secteur d’activité est encore disponible."
 
 faq:
   eyebrow: "Questions fréquentes"
@@ -61,11 +120,15 @@ faq:
   items:
     - q: "Qu’est-ce qu’un Advisory Board pour une PME ?"
       a: "C’est un panel de spécialistes externes qui accompagne le dirigeant sur ses décisions stratégiques, sans le formalisme ni le coût d’un conseil d’administration élargi. Il apporte un regard extérieur sur six domaines : stratégie, marché, RH et état d’esprit, finances, efficacité opérationnelle et technologie."
+    - q: "Quelle différence avec un conseil d’administration ?"
+      a: "Un Advisory Board ne décide rien et n’engage pas sa responsabilité. C’est justement sa force : ses membres sont libres de dire ce qu’ils pensent, et le dirigeant reste seul maître de ses décisions."
     - q: "Combien coûte l’Advisory Board ?"
       a: "CHF 2’000 par mois, avec un engagement de 12 mois. Ce montant comprend un diagnostic annuel pour évaluer les besoins et ajuster la stratégie, et 4 sessions d’Advisory Board par an."
+    - q: "Qu’est-ce que ça rapporte ?"
+      a: "Selon l’étude de la BDC portant sur plus de 1 000 PME, les ventes progressent en moyenne de 67 % dans les trois ans qui suivent la création d’un Advisory Board, contre 23 % avant. Avec vous, nous fixons dès le diagnostic les indicateurs qui permettront de mesurer le retour."
     - q: "Comment se déroulent les sessions ?"
-      a: "Les sessions ont lieu en visioconférence, avec un panel d’experts choisi en fonction de votre entreprise et de ses enjeux."
-    - q: "Combien d’entreprises sont accompagnées ?"
-      a: "Le nombre de places est limité à 7 entreprises, avec une seule entreprise par domaine d’activité."
+      a: "Les sessions ont lieu en visioconférence, avec un panel d’experts choisi en fonction de votre entreprise et de ses enjeux. Elles sont préparées avec vos chiffres clés et débouchent sur des décisions et un plan d’action."
+    - q: "Mon concurrent peut-il aussi en faire partie ?"
+      a: "Non. Nous accompagnons une seule entreprise par secteur d’activité. Vous pouvez donc parler ouvertement de votre stratégie."
 
 teamTitle: "Le conseil d’administration que votre PME n’a pas encore"
