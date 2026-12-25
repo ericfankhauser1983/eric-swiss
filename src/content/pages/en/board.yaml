@@ -31,8 +31,7 @@ proof:
     - value: "6%"
       label: "of SMEs only have such a board: an advantage that is still rare"
   source: "Source: BDC study (Business Development Bank of Canada), Statistics Canada data 2001-2011."
-  sourceLink: "Read the study"
-  sourceUrl: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
+  sourceLink: "Get the study summary"
 
 benefits:
   eyebrow: "What it gives you"

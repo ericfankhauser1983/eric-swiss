@@ -27,6 +27,7 @@ export const handler = async (event) => {
     const d = payload?.data || {};
     const form = payload?.form_name || d['form-name'];
     if (form === 'guide') return await guide(d);
+    if (form === 'etude') return await guide(d, Number(process.env.BREVO_LIST_ID_BOARD) || 0, 'Étude Advisory Board');
     if (form === 'newsletter') return await newsletter(d);
     if (form !== 'simulation') return ok('ignored');
 
@@ -84,14 +85,15 @@ const send = (key, body) => fetch(API, {
 const ok = (msg) => ({ statusCode: 200, body: msg });
 
 /** Guide téléchargé : contact ajouté à Brevo */
-async function guide(d) {
+async function guide(d, forcedList = null, label = 'Guide') {
   const key = process.env.BREVO_API_KEY;
   if (!key) { console.warn('Guide : BREVO_API_KEY manquant'); return ok('not configured'); }
   const email = String(d.email || '').trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok('invalid email');
   const prenom = String(d.prenom || '').trim();
 
-  const listId = listFor(d.langue, true);
+  // étude Advisory Board : liste dédiée (BREVO_LIST_ID_BOARD) ou aucune liste, jamais la séquence Géorgie
+  const listId = forcedList === null ? listFor(d.langue, true) : forcedList;
   {
     // sans liste pour sa langue, le contact est tout de même créé dans Brevo (sans liste)
     const phone = String(d.whatsapp || '').replace(/^00/, '+').replace(/[^\d+]/g, '');
@@ -101,14 +103,14 @@ async function guide(d) {
     let r = await send(key, { email, attributes: withPhone, ...lists, updateEnabled: true });
     // numéro refusé par Brevo (déjà utilisé par un autre contact, format) : on garde au moins l'e-mail
     if (!r.ok && withPhone !== base) {
-      console.warn('Guide : numéro refusé par Brevo, nouvel essai sans', r.status, await r.text());
+      console.warn(`${label} : numéro refusé par Brevo, nouvel essai sans`, r.status, await r.text());
       r = await send(key, { email, attributes: base, ...lists, updateEnabled: true });
     }
-    if (!r.ok) console.error('Guide : erreur Brevo contact', r.status, await r.text());
-    else console.log(`Guide : ${email} ajouté à Brevo${listId ? ` (liste ${listId})` : ' (sans liste)'}`);
+    if (!r.ok) console.error(`${label} : erreur Brevo contact`, r.status, await r.text());
+    else console.log(`${label} : ${email} ajouté à Brevo${listId ? ` (liste ${listId})` : ' (sans liste)'}`);
   }
 
-  return ok('guide');
+  return ok(label);
 }
 
 /** Inscription newsletter (pied de page) : contact ajouté à la liste Brevo de sa langue */

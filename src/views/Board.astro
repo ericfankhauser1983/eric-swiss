@@ -3,6 +3,7 @@ import PageHero from '../components/PageHero.astro';
 import Booking from '../components/Booking.astro';
 import Team from '../components/Team.astro';
 import Faq from '../components/Faq.astro';
+import GuideOffer from '../components/GuideOffer.astro';
 import { SITE, CALENDLY, PHOTOS, HERO_VIDEOS, type Lang } from '../config/site';
 import { t } from '../i18n/ui';
 import { page } from '../lib/content';
@@ -36,10 +37,12 @@ const d = await page(lang, 'board');
     <div class="stats reveal">
       {d.proof.stats.map((x: any) => <div class="stat"><div class="stat__v">{x.value}</div><p class="stat__l">{x.label}</p></div>)}
     </div>
-    <p class="proof__src reveal">{d.proof.source} <a href={d.proof.sourceUrl} target="_blank" rel="noopener">{d.proof.sourceLink} ↗</a></p>
+    <p class="proof__src reveal">{d.proof.source} <a href="#etude">{d.proof.sourceLink} ↓</a></p>
   </div>
 </section>
 )}
+
+<GuideOffer lang={lang} kind="board" tone="sand" source="Page Advisory Board" />
 
 {d.benefits && (
 <section class="section">

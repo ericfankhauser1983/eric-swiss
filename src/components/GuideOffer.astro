@@ -7,8 +7,8 @@
  * Adresses des pages du guide : GUIDE_PAGES (src/config/site.ts).
  */
 import { path, type Lang } from '../config/site';
-interface Props { lang?: Lang; source?: string; tone?: 'sand' | 'navy'; /** true sur la page dédiée au guide : le titre devient le H1 */ main?: boolean }
-const { lang = 'fr', source = '', tone = 'navy', main = false } = Astro.props;
+interface Props { lang?: Lang; source?: string; tone?: 'sand' | 'navy'; /** true sur la page dédiée au guide : le titre devient le H1 */ main?: boolean; /** georgia : guide Géorgie (formulaire « guide ») ; board : synthèse d’étude Advisory Board (formulaire « etude ») */ kind?: 'georgia' | 'board' }
+const { lang = 'fr', source = '', tone = 'navy', main = false, kind = 'georgia' } = Astro.props;
 const Heading = main ? 'h1' : 'h2';
 const T = {
   fr: {
@@ -56,56 +56,111 @@ const T = {
     err: 'Inserisca il suo nome, un indirizzo e-mail valido e il suo numero WhatsApp con il prefisso internazionale (es. +41…).', fail: 'Invio non riuscito. Riprovi o scriva a contact@eric.swiss.',
   },
 }[lang];
-const pdf = T.pdf;
-const msgs = { err: T.err, fail: T.fail };
+
+const B = {
+  fr: {
+    pdf: '/docs/advisory-board-chiffres-2027-m4x8t.pdf', cover: '/images/etude-board-cover.jpg',
+    alt: 'Couverture de la synthèse « Advisory Board : ce que les chiffres changent pour une PME »',
+    eyebrow: 'Synthèse gratuite · édition 2027', title: 'Advisory Board : ce que les chiffres changent pour une PME',
+    lead: 'L’étude de la banque de développement du Canada sur plus de 1 000 PME, résumée en 6 pages et commentée pour les dirigeants de PME suisses.',
+    list: ['Les résultats avant et après la création d’un board', 'Là où l’impact est le plus fort : vision, innovation, risques, rentabilité', 'Les compétences que les dirigeants recherchent', 'Cinq règles pour qu’un board ne vous fasse pas perdre de temps'],
+    first: 'Prénom', email: 'E-mail', wa: 'WhatsApp', waPh: '+41 79 123 45 67', btn: 'Recevoir la synthèse',
+    legal: 'En téléchargeant la synthèse, vous acceptez d’être recontacté au sujet de l’Advisory Board. Désinscription en un clic.', privacy: 'Confidentialité',
+    ok: 'Merci ! Votre synthèse est prête.', dl: 'Télécharger la synthèse (PDF)',
+    err: 'Merci d’indiquer votre prénom, une adresse e-mail valide et votre numéro WhatsApp avec l’indicatif pays (ex. +41…).', fail: 'L’envoi a échoué. Réessayez ou écrivez-moi à contact@eric.swiss.',
+  },
+  en: {
+    pdf: '/docs/advisory-board-figures-2027-en-q7v3n.pdf', cover: '/images/etude-board-cover-en.jpg',
+    alt: 'Cover of the summary “Advisory Board: what the figures change for an SME”',
+    eyebrow: 'Free summary · 2027 edition', title: 'Advisory Board: what the figures change for an SME',
+    lead: 'The Business Development Bank of Canada study of more than 1,000 SMEs, summarised in 6 pages and commented for Swiss SME owners.',
+    list: ['Results before and after setting up a board', 'Where the impact is greatest: vision, innovation, risk, profitability', 'The skills business owners look for', 'Five rules so that a board does not waste your time'],
+    first: 'First name', email: 'E-mail', wa: 'WhatsApp', waPh: '+41 79 123 45 67', btn: 'Get the summary',
+    legal: 'By downloading the summary, you agree to be contacted about the Advisory Board. Unsubscribe in one click.', privacy: 'Privacy',
+    ok: 'Thank you! Your summary is ready.', dl: 'Download the summary (PDF)',
+    err: 'Please enter your first name, a valid e-mail address and your WhatsApp number with the country code (e.g. +41…).', fail: 'Sending failed. Please try again or write to contact@eric.swiss.',
+  },
+  de: {
+    pdf: '/docs/advisory-board-zahlen-2027-de-k2w9r.pdf', cover: '/images/etude-board-cover-de.jpg',
+    alt: 'Titelseite der Zusammenfassung «Advisory Board: was die Zahlen für ein KMU verändern»',
+    eyebrow: 'Kostenlose Zusammenfassung · Ausgabe 2027', title: 'Advisory Board: was die Zahlen für ein KMU verändern',
+    lead: 'Die Studie der kanadischen Entwicklungsbank mit über 1’000 KMU, auf 6 Seiten zusammengefasst und kommentiert für Schweizer KMU-Unternehmer.',
+    list: ['Die Ergebnisse vor und nach der Einführung eines Boards', 'Wo der Einfluss am grössten ist: Vision, Innovation, Risiken, Rentabilität', 'Die Kompetenzen, die Unternehmer suchen', 'Fünf Regeln, damit ein Board Ihnen keine Zeit raubt'],
+    first: 'Vorname', email: 'E-Mail', wa: 'WhatsApp', waPh: '+41 79 123 45 67', btn: 'Zusammenfassung erhalten',
+    legal: 'Mit dem Herunterladen sind Sie einverstanden, zum Advisory Board kontaktiert zu werden. Abmeldung mit einem Klick.', privacy: 'Datenschutz',
+    ok: 'Danke! Ihre Zusammenfassung ist bereit.', dl: 'Zusammenfassung herunterladen (PDF)',
+    err: 'Bitte geben Sie Ihren Vornamen, eine gültige E-Mail-Adresse und Ihre WhatsApp-Nummer mit Ländervorwahl ein (z. B. +41…).', fail: 'Das Senden ist fehlgeschlagen. Bitte erneut versuchen oder an contact@eric.swiss schreiben.',
+  },
+  it: {
+    pdf: '/docs/advisory-board-numeri-2027-it-p5h8z.pdf', cover: '/images/etude-board-cover-it.jpg',
+    alt: 'Copertina della sintesi «Advisory Board: cosa cambiano i numeri per una PMI»',
+    eyebrow: 'Sintesi gratuita · edizione 2027', title: 'Advisory Board: cosa cambiano i numeri per una PMI',
+    lead: 'Lo studio della banca di sviluppo del Canada su oltre 1\'000 PMI, riassunto in 6 pagine e commentato per gli imprenditori di PMI svizzere.',
+    list: ['I risultati prima e dopo la creazione di un board', 'Dove l’impatto è maggiore: visione, innovazione, rischi, redditività', 'Le competenze che gli imprenditori cercano', 'Cinque regole perché un board non le faccia perdere tempo'],
+    first: 'Nome', email: 'E-mail', wa: 'WhatsApp', waPh: '+41 79 123 45 67', btn: 'Ricevere la sintesi',
+    legal: 'Scaricando la sintesi, accetta di essere ricontattato in merito all’Advisory Board. Disiscrizione con un clic.', privacy: 'Privacy',
+    ok: 'Grazie! La sua sintesi è pronta.', dl: 'Scarica la sintesi (PDF)',
+    err: 'Inserisca il suo nome, un indirizzo e-mail valido e il suo numero WhatsApp con il prefisso internazionale (es. +41…).', fail: 'L’invio non è riuscito. Riprovi o scriva a contact@eric.swiss.',
+  },
+}[lang];
+const X = kind === 'board' ? B : T;
+const formName = kind === 'board' ? 'etude' : 'guide';
+const anchor = kind === 'board' ? 'etude' : 'guide';
+const pdf = X.pdf;
+const msgs = { err: X.err, fail: X.fail };
 ---
-<section class={`section guide guide--${tone}`} id="guide">
+<section class={`section guide guide--${tone}`} id={anchor}>
   <div class="wrap guide__in">
     <div class="guide__cover reveal">
-      <img src={T.cover} alt={T.alt} loading="lazy" width="455" height="643" />
+      <img src={X.cover} alt={X.alt} loading="lazy" width="455" height="643" />
     </div>
     <div class="guide__txt reveal">
-      <p class="eyebrow">{T.eyebrow}</p>
-      <Heading class="guide__h">{T.title}</Heading>
-      <p class="lead">{T.lead}</p>
-      <ul class="guide__list">{T.list.map((l) => <li>{l}</li>)}</ul>
+      <p class="eyebrow">{X.eyebrow}</p>
+      <Heading class="guide__h">{X.title}</Heading>
+      <p class="lead">{X.lead}</p>
+      <ul class="guide__list">{X.list.map((l) => <li>{l}</li>)}</ul>
       <div data-guide-body>
-        <form name="guide" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate data-guide-form>
-          <input type="hidden" name="form-name" value="guide" />
+        <form name={formName} method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate data-guide-form data-pdf={pdf} data-err={msgs.err} data-fail={msgs.fail}>
+          <input type="hidden" name="form-name" value={formName} />
           <input type="hidden" name="langue" value={lang.toUpperCase()} />
           <input type="hidden" name="provenance" value={source} />
           <input type="hidden" name="page" />
           <p hidden><label>Ne pas remplir <input name="bot-field" /></label></p>
           <div class="guide__row">
-            <label class="guide__f"><span>{T.first}</span><input name="prenom" type="text" autocomplete="given-name" required /></label>
-            <label class="guide__f"><span>{T.email}</span><input name="email" type="email" autocomplete="email" inputmode="email" required /></label>
-            <label class="guide__f guide__f--full"><span>{T.wa}</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder={T.waPh} required data-guide-wa /></label>
+            <label class="guide__f"><span>{X.first}</span><input name="prenom" type="text" autocomplete="given-name" required /></label>
+            <label class="guide__f"><span>{X.email}</span><input name="email" type="email" autocomplete="email" inputmode="email" required /></label>
+            <label class="guide__f guide__f--full"><span>{X.wa}</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder={X.waPh} required data-guide-wa /></label>
           </div>
-          <button class="btn guide__go" type="submit">{T.btn} <span class="arrow">→</span></button>
+          <button class="btn guide__go" type="submit">{X.btn} <span class="arrow">→</span></button>
           <p class="guide__err" data-guide-err hidden></p>
-          <p class="guide__s">{T.legal} <a href={path('privacy', lang)}>{T.privacy}</a></p>
+          <p class="guide__s">{X.legal} <a href={path('privacy', lang)}>{X.privacy}</a></p>
         </form>
       </div>
       <div class="guide__ok" data-guide-ok hidden>
-        <p><strong>{T.ok}</strong></p>
-        <a class="btn" href={pdf} target="_blank" rel="noopener" data-guide-dl>{T.dl} <span class="arrow">↓</span></a>
+        <p><strong>{X.ok}</strong></p>
+        <a class="btn" href={pdf} target="_blank" rel="noopener" data-guide-dl>{X.dl} <span class="arrow">↓</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<script define:vars={{ pdf, msgs }}>
+<script>
   document.querySelectorAll('[data-guide-form]').forEach((form) => {
+    if (form.dataset.bound) return;
+    form.dataset.bound = '1';
+    const pdf = form.dataset.pdf;
+    const msgs = { err: form.dataset.err, fail: form.dataset.fail };
     const root = form.closest('.guide');
     const err = root.querySelector('[data-guide-err]');
     const wa = form.querySelector('[data-guide-wa]');
     wa.addEventListener('focus', () => { if (!wa.value) wa.value = '+'; });
+    wa.addEventListener('input', () => { if (/^\+{2,}/.test(wa.value)) wa.value = wa.value.replace(/^\++/, '+'); });
     wa.addEventListener('blur', () => { if (wa.value === '+') wa.value = ''; });
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const email = form.email.value.trim();
       const prenom = form.prenom.value.trim();
-      let phone = wa.value.trim().replace(/^00/, '+').replace(/[^\d+]/g, '');
+      let phone = wa.value.trim().replace(/^00/, '+').replace(/[^\d+]/g, '').replace(/^\++/, '+');
       wa.value = phone;
       if (!prenom || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !/^\+[1-9]\d{6,14}$/.test(phone)) { err.textContent = msgs.err; err.hidden = false; return; }
       err.hidden = true;

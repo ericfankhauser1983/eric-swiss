@@ -642,6 +642,7 @@ const slider = (name: keyof typeof D, label: string, fmt: string) => ({ name, la
 
     const phoneIn = leadForm.elements.namedItem('whatsapp') as HTMLInputElement;
     phoneIn.addEventListener('focus', () => { if (!phoneIn.value) phoneIn.value = '+'; });
+    phoneIn.addEventListener('input', () => { if (/^\+{2,}/.test(phoneIn.value)) phoneIn.value = phoneIn.value.replace(/^\++/, '+'); });
     phoneIn.addEventListener('blur', () => { if (phoneIn.value.trim() === '+') phoneIn.value = ''; });
 
     leadForm.addEventListener('submit', async (e) => {

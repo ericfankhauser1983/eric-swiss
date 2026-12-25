@@ -31,8 +31,7 @@ proof:
     - value: "6 %"
       label: "des PME seulement disposent d’un tel conseil : un avantage encore rare"
   source: "Source : étude BDC (Banque de développement du Canada), données de Statistique Canada 2001-2011."
-  sourceLink: "Lire l’étude"
-  sourceUrl: "https://www.newswire.ca/news-releases/bdc-issues-first-ever-canadian-study-on-the-impact-of-advisory-boards-513960461.html"
+  sourceLink: "Recevoir la synthèse de l’étude"
 
 benefits:
   eyebrow: "Ce qu’il vous apporte"
