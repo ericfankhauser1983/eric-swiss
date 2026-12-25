@@ -15,7 +15,7 @@ faq:
     a: "An advisory board brings an outside, neutral view. It helps the founder prepare to step back, supports the successor in their first strategic decisions and makes it possible to discuss sensitive topics with people who are not part of the family."
   - q: "Does an advisory board replace a board of directors or a family council?"
     a: "No. The board of directors keeps its legal responsibilities, and the family council deals with relationships between family members. The advisory board is a consultative body that focuses on the company's strategy and performance. It complements both."
-draft: true
+draft: false
 ---
 
 **In a family SME, succession needs to be prepared at least five years before the target date, and an advisory board is one of the best tools to get it right.** The problem is almost never a lack of love for the company. It is the lack of a neutral view. The founder struggles to let go, the successor struggles to assert themselves, and the delicate issues get settled at the Sunday dinner table, between two bursts of emotion. An advisory board brings what is missing: people from outside the family who challenge the strategy, prepare the successor and help the founder hand over the reins.

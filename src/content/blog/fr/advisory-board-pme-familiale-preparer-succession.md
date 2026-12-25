@@ -15,7 +15,7 @@ faq:
     a: "Un Advisory Board apporte un regard externe et neutre. Il aide le fondateur à préparer son retrait, il accompagne le successeur dans ses premières décisions stratégiques et il permet de discuter des sujets sensibles avec des personnes qui ne font pas partie de la famille."
   - q: "Un Advisory Board remplace-t-il un conseil d'administration ou un conseil de famille ?"
     a: "Non. Le conseil d'administration garde ses responsabilités légales, et le conseil de famille traite des relations entre les membres de la famille. L'Advisory Board est un organe consultatif qui se concentre sur la stratégie et la performance de l'entreprise. Il complète les deux."
-draft: true
+draft: false
 ---
 
 **Dans une PME familiale, la succession se prépare au moins cinq ans avant la date visée, et un Advisory Board est l'un des meilleurs outils pour la réussir.** Le problème n'est presque jamais le manque d'amour pour l'entreprise. C'est l'absence de regard neutre. Le fondateur a du mal à lâcher, le successeur a du mal à s'imposer, et les sujets délicats se règlent à table, le dimanche, entre deux émotions. Un Advisory Board apporte ce qu'il manque : des personnes extérieures à la famille, qui challengent la stratégie, préparent le successeur et aident le fondateur à passer le relais.

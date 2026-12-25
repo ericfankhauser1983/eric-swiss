@@ -15,7 +15,7 @@ faq:
     a: "Ein Advisory Board bringt einen externen und neutralen Blick. Es hilft dem Gründer, seinen Rückzug vorzubereiten, begleitet den Nachfolger bei seinen ersten strategischen Entscheiden und ermöglicht es, heikle Themen mit Personen zu besprechen, die nicht zur Familie gehören."
   - q: "Ersetzt ein Advisory Board den Verwaltungsrat oder einen Familienrat?"
     a: "Nein. Der Verwaltungsrat behält seine gesetzlichen Verantwortlichkeiten, und der Familienrat befasst sich mit den Beziehungen zwischen den Familienmitgliedern. Das Advisory Board ist ein beratendes Gremium, das sich auf Strategie und Leistung des Unternehmens konzentriert. Es ergänzt beide."
-draft: true
+draft: false
 ---
 
 **In einem Familien-KMU muss die Nachfolge mindestens fünf Jahre vor dem angestrebten Termin vorbereitet werden, und ein Advisory Board ist eines der besten Werkzeuge, damit sie gelingt.** Das Problem ist fast nie fehlende Liebe zum Unternehmen. Es ist das Fehlen eines neutralen Blicks. Der Gründer kann schwer loslassen, der Nachfolger kann sich schwer durchsetzen, und die heiklen Themen werden am Sonntag am Familientisch geregelt, zwischen zwei Gefühlsausbrüchen. Ein Advisory Board bringt, was fehlt: Personen ausserhalb der Familie, die die Strategie hinterfragen, den Nachfolger vorbereiten und dem Gründer helfen, den Stab weiterzugeben.
