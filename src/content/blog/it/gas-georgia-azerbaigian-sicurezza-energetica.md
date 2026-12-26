@@ -15,7 +15,7 @@ faq:
     a: "Soprattutto dall'idroelettrico. Nel 2025 le centrali idroelettriche hanno prodotto circa 11 miliardi di kWh su 13,8 miliardi, cioè intorno all'80% della produzione del Paese."
   - q: "Perché la sicurezza energetica conta per un investitore in Georgia?"
     a: "Perché incide sulle spese di un immobile, sul costo di produzione di un'azienda e sulla stabilità del Paese. Un approvvigionamento garantito per contratto su 20 anni con un vicino partner riduce l'incertezza su questi tre punti."
-draft: true
+draft: false
 ---
 
 **La Georgia non dipende da Mosca per il suo gas: dipende prima di tutto da Baku.** Secondo il piano del ministero dell'Economia per il 2026, quasi l'88% del gas importato arriva dall'Azerbaigian. Un contratto firmato a maggio 2026 garantisce 500 milioni di m³ all'anno per 20 anni, a condizioni di prezzo «sociali». E l'elettricità del Paese arriva per circa l'80% dalle sue dighe. Per un investitore o un imprenditore, l'energia in Georgia poggia quindi su una base prevedibile, ancorata a un solido partenariato regionale.

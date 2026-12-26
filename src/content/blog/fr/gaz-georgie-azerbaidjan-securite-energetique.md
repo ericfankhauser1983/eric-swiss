@@ -15,7 +15,7 @@ faq:
     a: "Surtout de l'hydroélectricité. En 2025, les centrales hydrauliques ont produit environ 11 milliards de kWh sur 13,8 milliards, soit autour de 80 % de la production du pays."
   - q: "Pourquoi la sécurité énergétique compte-t-elle pour un investisseur en Géorgie ?"
     a: "Parce qu'elle conditionne les charges d'un logement, le coût de production d'une entreprise et la stabilité du pays. Un approvisionnement contractualisé sur 20 ans avec un voisin partenaire réduit l'incertitude sur ces trois points."
-draft: true
+draft: false
 ---
 
 **La Géorgie ne dépend pas de Moscou pour son gaz : elle dépend d'abord de Bakou.** Selon le plan du ministère de l'Économie pour 2026, près de 88 % du gaz importé vient d'Azerbaïdjan. Un contrat signé en mai 2026 garantit 500 millions de m³ par an pendant 20 ans aux conditions de prix « sociales ». Et l'électricité du pays vient à environ 80 % de ses barrages. Pour un investisseur ou un entrepreneur, c'est une base énergétique prévisible, ancrée dans un partenariat régional solide.

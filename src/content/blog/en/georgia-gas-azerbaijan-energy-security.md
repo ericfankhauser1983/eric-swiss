@@ -15,7 +15,7 @@ faq:
     a: "Mostly from hydropower. In 2025, hydroelectric plants produced about 11 billion kWh out of 13.8 billion, or around 80% of the country's output."
   - q: "Why does energy security matter for an investor in Georgia?"
     a: "Because it shapes the running costs of a home, a company's production costs and the stability of the country. A supply contracted for 20 years with a partner neighbour reduces uncertainty on all three points."
-draft: true
+draft: false
 ---
 
 **Georgia does not depend on Moscow for its gas: it depends first and foremost on Baku.** That is the real story of energy in Georgia. According to the Ministry of Economy's plan for 2026, nearly 88% of imported gas comes from Azerbaijan. A contract signed in May 2026 guarantees 500 million m³ a year for 20 years at "social" price conditions. And about 80% of the country's electricity comes from its dams. For an investor or an entrepreneur, this is a predictable energy base, anchored in a solid regional partnership.

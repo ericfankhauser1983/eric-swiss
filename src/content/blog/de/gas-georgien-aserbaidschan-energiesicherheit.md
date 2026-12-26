@@ -15,7 +15,7 @@ faq:
     a: "Vor allem aus Wasserkraft. 2025 produzierten die Wasserkraftwerke rund 11 von 13,8 Milliarden kWh, also etwa 80 % der Stromproduktion des Landes."
   - q: "Warum zählt die Energiesicherheit für einen Investor in Georgien?"
     a: "Weil sie die Nebenkosten einer Wohnung, die Produktionskosten eines Unternehmens und die Stabilität des Landes bestimmt. Eine vertraglich über 20 Jahre gesicherte Versorgung durch einen Partner in der Nachbarschaft verringert die Unsicherheit in allen drei Punkten."
-draft: true
+draft: false
 ---
 
 **Georgien hängt beim Gas nicht von Moskau ab: Es hängt in erster Linie von Baku ab.** Bei der Energie in Georgien zeigt der Plan des Wirtschaftsministeriums für 2026 ein klares Bild: Fast 88 % des importierten Gases kommen aus Aserbaidschan. Ein im Mai 2026 unterzeichneter Vertrag garantiert 500 Millionen m³ pro Jahr während 20 Jahren, zu «sozialen» Preiskonditionen. Und der Strom des Landes stammt zu rund 80 % aus seinen Stauseen. Für einen Investor oder Unternehmer ist das eine berechenbare Energiebasis, verankert in einer soliden regionalen Partnerschaft.
