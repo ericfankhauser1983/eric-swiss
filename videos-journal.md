@@ -64,8 +64,54 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-23 | React du jour (à filmer le 23/12, remplace R3, qui reste en réserve) | Dette : la France prévoit d'emprunter 340 Md€ à moyen et long terme en 2027, record (310 Md€ en 2026, +30 Md€ ; remboursements +19,4 Md€), Agence France Trésor via Entrevue, 22/12/2026 ; Géorgie autour de 33 % du PIB (FMI) | « 340 milliards d'euros. Ce que la France va emprunter en 2027. » | proposé | — | —
 2026-12-24 | React du jour (à filmer le 24/12, remplace R4, qui reste en réserve) | Dons familiaux 2027 : 70 000 € d'argent donnés sans impôt par donateur et par bénéficiaire en 2027 (contre 31 865 € aujourd'hui), sans limite d'âge du donateur, pour la seule année 2027 ; loi de finances adoptée le 18/12, Conseil constitutionnel saisi le 21/12, pas encore promulguée (MoneyVox 15/12, MySweetImmo 22/12/2026) | « 70 000 euros. Ce que vous pourrez donner à votre enfant sans impôt. En 2027 seulement. » | proposé | — | —
 2026-12-25 | React du jour (à filmer le 25/12, remplace R5, qui reste en réserve) | Budget 2027 : l'abattement de 152 500 € par bénéficiaire de l'assurance-vie (primes versées avant 70 ans) est maintenu, le Sénat proposait 100 000 € ; loi adoptée le 18/12, Conseil constitutionnel saisi, pas encore promulguée (Investir Mag, 24/12/2026) | « 152 500 €. Le Sénat voulait 100 000. » | proposé | — | —
+2026-12-26 | React du jour (à filmer le 26/12) | Rien de fort dans les dernières 24 heures (lendemain de Noël, aucune décision du Conseil constitutionnel publiée à notre connaissance) : rappel du React de secours R6 « Fitch : France ↓, Géorgie ↑ » (videos/semaine-2026-12-21.md) | « Le même jour, Fitch a abaissé la France et relevé la Géorgie. » | proposé | — | —
+2026-12-28 | React | Smic +1,6 %, inflation 2,8 % (R1) | « +1,6 % / +2,8 % » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-28 | éducative | 6 % ou 7 % : rendement sur fonds propres, exemple de calcul (E1) | « 6 % ou 7 % » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-28 | vente | Le calcul de mon premier rendez-vous (V1) | « 5 minutes » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-29 | React | Loi de finances 2027 : votée en décembre, appliquée à 2026, six saisines (R2) | « 48 060 € » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-29 | éducative | Batumi 7,4 % brut, Tbilissi 8,5 % brut (E2) | « 7,4 % / 8,5 % » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-29 | vente | Batumi ou Tbilissi : ma question (V2) | « Batumi ou Tbilissi ? » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-30 | React | Flat tax 31,4 % contre loyers imposés à 5 % en Géorgie (R3) | « 31,4 % / 5 % » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-30 | éducative | Gudauri 38 € contre Zermatt 96 € (E3) | « 38 € / 96 € » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-30 | vente | Gudauri se calcule sur 4 mois (V3) | « 4 mois, pas 12 » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-31 | React | Livret A : plafond 22 950 €, sondage en commentaire (R4) | « 22 950 € » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-31 | éducative | +7,5 % en 2025 : les 3 moteurs de la Géorgie (E4) | « +7,5 % » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-31 | vente | Mes 3 refus en 2027, agenda en bio (V4) | « 3 refus » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-01 | React | 340 Md€ à emprunter en 2027 (R5, reprise du React du 23/12) | « 340 Md€ » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-01 | éducative | Ma résolution en 3 chiffres (E5) | « 1. 2. 3. » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-01 | vente | Votre premier rendez-vous de 2027, agenda en bio (V5) | « 3 questions » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-02 | React | Assurance-vie 152 500 € (R6, reprise du React du 25/12) | « 152 500 € » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-02 | éducative | Une société en un jour (E6) | « 1 jour » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-02 | vente | Compte bancaire de société : le dossier d'abord (V6) | « Le dossier d'abord » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-03 | React | Don familial 70 000 € en 2027 (R7, reprise du React du 24/12) | « 70 000 € » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-03 | éducative | Comment investir en Géorgie depuis la France ? (E7, vidéo de recherche) | « Comment investir en Géorgie depuis la France ? » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2027-01-03 | vente | Par où on commence, lien de la bio (V7) | « Par où on commence ? » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
 
 ## Analyses hebdomadaires
+
+### Semaine du 19 au 25/12/2026 (lue le 26/12/2026, Windsor.ai, lecture seule ; vidéos des 24 et 25/12 avant J+3)
+
+Contexte : Windsor ne renvoie que **6 vidéos TikTok** créées sur la période (19/12 à 11 h 15 et 17 h 15, 24/12 et 25/12 aux mêmes heures, heure du serveur) ; aucune du 20 au 23/12 (retard de transmission ou pause de Noël, question posée à Eric). D'après leurs légendes, **aucune ne vient des scripts du calendrier ni des React du jour** (deuxième semaine de suite). YouTube : lecture impossible, quota quotidien de l'API de Windsor épuisé (« reset at midnight Pacific Time ») ; à relire lundi. Instagram : toujours inactif chez Windsor (« sign_in_again »). Messages « GÉORGIE » et rendez-vous : non mesurés.
+
+- TikTok (compte) : 9 005 vues du 19 au 24/12 (2 414 le 19/12, puis 1 093 à 1 492 par jour ; les chiffres du 25/12 ne sont pas encore transmis), 108 partages, 85 visites de profil ; abonnés 18 661 (19/12) → 18 694 (26/12), soit +33. Ces vues quotidiennes du compte suivent une définition Windsor qui a déjà varié (relevé du 21/12) : tendance seulement.
+- TikTok (vidéos) : 213 à 288 vues, durées de 48 à 70 s, **4,8 à 8,6 s regardées en moyenne (10 à 14 % de la vidéo)**, 0,7 à 3,3 % jusqu'au bout, 0 à 1 partage, 3 abonnés attribués.
+
+Les 3 meilleures :
+1. « 13 000 euros d'impôt par an pendant 10 ans. En Géorgie, cette somme peut devenir un patrimoine » (25/12, 60 s) : 257 vues, 8,6 s regardées (14,2 %, meilleure part de la semaine), 1 partage. Pourquoi : un chiffre concret dans la première phrase.
+2. « Ton premier appartement, pas ton dixième. Par où on commence ? » (19/12, 50 s) : 288 vues, 7,0 s (13,8 %), 3,0 % jusqu'au bout. Pourquoi : une promesse claire (le premier pas) et une durée plus courte.
+3. « À Batumi, personne ne fixe ton loyer à ta place » (24/12, 52 s) : 288 vues, 6,8 s (13,1 %), 3,3 % jusqu'au bout (meilleur taux). Nuance : c'est une reprise du sujet de la meilleure vidéo de la semaine du 14/12 (742 vues) ; la reprise ne refait pas le score.
+
+Les 3 moins bonnes :
+1. « Accessible, rentable et sûr. C'est ce que cherchent tous les Suisses qui m'appellent » (25/12, 48 s) : 213 vues, 4,8 s (9,9 %). Trois adjectifs, aucun chiffre ; et un public suisse sur un compte dont l'audience est française.
+2. « Certains n'achètent pas un appartement. Ils achètent l'immeuble entier » (19/12, 67 s) : 275 vues, 7,2 s (10,8 %), 0,7 % jusqu'au bout. Trop long pour une accroche sans chiffre.
+3. « Un 3e pilier qui prend à peine de la valeur » (24/12, 70 s) : 263 vues, 8,1 s (11,5 %), 1 abonné. Sujet suisse (3e pilier) sur un public français, et la vidéo la plus longue de la semaine.
+
+Diagnostic (skill tiktok-growth) : blocage en phase 1 : les vidéos sont testées sur environ 250 personnes et s'arrêtent là, parce que 86 à 90 % de la vidéo n'est pas regardée. Le levier n'est pas le sujet mais la durée et la première seconde.
+
+3 changements pour la semaine du 28/12 (appliqués dans videos/semaine-2026-12-28.md) :
+1. Durées de 30 à 40 s (environ 80 mots) ; les vidéos de 48 à 70 s de la semaine sont regardées 5 à 9 s.
+2. Un chiffre dans la première phrase, sujets français sur TikTok (le 3e pilier et les « Suisses qui m'appellent » restent pour LinkedIn).
+3. Une version express (première phrase, 3 points, dernière phrase) pour chaque vidéo, au cas où Eric préfère tourner à sa façon, et deux séances de tournage programmées (27/12 et 30/12) pour tenir le rythme pendant les fêtes.
 
 ### Point de départ (lu le 11/12/2026, 30 derniers jours, Windsor.ai)
 - Instagram : environ 100 publications du 11/11 au 10/12. Les 5 plus fortes : « 10 000 € en France : livret A, parking ou PER » (15/11, 163 542 vues, 1 635 partages, 2 059 enregistrements) ; « La propriété privée n'est plus supportable » (11/11, 106 642 vues, 1 707 partages) ; « le comportement des journalistes » (12/11, 78 097 vues) ; « Un média financé par l'État » (16/11, 66 303 vues) ; « 3 000 euros par mois et on te dit que tu fais partie des riches » (09/12, 57 863 vues).

@@ -2,7 +2,7 @@
 
 Stratégie : MARKETING.md, section 13 (ajoutée le 24/12/2026 à la demande d'Eric). Audit le premier lundi de chaque mois.
 
-Format de l'audit : `date | moteur | requête | cité (oui / non : Eric, eric.swiss, FFI) | description donnée | juste ? (erreurs) | sources citées`
+Format de l'audit : `date | moteur | requête | nommé dans la réponse (oui / non : Eric, FFI) | eric.swiss parmi les sources (oui / non) | description donnée | juste ? (erreurs) | sources citées` (colonnes « nommé » et « source » séparées depuis le 26/12/2026, MARKETING.md section 13)
 
 ## Point de départ (24/12/2026)
 - Technique : robots.txt ouvert à tous les robots ; llms.txt présent (description FR/EN/DE/IT, offre Advisory Board en propre) ; schéma Person avec sameAs (LinkedIn, TikTok, YouTube ; Instagram retiré tant que le compte est banni) et trois passages médias en subjectOf.
