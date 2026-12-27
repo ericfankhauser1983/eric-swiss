@@ -11,6 +11,19 @@ Format de l'audit : `date | moteur | requête | nommé dans la réponse (oui / n
 - Mesure du trafic venu des IA : impossible pour l'instant (Windsor.ai ne connecte que Search Console ; Google Analytics 4 ou Plausible à connecter par Eric).
 - Phrase d'entité proposée à Eric (à valider) : « Eric Fankhauser, entrepreneur suisse installé à Tbilissi : investissement immobilier en Géorgie avec FFI, création de société en Géorgie et Advisory Board pour PME. »
 
+## Protocole de l'audit mensuel (établi le 27/12/2026, skill seo-ai-visibility-toolkit:ai-observation-sampling-design)
+
+Objectif : savoir si Eric Fankhauser, eric.swiss ou FFI sont **nommés** et **cités** quand quelqu'un pose les questions de la section 13, et si la description est juste.
+
+- **Échantillon figé avant le premier audit** (04/01/2027), sans choisir après coup les requêtes où Eric apparaît : 4 groupes de tâches. (1) Découverte : « investir en Géorgie depuis la Suisse », « investir dans l'immobilier à Batumi », « acheter un appartement à Tbilissi quand on est étranger », « in Georgien investieren aus der Schweiz », « invest in Georgia real estate from Switzerland ». (2) Comparaison : « Batumi ou Tbilissi pour investir », « rendement locatif à Batumi ». (3) Accompagnement : « conseiller immobilier francophone en Géorgie », « créer une société en Géorgie depuis la Suisse », « Advisory Board pour PME en Suisse romande ». (4) Marque : « qui est Eric Fankhauser ? », « FFI immobilier Géorgie avis ». Les requêtes restantes de la section 13 sont passées si le temps le permet, notées à part.
+- **Moteurs** : ChatGPT (recherche activée), Perplexity, Google AI Mode, aperçu IA de Google (noté séparément), Gemini, Copilot.
+- **Conditions** : session neuve, sans compte connecté quand c'est possible, langue de la requête, pays noté (navigateur d'Eric ou de la routine), date et heure de chaque passage, libellé du modèle s'il est visible.
+- **Répétition** : 2 passages par requête et par moteur (veille du 27/12 : citations très instables). 12 requêtes × 6 moteurs × 2 = **144 réponses prévues** ; on donne toujours le nombre de réponses obtenues et le nombre d'échecs (« 3 nommées sur 138 obtenues, 6 indisponibles, 144 prévues »).
+- **Résultat principal, une seule case par réponse** : (a) Eric ou FFI nommé et une page d'eric.swiss citée ; (b) nommé sans page d'eric.swiss ; (c) page d'eric.swiss citée sans que le nom figure dans la réponse ; (d) rien ; (e) réponse indisponible ou en échec.
+- **Mesures séparées** : la description est-elle juste (erreurs relevées mot pour mot) ; la source citée soutient-elle ce que dit l'IA (skill ai-citation-evidence-scoring) ; liste des domaines cités (là où il faut être présent).
+- **Limites** : une réponse d'IA varie selon le moment, le compte et le pays ; un audit mensuel n'est pas une part de marché ; une hausse après une modification du site ne lui est pas attribuée seule. Comparaison au mois suivant uniquement sur le même échantillon et dans les mêmes conditions.
+- **Qui fait le passage** : la routine dans le navigateur (lecture seule) si un navigateur est disponible ; sinon Eric passe les 5 requêtes prioritaires de la section 13 (les trois premières en français du groupe 1, la requête en allemand, « qui est Eric Fankhauser ? ») et envoie réponses ou captures. Aucune requête ne contient d'information privée.
+
 ## Audits
 
 ## Mentions gagnées (presse, podcasts, articles LinkedIn, forums)
