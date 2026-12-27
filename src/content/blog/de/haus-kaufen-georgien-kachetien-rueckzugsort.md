@@ -16,7 +16,7 @@ faq:
     a: "Kachetien ist die grosse Weinregion Georgiens, östlich von Tiflis. Dort kauft man in erster Linie Lebensqualität: Raum, Natur, Wein, Autonomie. Tiflis und Batumi bleiben die beste Wahl für eine Renditeanlage. Beide Ansätze ergänzen sich."
   - q: "Ist eine Villa in Kachetien eine gute Renditeanlage?"
     a: "Das ist nicht ihr Hauptzweck. Das von FFI vorgestellte Projekt beschreibt sich selbst als sicherer Hafen und nicht als Renditeanlage. Für Mieteinnahmen bevorzuge ich eine Wohnung in Tiflis oder Batumi."
-draft: true
+draft: false
 ---
 
 **Ja, ein Ausländer kann in Georgien ein Haus kaufen, samt Grundstück und ohne Wohnsitzbedingung.** Die einzige Grenze betrifft landwirtschaftliche Flächen, die georgischen Staatsbürgern vorbehalten sind. Wer ein Haus kaufen will in Georgien, etwa eine Villa auf Bauland, erlebt in der Praxis ein einfaches, schnelles Verfahren ohne Handänderungssteuer. Kachetien, die grosse Weinregion östlich von Tiflis, zieht immer mehr Käufer an, die keine Rendite suchen, sondern einen Lebensort und Autonomie. Ich erkläre Ihnen, wie ich einen solchen Kauf angehe und warum ich ihn klar von einer Renditewohnung in Batumi unterscheide.

@@ -16,7 +16,7 @@ faq:
     a: "Kakheti is Georgia's main wine region, east of Tbilisi. What you buy there is first and foremost a way of life: space, nature, wine, self-sufficiency. Tbilisi and Batumi remain the best choices for a rental investment. The two approaches complement each other."
   - q: "Is a villa in Kakheti a good rental investment?"
     a: "That is not its main purpose. The estate project presented by FFI describes itself as a safe-haven asset, not a yield investment. For rental income, I favour an apartment in Tbilisi or Batumi."
-draft: true
+draft: false
 ---
 
 **Yes, a foreigner can buy a house in Georgia, with its land, with no residency requirement.** The only limit concerns agricultural land, which is reserved for Georgian citizens. In practice, buying a villa on a building plot is simple, fast and free of transfer tax. Kakheti, the great wine region east of Tbilisi, attracts more and more buyers who are not looking for yield, but for a place to live and to be self-sufficient. Here is how I approach this kind of purchase, and why I keep it clearly separate from a yield apartment in Batumi.

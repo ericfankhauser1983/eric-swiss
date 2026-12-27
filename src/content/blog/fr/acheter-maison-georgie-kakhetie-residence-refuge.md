@@ -16,7 +16,7 @@ faq:
     a: "La Kakhétie est la grande région viticole de Géorgie, à l'est de Tbilissi. On y achète d'abord un cadre de vie : espace, nature, vin, autonomie. Tbilissi et Batumi restent les meilleurs choix pour un placement locatif. Les deux approches sont complémentaires."
   - q: "Une villa en Kakhétie est-elle un bon investissement locatif ?"
     a: "Ce n'est pas sa vocation première. Le projet de domaine présenté par FFI se décrit lui-même comme un actif refuge et non comme un placement de rendement. Pour un revenu locatif, je privilégie un appartement à Tbilissi ou à Batumi."
-draft: true
+draft: false
 ---
 
 **Oui, un étranger peut acheter une maison en Géorgie, avec son terrain, sans condition de résidence.** La seule limite concerne les terres agricoles, réservées aux citoyens géorgiens. En pratique, acheter une villa sur un terrain constructible est simple, rapide et sans droits de mutation. La Kakhétie, la grande région du vin à l'est de Tbilissi, attire de plus en plus d'acheteurs qui ne cherchent pas un rendement, mais un lieu de vie et d'autonomie. Je vous explique comment j'aborde ce type d'achat, et pourquoi je le distingue clairement d'un appartement de rendement à Batumi.
