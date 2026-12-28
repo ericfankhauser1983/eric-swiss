@@ -118,7 +118,7 @@ Drei Pflichten, die man nicht vergessen darf:
 2. **Das georgische Bankkonto melden** beim Zentralen Kontaktpunkt der Belgischen Nationalbank, wie jedes Konto im Ausland.
 3. **Belege der in Georgien bezahlten Steuer aufbewahren**: Jahreserklärungen, Quittungen, Verwaltungsvertrag.
 
-Die genaue Behandlung hängt von Ihrer Situation ab: Einkommen, Zivilstand, weitere Immobilien. Ich lasse die belgische Erklärung immer von einem Steuerberater prüfen, mit unseren Partner-Steuerexperten. Die georgische Seite erkläre ich ausführlich in meinem [Ratgeber zu den Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/), die Wahl zwischen Privatperson und Gesellschaft in [diesem Artikel zur Mietsteuer](/de/blog/mietsteuer-georgien-privat-oder-gesellschaft/).
+Die genaue Behandlung hängt von Ihrer Situation ab: Einkommen, Zivilstand, weitere Immobilien. Ich lasse die belgische Erklärung immer von einem Steuerberater prüfen, mit unseren Partner-Steuerexperten. Die georgische Seite erkläre ich ausführlich in meinem [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/), die Wahl zwischen Privatperson und Gesellschaft in [diesem Artikel zur Mietsteuer](/de/blog/mietsteuer-georgien-privat-oder-gesellschaft/).
 
 ### Meine Methode für belgische Kunden
 

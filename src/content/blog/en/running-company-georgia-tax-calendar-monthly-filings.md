@@ -1,7 +1,7 @@
 ---
 title: "Running a company in Georgia day to day: the tax calendar a Swiss business owner needs to know"
 seoTitle: "Running a company in Georgia: the tax calendar"
-description: "Business taxation in Georgia day to day: filings on the 15th, VAT, payroll, property tax, annual accounts. The calendar to keep and the mistakes to avoid."
+description: "Business taxation in Georgia day to day: filings on the 15th, VAT, payroll, dividends, annual accounts. The calendar to keep and the mistakes to avoid."
 date: 2026-11-23
 translationKey: gerer-societe-georgie-calendrier-fiscal
 category: entrepreneuriat
@@ -40,9 +40,8 @@ When a dividend is paid, a further 5% withholding applies for an individual shar
 
 ## The annual deadlines not to forget
 
-Alongside the monthly rhythm, three dates come back every year:
+Alongside the monthly rhythm, two deadlines come back every year:
 
-- **Corporate property tax**: up to 1% of the average book value of taxable assets. The return and payment are due no later than 1 April of the following year, with an advance payment on 15 June ([Andersen](https://ge.andersen.com/georgian-property-tax/)). A company that owns an office or an apartment is concerned.
 - **Annual accounts**: every company, even a dormant one, files its financial statements on the accounting and audit supervision portal (SARAS), separate from rs.ge. The usual deadline is 1 October, to be confirmed each year ([Gegidze](https://www.gegidze.com/post/georgia-tax-deadlines-2026-every-rs-ge-filing-date-in-one-calendar)).
 - **Special statuses** (International Company, Virtual Zone, Small Business): they have their own confirmations and conditions, which need to be reviewed every year.
 

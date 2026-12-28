@@ -42,7 +42,7 @@ georgia:
     - value: "5%"
       label: "tax on rental income"
     - value: "0"
-      label: "property tax or council tax"
+      label: "transfer duty proportional to the purchase price"
     - value: "33%"
       label: "public debt to GDP"
 

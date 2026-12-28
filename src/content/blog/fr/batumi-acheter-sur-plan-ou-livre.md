@@ -1,6 +1,6 @@
 ---
 title: "Immobilier à Batumi : acheter sur plan ou un appartement livré ? Comment je choisis selon l'objectif"
-seoTitle: "Immobilier à Batumi : acheter sur plan ou livré ?"
+seoTitle: "Acheter sur plan à Batumi, est-ce sûr ? Sur plan ou livré"
 description: "Immobilier à Batumi : 10 883 ventes en huit mois, 72 % d'acheteurs étrangers dans le neuf. Sur plan ou livré, ma grille pour choisir selon votre objectif."
 date: 2026-12-04
 translationKey: batumi-sur-plan-ou-livre
@@ -14,7 +14,7 @@ faq:
     a: "Les promoteurs proposent souvent 20 % à la réservation puis le solde sur 30 à 40 mois, ou 30 % au départ puis des mensualités jusqu'à la livraison."
   - q: "Un étranger peut-il acheter un appartement à Batumi ?"
     a: "Oui. En Géorgie, un étranger peut acheter en pleine propriété, même à distance. Les loyers d'un particulier enregistré sont imposés à 5 %, et la plus-value n'est pas imposée après deux ans."
-  - q: "Comment choisir un promoteur à Batumi ?"
+  - q: "Acheter sur plan à Batumi est-il sûr ? Comment choisir un promoteur fiable ?"
     a: "Vérifiez son historique de livraison, le financement du chantier, par exemple par TBC ou Bank of Georgia, l'emplacement près de la mer, des parcs et des transports, et la facilité de revente."
 draft: false
 ---
@@ -57,7 +57,7 @@ La contrepartie est claire : vous payez le prix d'aujourd'hui. La plus-value de 
 
 Ce choix convient à celui qui veut un revenu, prépare sa retraite ou veut tester le marché sans attendre.
 
-## Ma grille pour choisir le promoteur et l'emplacement
+## Acheter sur plan à Batumi est-il sûr ? Ma grille pour choisir un promoteur fiable
 
 Sur plan ou livré, deux décisions comptent plus que le format : le promoteur et l'emplacement. Voici ce que je vérifie.
 

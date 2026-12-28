@@ -111,7 +111,7 @@ Einen Punkt erwähne ich bei meinen Kunden immer: **Eine georgische Gesellschaft
 
 **5. Die Liegenschaft in der Schweiz nicht deklarieren.** Die Schweizer Befreiung entbindet nicht von der Deklaration. Das ist die häufigste Falle, und die am einfachsten zu vermeidende.
 
-Alle Details finden Sie in meinem [Ratgeber zu den Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/) und, wenn Sie sich für eine Struktur entscheiden, in meinem [Ratgeber zur Firmengründung in Georgien](/de/ratgeber/firma-gruenden-georgien/). Und um das Nettoeinkommen einer Wohnung zu berechnen, empfehle ich [meinen Artikel über den Cashflow von Immobilien in Georgien](/de/blog/cashflow-immobilien-georgien-berechnung/).
+Alle Details finden Sie in meinem [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/) und, wenn Sie sich für eine Struktur entscheiden, in meinem [Ratgeber zur Firmengründung in Georgien](/de/ratgeber/firma-gruenden-georgien/). Und um das Nettoeinkommen einer Wohnung zu berechnen, empfehle ich [meinen Artikel über den Cashflow von Immobilien in Georgien](/de/blog/cashflow-immobilien-georgien-berechnung/).
 
 ## Mein Rat
 

@@ -112,6 +112,8 @@ In un'azienda familiare bisogna aggiungere una seconda condizione: la famiglia d
 
 Ho anche imparato che è meglio iniziare troppo presto che troppo tardi. Un'azienda che prepara la propria successione diventa più solida, anche se alla fine la trasmissione avviene più tardi del previsto. Una squadra più autonoma, processi documentati e una strategia discussa regolarmente: tutto questo ha valore, qualunque cosa accada.
 
+Per rendere l'azienda trasmissibile, chiunque la rilevi, veda anche [la mia check-list per la successione di una PMI svizzera](/it/blog/successione-pmi-svizzera-rendere-azienda-trasmissibile/).
+
 ## Il mio consiglio
 
 Se dirigete una PMI familiare e pensate di trasmetterla entro cinque-dieci anni, non chiedetevi prima di tutto «chi la rileverà?». Chiedetevi piuttosto: «la mia azienda e la mia famiglia sono pronte per questo passaggio?». E iniziate con una diagnosi onesta, con persone che non fanno parte della famiglia.

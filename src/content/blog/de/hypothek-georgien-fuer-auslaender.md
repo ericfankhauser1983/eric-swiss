@@ -12,8 +12,8 @@ faq:
     a: "Ja. Georgische Banken vergeben Kredite an Ausländer, ohne Aufenthaltsbewilligung. Das Eigenkapital kann bis auf 20 % sinken, und mit 40 % Eigenkapital in einem zugelassenen Projekt wird weder ein Einkommensnachweis noch ein Nachweis des Steuerwohnsitzes verlangt."
   - q: "Wie viel Eigenkapital brauche ich für einen Kauf mit Kredit in Georgien?"
     a: "In der Praxis reichen 20 %, auch ohne aussergewöhnliches Dossier. Mit 40 % ist das Dossier noch einfacher. Anderswo, etwa in Dubai, braucht es oft 40 bis 50 %."
-  - q: "Wie hoch sind die Hypothekarzinsen in Georgien?"
-    a: "Per 1. Dezember 2026 bietet die Bank of Georgia Zinsen ab 6,5 % in Euro und 7,5 % in Dollar an. In Lari sind die Zinsen höher, effektiv rund 11 bis 14 %."
+  - q: "Wie prüft eine georgische Bank Bonität und Zinsen bei Ausländern?"
+    a: "Die Bank prüft die Tragbarkeit: Die Regeln der Nationalbank begrenzen den Anteil des Einkommens, der in die Raten fliesst. Der Zins hängt von Währung, Laufzeit und Dossier ab, per 1. Dezember 2026 ab 6,5 % in Euro bei der Bank of Georgia. Mit 40 % Eigenkapital in einem zugelassenen Projekt stellt FFI fest, dass kein Einkommensnachweis verlangt wird."
   - q: "Ist ein Bankkredit oder der Zahlungsplan des Bauträgers besser?"
     a: "Während der Bauphase ist der zinslose Zahlungsplan des Bauträgers fast immer der beste Hebel. Der Bankkredit lohnt sich für eine fertige Wohnung, wenn die Miete die Monatsrate deckt."
 draft: false
@@ -139,7 +139,7 @@ Die Gebühren bleiben bescheiden:
 | Todesfallversicherung des Kreditnehmers | von manchen Banken verlangt |
 | Handänderungssteuer | keine für den Käufer |
 
-Keine Handänderungssteuer, 5 % Steuer auf Mieteinnahmen und keine Steuer auf den Wertzuwachs nach zwei Jahren: Alles steht in unserem [Ratgeber zu Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
+Keine Handänderungssteuer, 5 % Steuer auf Mieteinnahmen und keine Steuer auf den Wertzuwachs nach zwei Jahren: Alles steht in unserem [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
 
 ## Mein Rat
 

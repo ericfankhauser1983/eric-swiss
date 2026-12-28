@@ -59,7 +59,7 @@ Gebäudekosten, Internet, nicht weiterverrechnete Verbräuche, kleine Reparature
 
 ### 5. Die Steuer
 
-Das ist die gute Nachricht. In Georgien zahlt eine Privatperson, die eine Wohnung zu Wohnzwecken vermietet und sich als Vermieter registriert, **5 % auf die Bruttomieten**, ohne Abzug von Kosten ([Steuergesetzbuch, Artikel 81, Matsne](https://matsne.gov.ge/en/document/view/1043717)). Und der Wertzuwachs ist nach zwei Jahren Haltedauer steuerfrei. Alle Details finden Sie in [meinem Ratgeber zu Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
+Das ist die gute Nachricht. In Georgien zahlt eine Privatperson, die eine Wohnung zu Wohnzwecken vermietet und sich als Vermieter registriert, **5 % auf die Bruttomieten**, ohne Abzug von Kosten ([Steuergesetzbuch, Artikel 81, Matsne](https://matsne.gov.ge/en/document/view/1043717)). Und der Wertzuwachs ist nach zwei Jahren Haltedauer steuerfrei. Alle Details finden Sie in [meinem Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
 
 ## Mietrendite in Batumi berechnen: Schritt für Schritt in drei Szenarien
 

@@ -85,7 +85,7 @@ Keine dieser Baustellen lässt sich in ein paar Wochen erledigen. Eine rechte Ha
 
 Der letzte Punkt der Liste wird oft vergessen. Viele Unternehmer haben den grössten Teil ihres Vermögens in ihrem Unternehmen. Die Nachfolge vorbereiten heisst auch, die Zeit danach vorzubereiten: das Vermögen diversifizieren, zum Beispiel in Immobilien, um nicht mehr von einem einzigen Wert abzuhängen. Das ist ein Thema, das ich mit meinen Kunden bespreche, besonders mit jenen, die sich für [Immobilieninvestments in Georgien](/de/immobilien-investment-georgien/) interessieren.
 
-## Familie, Kader oder externer Käufer: drei Wege, eine Anforderung
+## Unternehmensübergabe an Familie, Kader oder externen Käufer: drei Wege, eine Anforderung
 
 Man unterscheidet im Allgemeinen drei grosse Wege der Übergabe:
 
@@ -108,6 +108,8 @@ Genau hier bringt ein **Advisory Board** Mehrwert. Ich begleite Schweizer KMU mi
 - **Kurs halten**, Sitzung für Sitzung, mit einem Aktionsplan, der nachverfolgt wird.
 
 Das Advisory Board ersetzt die Spezialisten für Transaktion, Bewertung oder Recht nicht. Es kommt vor ihnen zum Zug, damit das Unternehmen in bestmöglichem Zustand in den Verkauf geht. Was ein Advisory Board von einem Verwaltungsrat unterscheidet, erkläre ich in [diesem Artikel](/de/blog/advisory-board-oder-verwaltungsrat-schweizer-kmu/), sowie, was konkret [während einer Sitzung](/de/blog/advisory-board-sitzung-diagnose-aktionsplan/) passiert. Wenn Sie sich fragen, ob Ihr Unternehmen eines braucht, helfen Ihnen [diese fünf Zeichen](/de/blog/fuenf-zeichen-kmu-braucht-advisory-board/), klarer zu sehen.
+
+Bleibt die Nachfolge in der Familie, beschreibe ich die Methode in [Advisory Board im Familienunternehmen: die Nachfolge vorbereiten](/de/blog/advisory-board-familienunternehmen-nachfolge-vorbereiten/).
 
 ## Mein Rat
 

@@ -125,7 +125,7 @@ The entry ticket remains accessible, and financing is possible for a foreigner. 
 
 ## My advice
 
-The Senate vote does not force you to do anything this year. But it gives you valuable information: the rules for passing on wealth in France are no longer stable. The right reaction is not panic. It is diversification. Keep your life insurance, and build alongside it an asset that pays, in a fast-growing country whose property taxation is simple and easy to read.
+The Senate vote does not force you to do anything this year. But it gives you valuable information: the rules for passing on wealth in France are no longer stable. The right reaction is not panic. It is diversification. Keep your life insurance, and build alongside it an asset that pays, in a fast-growing country whose real estate taxation is simple and easy to read.
 
 Want to know what an apartment in Georgia would earn with your budget? Test your numbers with the [investment simulator](/en/investment-simulator/), discover [how I help you invest in Georgia](/en/real-estate-investment-georgia/), or [book a meeting](/en/book-a-meeting/) to talk it through.
 

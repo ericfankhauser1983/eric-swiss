@@ -112,6 +112,8 @@ Dans une entreprise familiale, il faut ajouter une deuxième condition : la fami
 
 J'ai aussi appris qu'il vaut mieux commencer trop tôt que trop tard. Une entreprise qui prépare sa succession devient plus solide, même si la transmission se fait finalement plus tard que prévu. Une équipe plus autonome, des processus documentés et une stratégie discutée régulièrement : tout cela a de la valeur, quoi qu'il arrive.
 
+Pour rendre l'entreprise transmissible, quel que soit le repreneur, voyez aussi [ma check-list pour la transmission d'une PME suisse](/fr/blog/succession-pme-suisse-transmettre-entreprise/).
+
 ## Mon conseil
 
 Si vous dirigez une PME familiale et que vous pensez transmettre dans les cinq à dix ans, ne vous demandez pas d'abord « qui va reprendre ? ». Demandez-vous plutôt : « mon entreprise et ma famille sont-elles prêtes pour ce passage ? ». Et commencez par un diagnostic honnête, avec des personnes qui ne sont pas de la famille.

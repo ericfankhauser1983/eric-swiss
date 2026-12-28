@@ -1,7 +1,7 @@
 ---
 title: "The Gulf no longer just holidays in Georgia: what Emirati and Saudi investors change for anyone looking to invest in Georgia"
 seoTitle: "Gulf Investors in Georgia: Why They Are Buying Now"
-description: "Invest in Georgia: Gulf buyers are moving from holidays to investment. Eagle Hills, prices 2.5 to 3 times below Dubai, 9% yields. Here is my take on it."
+description: "Gulf investors in Georgia are moving from holidays to investment: Eagle Hills, prices 2.5 to 3 times below Dubai, 9% yields. Here is my take on it."
 date: 2026-12-13
 translationKey: investisseurs-golfe-georgie
 category: immobilier
@@ -60,7 +60,7 @@ He also believes average prices in Tbilisi could reach today's Dubai levels with
 
 Add to that the advantages I present to all my clients:
 
-1. **Light taxation**: 5% on rental income, no capital gains tax after two years of ownership. Everything is in the [Georgia property tax guide](/en/guides/georgia-real-estate-taxation/).
+1. **Light taxation**: 5% on rental income, no capital gains tax after two years of ownership. Everything is in the [Georgia real estate taxation guide](/en/guides/georgia-real-estate-taxation/).
 2. **Easy access to ownership**: a foreigner can buy in their own name, without residency. And they can borrow with a 20% down payment, as I explained in [my article on mortgages in Georgia for foreigners](/en/blog/georgia-mortgage-for-foreigners/).
 3. **Proximity**: about three hours' flight from Dubai, and direct connections from most European capitals.
 

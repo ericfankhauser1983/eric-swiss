@@ -35,7 +35,7 @@ Les finances publiques restent saines : la **dette publique représente environ 
 
 - **0 % d’impôt sur la plus-value** après deux ans de détention ;
 - **5 % d’impôt sur les revenus locatifs** ;
-- **aucun impôt foncier ni taxe d’habitation**.
+- **des frais d’achat fixes**, sans droits de mutation proportionnels au prix.
 
 ## Trois façons de financer son acquisition
 

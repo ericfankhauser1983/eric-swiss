@@ -27,7 +27,7 @@ why:
 
 georgia:
   eyebrow: "Il mercato"
-  title: "Investire a Batumi e Tbilisi: i numeri di un mercato da seguire"
+  title: "Investimenti immobiliari a Tbilisi e Batumi: i numeri di un mercato da seguire"
   stats:
     - value: "7–10%"
       label: "crescita annua del PIL"
@@ -42,7 +42,7 @@ georgia:
     - value: "5%"
       label: "imposta sui redditi da locazione"
     - value: "0"
-      label: "imposta fondiaria o tassa sulla casa"
+      label: "imposta proporzionale al prezzo d’acquisto"
     - value: "33%"
       label: "debito pubblico rispetto al PIL"
 
@@ -54,6 +54,9 @@ cities:
     - label: "La capitale"
       name: "Tbilisi"
       text: "Capitale economica e amministrativa del paese: domanda locativa strutturale, sostenuta dalla crescita, dalle aziende e dall’arrivo di espatriati."
+      link:
+        href: "/it/guide/batumi-o-tbilisi/"
+        text: "Batumi o Tbilisi: la guida per scegliere"
 
 criteria:
   eyebrow: "I nostri criteri di selezione"
@@ -113,6 +116,8 @@ faq:
       a: "Per una persona fisica, gli affitti di un immobile residenziale possono essere tassati al 5%. La plusvalenza sulla vendita di un immobile residenziale detenuto da più di due anni è esente da imposte."
     - q: "Batumi o Tbilisi: dove investire?"
       a: "Batumi, località sul Mar Nero, è trainata dal turismo e dall’affitto breve. Tbilisi, la capitale, offre una domanda locativa strutturale sostenuta dall’economia, dalle aziende e dagli espatriati. Costruiamo la ripartizione in base ai suoi obiettivi: rendimento, crescita del capitale o uso personale."
+    - q: "Offrite consulenza immobiliare agli italiani in Georgia?"
+      a: "Sì. FFI accompagna investitori di tutta Europa, Italia e Ticino compresi: scelta del progetto, acquisto anche a distanza, gestione locativa e rivendita. Il primo colloquio serve a definire obiettivi, budget e strategia, a Tbilisi come a Batumi."
     - q: "Posso finanziare l’acquisto con un mutuo?"
       a: "Sì. Le banche georgiane concedono mutui anche agli stranieri, in genere alla consegna dell’immobile. I costruttori offrono spesso piani di pagamento senza interessi durante la costruzione. Il simulatore permette di confrontare le tre opzioni."
     - q: "Chi si occupa della gestione locativa?"

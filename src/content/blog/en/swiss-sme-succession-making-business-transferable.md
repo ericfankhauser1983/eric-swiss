@@ -109,6 +109,8 @@ This is exactly where an **advisory board** adds value. I support Swiss SMEs wit
 
 The advisory board does not replace specialists in transactions, valuation or law. It comes in before them, so that the company reaches the moment of sale in the best possible shape. I explain what distinguishes an advisory board from a board of directors in [this article](/en/blog/advisory-board-vs-board-of-directors-swiss-sme/), and what actually happens [during a session](/en/blog/advisory-board-session-diagnosis-action-plan/). If you are wondering whether your company needs one, [these five signs](/en/blog/five-signs-sme-needs-advisory-board/) will help you see clearly.
 
+If the successor is a family member, I set out the method in [Advisory board for a family business: preparing succession](/en/blog/advisory-board-family-business-succession-planning/).
+
 ## My advice
 
 Don't start by asking "who should I sell to?", but "can my company live without me?". If the answer is no, you have your roadmap for the years ahead. And every step you take has double value: it prepares the succession, and it makes your company stronger starting today.

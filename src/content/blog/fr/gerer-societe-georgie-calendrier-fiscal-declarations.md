@@ -1,7 +1,7 @@
 ---
 title: "Gérer une société en Géorgie au quotidien : le calendrier fiscal qu'un patron suisse doit connaître"
 seoTitle: "Gérer une société en Géorgie : le calendrier fiscal"
-description: "Fiscalité des entreprises en Géorgie au quotidien : déclarations du 15, TVA, salaires, impôt foncier, comptes annuels. Le calendrier et les erreurs à éviter."
+description: "Fiscalité des entreprises en Géorgie au quotidien : déclarations du 15, TVA, salaires, dividendes, comptes annuels. Le calendrier et les erreurs à éviter."
 date: 2026-11-23
 translationKey: gerer-societe-georgie-calendrier-fiscal
 category: entrepreneuriat
@@ -40,9 +40,8 @@ Au moment de verser un dividende, une retenue de 5 % s'applique en plus pour l'a
 
 ## Les échéances annuelles à ne pas oublier
 
-À côté du rythme mensuel, trois dates reviennent chaque année :
+À côté du rythme mensuel, deux échéances reviennent chaque année :
 
-- **L'impôt foncier des entreprises** : jusqu'à 1 % de la valeur comptable moyenne des biens imposables. La déclaration et le paiement sont dus au plus tard le 1er avril de l'année suivante, avec un acompte au 15 juin ([Andersen](https://ge.andersen.com/georgian-property-tax/)). Une société qui détient un bureau ou un appartement est concernée.
 - **Les comptes annuels** : chaque société, même dormante, dépose ses états financiers sur le portail de la comptabilité et de l'audit (SARAS), distinct de rs.ge. L'échéance habituelle est le 1er octobre, à confirmer chaque année ([Gegidze](https://www.gegidze.com/post/georgia-tax-deadlines-2026-every-rs-ge-filing-date-in-one-calendar)).
 - **Les statuts particuliers** (International Company, Virtual Zone, Small Business) : ils ont leurs propres confirmations et conditions, qu'il faut revoir chaque année.
 

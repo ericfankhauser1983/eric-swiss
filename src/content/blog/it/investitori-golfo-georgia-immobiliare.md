@@ -1,7 +1,7 @@
 ---
 title: "Il Golfo non viene più in Georgia solo in vacanza: cosa cambia l'arrivo degli investitori emiratini e sauditi per chi vuole investire in Georgia"
 seoTitle: "Investitori del Golfo in Georgia: perché ora comprano"
-description: "Investire in Georgia: il Golfo passa dalle vacanze all'investimento. Eagle Hills, prezzi 2,5-3 volte sotto Dubai, rendimento del 9%. Il mio parere."
+description: "Investitori del Golfo in Georgia: dalle vacanze all'investimento. Eagle Hills, prezzi 2,5-3 volte sotto Dubai, rendimento del 9%. Il mio parere."
 date: 2026-12-13
 translationKey: investisseurs-golfe-georgie
 category: immobilier

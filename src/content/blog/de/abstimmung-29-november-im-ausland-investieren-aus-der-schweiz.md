@@ -93,7 +93,7 @@ Ausserhalb der Schweiz zu diversifizieren heisst nicht, alles zu verkaufen. Für
 | Wachstum | Über 7 % für 2026 laut IWF |
 | Einstiegspreis | Deutlich tiefer als für eine Wohnung in der Schweiz |
 
-Die steuerlichen Details finden Sie in meinem [Ratgeber zu den Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/). Zur Finanzierung habe ich in [meinem Artikel über Hypotheken in Georgien für Ausländer](/de/blog/hypothek-georgien-fuer-auslaender/) erklärt, wie ich ein Dossier mit 20 % Eigenkapital aufbaue.
+Die steuerlichen Details finden Sie in meinem [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/). Zur Finanzierung habe ich in [meinem Artikel über Hypotheken in Georgien für Ausländer](/de/blog/hypothek-georgien-fuer-auslaender/) erklärt, wie ich ein Dossier mit 20 % Eigenkapital aufbaue.
 
 Was Schweizer am meisten überzeugt, ist die **Eigenkapitalrendite**. Bei tiefen Zinsen auf Schweizer Sparkonten arbeitet jeder Franken, der in eine vermietete Wohnung in Georgien fliesst, anders. Diese Rechnung zeige ich in [meinem Artikel über Eigenkapitalrendite und Hebelwirkung](/de/blog/eigenkapitalrendite-hebelwirkung-immobilien-georgien/).
 

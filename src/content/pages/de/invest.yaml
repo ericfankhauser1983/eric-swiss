@@ -42,7 +42,7 @@ georgia:
     - value: "5 %"
       label: "Steuer auf Mieteinnahmen"
     - value: "0"
-      label: "Liegenschaftssteuer"
+      label: "preisabhängige Handänderungssteuer beim Kauf"
     - value: "33 %"
       label: "Staatsverschuldung im Verhältnis zum BIP"
 

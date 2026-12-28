@@ -42,7 +42,7 @@ La Géorgie n'a **pas d'impôt sur la fortune**. Les principales règles pour un
 
 - **5 % sur les loyers** résidentiels, sur le montant brut, si l'on ne déduit pas de charges ([PwC Tax Summaries](https://taxsummaries.pwc.com/georgia/individual/income-determination)) ;
 - **pas d'impôt sur la plus-value** quand on revend un logement détenu depuis plus de deux ans ; avant deux ans, la plus-value est taxée à 5 % ;
-- **pas d'impôt foncier** et pas de droits de mutation proportionnels au prix à l'achat, seulement des frais fixes de notaire et d'enregistrement.
+- **pas de droits de mutation proportionnels au prix** à l'achat, seulement des frais fixes de notaire et d'enregistrement.
 
 Reprenons un exemple concret. Un appartement à Tbilissi acheté 150 000 dollars et loué 12 000 dollars par an, soit 8 % brut. L'impôt sur les loyers coûte 600 dollars, soit **5 % du loyer**. Et il ne touche que le bien géorgien, pas l'ensemble du patrimoine.
 

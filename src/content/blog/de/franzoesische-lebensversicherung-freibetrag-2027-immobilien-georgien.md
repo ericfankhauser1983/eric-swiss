@@ -105,7 +105,7 @@ Der Vorteil Georgiens liegt anderswo, und er ist solide:
 | Zugang für Ausländer | Kauf auf eigenen Namen, ohne lokalen Partner |
 | Währung | Preise in Dollar, ausserhalb der Eurozone |
 
-Auf französischer Seite sieht das Abkommen vor, dass Mieteinnahmen in Georgien besteuert werden. Frankreich rechnet sie Ihrem Einkommen zu und gewährt dann eine Steuergutschrift in Höhe der entsprechenden französischen Steuer. In der Praxis tragen diese Mieten die Einkommenssteuer kein zweites Mal, sie zählen aber für den Steuersatz auf Ihren übrigen Einkünften. Die Behandlung der Sozialabgaben und des Wertzuwachses auf französischer Seite ist im Einzelfall mit einem Berater zu prüfen. Alle Details finden Sie in meinem [Ratgeber zu den Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
+Auf französischer Seite sieht das Abkommen vor, dass Mieteinnahmen in Georgien besteuert werden. Frankreich rechnet sie Ihrem Einkommen zu und gewährt dann eine Steuergutschrift in Höhe der entsprechenden französischen Steuer. In der Praxis tragen diese Mieten die Einkommenssteuer kein zweites Mal, sie zählen aber für den Steuersatz auf Ihren übrigen Einkünften. Die Behandlung der Sozialabgaben und des Wertzuwachses auf französischer Seite ist im Einzelfall mit einem Berater zu prüfen. Alle Details finden Sie in meinem [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
 
 ### Warum das die Lebensversicherung ergänzt
 

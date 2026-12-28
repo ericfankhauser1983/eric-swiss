@@ -112,6 +112,8 @@ In a family business, you have to add a second condition: the family must know h
 
 I also learned that it is better to start too early than too late. A company that prepares its succession becomes stronger, even if the handover ultimately happens later than planned. A more autonomous team, documented processes and a strategy discussed regularly: all of this has value, whatever happens.
 
+To make the business transferable whoever takes over, see also [my checklist for Swiss SME succession](/en/blog/swiss-sme-succession-making-business-transferable/).
+
 ## My advice
 
 If you run a family SME and are thinking of handing over within five to ten years, don't start by asking "who will take over?". Ask yourself instead: "are my business and my family ready for this transition?". And start with an honest diagnosis, with people who are not part of the family.

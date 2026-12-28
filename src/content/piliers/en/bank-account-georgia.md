@@ -1,11 +1,11 @@
 ---
 title: "Opening a bank account in Georgia: banks, documents and rules for non-residents"
-seoTitle: "Open a Bank Account in Georgia: Bank of Georgia or TBC"
+seoTitle: "Open a Georgian Bank Account as a Non-Resident: Step by Step"
 short: "Opening a bank account in Georgia"
-description: "How to open a bank account in Georgia as a non-resident, on site or remotely: Bank of Georgia, TBC, documents, LLC business accounts and the EU CRD6 rules."
+description: "Step by step: how a non-resident opens a bank account in Georgia with Bank of Georgia or TBC: documents, KYC checks, remote options and LLC accounts."
 translationKey: pilier-banque
 order: 5
-updated: 2026-12-07
+updated: 2026-12-28
 faq:
   - q: "Can a non-resident open a bank account in Georgia?"
     a: "Yes. A non-resident foreigner can open a personal account with a Georgian bank using their passport. On site, opening often takes less than an hour."
@@ -79,7 +79,7 @@ This is very practical for an investor: new-build prices are generally quoted in
 
 A non-resident foreigner can open a personal account with a Georgian bank. You don't need a residence permit or an address in Georgia.
 
-### Documents
+### Documents and KYC checks
 
 In practice, you usually need:
 
@@ -88,9 +88,9 @@ In practice, you usually need:
 - information on your **professional activity** and the **source of your funds**;
 - sometimes proof of address in your country or a document related to your investment, such as your purchase contract.
 
-Each bank applies its own compliance policy. It may ask for additional documents, especially for large amounts.
+Each bank applies its own compliance (KYC, "know your customer") policy. It may ask for additional documents, especially for large amounts.
 
-### The process
+### Step by step: non-resident registration at Bank of Georgia or TBC
 
 The account is opened at a branch, **in person**. According to FFI, it often takes **less than an hour**: you leave with your account open, access to the app and your card, sometimes handed over on the spot.
 
@@ -150,7 +150,7 @@ Opening an account in Georgia is perfectly legal. But it must be declared in you
 - **In Belgium**, the existence of a foreign account must be mentioned in the tax return and reported to the Central Point of Contact of the National Bank.
 - **In the UK**, interest and other income from the account must be reported on your tax return if you are taxed on your worldwide income.
 
-Income received on this account, such as your rent, follows the rules of the tax treaty. Everything is explained in our guide on [property taxation in Georgia](/en/guides/georgia-real-estate-taxation/).
+Income received on this account, such as your rent, follows the rules of the tax treaty. Everything is explained in our guide on [real estate taxation in Georgia](/en/guides/georgia-real-estate-taxation/).
 
 ## Mistakes to avoid
 

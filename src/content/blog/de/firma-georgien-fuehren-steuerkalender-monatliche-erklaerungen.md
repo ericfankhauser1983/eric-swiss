@@ -1,7 +1,7 @@
 ---
 title: "Eine Firma in Georgien im Alltag führen: der Steuerkalender, den ein Schweizer Unternehmer kennen muss"
 seoTitle: "Firma in Georgien führen: der Steuerkalender"
-description: "Unternehmenssteuern in Georgien im Alltag: Erklärungen am 15., MWST, Löhne, Liegenschaftssteuer, Jahresabschluss. Der Kalender und die häufigsten Fehler."
+description: "Unternehmenssteuern in Georgien im Alltag: Erklärungen am 15., MWST, Löhne, Dividenden, Jahresabschluss. Der Kalender und die häufigsten Fehler."
 date: 2026-11-23
 translationKey: gerer-societe-georgie-calendrier-fiscal
 category: entrepreneuriat
@@ -40,9 +40,8 @@ Bei der Auszahlung einer Dividende fällt für eine natürliche Person als Aktio
 
 ## Die jährlichen Fristen, die man nicht vergessen darf
 
-Neben dem Monatsrhythmus gibt es jedes Jahr drei wiederkehrende Termine:
+Neben dem Monatsrhythmus gibt es jedes Jahr zwei wiederkehrende Fristen:
 
-- **Die Liegenschaftssteuer für Unternehmen**: bis zu 1 % des durchschnittlichen Buchwerts der steuerbaren Vermögenswerte. Erklärung und Zahlung sind spätestens am 1. April des Folgejahres fällig, mit einer Vorauszahlung am 15. Juni ([Andersen](https://ge.andersen.com/georgian-property-tax/)). Betroffen ist jede Firma, die ein Büro oder eine Wohnung besitzt.
 - **Der Jahresabschluss**: Jede Firma, auch eine ruhende, reicht ihre Abschlüsse auf dem Portal der Aufsicht für Rechnungslegung und Revision (SARAS) ein, das von rs.ge getrennt ist. Die übliche Frist ist der 1. Oktober, jedes Jahr zu bestätigen ([Gegidze](https://www.gegidze.com/post/georgia-tax-deadlines-2026-every-rs-ge-filing-date-in-one-calendar)).
 - **Besondere Status** (International Company, Virtual Zone, Small Business): Sie haben eigene Bestätigungen und Bedingungen, die jährlich überprüft werden müssen.
 

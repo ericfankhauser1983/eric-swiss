@@ -1,7 +1,7 @@
 # Advisory Board — FR
 seo:
   title: "Advisory Board pour PME suisses : CHF 2’000 par mois"
-  description: "Ne décidez plus seul : un Advisory Board pour PME suisses, avec un panel de spécialistes, un diagnostic annuel et 4 sessions stratégiques par an. CHF 2’000 par mois, une seule entreprise par secteur."
+  description: "Accompagnement des dirigeants de PME suisses : un Advisory Board, un diagnostic annuel et 4 sessions stratégiques par an, pour CHF 2’000 par mois."
 
 hero:
   eyebrow: "Advisory Board"
@@ -65,7 +65,7 @@ signs:
 
 how:
   eyebrow: "Comment ça se passe"
-  title: "Un cadre simple, qui ne vous fait pas perdre de temps"
+  title: "Accompagnement des dirigeants de PME : un cadre simple, qui ne vous fait pas perdre de temps"
   text: "Peu de membres, un rythme fixe, des sessions courtes et concrètes. Le board éclaire, vous tranchez."
   steps:
     - title: "Le diagnostic"
@@ -125,6 +125,8 @@ faq:
       a: "CHF 2’000 par mois, avec un engagement de 12 mois. Ce montant comprend un diagnostic annuel pour évaluer les besoins et ajuster la stratégie, et 4 sessions d’Advisory Board par an."
     - q: "Qu’est-ce que ça rapporte ?"
       a: "Selon l’étude de la BDC portant sur plus de 1 000 PME, les ventes progressent en moyenne de 67 % dans les trois ans qui suivent la création d’un Advisory Board, contre 23 % avant. Avec vous, nous fixons dès le diagnostic les indicateurs qui permettront de mesurer le retour."
+    - q: "En quoi consiste l’accompagnement des dirigeants de PME ?"
+      a: "Un diagnostic annuel pour fixer vos priorités, puis quatre sessions stratégiques par an avec un panel de spécialistes choisis selon vos enjeux. Le board vous éclaire et vous contredit au besoin ; vous gardez la décision. Entre deux sessions, on suit ce qui a été fait et on ajuste."
     - q: "Comment se déroulent les sessions ?"
       a: "Les sessions ont lieu en visioconférence, avec un panel d’experts choisi en fonction de votre entreprise et de ses enjeux. Elles sont préparées avec vos chiffres clés et débouchent sur des décisions et un plan d’action."
     - q: "Mon concurrent peut-il aussi en faire partie ?"

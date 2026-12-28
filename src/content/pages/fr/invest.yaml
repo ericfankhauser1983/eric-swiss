@@ -42,7 +42,7 @@ georgia:
     - value: "5 %"
       label: "impôt sur les revenus locatifs"
     - value: "0"
-      label: "impôt foncier ni taxe d’habitation"
+      label: "droit de mutation proportionnel au prix d’achat"
     - value: "33 %"
       label: "dette publique rapportée au PIB"
 

@@ -147,7 +147,7 @@ Ein Konto in Georgien zu eröffnen ist völlig legal. Es muss aber in Ihrem Wohn
 - **In Deutschland** sind Zinsen und andere Kapitalerträge aus dem ausländischen Konto in der Steuererklärung anzugeben.
 - **In Österreich** gilt dasselbe: Erträge aus ausländischen Konten werden in der Steuererklärung erfasst.
 
-Einnahmen auf diesem Konto, wie Ihre Mieten, folgen den Regeln des Doppelbesteuerungsabkommens. Alles dazu in unserem Ratgeber zu den [Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
+Einnahmen auf diesem Konto, wie Ihre Mieten, folgen den Regeln des Doppelbesteuerungsabkommens. Alles dazu in unserem Ratgeber zur [Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
 
 ## Fehler, die Sie vermeiden sollten
 

@@ -132,7 +132,7 @@ The exact treatment depends on your situation: income, marital status, other ass
 
 ## My advice
 
-The Belgian reform is not a drama. 10% above €10,000 is still reasonable. But it changes a habit: every sale, every move, every dividend now has a tax cost. The right reaction is not to sell everything. It is to diversify. Keep your financial investments, and build alongside them a tangible asset, in a fast-growing country whose property taxation fits in two numbers: 5% on rent, 0% on capital gains after two years.
+The Belgian reform is not a drama. 10% above €10,000 is still reasonable. But it changes a habit: every sale, every move, every dividend now has a tax cost. The right reaction is not to sell everything. It is to diversify. Keep your financial investments, and build alongside them a tangible asset, in a fast-growing country whose real estate taxation fits in two numbers: 5% on rent, 0% on capital gains after two years.
 
 Want to know what an apartment in Georgia would earn with your budget? Test your numbers with the [investment simulator](/en/investment-simulator/), discover [how I help you invest in Georgia](/en/real-estate-investment-georgia/), or [book a meeting](/en/book-a-meeting/) to talk it through.
 

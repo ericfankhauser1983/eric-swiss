@@ -1,6 +1,6 @@
 ---
 title: "Succession PME en Suisse : 168 000 entreprises à transmettre d'ici 2030, et 76 % dépendent de leur patron, ce que la revente de Swiss Auto Glass m'a appris"
-seoTitle: "Succession PME Suisse : rendre son entreprise transmissible"
+seoTitle: "Transmission d'une PME suisse : la rendre transmissible"
 description: "Succession PME en Suisse : 168 000 entreprises à transmettre d'ici 2030, mais 76 % dépendent de leur patron. Ma méthode pour rendre une PME transmissible."
 date: 2026-12-22
 translationKey: succession-pme-suisse-dependance-patron
@@ -85,7 +85,7 @@ Aucun de ces chantiers ne se règle en quelques semaines. Former un bras droit, 
 
 Le dernier point de la liste est souvent oublié. Beaucoup d'entrepreneurs ont l'essentiel de leur patrimoine dans leur entreprise. Préparer la succession, c'est aussi préparer l'après : diversifier son patrimoine, par exemple dans l'immobilier, pour ne plus dépendre d'un seul actif. C'est un sujet que j'aborde avec mes clients, notamment ceux qui regardent [l'investissement immobilier en Géorgie](/fr/investissement-immobilier-georgie/).
 
-## Famille, cadres ou repreneur externe : trois chemins, une même exigence
+## Transmission d'entreprise : famille, cadres ou repreneur externe, trois chemins, une même exigence
 
 On distingue en général trois grandes voies de transmission :
 
@@ -108,6 +108,8 @@ C'est exactement là qu'un **Advisory Board** apporte de la valeur. J'accompagne
 - **tenir le cap**, session après session, avec un plan d'action suivi.
 
 L'Advisory Board ne remplace pas les spécialistes de la transaction, de l'évaluation ou du droit. Il intervient avant eux, pour que l'entreprise arrive au moment de la vente dans le meilleur état possible. J'explique ce qui distingue un Advisory Board d'un conseil d'administration dans [cet article](/fr/blog/advisory-board-ou-conseil-administration-pme-suisse/), et ce qui se passe concrètement [pendant une session](/fr/blog/session-advisory-board-diagnostic-plan-action/). Si vous vous demandez si votre entreprise en a besoin, [ces cinq signes](/fr/blog/cinq-signes-pme-besoin-advisory-board/) vous aideront à y voir clair.
+
+Si la relève est familiale, je détaille la méthode dans [Advisory Board et PME familiale : préparer la succession](/fr/blog/advisory-board-pme-familiale-preparer-succession/).
 
 ## Mon conseil
 

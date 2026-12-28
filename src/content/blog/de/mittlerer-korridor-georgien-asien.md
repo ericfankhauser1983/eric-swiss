@@ -7,8 +7,8 @@ translationKey: corridor-median-georgie
 category: geopolitique
 tags: ["Georgien", "Mittlerer Korridor", "Logistik", "Zentralasien", "Türkei"]
 faq:
-  - q: "Was ist der Mittlere Korridor?"
-    a: "Die Handelsroute zwischen China und Europa, die Russland über das Kaspische Meer und den Kaukasus umgeht. Laut Kasachstan stieg die Fracht darauf in den ersten neun Monaten 2026 um 30 %, der Transit um 90 %."
+  - q: "Was ist der Mittlere Korridor (Mittelkorridor, Transkaspischer Korridor)?"
+    a: "Die Bahn-, Strassen- und Schiffsverbindung Europa–Zentralasien–China, die Russland über das Kaspische Meer und den Kaukasus umgeht. Laut Kasachstan stieg die Fracht darauf in den ersten neun Monaten 2026 um 30 %, der Transit um 90 %."
   - q: "Welche Rolle spielt Georgien im Mittleren Korridor?"
     a: "Die Waren des Korridors durchqueren am Ende Georgien. Die georgischen Häfen erzielten mit 9,7 Millionen Tonnen (+22 %) das beste erste Halbjahr seit zehn Jahren, und die Kapazität der Bahnstrecke Baku–Tiflis–Kars stieg im Juni 2026 von 1 auf 5 Millionen Tonnen pro Jahr."
   - q: "Wann wird der Tiefseehafen Anaklia in Betrieb genommen?"
@@ -28,7 +28,7 @@ Usbekistan schlägt ein Programm mit 100 gemeinsamen Industrieprojekten vor und 
 
 Im selben Monat kamen zwei weitere Signale. Am 15. Oktober wurde in Baku ein transkaspisches Glasfaserkabel in Betrieb genommen. Am 19. Oktober trafen sich in Tokio rund hundert japanische Vertreter aus Behörden, JICA und Logistikunternehmen, um über diese Route zu beraten. Japanische Unternehmen haben dort bereits Testsendungen durchgeführt, um Laufzeiten, Kosten und Zollverfahren zu prüfen ([Astana Times](https://astanatimes.com/2026/10/japan-eyes-middle-corridor-to-expand-trade-with-central-asia-and-caucasus/)).
 
-## Georgien, die Drehscheibe des Korridors
+## Georgien, die Drehscheibe des Mittelkorridors (Transkaspischer Korridor)
 
 All diese Waren durchqueren am Ende ein Land mit 3,7 Millionen Einwohnern: meines. Die georgischen Daten ziehen mit:
 

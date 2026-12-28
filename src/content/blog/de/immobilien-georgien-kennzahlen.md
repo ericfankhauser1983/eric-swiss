@@ -26,7 +26,7 @@ Die Staatsfinanzen sind gesund: Die **Staatsverschuldung liegt bei rund 33 % des
 
 - **0 % Grundstückgewinnsteuer** nach zwei Jahren Haltedauer;
 - **5 % Steuer auf Mieteinnahmen**;
-- **keine Liegenschaftssteuer**.
+- **feste Kaufnebenkosten**, ohne preisabhängige Handänderungssteuer.
 
 ## Drei Arten, den Kauf zu finanzieren
 

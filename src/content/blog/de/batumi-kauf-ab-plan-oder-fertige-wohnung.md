@@ -1,6 +1,6 @@
 ---
 title: "Immobilien in Batumi: ab Plan oder eine fertige Wohnung kaufen? So entscheide ich je nach Ziel"
-seoTitle: "Immobilien Batumi: ab Plan oder fertige Wohnung kaufen?"
+seoTitle: "Batumi: Ist der Kauf ab Plan sicher? Ab Plan oder fertig"
 description: "Immobilien in Batumi: 10 883 Verkäufe in acht Monaten, 72 % ausländische Käufer im Neubau. Ab Plan oder fertig: mein Raster für die Wahl nach Ihrem Ziel."
 date: 2026-12-04
 translationKey: batumi-sur-plan-ou-livre
@@ -10,12 +10,12 @@ source: "https://www.francefinance.ae/articles-blog/batumi-acheter-sur-plan-ou-a
 faq:
   - q: "Soll man in Batumi ab Plan oder eine fertige Wohnung kaufen?"
     a: "Das hängt vom Ziel ab. Der Kauf ab Plan passt zu jemandem, der Kapital aufbauen will und zwei bis drei Jahre warten kann, die fertige Wohnung zu jemandem, der Mieteinnahmen ab dem ersten Monat will."
+  - q: "Ist ein Kauf ab Plan in Batumi sicher? Wie wähle ich einen zuverlässigen Bauträger?"
+    a: "Ja, wenn man den Bauträger sorgfältig wählt. Ich prüfe die Liefergeschichte mit fertigen, bewohnten Gebäuden, ob eine Bank wie TBC oder Bank of Georgia den Bau finanziert, die Lage nahe Meer, Parks und Verkehr sowie die Wiederverkäuflichkeit."
   - q: "Wie zahlt man beim Kauf ab Plan in Batumi?"
     a: "Bauträger in Batumi bieten oft 20 % bei Reservation und den Rest über 30 bis 40 Monate an, oder 30 % zu Beginn und danach Monatsraten bis zur Übergabe."
   - q: "Können Ausländer in Georgien eine Wohnung kaufen?"
     a: "Ja. In Georgien kann ein Ausländer Volleigentum erwerben, auch aus der Ferne. Im Neubau in Batumi machen Ausländer 72 % der Käufe aus."
-  - q: "Wie werden Mieteinnahmen in Georgien besteuert?"
-    a: "Mieteinnahmen einer registrierten Privatperson werden mit 5 % besteuert. Der Gewinn wird bei einem Verkauf innerhalb von zwei Jahren mit 5 % besteuert, danach gar nicht mehr. Das Wohnsitzland kann trotzdem mitreden."
 draft: false
 ---
 
@@ -57,7 +57,7 @@ Der Preis dafür ist klar: Sie zahlen den heutigen Preis. Die Wertsteigerung der
 
 Diese Wahl passt zu jemandem, der Einkommen will, seine Pensionierung vorbereitet oder den Markt ohne Wartezeit testen möchte.
 
-## Mein Raster für Bauträger und Lage
+## Ist ein Kauf ab Plan in Batumi sicher? Mein Raster für einen zuverlässigen Bauträger
 
 Ob ab Plan oder fertig: Zwei Entscheide zählen mehr als das Format, nämlich Bauträger und Lage. Das prüfe ich.
 

@@ -5,7 +5,7 @@ description: "Hungary, the Netherlands, the EU Parliament: the wealth tax is bac
 date: 2026-11-24
 translationKey: impot-fortune-europe-georgie
 category: immobilier
-tags: ["Property tax Georgia", "Wealth tax", "Invest in Georgia", "Rental yield", "Europe"]
+tags: ["Real estate taxation Georgia", "Wealth tax", "Invest in Georgia", "Rental yield", "Europe"]
 source: "https://www.francefinance.ae/articles-blog/impot-sur-la-fortune-europe-hongrie-pays-bas-parlement-europeen"
 faq:
   - q: "Which European countries are introducing a wealth tax?"
@@ -19,7 +19,7 @@ faq:
 draft: false
 ---
 
-For twenty years, Europe abolished its wealth taxes one after another. This autumn, the tide is turning. Hungary is creating one, the Netherlands is tightening the taxation of assets, and the European Parliament is studying a minimum tax on large fortunes. For an investor, the conclusion is simple: moving from one EU country to another protects you less and less. That is why I see **property tax in Georgia** not as a bonus, but as part of the return.
+For twenty years, Europe abolished its wealth taxes one after another. This autumn, the tide is turning. Hungary is creating one, the Netherlands is tightening the taxation of assets, and the European Parliament is studying a minimum tax on large fortunes. For an investor, the conclusion is simple: moving from one EU country to another protects you less and less. That is why I see **real estate taxation in Georgia** not as a bonus, but as part of the return.
 
 ## What changed in Europe in a few weeks
 
@@ -45,13 +45,13 @@ Take an apartment that yields **2% net** a year, which is common in Paris, Genev
 
 This is the point I explain most often: investors look at the gross yield, rarely at what is left after every layer of tax. Yet what is left is what builds wealth.
 
-## Property tax in Georgia, without embellishment
+## Real estate taxation in Georgia, without embellishment
 
 Georgia has **no wealth tax**. The main rules for an individual investing in an apartment are as follows:
 
 - **5% on residential rent**, on the gross amount, if no expenses are deducted ([PwC Tax Summaries](https://taxsummaries.pwc.com/georgia/individual/income-determination));
 - **no capital gains tax** when you sell a home held for more than two years; before two years, the gain is taxed at 5%;
-- **no property tax**, and no transfer duty proportional to the price when you buy, only fixed notary and registration fees.
+- **no transfer duty proportional to the price** when you buy, only fixed notary and registration fees.
 
 Let's take a concrete example. An apartment in Tbilisi bought for 150,000 dollars and let for 12,000 dollars a year, an 8% gross yield. The tax on rent costs 600 dollars, or **5% of the rent**. And it only applies to the Georgian property, not to your whole estate.
 

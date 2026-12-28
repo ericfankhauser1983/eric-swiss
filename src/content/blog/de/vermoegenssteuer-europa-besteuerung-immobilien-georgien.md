@@ -5,7 +5,7 @@ description: "Ungarn, die Niederlande, das EU-Parlament: Die Vermögenssteuer ke
 date: 2026-11-24
 translationKey: impot-fortune-europe-georgie
 category: immobilier
-tags: ["Immobiliensteuer Georgien", "Vermögenssteuer", "In Georgien investieren", "Mietrendite", "Europa"]
+tags: ["Besteuerung Immobilien Georgien", "Vermögenssteuer", "In Georgien investieren", "Mietrendite", "Europa"]
 source: "https://www.francefinance.ae/articles-blog/impot-sur-la-fortune-europe-hongrie-pays-bas-parlement-europeen"
 faq:
   - q: "Welche Länder in Europa führen eine Vermögenssteuer ein?"
@@ -19,7 +19,7 @@ faq:
 draft: false
 ---
 
-Zwanzig Jahre lang hat Europa seine Vermögenssteuern eine nach der anderen abgeschafft. Diesen Herbst dreht sich der Wind. Ungarn führt eine ein, die Niederlande verschärfen die Besteuerung des Vermögens, und das Europäische Parlament prüft eine Mindeststeuer auf grosse Vermögen. Für einen Investor ist die Schlussfolgerung einfach: Ein Wechsel von einem EU-Land ins andere schützt immer weniger. Deshalb betrachte ich die **Immobiliensteuer in Georgien** nicht als Bonus, sondern als Teil der Rendite.
+Zwanzig Jahre lang hat Europa seine Vermögenssteuern eine nach der anderen abgeschafft. Diesen Herbst dreht sich der Wind. Ungarn führt eine ein, die Niederlande verschärfen die Besteuerung des Vermögens, und das Europäische Parlament prüft eine Mindeststeuer auf grosse Vermögen. Für einen Investor ist die Schlussfolgerung einfach: Ein Wechsel von einem EU-Land ins andere schützt immer weniger. Deshalb betrachte ich die **Besteuerung von Immobilien in Georgien** nicht als Bonus, sondern als Teil der Rendite.
 
 ## Was sich in Europa in wenigen Wochen verändert hat
 
@@ -45,13 +45,13 @@ Nehmen wir eine Wohnung mit **2 % Nettorendite** pro Jahr, was in Paris, Genf od
 
 Diesen Punkt erkläre ich am häufigsten: Investoren schauen auf die Bruttorendite, selten auf das, was nach allen Steuerschichten übrig bleibt. Doch genau das, was übrig bleibt, baut Vermögen auf.
 
-## Die Immobiliensteuer in Georgien, ohne Schönfärberei
+## Die Besteuerung von Immobilien in Georgien, ohne Schönfärberei
 
 Georgien hat **keine Vermögenssteuer**. Die wichtigsten Regeln für eine Privatperson, die in eine Wohnung investiert, sind folgende:
 
 - **5 % auf Wohnungsmieten**, auf den Bruttobetrag, wenn keine Kosten abgezogen werden ([PwC Tax Summaries](https://taxsummaries.pwc.com/georgia/individual/income-determination));
 - **keine Grundstückgewinnsteuer**, wenn man eine Wohnung nach mehr als zwei Jahren Haltedauer verkauft; vor zwei Jahren wird der Gewinn mit 5 % besteuert;
-- **keine Liegenschaftssteuer** und beim Kauf keine preisabhängige Handänderungssteuer, nur feste Notar- und Registrierungskosten.
+- beim Kauf **keine preisabhängige Handänderungssteuer**, nur feste Notar- und Registrierungskosten.
 
 Ein konkretes Beispiel: eine Wohnung in Tiflis, gekauft für 150 000 Dollar und vermietet für 12 000 Dollar pro Jahr, also 8 % brutto. Die Steuer auf die Miete kostet 600 Dollar, also **5 % der Miete**. Und sie betrifft nur die georgische Immobilie, nicht das gesamte Vermögen.
 

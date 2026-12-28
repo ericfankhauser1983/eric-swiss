@@ -35,7 +35,7 @@ Public finances remain sound: **public debt stands at around 33% of GDP**, far b
 
 - **0% capital gains tax** after two years of ownership;
 - **5% tax on rental income**;
-- **no property tax or council tax**.
+- **fixed purchase costs**, with no transfer duty proportional to the price.
 
 ## Three ways to finance your purchase
 
@@ -43,4 +43,4 @@ Pay cash to secure the best discount, spread payments with the developer’s int
 
 To measure it on your own project, use the [investment simulator](/en/investment-simulator/) — then let’s discuss it together.
 
-To go further, see how to approach [real estate investment in Georgia with FFI](/en/real-estate-investment-georgia/), and read our guides to [buying an apartment in Georgia](/en/guides/buying-property-georgia/) and [property taxation in Georgia](/en/guides/georgia-real-estate-taxation/).
+To go further, see how to approach [real estate investment in Georgia with FFI](/en/real-estate-investment-georgia/), and read our guides to [buying an apartment in Georgia](/en/guides/buying-property-georgia/) and [real estate taxation in Georgia](/en/guides/georgia-real-estate-taxation/).

@@ -1,6 +1,6 @@
 ---
 title: "Crédit immobilier en Géorgie pour un étranger : 20 % d'apport, sans résidence, comment je finance un appartement à Batumi ou Tbilissi"
-seoTitle: "Crédit immobilier en Géorgie pour un étranger : le guide"
+seoTitle: "Crédit immobilier en Géorgie pour étranger : taux dès 6,5 %"
 description: "Crédit immobilier en Géorgie pour un étranger : apport de 20 %, taux par banque, devise du prêt, frais et exemple chiffré à Batumi. Ma méthode."
 date: 2026-12-11
 translationKey: credit-immobilier-georgie-etranger

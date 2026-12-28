@@ -107,7 +107,7 @@ Der Verkehr macht das Quartier, aber das Gebäude macht die Investition. Vor ein
 4. **Die heutige Marktmiete im Quartier**, ohne auf den künftigen Verkehr zu setzen. Wenn die Rechnung ohne Tram aufgeht, wird die Tram zum Bonus.
 5. **Der Ausstieg**: an wen ich in fünf oder zehn Jahren verkaufe, und an welche Mieter ich in der Zwischenzeit vermiete.
 
-Bei der Rendite beobachtet FFI in Tiflis **6 bis 10 %** Mietrendite, je nach Quartier und Vermietungsart. Die Besteuerung bleibt eine der einfachsten, die ich kenne: 5 % auf Mieteinnahmen und keine Steuer auf den Wertzuwachs nach zwei Jahren Haltedauer, wie ich im [Ratgeber zu Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/) erkläre. Und wenn Sie einen Teil des Kaufs finanzieren, denken Sie in [Eigenkapitalrendite](/de/blog/eigenkapitalrendite-hebelwirkung-immobilien-georgien/), nicht nur in Bruttorendite.
+Bei der Rendite beobachtet FFI in Tiflis **6 bis 10 %** Mietrendite, je nach Quartier und Vermietungsart. Die Besteuerung bleibt eine der einfachsten, die ich kenne: 5 % auf Mieteinnahmen und keine Steuer auf den Wertzuwachs nach zwei Jahren Haltedauer, wie ich im [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/) erkläre. Und wenn Sie einen Teil des Kaufs finanzieren, denken Sie in [Eigenkapitalrendite](/de/blog/eigenkapitalrendite-hebelwirkung-immobilien-georgien/), nicht nur in Bruttorendite.
 
 ## Mein Rat
 

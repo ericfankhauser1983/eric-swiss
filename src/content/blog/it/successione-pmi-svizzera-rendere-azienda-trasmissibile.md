@@ -109,6 +109,8 @@ Il paradosso della successione è che il titolare è spesso il meno adatto a ved
 
 L'Advisory Board non sostituisce gli specialisti della transazione, della valutazione o del diritto. Interviene prima di loro, perché l'azienda arrivi al momento della vendita nelle migliori condizioni possibili. Spiego cosa distingue un Advisory Board da un consiglio di amministrazione in [questo articolo](/it/blog/advisory-board-o-consiglio-di-amministrazione-pmi-svizzera/), e cosa succede concretamente [durante una sessione](/it/blog/sessione-advisory-board-diagnosi-piano-azione/). Se vi chiedete se la vostra azienda ne abbia bisogno, [questi cinque segnali](/it/blog/cinque-segnali-pmi-ha-bisogno-advisory-board/) vi aiuteranno a vederci chiaro.
 
+Se la successione resta in famiglia, descrivo il metodo in [Advisory Board e azienda familiare: preparare la successione](/it/blog/advisory-board-azienda-familiare-preparare-successione/).
+
 ## Il mio consiglio
 
 Non chiedetevi prima di tutto «a chi vendere?», ma «la mia azienda può vivere senza di me?». Se la risposta è no, avete la vostra tabella di marcia per i prossimi anni. E ogni tappa superata ha un doppio valore: prepara la successione e rende la vostra azienda più solida già da oggi.

@@ -73,7 +73,7 @@ const d = await page(lang, 'invest');
     </div>
     <div class="cities">
       {d.cities.items.map((c: any) => (
-        <div class="city reveal"><p class="eyebrow">{c.label}</p><h3>{c.name}</h3><p>{c.text}</p></div>
+        <div class="city reveal"><p class="eyebrow">{c.label}</p><h3>{c.name}</h3><p>{c.text}</p>{c.link && <p><a href={c.link.href}>{c.link.text} <span class="arrow">→</span></a></p>}</div>
       ))}
     </div>
   </div>

@@ -92,7 +92,7 @@ Eine schlecht durchdachte Holding kann mehr kosten, als sie einbringt. Hier die 
 
 **Die Kosten der Struktur.** Buchhaltung in Frankreich, Buchhaltung in Georgien, monatliche Erklärungen, Bankgebühren: Bei einem kleinen Projekt können diese Kosten den Steuervorteil aufzehren. Deshalb rechne ich immer zuerst das Szenario auf eigenen Namen durch, bevor ich über eine Holding spreche.
 
-Bei der Finanzierung schliesslich ändert die Holding nicht alles. In Georgien stütze ich mich zuerst auf die Zahlungspläne der Bauträger während der Bauzeit, dann auf einen Kredit von Fall zu Fall. Wie das geht, erkläre ich in [meinem Artikel über die Hypothek in Georgien für Ausländer](/de/blog/hypothek-georgien-fuer-auslaender/). Und alle Steuerregeln finden Sie in meinem [Ratgeber zu den Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
+Bei der Finanzierung schliesslich ändert die Holding nicht alles. In Georgien stütze ich mich zuerst auf die Zahlungspläne der Bauträger während der Bauzeit, dann auf einen Kredit von Fall zu Fall. Wie das geht, erkläre ich in [meinem Artikel über die Hypothek in Georgien für Ausländer](/de/blog/hypothek-georgien-fuer-auslaender/). Und alle Steuerregeln finden Sie in meinem [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
 
 ## Mein Rat
 

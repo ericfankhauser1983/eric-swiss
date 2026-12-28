@@ -112,6 +112,8 @@ In einem Familienunternehmen kommt eine zweite Bedingung hinzu: Die Familie muss
 
 Ich habe auch gelernt, dass es besser ist, zu früh als zu spät zu beginnen. Ein Unternehmen, das seine Nachfolge vorbereitet, wird stärker, selbst wenn die Übergabe letztlich später erfolgt als geplant. Ein selbstständigeres Team, dokumentierte Prozesse und eine regelmässig besprochene Strategie: All das hat Wert, was auch immer geschieht.
 
+Wie Sie das Unternehmen übergabefähig machen, wer auch immer übernimmt, lesen Sie in [meiner Checkliste zur Unternehmensübergabe einer Schweizer KMU](/de/blog/nachfolge-kmu-schweiz-unternehmen-uebergabefaehig-machen/).
+
 ## Mein Rat
 
 Wenn Sie ein Familien-KMU führen und daran denken, es in fünf bis zehn Jahren zu übergeben, fragen Sie sich nicht zuerst «Wer wird übernehmen?». Fragen Sie sich vielmehr: «Sind mein Unternehmen und meine Familie bereit für diesen Übergang?». Und beginnen Sie mit einer ehrlichen Diagnose, mit Personen, die nicht zur Familie gehören.

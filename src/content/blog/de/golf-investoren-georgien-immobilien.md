@@ -1,7 +1,7 @@
 ---
 title: "Der Golf kommt nicht mehr nur für die Ferien nach Georgien: Was Investoren aus den Emiraten und Saudi-Arabien für alle ändern, die in Georgien investieren wollen"
 seoTitle: "Golf-Investoren in Georgien: Warum sie jetzt kaufen"
-description: "In Georgien investieren: Käufer vom Golf wechseln von Ferien zu Investitionen. Eagle Hills, Preise 2,5- bis 3-mal unter Dubai, 9 % Rendite. Meine Einschätzung."
+description: "Investoren vom Golf in Georgien: von Ferien zu Investitionen. Eagle Hills, Preise 2,5- bis 3-mal unter Dubai, 9 % Rendite. Meine Einschätzung dazu."
 date: 2026-12-13
 translationKey: investisseurs-golfe-georgie
 category: immobilier
@@ -60,7 +60,7 @@ Er hält es zudem für möglich, dass die Durchschnittspreise in Tiflis in fünf
 
 Dazu kommen die Vorteile, die ich allen meinen Kunden zeige:
 
-1. **Tiefe Steuern**: 5 % auf Mieteinnahmen, keine Grundstückgewinnsteuer nach zwei Jahren Haltedauer. Alles steht im [Ratgeber zu den Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
+1. **Tiefe Steuern**: 5 % auf Mieteinnahmen, keine Grundstückgewinnsteuer nach zwei Jahren Haltedauer. Alles steht im [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
 2. **Einfacher Zugang zu Eigentum**: Ausländer können in eigenem Namen kaufen, ohne Wohnsitz. Und sie können mit 20 % Eigenkapital finanzieren, wie ich in [meinem Artikel über die Hypothek in Georgien für Ausländer](/de/blog/hypothek-georgien-fuer-auslaender/) erklärt habe.
 3. **Nähe**: rund drei Flugstunden ab Dubai und Direktverbindungen aus den meisten europäischen Hauptstädten, auch aus Zürich und Genf.
 

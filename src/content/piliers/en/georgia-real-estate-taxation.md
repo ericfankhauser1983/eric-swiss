@@ -1,8 +1,8 @@
 ---
-title: "Property taxation in Georgia: rent, capital gains and tax treaties with Switzerland, France, Belgium and the UK"
+title: "Real estate taxation in Georgia: rent, capital gains and tax treaties with Switzerland, France, Belgium and the UK"
 seoTitle: "Real estate taxation in Georgia: the guide"
-short: "Property taxation in Georgia"
-description: "Property taxation in Georgia: 5% on rent, 0% on capital gains after two years, no wealth tax, and how to declare the property where you live."
+short: "Real estate taxation in Georgia"
+description: "Real estate taxation in Georgia: 5% on rent, 0% on capital gains after two years, no wealth tax, and how to declare the property where you live."
 translationKey: pilier-fiscalite
 order: 2
 updated: 2026-11-29
@@ -21,7 +21,7 @@ faq:
 
 When I present Georgia to a Swiss, French, Belgian or British investor, there is always a moment when they look at me with some suspicion: "5% on rent and nothing on capital gains? What's the catch?"
 
-There is no catch. **Property taxation in Georgia** is among the lightest and most readable in Europe. But there are two levels to understand: what you pay in Georgia, and what you must declare in your country of residence. It is often the second level that investors forget. This guide covers both.
+There is no catch. **Real estate taxation in Georgia** is among the lightest and most readable in Europe. But there are two levels to understand: what you pay in Georgia, and what you must declare in your country of residence. It is often the second level that investors forget. This guide covers both.
 
 ## The principles of Georgian taxation
 
@@ -144,7 +144,7 @@ To run the numbers on your own project, use the [investment simulator](/en/inves
 
 ## Key takeaways
 
-Georgian property taxation is short, readable and stable: 5% on rent, 0% on capital gains after two years, no wealth tax, no transfer duty. The tax treaties prevent double taxation, provided you declare properly.
+Georgian real estate taxation is short, readable and stable: 5% on rent, 0% on capital gains after two years, no wealth tax, no transfer duty. The tax treaties prevent double taxation, provided you declare properly.
 
 To go further, read our guide [Buying an apartment in Georgia](/en/guides/buying-property-georgia/), download the [free guide](/en/real-estate-guide-georgia/) or [book a call](/en/book-a-meeting/) to look at your situation.
 

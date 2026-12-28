@@ -30,7 +30,7 @@ Bevor wir über das Verfahren sprechen, lohnt sich ein Blick darauf, warum so vi
 - **Eine stark wachsende Wirtschaft.** Das BIP wächst seit mehreren Jahren um 7 bis 10 % pro Jahr, und der IWF erwartet weiterhin eine der höchsten Wachstumsraten Europas. Die Zahlen erläutere ich in [meinem Artikel über das georgische Wachstum](/de/blog/iwf-wachstum-georgien-7-2-in-georgien-investieren/).
 - **Gesunde Staatsfinanzen.** Die Staatsverschuldung liegt bei rund einem Drittel des BIP. Fitch und S&P haben ihren Ausblick 2026 auf «positiv» angehoben.
 - **Ein Immobilienmarkt im Aufholprozess.** Laut dem offiziellen Index von Geostat sind die Wohnungspreise seit 2020 um rund 64 % gestiegen, also um fast 9 % pro Jahr. Gute Projekte schneiden deutlich besser ab, wie ich in [meiner Analyse der realen Wertsteigerungen](/de/blog/wertsteigerung-immobilien-georgien-realitaet-oder-marketing/) zeige.
-- **Sehr tiefe Steuern.** 5 % auf Mieten, 0 % auf den Gewinn nach zwei Jahren, keine Vermögenssteuer. Alles dazu in unserem [Ratgeber zu den Immobiliensteuern in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
+- **Sehr tiefe Steuern.** 5 % auf Mieten, 0 % auf den Gewinn nach zwei Jahren, keine Vermögenssteuer. Alles dazu in unserem [Ratgeber zur Besteuerung von Immobilien in Georgien](/de/ratgeber/immobilien-steuern-georgien/).
 - **Noch erschwingliche Preise.** In Tiflis liegt die durchschnittliche Transaktion bei rund 88'600 Dollar. Dank der Hebelwirkung eines Zahlungsplans oder eines Kredits ist es derzeit einer der zugänglichsten Märkte.
 
 ## Kann ein Ausländer wirklich Eigentümer werden?

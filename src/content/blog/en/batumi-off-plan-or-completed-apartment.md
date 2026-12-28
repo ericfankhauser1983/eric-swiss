@@ -1,6 +1,6 @@
 ---
 title: "Batumi real estate: buy off-plan or a completed apartment? How I choose based on the goal"
-seoTitle: "Batumi real estate: off-plan or completed apartment?"
+seoTitle: "Is It Safe to Buy Off-Plan in Batumi? Off-Plan vs Completed"
 description: "Batumi real estate: 10,883 sales in eight months, 72% foreign buyers in new builds. Off-plan or completed: my framework to choose according to your goal."
 date: 2026-12-04
 translationKey: batumi-sur-plan-ou-livre
@@ -10,7 +10,7 @@ source: "https://www.francefinance.ae/articles-blog/batumi-acheter-sur-plan-ou-a
 faq:
   - q: "Is it better to buy off-plan or a completed apartment in Batumi?"
     a: "It depends on your goal. Off-plan suits someone who wants to grow capital and can wait two to three years without income; a completed apartment suits someone who wants rental income from the first month."
-  - q: "Is it safe to buy off-plan property in Batumi?"
+  - q: "Is it safe to buy off-plan property in Batumi, and which developers can I trust?"
     a: "Yes, when you choose the developer carefully. I check its delivery track record, whether a bank such as TBC or Bank of Georgia finances the construction, and the location, which determines letting and resale."
   - q: "Can a foreigner buy property in Batumi?"
     a: "Yes. In Georgia, a foreigner can buy freehold, even remotely. Foreigners account for 72% of purchases in new projects in Batumi."
@@ -57,7 +57,7 @@ The trade-off is clear: you pay today's price. Construction-phase growth has alr
 
 This choice suits someone who wants income, is preparing for retirement or wants to test the market without waiting.
 
-## Is it safe to buy off-plan property in Batumi? My checklist
+## Is it safe to buy off-plan property in Batumi? How I choose a reliable developer
 
 Yes, buying off-plan in Batumi is safe when you choose the developer carefully, and the best projects are financed by Georgian banks. Off-plan or completed, two decisions matter more than the format: the developer and the location. Here is what I check.
 
