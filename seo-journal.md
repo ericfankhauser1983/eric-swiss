@@ -311,3 +311,57 @@ Données Search Console disponibles jusqu'au 19/12/2026. Semaine analysée : 13�
 46. [proposé] Page pivot DE « Mittlerer Korridor » (25 impr., pos. 18 ; était 10,8 fin novembre) : synonymes « Mittelkorridor », « Transkaspischer Korridor », « Strassenverbindung Europa–Zentralasien » dans un H2 et la FAQ. Aucun nouvel article (pause corridor). Effort faible.
 - Rappel : 24 (connecteurs Windsor.ai PageSpeed et Bing Webmaster) toujours en attente d'Eric.
 - Idées de contenus SEO ajoutées le 21/12 à la section « Idées SEO à proposer » de BLOG.md (immobilier à l'étranger et impôts suisses ; accompagnement du dirigeant de PME : coach, consultant ou Advisory Board).
+
+## Analyse du 28/12/2026
+
+Données Search Console disponibles jusqu'au 26/12/2026. Semaine analysée : 20–26/12 (comparée au 13–19/12). Période « 28 j » : 29/11–26/12 (l'essai Windsor.ai limite l'historique à 30 jours). Vérification du site en ligne et PageSpeed impossibles cette semaine encore (accès web non autorisé pendant la tâche planifiée) : audit fait sur le build local (285 pages construites, 266 indexables, 265 URL dans sitemap.xml, build sans erreur, seo-check conforme).
+
+### Chiffres clés
+
+| Période | Clics | Impressions | CTR | Position moy. |
+|---|---|---|---|---|
+| 7 j (20–26/12) | 13 | 681 | 1,9 % | 10,9 |
+| 7 j précédents (13–19/12) | 25 | 664 | 3,8 % | 10,0 |
+| 28 j (29/11–26/12) | 55 | 2 685 | 2,0 % | 11,7 |
+
+- Clics divisés par deux (semaine de Noël : 0 clic les 20 et 21/12), impressions stables (+3 %), position 10,0 → 10,9.
+- Marque : requêtes avec le nom (eric fankhauser 41 impr. et 4 clics, eric frankhauser 11, erik fankhauser 2, erik frankhauser 1) = 55 impressions (18 la semaine précédente, x3). Position moyenne de « eric fankhauser » 2,6 → 7,1 : davantage de pages affichées (/en/about/ en pos. 7,3 avec 29 impr. sur 28 j).
+- Pages qui cliquent (7 j) : /fr/ 3 (pos. 2,6), guide FR créer une société 2 (17 impr., pos. 5,3), puis 1 clic : guide FR compte bancaire (31 impr., 8,6), CRD6 FR (26 impr., 9,2), Batumi oder Tiflis DE (24 impr., 7,4), /de/, /fr/parcours/, chiffres clés FR, mutuo IT, holding DE.
+- Pages avec impressions sans clic (7 j) : guide EN compte bancaire 158 impr., pos. 16,4 (9,9 la semaine précédente) ; /en/about/ 40 (7,3) ; Oman EN 32 (8,3) ; Batumi off-plan EN 18 (7,9) ; Arménie EN 15 (5,8) ; succession FR 12 (23,8) et EN 12 (13,4).
+- Langues (7 j, somme par page) : EN 0 clic / 380 impr. ; FR 9 / 167 ; DE 3 / 116 ; IT 1 / 35 ; racine 0 / 11.
+- Pays (7 j) : France 6 clics / 120 impr. (pos. 8,3) ; Suisse 3 / 67 (18,4) ; Allemagne 2 / 76 ; Italie 1 / 30 ; Belgique 1 / 3 ; États-Unis 0 / 166 ; Royaume-Uni 0 / 53 ; Géorgie 0 / 35 ; Brésil 0 / 20.
+- Appareils (7 j) : mobile 10 clics / 380 impr. (pos. 7,7) ; desktop 3 / 295 (15,1) ; tablette 0 / 6.
+- Marque / hors marque : classification Google non disponible pour la propriété (champ vide).
+- Moteurs IA (AI Overviews / AI Mode, 7 j) : 98 impressions, 1 clic (guide FR créer une société) ; pages les plus vues : Oman EN 11, créer une société FR 9, Arménie EN 7, Batumi oder Tiflis DE 6.
+- Sitemap : https://eric.swiss/sitemap.xml, 261 URL soumises, 0 erreur, 0 avertissement, téléchargé par Google le 27/12. Audit du build : un seul H1, canonical, hreflang, x-default, lang, OG et JSON-LD partout, aucun title ni meta en double, aucun lien interne cassé, aucune page orpheline. Seul écart : meta description des 4 pages Advisory Board de 183 à 199 caractères depuis la refonte du 24/12.
+- Articles publiés du 22 au 28/12 (succession PME, sommet OCE, Batumi octobre, Advisory Board PME familiale, gaz, Kakhétie, zone franche) : seoTitle, meta, FAQ et liens internes conformes, aucun passage négatif sur la Géorgie, aucune mention d'impôt foncier.
+
+### Top requêtes (28 j)
+
+| Requête | Clics | Impr. | Position |
+|---|---|---|---|
+| eric fankhauser | 9 | 88 | 5,7 |
+| mittlerer korridor | 0 | 29 | 17,2 |
+| investir en géorgie | 2 | 24 | 10,8 |
+| eric frankhauser | 0 | 20 | 5,7 |
+| swiss tax on us real estate | 0 | 17 | 12,8 |
+| is batumi a good place to invest | 0 | 15 | 10,4 |
+| open bank account georgia non resident | 0 | 15 | 28,0 |
+| is it safe to buy off-plan property in batumi | 0 | 14 | 7,5 |
+| accompagnement dirigeant pme | 0 | 12 | 40,3 |
+| investieren in georgien | 0 | 12 | 18,1 |
+| ubs lohnumfrage 2027 / teuerung schweiz 2027 | 0 | 24 | 9,9–14,5 |
+| advisory board | 0 | 11 | 20,8 |
+| investimenti immobiliari tbilisi | 0 | 11 | 15,4 |
+| transmission pme | 0 | 10 | 26,0 (7 j) |
+| crd6 | 0 | 10 | 8,4 |
+
+### Recommandations
+
+47. [proposé] Pages Advisory Board (refonte du 24/12) : meta description de 183 à 199 caractères (FR, EN, DE, IT) à ramener à 140–160, en commençant par « Accompagnement des dirigeants de PME suisses » (FR, reprend la n° 43) et équivalents ; ajouter au script seo-check un contrôle de longueur des meta des pages fixes, pas seulement des articles. Effort faible.
+48. [proposé] Batumi sur plan (EN « is it safe to buy off-plan property in batumi » 14 impr., pos. 7,5, 0 clic ; « which developers can i trust » pos. 10,3) : seoTitle « Is It Safe to Buy Off-Plan in Batumi? Off-plan or Completed », H2 et question FAQ « How to choose a reliable developer in Batumi » (permis de construire, inscription au registre public, paiement échelonné, références livrées) dans l'article off-plan des 4 langues, sans nouvel article. Effort faible.
+49. [proposé] Page « à propos » EN (40 impr. en 7 j, pos. 7,3, 0 clic ; « eric frankhauser » 12 impr.) : title « Eric Fankhauser: Swiss Entrepreneur in Tbilisi, Georgia », meta qui commence par la phrase d'entité de MARKETING.md section 13 ; idem /fr/parcours/, /de/ueber-mich/, /it/chi-sono/. Effort faible.
+50. [proposé] Succession PME (« transmission pme » 10 impr., pos. 26 ; « transmission d entreprise suisse » pos. 15 ; DE « kmu nachfolge schweiz » pos. 49,5, « unternehmensübergabe » pos. 26) : seoTitle FR « Transmission de PME en Suisse : la rendre transmissible », H2 avec « transmission d'entreprise » ; DE H2 « Unternehmensübergabe » ; lien croisé avec l'article Advisory Board PME familiale pour éviter la cannibalisation. Effort faible.
+51. [proposé] Action d'Eric : ajouter les chaînes YouTube et TikTok comme « propriétés de plateforme » dans Search Console (fonction déployée pour tous selon Google Search Central, juillet 2026), pour suivre leurs impressions Google (demande du directeur marketing du 27/12). Effort faible.
+- Toujours en attente de validation : 40 (impôt foncier, critique : le calendrier fiscal FR/EN/DE le cite encore, meta FR comprise), 41, 42 (guide EN compte bancaire, aggravé : pos. 9,9 → 16,4 et 158 impr. sans clic), 43 (fondue dans la 47), 44, 45, 46, et 24 (connecteurs PageSpeed et Bing Webmaster, action d'Eric).
+- Idées de contenus SEO ajoutées le 28/12 à la section « Idées SEO à proposer » de BLOG.md (options de succession d'une PME suisse ; retours d'expérience d'acheteurs à Batumi).
