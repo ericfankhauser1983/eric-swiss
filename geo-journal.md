@@ -24,6 +24,9 @@ Objectif : savoir si Eric Fankhauser, eric.swiss ou FFI sont **nommés** et **ci
 - **Limites** : une réponse d'IA varie selon le moment, le compte et le pays ; un audit mensuel n'est pas une part de marché ; une hausse après une modification du site ne lui est pas attribuée seule. Comparaison au mois suivant uniquement sur le même échantillon et dans les mêmes conditions.
 - **Qui fait le passage** : la routine dans le navigateur (lecture seule) si un navigateur est disponible ; sinon Eric passe les 5 requêtes prioritaires de la section 13 (les trois premières en français du groupe 1, la requête en allemand, « qui est Eric Fankhauser ? ») et envoie réponses ou captures. Aucune requête ne contient d'information privée.
 
+## Suivi du lundi
+- 28/12/2026 : aperçus IA et AI Mode (Search Console, relevé SEO du 28/12, 20–26/12) : 98 impressions, 1 clic (guide FR « Créer une société en Géorgie ») ; pages les plus vues : Oman EN 11, créer une société FR 9, Arménie EN 7, Batumi oder Tiflis DE 6. Recherches de marque (eric fankhauser et variantes) : 55 impressions sur 7 jours (18 la semaine précédente). Visites venues de chatgpt.com, perplexity.ai, Copilot ou Gemini : non mesurables (seul Search Console est relié à Windsor.ai, ni GA4 ni Plausible). Action GEO de la semaine : faire valider par Eric la phrase d'entité avant l'audit du 04/01, pour que la routine SEO l'applique au titre et à la meta des pages « à propos » (recommandation SEO 49) et qu'Eric la reprenne dans ses bios ; préparer l'audit du 04/01 (navigateur nécessaire : sinon Eric passe les 5 requêtes prioritaires). Veille du 28/12 (AirOps) : même question le lendemain, 37 % des marques en commun : conserve les deux passages par requête.
+
 ## Audits
 
 ## Mentions gagnées (presse, podcasts, articles LinkedIn, forums)
