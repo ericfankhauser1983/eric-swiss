@@ -16,7 +16,7 @@ faq:
     a: "It is rarely a good fit. A free zone company cannot sell services to Georgian clients outside the zone, with some exceptions. For a service or consulting business, a standard company under the Estonian model, Small Business status or the Virtual Zone regime for IT are better suited."
   - q: "Can a foreign company operate directly in a free zone?"
     a: "No, it must operate through a permanent establishment registered in the zone, or set up a Georgian company registered there. In practice, most entrepreneurs create a dedicated Georgian LLC."
-draft: true
+draft: false
 ---
 
 **A free zone in Georgia lets you pay no profit tax, no VAT and no customs duties on the activities carried out in the zone.** It is a powerful regime, but designed for a specific profile: production, assembly, logistics and re-export of goods. For a service, consulting or trading company focused on the Georgian market, a standard company under the Estonian model is almost always simpler. Here is how the free zones of Poti, Kutaisi and Tbilisi work, and the framework I use to decide whether they suit a client.

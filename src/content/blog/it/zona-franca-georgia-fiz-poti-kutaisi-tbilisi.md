@@ -16,7 +16,7 @@ faq:
     a: "Raramente è la scelta giusta. Un'impresa di zona franca non può vendere servizi a clienti georgiani fuori zona, salvo eccezioni. Per un'attività di servizi o di consulenza sono più adatti una società classica con il modello estone, lo statuto Small Business o il regime Virtual Zone per l'informatica."
   - q: "Una società straniera può operare direttamente in una zona franca?"
     a: "No, deve passare da una stabile organizzazione registrata nella zona, oppure costituire una società georgiana registrata lì. In pratica, la maggior parte degli imprenditori costituisce una LLC georgiana dedicata."
-draft: true
+draft: false
 ---
 
 **Una zona franca in Georgia permette di non pagare né imposta sugli utili, né IVA, né dazi doganali sulle attività svolte nella zona.** È un regime potente, ma pensato per un profilo preciso: produzione, assemblaggio, logistica e riesportazione di beni. Per una società di servizi, di consulenza o di commercio rivolta al mercato georgiano, una società classica con il modello estone resta quasi sempre più semplice. Ecco come funzionano le zone franche di Poti, Kutaisi e Tbilisi, e la griglia che uso per capire se fanno al caso di un cliente.

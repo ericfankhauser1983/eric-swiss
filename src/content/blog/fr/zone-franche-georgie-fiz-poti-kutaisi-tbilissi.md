@@ -16,7 +16,7 @@ faq:
     a: "C'est rarement adapté. Une entreprise de zone franche ne peut pas vendre de services à des clients géorgiens hors zone, sauf exceptions. Pour une activité de services ou de conseil, une société classique au modèle estonien, le statut Small Business ou le régime Virtual Zone pour l'informatique conviennent mieux."
   - q: "Une société étrangère peut-elle opérer directement dans une zone franche ?"
     a: "Non, elle doit passer par un établissement stable enregistré dans la zone, ou créer une société géorgienne qui y est enregistrée. Dans la pratique, la plupart des entrepreneurs créent une LLC géorgienne dédiée."
-draft: true
+draft: false
 ---
 
 **Une zone franche en Géorgie permet de ne payer ni impôt sur les bénéfices, ni TVA, ni droits de douane sur les activités menées dans la zone.** C'est un régime puissant, mais pensé pour un profil précis : la production, l'assemblage, la logistique et la réexportation de biens. Pour une société de services, de conseil ou de commerce tournée vers le marché géorgien, une société classique au modèle estonien reste presque toujours plus simple. Voici comment fonctionnent les zones franches de Poti, Kutaisi et Tbilissi, et la grille que j'utilise pour savoir si elles conviennent à un client.

@@ -16,7 +16,7 @@ faq:
     a: "Das passt selten. Ein Unternehmen der Freihandelszone darf, von Ausnahmen abgesehen, keine Dienstleistungen an georgische Kunden ausserhalb der Zone verkaufen. Für eine Dienstleistungs- oder Beratungstätigkeit eignen sich eine klassische Gesellschaft nach estnischem Modell, der Small-Business-Status oder für die Informatik das Regime Virtual Zone besser."
   - q: "Kann eine ausländische Gesellschaft direkt in einer Freihandelszone tätig sein?"
     a: "Nein, sie muss über eine in der Zone registrierte Betriebsstätte gehen oder eine georgische Gesellschaft gründen, die dort registriert ist. In der Praxis gründen die meisten Unternehmer eine eigene georgische LLC."
-draft: true
+draft: false
 ---
 
 **Eine Freihandelszone in Georgien erlaubt es, auf die Tätigkeiten in der Zone weder Gewinnsteuer noch Mehrwertsteuer noch Zölle zu bezahlen.** Offiziell heisst sie freie Industriezone. Das ist ein starkes Regime, aber für ein bestimmtes Profil gedacht: Produktion, Montage, Logistik und Wiederausfuhr von Waren. Für eine Dienstleistungs-, Beratungs- oder Handelsfirma, die auf den georgischen Markt ausgerichtet ist, bleibt eine klassische Gesellschaft nach estnischem Modell fast immer einfacher. So funktionieren die Freihandelszonen von Poti, Kutaissi und Tiflis, und mit diesem Raster prüfe ich, ob sie zu einem Kunden passen.
