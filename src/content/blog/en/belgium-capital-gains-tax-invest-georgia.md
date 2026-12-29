@@ -16,7 +16,7 @@ faq:
     a: "When a Belgian resident moves their tax residence abroad, unrealised gains on their financial assets are deemed realised. They can instead keep declaring their assets and gains in Belgium for two years; if they return within that period, the payment obligation disappears."
   - q: "Does a Belgian resident have to declare an apartment in Georgia?"
     a: "Yes. Under the Belgium–Georgia tax treaty, income from property located in Georgia is taxable in Georgia, at 5% of gross rent for an individual. Belgium in principle exempts it with progression, but the property and its income must be declared. Have the return checked by an adviser."
-draft: true
+draft: false
 ---
 
 **Since 1 January 2026, Belgium taxes individuals' capital gains on financial assets at 10%, and an exit tax hits unrealised gains when you leave the country.** The Belgium capital gains tax targets shares, funds, ETFs and crypto, not real estate held directly. That is why several of my Belgian clients are looking at how to invest in Georgia from Belgium: an apartment in Batumi or Tbilisi, with rent taxed at 5% locally, rebalances wealth that has become very financial.

@@ -16,7 +16,7 @@ faq:
     a: "Verlegt eine in Belgien ansässige Person ihren steuerlichen Wohnsitz ins Ausland, gelten die latenten Gewinne auf ihren Finanzanlagen als realisiert. Sie kann stattdessen ihre Anlagen und Gewinne zwei Jahre lang weiter in Belgien deklarieren; kehrt sie in dieser Frist zurück, entfällt die Zahlungspflicht."
   - q: "Muss eine in Belgien ansässige Person ihre Wohnung in Georgien deklarieren?"
     a: "Ja. Nach dem belgisch-georgischen Abkommen sind Einkünfte aus einer Immobilie in Georgien dort steuerbar, für Privatpersonen zu 5 % der Bruttomiete. Belgien stellt sie grundsätzlich unter Progressionsvorbehalt frei, aber Immobilie und Einkünfte müssen deklariert werden. Lassen Sie die Erklärung von einem Berater prüfen."
-draft: true
+draft: false
 ---
 
 **Seit dem 1. Januar 2026 besteuert Belgien Kapitalgewinne von Privatpersonen auf Finanzanlagen mit 10 %, und eine Exit Tax trifft latente Gewinne beim Wegzug.** Die Kapitalgewinnsteuer Belgien zielt auf Aktien, Fonds, ETF und Kryptowerte, nicht auf direkt gehaltene Immobilien. Deshalb prüfen mehrere meiner belgischen Kunden, wie man von Belgien aus in Georgien investiert: Eine Wohnung in Batumi oder Tiflis, deren Miete vor Ort zu 5 % besteuert wird, bringt ein sehr finanzlastiges Vermögen wieder ins Gleichgewicht.

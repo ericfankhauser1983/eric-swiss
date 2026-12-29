@@ -16,7 +16,7 @@ faq:
     a: "Quando un residente belga trasferisce il domicilio fiscale all'estero, le plusvalenze latenti sulle sue attività finanziarie si considerano realizzate. In alternativa può continuare a dichiarare attività e plusvalenze in Belgio per due anni; se rientra entro questo termine, l'obbligo di pagamento decade."
   - q: "Un residente belga deve dichiarare il suo appartamento in Georgia?"
     a: "Sì. Secondo la convenzione tra Belgio e Georgia, i redditi di un immobile situato in Georgia sono imponibili in Georgia, al 5% dell'affitto lordo per un privato. Il Belgio li esenta in linea di principio con riserva di progressività, ma immobile e redditi vanno dichiarati. Fate verificare la dichiarazione da un consulente."
-draft: true
+draft: false
 ---
 
 **Dal 1° gennaio 2026 il Belgio tassa al 10% le plusvalenze dei privati sulle attività finanziarie, e un'exit tax colpisce le plusvalenze latenti di chi lascia il Paese.** La tassa plusvalenze Belgio riguarda azioni, fondi, ETF e cripto, non gli immobili detenuti direttamente. Per questo diversi miei clienti belgi stanno valutando come investire in Georgia dal Belgio: un appartamento a Batumi o a Tbilisi, con l'affitto tassato al 5% sul posto, riequilibra un patrimonio diventato molto finanziario.

@@ -16,7 +16,7 @@ faq:
     a: "Quand un résident belge transfère son domicile fiscal à l'étranger, les plus-values latentes sur ses actifs financiers sont considérées comme réalisées. Il peut aussi choisir de continuer à déclarer ses actifs et ses plus-values en Belgique pendant deux ans ; s'il revient dans ce délai, l'obligation de paiement disparaît."
   - q: "Un résident belge doit-il déclarer son appartement en Géorgie ?"
     a: "Oui. Selon la convention fiscale belgo-géorgienne, les revenus d'un bien situé en Géorgie sont imposables en Géorgie, à 5 % du loyer brut pour un particulier. La Belgique les exonère en principe avec réserve de progressivité, mais le bien et ses revenus se déclarent. Faites valider la déclaration par un conseiller."
-draft: true
+draft: false
 ---
 
 **Depuis le 1er janvier 2026, la Belgique taxe à 10 % les plus-values des particuliers sur leurs actifs financiers, et une exit tax frappe les plus-values latentes de ceux qui quittent le pays.** La taxe vise les actions, les fonds, les ETF ou les cryptos, pas l'immobilier détenu en direct. C'est pour cela que plusieurs de mes clients belges regardent comment investir en Géorgie depuis la Belgique : un appartement à Batumi ou à Tbilissi, dont le loyer est imposé à 5 % sur place, rééquilibre un patrimoine devenu très financier.
