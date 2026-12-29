@@ -32,6 +32,7 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 2026-12-30 | — | — | — | — | non préparé (26/12) : compte toujours banni à notre connaissance (Windsor.ai : « sign_in_again », aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 26/12 | —
 2026-12-31 | — | — | — | — | non préparé (27/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story ni séquence « Amis proches » à publier le dimanche 27/12 | —
 2027-01-01 | — | — | — | — | non préparé (28/12) : compte toujours banni à notre connaissance (Windsor.ai : « sign_in_again » le 28/12, aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 28/12 | —
+2027-01-02 | — | — | — | — | non préparé (29/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 29/12 | —
 
 ## À la une (Highlights)
 
