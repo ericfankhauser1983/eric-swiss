@@ -379,3 +379,5 @@ Données Search Console disponibles jusqu'au 26/12/2026. Semaine analysée : 20�
 - 49 : pages « à propos » 4 langues, title (FR, EN) et meta avec la phrase d'entité de MARKETING.md section 13.
 - 50 : seoTitle FR « Transmission d'une PME suisse : la rendre transmissible », H2 FR « Transmission d'entreprise… » et DE « Unternehmensübergabe… », liens croisés succession ↔ Advisory Board PME familiale (4 langues).
 - Build : 283 pages, sans erreur ; audit : aucun title ni meta en double, aucun lien cassé.
+
+- Consigne d'Eric (29/12/2026) : les meta descriptions trop courtes ou trop longues des pages fixes signalées par seo-check sont proposées dans le rapport du lundi, jamais corrigées sans sa validation.
