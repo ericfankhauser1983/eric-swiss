@@ -35,3 +35,4 @@ Objectif : savoir si Eric Fankhauser, eric.swiss ou FFI sont **nommés** et **ci
 - 2026-09 : L'Investisseur Immobilier Magazine, « Nous ne sommes pas une agence ».
 
 ## Propositions aux médias et podcasts (préparées par la routine, envoyées par Eric)
+- 2026-12-30 (proposition de décembre) : **PME (magazine romand des PME, pme.ch)**, rubrique gouvernance ou opinion. Angle : « Une PME sur cinq fragile face à une chute des ventes : le problème n'est pas la conjoncture, c'est la gouvernance » (Baromètre PME 2026 de la NZZ, 495 dirigeants, Portail PME du 24/06/2026 ; vécu Swiss Auto Glass ; Advisory Board). Pourquoi : média suisse romand de la cible, qui nomme Eric sur le pilier 2 (Advisory Board), requête suivie « Advisory Board pour PME en Suisse romande ». Message proposé, à envoyer par Eric s'il le souhaite (adresse de la rédaction à vérifier par lui sur pme.ch) ; statut : proposé, rien n'a été envoyé.
