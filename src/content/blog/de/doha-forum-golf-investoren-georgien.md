@@ -15,7 +15,7 @@ faq:
     a: "Ein trilaterales Verteidigungsabkommen, unterzeichnet am 7. August 2026 in Mekka. Ein Angriff auf ein Mitglied gilt als Angriff auf alle. In Doha beschrieb Hakan Fidan die türkische Unterstützung als Solidarität, nicht als Vorbereitung auf einen Kampf."
   - q: "Was ändert das für einen europäischen Investor?"
     a: "Kapital vom Golf sucht stabile Standorte ausserhalb der eigenen Region. Wenn Investoren, die Dubai kennen, Georgien wählen, bestätigen sie den Markt und stärken die Mietnachfrage. Davon profitiert auch der europäische Investor."
-draft: true
+draft: false
 ---
 
 **Am Doha Forum 2026 war die Botschaft des Golfs klar: Er organisiert seine Sicherheit inzwischen selbst, mit der Türkei und Pakistan, und er will, dass Europa ihn als Block behandelt.** Für Golf-Investoren in Georgien ist das ein konkretes Signal. Kapital, das im Takt von Hormus lebt, sucht Standorte, die stabil, offen und nah sind. Von Tiflis aus gesehen erfüllt Georgien alle drei Bedingungen.

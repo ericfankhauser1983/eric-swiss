@@ -15,7 +15,7 @@ faq:
     a: "It is a trilateral defence agreement signed in Mecca on 7 August 2026. An attack on one member is treated as an attack on all. In Doha, Hakan Fidan described Turkey's support as solidarity rather than preparation for combat."
   - q: "What does this change for a European investor?"
     a: "Gulf capital is looking for stable places outside its region. When investors who know Dubai choose Georgia, they validate the market and strengthen rental demand, which also benefits European investors."
-draft: true
+draft: false
 ---
 
 **At the Doha Forum 2026, the Gulf's message was clear: it now organises its own security, with Turkey and Pakistan, and it wants Europe to deal with it as one bloc.** For Gulf investors in Georgia, that is a concrete signal. Capital that lives to the rhythm of Hormuz is looking for places that are stable, open and close by. Seen from Tbilisi, Georgia ticks all three boxes.
