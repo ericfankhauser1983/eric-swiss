@@ -90,6 +90,7 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2027-01-03 | React | Don familial 70 000 € en 2027 (R7, reprise du React du 24/12) | « 70 000 € » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
 2027-01-03 | éducative | Comment investir en Géorgie depuis la France ? (E7, vidéo de recherche) | « Comment investir en Géorgie depuis la France ? » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
 2027-01-03 | vente | Par où on commence, lien de la bio (V7) | « Par où on commence ? » | proposé (calendrier videos/semaine-2026-12-28.md) | — | —
+2026-12-31 | React du jour (à filmer le 31/12 si le React du 30/12 n'a pas été tourné avec la fin « validé » ; sinon R4 du calendrier) | Budget 2027 : le Conseil constitutionnel a validé le 30/12 l'essentiel des deux budgets ; le plafond de 48 060 € sur l'exonération des indemnités de rupture s'applique dès les indemnités perçues en 2026 ; onze dispositions censurées, dont la « taxe lapin » (L'Express via Orange, 30/12/2026 20 h 01 ; Entrevue, 30/12/2026 21 h 28) | « 48 060 €. Validé. Appliqué à l'argent que vous avez déjà touché. » | proposé | — | —
 
 ## Analyses hebdomadaires
 
