@@ -15,7 +15,7 @@ faq:
     a: "En séparant les deux sujets. Le feed-back se fait tout au long de l'année, sans enjeu financier. La discussion salariale a lieu à un autre moment, sur la base de critères connus à l'avance et des échanges déjà menés."
   - q: "Qui donne du feed-back au patron d'une PME ?"
     a: "Ses collaborateurs, s'il les y invite vraiment, et un regard externe. C'est le rôle d'un Advisory Board : des spécialistes qui challengent le dirigeant plusieurs fois par an sur ses décisions."
-draft: true
+draft: false
 ---
 
 Je ne faisais pas d'**entretien annuel**. Dans une PME, je crois à l'échange et au feed-back au quotidien, pas à un rendez-vous solennel une fois par an. On félicite ou on corrige au fil de l'année, dans les deux sens, et on évite un exercice surtout formel qui fausse la relation.

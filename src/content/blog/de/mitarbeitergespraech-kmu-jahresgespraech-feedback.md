@@ -15,7 +15,7 @@ faq:
     a: "Indem man die beiden Themen trennt. Feedback gibt es das ganze Jahr, ohne finanziellen Einsatz. Das Lohngespräch findet separat statt, auf Basis vorher bekannter Kriterien und der bereits geführten Gespräche."
   - q: "Wer gibt dem Chef eines KMU Feedback?"
     a: "Sein Team, wenn er es ernsthaft dazu einlädt, und ein Blick von aussen. Das ist die Rolle eines Advisory Boards: Fachleute, die den Unternehmer mehrmals im Jahr bei seinen Entscheidungen fordern."
-draft: true
+draft: false
 ---
 
 Ich habe kein jährliches **Mitarbeitergespräch** geführt. Im KMU glaube ich an den täglichen Austausch und an Feedback im Alltag, nicht an einen feierlichen Termin einmal im Jahr. Man lobt oder korrigiert im Laufe des Jahres, in beide Richtungen, und erspart sich eine meist formelle Übung, die das Verhältnis verzerrt.

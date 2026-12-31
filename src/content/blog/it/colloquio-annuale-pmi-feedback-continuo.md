@@ -15,7 +15,7 @@ faq:
     a: "Separando i due temi. Il feedback si dà tutto l'anno, senza posta in gioco finanziaria. La discussione salariale avviene in un altro momento, sulla base di criteri noti in anticipo e degli scambi già avuti."
   - q: "Chi dà un feedback al titolare di una PMI?"
     a: "I suoi collaboratori, se li invita davvero a farlo, e uno sguardo esterno. È il ruolo di un Advisory Board: specialisti che mettono alla prova le decisioni del titolare più volte all'anno."
-draft: true
+draft: false
 ---
 
 Non facevo il **colloquio annuale**. In una PMI credo nello scambio e nel feedback quotidiano, non in un appuntamento solenne una volta all'anno. Si loda o si corregge nel corso dell'anno, nei due sensi, e si evita un esercizio soprattutto formale che falsa il rapporto.

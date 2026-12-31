@@ -15,7 +15,7 @@ faq:
     a: "Keep the two topics apart. Feedback happens all year, with no money at stake. The pay discussion takes place at a separate time, based on criteria known in advance and on the conversations already held."
   - q: "Who gives feedback to the owner of an SME?"
     a: "The team, if the owner genuinely invites it, and an outside perspective. That is the role of an Advisory Board: specialists who challenge the owner on key decisions several times a year."
-draft: true
+draft: false
 ---
 
 I didn't do **annual performance reviews**. In an SME, I believe in daily conversation and day-to-day feedback, not in a solemn meeting once a year. You praise or correct as the year goes on, in both directions, and you skip a largely formal exercise that distorts the relationship.
