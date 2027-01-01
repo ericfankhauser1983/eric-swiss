@@ -16,7 +16,7 @@ faq:
     a: "Man teilt das Nettoeinkommen nach Kreditzinsen durch das Geld, das Sie tatsächlich eingebracht haben. Der Hebel erhöht diese Rendite nur, wenn der Kredit weniger kostet als die Nettorendite der Immobilie."
   - q: "Welche Steuer gilt auf Mieteinnahmen in Batumi?"
     a: "Eine Privatperson, die eine Wohnung zu Wohnzwecken vermietet und sich als Vermieter registriert, zahlt 5 % auf die Bruttomieten, ohne Abzug von Kosten. Der Wertzuwachs ist nach zwei Jahren Haltedauer steuerfrei."
-draft: true
+draft: false
 ---
 
 **Die Mietrendite in Batumi liegt nach meiner Erfahrung bei 5 bis 9 % netto für eine gut gewählte und gut verwaltete Wohnung, und das obere Ende der oft gehörten Spanne von 8 bis 12 % ist an guten Lagen erreichbar.** Aber ein Prozentsatz allein ist nichts wert. Solange Sie nicht wissen, ob er brutto oder netto ist, auf den Preis oder auf Ihr Eigenkapital bezogen, vor oder nach Steuern, vergleichen Sie Äpfel mit Birnen. Hier ist die Methode, die ich mit meinen Kunden anwende, Zeile für Zeile.

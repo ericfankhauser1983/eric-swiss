@@ -16,7 +16,7 @@ faq:
     a: "You divide the net income, after loan interest, by the money you actually put in. Leverage only increases this return if the cost of the loan is lower than the property's net yield."
   - q: "What is the tax on rental income in Batumi?"
     a: "An individual who lets a residential property and registers as a landlord pays 5% on gross rent, with no deduction for costs. Capital gains are tax-free after two years of ownership."
-draft: true
+draft: false
 ---
 
 **In my experience, the rental yield in Batumi sits between 5 and 9% net for a well-chosen, well-managed apartment, and the top of the 8 to 12% range you often hear is achievable in the right locations.** But a percentage on its own is worth nothing. Until you know whether it is gross or net, on the price or on your own capital, before or after tax, you are comparing apples and oranges. Here is the method I use with my clients, line by line.

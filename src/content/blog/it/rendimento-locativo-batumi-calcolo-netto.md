@@ -16,7 +16,7 @@ faq:
     a: "Si divide il reddito netto, dopo gli interessi del mutuo, per il denaro che avete effettivamente apportato. La leva aumenta questo rendimento solo se il costo del mutuo è inferiore al rendimento netto dell'immobile."
   - q: "Quale imposta si paga sugli affitti a Batumi?"
     a: "Una persona fisica che affitta un'abitazione a uso residenziale e si registra come locatore paga il 5% sugli affitti lordi, senza dedurre spese. La plusvalenza è esente dopo due anni di detenzione."
-draft: true
+draft: false
 ---
 
 **Il rendimento locativo a Batumi si colloca, nella mia esperienza, tra il 5 e il 9% netto per un appartamento ben scelto e ben gestito, e la parte alta della forchetta dell'8-12% che si sente spesso è raggiungibile nelle posizioni migliori.** Ma una percentuale da sola non vale nulla. Finché non sapete se è lorda o netta, sul prezzo o sul vostro apporto, prima o dopo le imposte, confrontate mele con pere. Ecco il metodo che applico con i miei clienti, riga per riga.

@@ -16,7 +16,7 @@ faq:
     a: "On divise le revenu net, après intérêts du crédit, par l'argent que vous avez réellement apporté. Le levier n'augmente ce rendement que si le coût du crédit est inférieur au rendement net du bien."
   - q: "Quel impôt sur les loyers à Batumi ?"
     a: "Un particulier qui loue un logement à usage d'habitation et s'enregistre comme bailleur paie 5 % sur les loyers bruts, sans déduire de charges. La plus-value est exonérée après deux ans de détention."
-draft: true
+draft: false
 ---
 
 **Le rendement locatif à Batumi se situe, dans mon expérience, entre 5 et 9 % net pour un appartement bien choisi et bien géré, et le haut de la fourchette de 8 à 12 % que l'on entend souvent est atteignable sur les bons emplacements.** Mais un pourcentage seul ne vaut rien. Tant que vous ne savez pas s'il est brut ou net, sur le prix ou sur votre apport, avant ou après impôt, vous comparez des pommes et des poires. Voici la méthode que j'applique avec mes clients, ligne par ligne.
