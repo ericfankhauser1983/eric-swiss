@@ -35,6 +35,7 @@ Format : `AAAA-MM-JJ | rendez-vous | objectif | sticker (type et texte) | lien |
 2027-01-02 | — | — | — | — | non préparé (29/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 29/12 | —
 2027-01-03 | — | — | — | — | non préparé (30/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 30/12, ni séquence « Amis proches » le dimanche 03/01 | —
 2027-01-04 | — | — | — | — | non préparé (31/12) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 31/12 ; aucun jour sauté entre le 31/12 et le 04/01 | —
+2027-01-05 | — | — | — | — | non préparé (01/01) : compte toujours banni à notre connaissance (aucune réactivation signalée par Eric), kits suspendus ; aucune Story à publier le 01/01 ; aucun jour sauté entre le 01/01 et le 05/01 | —
 
 ## À la une (Highlights)
 
