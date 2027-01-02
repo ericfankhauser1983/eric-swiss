@@ -93,7 +93,36 @@ Format : `AAAA-MM-JJ | type (React / éducative / vente) | sujet | accroche 1 | 
 2026-12-31 | React du jour (à filmer le 31/12 si le React du 30/12 n'a pas été tourné avec la fin « validé » ; sinon R4 du calendrier) | Budget 2027 : le Conseil constitutionnel a validé le 30/12 l'essentiel des deux budgets ; le plafond de 48 060 € sur l'exonération des indemnités de rupture s'applique dès les indemnités perçues en 2026 ; onze dispositions censurées, dont la « taxe lapin » (L'Express via Orange, 30/12/2026 20 h 01 ; Entrevue, 30/12/2026 21 h 28) | « 48 060 €. Validé. Appliqué à l'argent que vous avez déjà touché. » | proposé | — | —
 2027-01-01 | React du jour (à filmer le 01/01 ; sinon R5 du calendrier « 340 milliards ») | Gaz : prix repère +3,9 % au 1er janvier 2027 (206,26 → 214,37 € TTC le MWh, CRE), après +5,8 % en décembre, soit +9,9 % en deux mois, contre 1,7 % pour le Livret A ; avis d'Eric : votre facture dépend de décisions prises loin de vous, votre épargne ne doit pas dépendre d'un seul pays | « Bonne année : le gaz prend 3,9 % ce matin. » | proposé (35 s, environ 85 mots ; sources à l'écran : France Transactions 22/12/2026 d'après la CRE, MoneyVox 29/12/2026) | — | —
 
+2027-01-02 | React du jour (à filmer le 02/01 ; sinon R6 du calendrier « 152 500 € ») | Pétrole : Brent à 90,33 $ fin 2026, +48,4 % sur l'année (prix-carburant.eu, 01/01/2027) ; gazole à 1,930 €/L le 02/01 ; vente des stocks stratégiques à prix coûtant jusqu'au 31/01, puis +12 à 14 centimes le litre selon l'UFIP, soit 6 à 7 € par plein de 50 L (france-epargne 22/12, lautomobiliste 22/12/2026) ; ETS2 reporté au 01/01/2028 | « 90 dollars. +48 % en un an. Et dans quatre semaines, votre plein prend 6 à 7 euros. » | proposé (38 s, environ 85 mots) | — | —
+2027-01-04 | React | Timbre +9,9 % contre retraite +1,8 % (R1) | « +9,9 % / +1,8 % » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-04 | éducative | 3 décisions du 1er janvier, un seul panier (E1) | « Trois décisions du 1er janvier » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-04 | vente | Diversifier, ce n'est pas tout vendre (V1) | « Pas tout vendre » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-05 | React | Malus dès 103 g, jusqu'à 90 000 € (R2) | « 103 g » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-05 | éducative | PEL 2,5 % brut, 1,7 % gardé (E2, test 30 s) | « 2,5 % → 1,7 % » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-05 | vente | Batumi 7,4 % brut : ce que je retire (V2) | « 7,4 % brut » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-06 | React | Logement vacant taxé jusqu'à 60 % (R3) | « 60 % » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-06 | éducative | Registre foncier : votre nom en ligne (E3) | « Votre nom, en ligne » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-06 | vente | Acheter sans y aller, agenda en bio (V3) | « Sans y aller » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-07 | React | Dentaire 60 → 50 % (R4) | « 60 % → 50 % » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-07 | éducative | Noël orthodoxe à Tbilissi, coulisses (E4) | « Noël le 7 janvier » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-07 | vente | Les 3 questions de janvier, agenda en bio (V4) | « 3 questions » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-08 | React | Assurances : FGTI +31 % (R5) | « 6,50 € → 8,50 € » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-08 | éducative | Tbilissi 8,5 % brut, 3 lignes (E5, test 30 s) | « 8,5 % » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-08 | vente | Deux calculs : crédit et devise (V5) | « Deux calculs » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-09 | React | Don familial 70 000 €, 12 mois pour décider (R6, nouveau tournage) | « 70 000 € » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-09 | éducative | Acheter pour ses enfants : au nom de qui ? (E6) | « Au nom de qui ? » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-09 | vente | Avant ses 18 ans (V6) | « 18 » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-10 | React | Livret A : 573 € au maximum (R7) | « 573 € » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-10 | éducative | Combien rapporte un appartement à Batumi ? (E7, recherche, test 30 s) | « Combien rapporte un appartement à Batumi ? » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+2027-01-10 | vente | Mon agenda de janvier, lien de la bio (V7) | « Mon agenda de janvier » | proposé (calendrier videos/semaine-2027-01-04.md) | — | —
+
 ## Analyses hebdomadaires
+
+### Semaine du 26/12/2026 au 01/01/2027 (02/01/2027) : analyse impossible, Windsor.ai bloqué
+- Windsor.ai a refusé toute lecture ce matin : « reads are paused because you have 3 accounts connected (searchconsole: 1, tiktok_organic: 1, youtube: 1) and your Free plan includes 1 account ». L'essai gratuit est terminé. Pour reprendre : passer au plan Basic, ou ne garder qu'un compte connecté (Eric décide lequel), puis attendre 1 minute.
+- Aucun chiffre TikTok ni YouTube lu : pas de top 3 ni de flop 3 cette semaine (rien n'est inventé). Captures demandées à Eric pour la semaine (vues, durée moyenne regardée, partages, abonnés par vidéo).
+- Conséquence : les règles de la semaine du 28/12 restent en place (30 à 40 s, chiffre dans la première phrase, boucle). Test de la semaine du 04/01 : durée seule (E2, E5 et E7 à 30 s, les autres à 38–40 s), comparaison de la part regardée samedi 09/01.
+- Instagram : compte toujours banni à notre connaissance.
 
 ### Semaine du 19 au 25/12/2026 (lue le 26/12/2026, Windsor.ai, lecture seule ; vidéos des 24 et 25/12 avant J+3)
 
