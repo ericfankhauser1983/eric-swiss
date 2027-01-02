@@ -15,7 +15,7 @@ faq:
     a: "It is investing in rail and road: a contract signed on 8 November 2026 for a rail network of about 2,117 km between the six Gulf states, construction of Hafeet Rail between the UAE and Oman, land bridges by truck and train, and new terminals on the UAE's east coast."
   - q: "What does the Hormuz crisis change for a European investor?"
     a: "It shows that resilience is built before the shock, by multiplying routes and markets. Gulf capital is now looking for stable, open places to invest, and Georgia is one of them."
-draft: true
+draft: false
 ---
 
 **The Strait of Hormuz has been closed since late February 2026, and the Gulf is not waiting for it to reopen.** Jebel Ali, the region's largest port, lost nearly 60% of its containers in the first half. Over the same period, Oman's ports, outside the strait, handled 76% more cargo, and the six Gulf states signed a contract for a rail network of about 2,117 km. Seen from Tbilisi, the lesson is clear: with the Strait of Hormuz closed, the Gulf is turning the crisis into a building site, while Europe comments on it.

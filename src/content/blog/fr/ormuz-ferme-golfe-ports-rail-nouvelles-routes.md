@@ -15,7 +15,7 @@ faq:
     a: "Il investit dans le rail et la route : contrat signé le 8 novembre 2026 pour un réseau ferré d'environ 2 117 km entre les six pays du Golfe, chantier de Hafeet Rail entre les Émirats et Oman, ponts terrestres par camion et par train, nouveaux terminaux sur la côte est des Émirats."
   - q: "Qu'est-ce que la crise d'Ormuz change pour un investisseur européen ?"
     a: "Elle montre que la résilience se construit avant le choc, en multipliant les routes et les marchés. Le capital du Golfe cherche aujourd'hui des places stables et ouvertes, et la Géorgie en fait partie."
-draft: true
+draft: false
 ---
 
 **Depuis fin février 2026, le détroit d'Ormuz est fermé, et le Golfe n'attend pas qu'il rouvre.** Jebel Ali, le plus grand port de la région, a perdu près de 60 % de ses conteneurs au premier semestre. Dans le même temps, les ports d'Oman, hors du détroit, ont manutentionné 76 % de marchandises en plus, et les six pays du Golfe ont signé un contrat pour un réseau ferré d'environ 2 117 km. Vu de Tbilissi, la leçon est claire : le Golfe transforme la crise en chantier, pendant que l'Europe la commente.

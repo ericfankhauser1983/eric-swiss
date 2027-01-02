@@ -15,7 +15,7 @@ faq:
     a: "Er investiert in Schiene und Strasse: ein am 8. November 2026 unterzeichneter Vertrag für ein Bahnnetz von rund 2'117 km zwischen den sechs Golfstaaten, die Baustelle von Hafeet Rail zwischen den Emiraten und Oman, Landbrücken per Lastwagen und Zug, neue Terminals an der Ostküste der Emirate."
   - q: "Was ändert die Hormus-Krise für einen europäischen Investor?"
     a: "Sie zeigt, dass Widerstandsfähigkeit vor dem Schock entsteht, indem man Routen und Märkte vervielfacht. Das Kapital vom Golf sucht heute stabile und offene Standorte, und Georgien gehört dazu."
-draft: true
+draft: false
 ---
 
 **Seit Ende Februar 2026 ist die Strasse von Hormus gesperrt, und der Golf wartet nicht darauf, dass sie wieder öffnet.** Jebel Ali, der grösste Hafen der Region, hat im ersten Halbjahr fast 60 % seiner Container verloren. Im selben Zeitraum haben Omans Häfen ausserhalb der Meerenge 76 % mehr Güter umgeschlagen, und die sechs Golfstaaten haben einen Vertrag für ein Bahnnetz von rund 2'117 km unterzeichnet. Von Tiflis aus gesehen ist die Lehre klar: Der Golf macht aus der Krise eine Baustelle, während Europa sie kommentiert.

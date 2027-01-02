@@ -15,7 +15,7 @@ faq:
     a: "Investe in ferrovia e strade: contratto firmato l'8 novembre 2026 per una rete ferroviaria di circa 2.117 km tra i sei Paesi del Golfo, cantiere di Hafeet Rail tra Emirati e Oman, ponti terrestri su camion e treno, nuovi terminal sulla costa orientale degli Emirati."
   - q: "Cosa cambia la crisi di Hormuz per un investitore europeo?"
     a: "Mostra che la resilienza si costruisce prima dello shock, moltiplicando rotte e mercati. Oggi il capitale del Golfo cerca piazze stabili e aperte, e la Georgia è una di queste."
-draft: true
+draft: false
 ---
 
 **Dalla fine di febbraio 2026 lo Stretto di Hormuz è chiuso, e il Golfo non aspetta che riapra.** Jebel Ali, il porto più grande della regione, ha perso quasi il 60% dei suoi container nel primo semestre. Nello stesso periodo, i porti dell'Oman, fuori dallo stretto, hanno movimentato il 76% di merci in più, e i sei Paesi del Golfo hanno firmato un contratto per una rete ferroviaria di circa 2.117 km. Vista da Tbilisi, la lezione è chiara: il Golfo trasforma la crisi in un cantiere, mentre l'Europa la commenta.
